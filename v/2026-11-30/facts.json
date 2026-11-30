@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T18:00:03Z",
-  "as_of": "2026-11-30T18:00:03Z",
+  "generated_at": "2026-11-30T18:30:03Z",
+  "as_of": "2026-11-30T18:30:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -874,7 +874,7 @@
     "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
   },
   "counts": {
-    "congress_trade": 5,
+    "congress_trade": 6,
     "form4_buy": 0,
     "earnings_result": 0,
     "earnings_upcoming": 15,
@@ -895,7 +895,7 @@
     "basket_week": 0
   },
   "reasons": {
-    "earnings_result": "no earnings report published between 2026-11-29T18:00Z and 2026-11-30T18:00Z",
+    "earnings_result": "no earnings report published between 2026-11-29T18:30Z and 2026-11-30T18:30Z",
     "picks_ready": "the published list (2026-11-27) expires 2026-11-30T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
     "basket_week": "the 10 largest moved +0.35% equal-weighted (< 2.0%)",
     "earnings_reaction": "the current week's earnings calendar did not load (the API serves no past week)"
@@ -903,7 +903,7 @@
   "left_out": {
     "congress_trade": {
       "rows_read": 50,
-      "out_of_window": 21,
+      "out_of_window": 18,
       "not_congress": 0,
       "other_side": 0,
       "late_filing_over_90d": 0,
@@ -914,7 +914,7 @@
       "no_official_source": 0
     },
     "ptr_summary": {
-      "members_filing_dates": 6,
+      "members_filing_dates": 7,
       "single_item": 3
     },
     "ptr_summary_incomplete": {
@@ -927,10 +927,10 @@
       ]
     },
     "per_filer_cap": {
-      "dropped": 17,
-      "filers": 6,
-      "dropped_congress_trade": 17,
-      "dropped_ptr_summary": 0
+      "dropped": 20,
+      "filers": 7,
+      "dropped_congress_trade": 19,
+      "dropped_ptr_summary": 1
     },
     "form4_buy": {
       "rows_read": 20,
@@ -958,7 +958,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 19,
+      "tickers_in_items": 20,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -972,7 +972,7 @@
     "market": {
       "market_session": "2026-11-27",
       "priced_cap_share": 0.9771687266819374,
-      "flows_as_of": "2026-11-30T18:00:11.056959+00:00"
+      "flows_as_of": "2026-11-30T18:30:12.906333+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -986,15 +986,15 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 40
+        "angles_dropped": 43
       },
       "top8": {
         "stale": 5,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
-        "repeat": 11,
-        "ranked_below": 14,
+        "repeat": 10,
+        "ranked_below": 16,
         "pillars": 4
       }
     }
@@ -1014,8 +1014,8 @@
     "session_date": "2026-11-27",
     "congress_top5": [
       "NVDA",
-      "ACN",
       "PG",
+      "ACN",
       "MSFT",
       "WBD"
     ],
@@ -1031,7 +1031,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 13,
+  "api_requests": 14,
   "items": [
     {
       "item_id": "2026-11-30-congress-flow-NVDA-3bfce9",
@@ -1039,8 +1039,8 @@
       "ticker": "NVDA",
       "tickers": [
         "NVDA",
-        "ACN",
-        "PG"
+        "PG",
+        "ACN"
       ],
       "name": "NVIDIA Corporation",
       "office": null,
@@ -1053,14 +1053,15 @@
         "11",
         "6",
         "5",
-        "139",
-        "200",
+        "140",
+        "202",
         "187",
         "32",
         "30",
+        "9",
         "8",
-        "1",
         "4",
+        "1",
         "500",
         "2026-10-31",
         "Oct 31, 2026",
@@ -1076,7 +1077,7 @@
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Oct 31 to Nov 29, by disclosure): 11 trades by 6 members, 6 buys and 5 sells. All members: 139 buys, 200 sells in 187 tickers by 32 members. Also busy: $ACN 8 trades, $PG 8 trades.",
+      "facts_text": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Oct 31 to Nov 29, by disclosure): 11 trades by 6 members, 6 buys and 5 sells. All members: 140 buys, 202 sells in 187 tickers by 32 members. Also busy: $PG 9 trades, $ACN 8 trades.",
       "dedupe_key": "congress_flow:2026-11-29:NVDA",
       "claim_phrases": [
         "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (11 trades).",
@@ -1090,8 +1091,8 @@
         "days": 30
       },
       "totals": {
-        "buys": 139,
-        "sells": 200,
+        "buys": 140,
+        "sells": 202,
         "members": 32,
         "tickers": 187
       },
@@ -1106,6 +1107,15 @@
       },
       "others": [
         {
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "Consumer Defensive",
+          "trades": 9,
+          "members": 4,
+          "buys": 6,
+          "sells": 3
+        },
+        {
           "ticker": "ACN",
           "name": "Accenture plc",
           "sector": "Technology",
@@ -1113,20 +1123,11 @@
           "members": 1,
           "buys": 4,
           "sells": 4
-        },
-        {
-          "ticker": "PG",
-          "name": "The Procter & Gamble Company",
-          "sector": "Consumer Defensive",
-          "trades": 8,
-          "members": 4,
-          "buys": 6,
-          "sells": 2
         }
       ],
       "angles": [
         "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (11 trades).",
-        "Congress disclosed 200 sells and 139 buys over 30 days.",
+        "Congress disclosed 202 sells and 140 buys over 30 days.",
         "Members of Congress disclosed 11 trades in $NVDA over 30 days: 6 buys and 5 sells by 6 members."
       ],
       "claims": [
@@ -1165,8 +1166,8 @@
       "trigger": "weekly (Monday facts)",
       "top5": [
         "NVDA",
-        "ACN",
         "PG",
+        "ACN",
         "MSFT",
         "WBD"
       ],
@@ -1175,18 +1176,18 @@
       "banned_words": [],
       "card": {
         "panel": "congress",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-congress-2026-11-29-91cffc77-b5f72103.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-congress-2026-11-29-22b1f987-b5f72103.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/congress",
         "date": "2026-11-29",
-        "fingerprint": "91cffc77",
-        "file": "market-congress-2026-11-29-91cffc77.png",
-        "sha256": "7114f1c5254bf9a2531795b145a4ceffa7715e1317ba16ff38c1e709553b34ea"
+        "fingerprint": "22b1f987",
+        "file": "market-congress-2026-11-29-22b1f987.png",
+        "sha256": "8f192358cc63890370232ec675597dbef8220855c8de271fb92d4fbe310f464d"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-congress-2026-11-29-91cffc77-b5f72103.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-congress-2026-11-29-22b1f987-b5f72103.png",
           "kind": "image",
-          "alt": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Oct 31 to Nov 29, by disclosure): 11 trades by 6 members, 6 buys and 5 sells. All members: 139 buys, 200 sells in 187 tickers by 32 members. Also busy: $ACN 8 trades, $PG 8 trades."
+          "alt": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Oct 31 to Nov 29, by disclosure): 11 trades by 6 members, 6 buys and 5 sells. All members: 140 buys, 202 sells in 187 tickers by 32 members. Also busy: $PG 9 trades, $ACN 8 trades."
         }
       ],
       "market_cap_source": "market_map",
@@ -1194,13 +1195,13 @@
       "in_500": true,
       "ticker_sectors": {
         "NVDA": "Technology",
-        "ACN": "Technology",
-        "PG": "Consumer Defensive"
+        "PG": "Consumer Defensive",
+        "ACN": "Technology"
       },
       "ticker_names": {
         "NVDA": "NVIDIA Corporation",
-        "ACN": "Accenture plc",
-        "PG": "The Procter & Gamble Company"
+        "PG": "The Procter & Gamble Company",
+        "ACN": "Accenture plc"
       },
       "fact_phrases": [
         "Members of Congress disclosed 11 trades in $NVDA over 30 days: 6 buys and 5 sells by 6 members.",
@@ -1208,14 +1209,14 @@
         "Over 30 days, $NVDA drew 11 trades from 6 members of Congress: 6 buys and 5 sells.",
         "6 members of Congress disclosed trades in $NVDA over 30 days.",
         "Over 30 days, 6 members of Congress disclosed trades in $NVDA.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days, in 187 tickers.",
-        "Over 30 days, members of Congress disclosed 139 buys and 200 sells in 187 tickers.",
-        "Congress disclosed 200 sells and 139 buys over 30 days.",
-        "Over 30 days, Congress disclosed 200 sells and 139 buys.",
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days, in 187 tickers.",
+        "Over 30 days, members of Congress disclosed 140 buys and 202 sells in 187 tickers.",
+        "Congress disclosed 202 sells and 140 buys over 30 days.",
+        "Over 30 days, Congress disclosed 202 sells and 140 buys.",
+        "Members of Congress disclosed 9 trades in $PG over 30 days.",
+        "Over 30 days, members of Congress disclosed 9 trades in $PG.",
         "Members of Congress disclosed 8 trades in $ACN over 30 days.",
-        "Over 30 days, members of Congress disclosed 8 trades in $ACN.",
-        "Members of Congress disclosed 8 trades in $PG over 30 days.",
-        "Over 30 days, members of Congress disclosed 8 trades in $PG."
+        "Over 30 days, members of Congress disclosed 8 trades in $ACN."
       ],
       "phrasings": [
         {
@@ -1278,28 +1279,42 @@
           "id": "congressfl-c951da.a",
           "fact": "congressfl-c951da",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days, in 187 tickers.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days, in 187 tickers.",
           "claim": false
         },
         {
           "id": "congressfl-c951da.h1",
           "fact": "congressfl-c951da",
           "variant": "h1",
-          "text": "Over 30 days, members of Congress disclosed 139 buys and 200 sells in 187 tickers.",
+          "text": "Over 30 days, members of Congress disclosed 140 buys and 202 sells in 187 tickers.",
           "claim": false
         },
         {
           "id": "congressfl-93e602.a",
           "fact": "congressfl-93e602",
           "variant": "a",
-          "text": "Congress disclosed 200 sells and 139 buys over 30 days.",
+          "text": "Congress disclosed 202 sells and 140 buys over 30 days.",
           "claim": false
         },
         {
           "id": "congressfl-93e602.t",
           "fact": "congressfl-93e602",
           "variant": "t",
-          "text": "Over 30 days, Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days, Congress disclosed 202 sells and 140 buys.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.a",
+          "fact": "congressfl-f9b626",
+          "variant": "a",
+          "text": "Members of Congress disclosed 9 trades in $PG over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.t",
+          "fact": "congressfl-f9b626",
+          "variant": "t",
+          "text": "Over 30 days, members of Congress disclosed 9 trades in $PG.",
           "claim": false
         },
         {
@@ -1314,20 +1329,6 @@
           "fact": "congressfl-f9b626",
           "variant": "t",
           "text": "Over 30 days, members of Congress disclosed 8 trades in $ACN.",
-          "claim": false
-        },
-        {
-          "id": "congressfl-f9b626.a",
-          "fact": "congressfl-f9b626",
-          "variant": "a",
-          "text": "Members of Congress disclosed 8 trades in $PG over 30 days.",
-          "claim": false
-        },
-        {
-          "id": "congressfl-f9b626.t",
-          "fact": "congressfl-f9b626",
-          "variant": "t",
-          "text": "Over 30 days, members of Congress disclosed 8 trades in $PG.",
           "claim": false
         }
       ],
@@ -1732,15 +1733,15 @@
       "allowed_numbers": [
         "$886M",
         "+$886M",
-        "$886.1M",
-        "+$886.1M",
+        "$886.3M",
+        "+$886.3M",
         "$6.5B",
         "+$6.5B",
         "$7B",
         "+$7B",
         "30",
         "575",
-        "767",
+        "768",
         "500",
         "2026-10-31",
         "Oct 31, 2026",
@@ -1778,7 +1779,7 @@
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 767 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M.",
+      "facts_text": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 768 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M.",
       "dedupe_key": "insider_flow:2026-11-30:RCL",
       "claim_phrases": [
         "$RCL had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($333M).",
@@ -1866,8 +1867,8 @@
           "numbers": [
             "$886M",
             "+$886M",
-            "$886.1M",
-            "+$886.1M",
+            "$886.3M",
+            "+$886.3M",
             "$6.5B",
             "+$6.5B",
             "$7B",
@@ -1896,10 +1897,10 @@
         "to": "2026-11-30",
         "days": 30
       },
-      "bought_usd": 886106202.79,
-      "sold_usd": 6504084556.16,
+      "bought_usd": 886318375.84,
+      "sold_usd": 6505813156.16,
       "buy_companies": 575,
-      "sell_companies": 767,
+      "sell_companies": 768,
       "top_sellers_500": [
         {
           "ticker": "RCL",
@@ -1980,7 +1981,7 @@
         "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $886M of open-market buys."
       ],
       "market_cap_usd": 84015292416.0,
-      "magnitude": 2.719779267983029,
+      "magnitude": 2.719952379592921,
       "trigger": "weekly (Monday facts)",
       "top5": [
         "RCL",
@@ -1994,18 +1995,18 @@
       "banned_words": [],
       "card": {
         "panel": "insiders",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-eb213e8a-b5f72103.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-c94fce5e-b5f72103.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
         "date": "2026-11-30",
-        "fingerprint": "eb213e8a",
-        "file": "market-insiders-2026-11-30-eb213e8a.png",
-        "sha256": "ce587db23367540b4bd36078bacbed0d807f6f87bec2983281860bc08088fb3b"
+        "fingerprint": "c94fce5e",
+        "file": "market-insiders-2026-11-30-c94fce5e.png",
+        "sha256": "8e4cbdbab2996ec5ec94d62e7a1a86eeb5d16da7082b265a2b7f47ebc146b7a0"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-eb213e8a-b5f72103.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-c94fce5e-b5f72103.png",
           "kind": "image",
-          "alt": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 767 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M."
+          "alt": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 768 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M."
         }
       ],
       "market_cap_source": "market_map",
@@ -2029,8 +2030,8 @@
         "Over 30 days in our feed, officers and directors reported $886M of open-market buys and $6.5B of open-market sells.",
         "Officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market over 30 days in our feed.",
         "Over 30 days in our feed, officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market.",
-        "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 767 had open-market sells.",
-        "767 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
+        "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 768 had open-market sells.",
+        "768 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
         "Officers and directors of $RCL sold $333M on the open market over 30 days in our feed (2 insiders).",
         "2 insiders at $RCL sold $333M on the open market over 30 days in our feed (officers and directors).",
         "Over 30 days in our feed, officers and directors of $RCL sold $333M on the open market (2 insiders).",
@@ -2274,14 +2275,14 @@
           "id": "insiderflo-ca45c6.a",
           "fact": "insiderflo-ca45c6",
           "variant": "a",
-          "text": "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 767 had open-market sells.",
+          "text": "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 768 had open-market sells.",
           "claim": false
         },
         {
           "id": "insiderflo-ca45c6.h1",
           "fact": "insiderflo-ca45c6",
           "variant": "h1",
-          "text": "767 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
+          "text": "768 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
           "claim": false
         },
         {
@@ -2379,7 +2380,7 @@
       "moves": {
         "numbers": {
           "$886M": "+",
-          "$886.1M": "+",
+          "$886.3M": "+",
           "$6.5B": "+",
           "$7B": "+",
           "$333M": "+",
@@ -2981,6 +2982,269 @@
       "rotation": null
     },
     {
+      "item_id": "2026-11-30-congress-trade-LRCX-38b02f",
+      "type": "congress_trade",
+      "ticker": "LRCX",
+      "tickers": [
+        "LRCX"
+      ],
+      "name": "David J. Taylor",
+      "office": "U.S. Representative (R-OH)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-11-24"
+      ],
+      "filed": "2026-11-29",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/david-j-taylor?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-11-30-congress-trade-LRCX-38b02f#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-11-29",
+        "Nov 29, 2026",
+        "Nov 29",
+        "2026-11-24",
+        "Nov 24, 2026",
+        "Nov 24"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative David J. Taylor (R-OH) disclosed a purchase of LRCX (Lam Research Corporation), $1K–$15K, traded 2026-11-24; filed 2026-11-29.",
+      "dedupe_key": "ptr:20037919:LRCX:buy",
+      "claim_phrases": [],
+      "company": "Lam Research Corporation",
+      "side": "buy",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "david-j-taylor",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/david-j-taylor/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative David J. Taylor (R-OH) disclosed a purchase of LRCX (Lam Research Corporation), $1K–$15K, traded 2026-11-24; filed 2026-11-29."
+        }
+      ],
+      "rank": 8.68,
+      "rank_why": "congress_trade 2; mega cap $231.11B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-11-29 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 231109127011.81076,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-11-27",
+        "Nov 27, 2026",
+        "Nov 27",
+        "$231B",
+        "+4.15%",
+        "4.15%",
+        "+4.2%",
+        "4.2%",
+        "140",
+        "202",
+        "32",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "LRCX"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "LRCX": "Technology"
+      },
+      "ticker_names": {
+        "LRCX": "Lam Research Corporation"
+      },
+      "context": {
+        "market_cap": "$231B",
+        "market_cap_session": "2026-11-27",
+        "last_session_move": {
+          "pct": "+4.15%",
+          "session": "2026-11-27"
+        },
+        "congress_30d": {
+          "buys": 140,
+          "sells": 202,
+          "members": 32,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative David J. Taylor (R-OH) disclosed a purchase of $LRCX, $1K–$15K (filed Nov 29).",
+        "A purchase of $LRCX, $1K–$15K, was disclosed by U.S. Representative David J. Taylor (R-OH) (filed Nov 29).",
+        "David J. Taylor disclosed a purchase of $LRCX, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative David J. Taylor (R-OH) disclosed a purchase of $LRCX, $1K–$15K (filed Nov 29).",
+        "A purchase of $LRCX, $1K–$15K, was disclosed by U.S. Representative David J. Taylor (R-OH) (filed Nov 29).",
+        "David J. Taylor disclosed a purchase of $LRCX, $1K–$15K.",
+        "A purchase of $LRCX, $1K–$15K, was disclosed by David J. Taylor.",
+        "David J. Taylor's $LRCX purchase was traded Nov 24 and disclosed on Nov 29.",
+        "Traded Nov 24, David J. Taylor's $LRCX purchase was disclosed on Nov 29.",
+        "$LRCX had a market value of $231B at the Nov 27 close.",
+        "$LRCX's market value at the Nov 27 close was $231B.",
+        "At the Nov 27 close, $LRCX had a market value of $231B.",
+        "$LRCX moved +4.15% on Friday, Nov 27.",
+        "$LRCX's move on Friday, Nov 27: +4.15%.",
+        "On Friday, Nov 27, $LRCX moved +4.15%.",
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative David J. Taylor (R-OH) disclosed a purchase of $LRCX, $1K–$15K (filed Nov 29).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A purchase of $LRCX, $1K–$15K, was disclosed by U.S. Representative David J. Taylor (R-OH) (filed Nov 29).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "David J. Taylor disclosed a purchase of $LRCX, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A purchase of $LRCX, $1K–$15K, was disclosed by David J. Taylor.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "David J. Taylor's $LRCX purchase was traded Nov 24 and disclosed on Nov 29.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 24, David J. Taylor's $LRCX purchase was disclosed on Nov 29.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$LRCX had a market value of $231B at the Nov 27 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$LRCX's market value at the Nov 27 close was $231B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Nov 27 close, $LRCX had a market value of $231B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$LRCX moved +4.15% on Friday, Nov 27.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$LRCX's move on Friday, Nov 27: +4.15%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Friday, Nov 27, $LRCX moved +4.15%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "4.15%": "+",
+          "4.2%": "+"
+        },
+        "subjects": {
+          "LRCX": "up"
+        }
+      },
+      "subject_numbers": {
+        "LRCX": [
+          [
+            "%",
+            4.15,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            231.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
       "item_id": "2026-11-30-earnings-tomorrow-roundup-LIST-25e481",
       "type": "earnings_tomorrow_roundup",
       "ticker": null,
@@ -3489,14 +3753,14 @@
         "0.21%",
         "−0.2%",
         "0.2%",
-        "139",
-        "200",
+        "140",
+        "202",
         "32",
         "30",
-        "8",
+        "9",
         "4",
         "6",
-        "2"
+        "3"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3522,16 +3786,16 @@
           "session": "2026-11-27"
         },
         "congress_30d": {
-          "buys": 139,
-          "sells": 200,
+          "buys": 140,
+          "sells": 202,
           "members": 32,
           "days": 30
         },
         "ticker_congress_30d": {
-          "trades": 8,
+          "trades": 9,
           "members": 4,
           "buys": 6,
-          "sells": 2
+          "sells": 3
         }
       },
       "angles": [
@@ -3552,11 +3816,11 @@
         "$PG moved −0.21% on Friday, Nov 27.",
         "$PG's move on Friday, Nov 27: −0.21%.",
         "On Friday, Nov 27, $PG moved −0.21%.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
-        "Members of Congress disclosed 8 trades in $PG over 30 days in our feed: 6 buys and 2 sells by 4 members.",
-        "4 members of Congress disclosed 8 trades in $PG over 30 days in our feed: 6 buys and 2 sells."
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
+        "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 6 buys and 3 sells by 4 members.",
+        "4 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 6 buys and 3 sells."
       ],
       "phrasings": [
         {
@@ -3647,35 +3911,35 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
           "claim": false
         },
         {
           "id": "congresstr-10cf3f.a",
           "fact": "congresstr-10cf3f",
           "variant": "a",
-          "text": "Members of Congress disclosed 8 trades in $PG over 30 days in our feed: 6 buys and 2 sells by 4 members.",
+          "text": "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 6 buys and 3 sells by 4 members.",
           "claim": false
         },
         {
           "id": "congresstr-10cf3f.h1",
           "fact": "congresstr-10cf3f",
           "variant": "h1",
-          "text": "4 members of Congress disclosed 8 trades in $PG over 30 days in our feed: 6 buys and 2 sells.",
+          "text": "4 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 6 buys and 3 sells.",
           "claim": false
         }
       ],
@@ -3701,284 +3965,6 @@
             "$",
             402.0,
             0,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-11-30-congress-trade-ROK-d07b8e",
-      "type": "congress_trade",
-      "ticker": "ROK",
-      "tickers": [
-        "ROK"
-      ],
-      "name": "Kevin Hern",
-      "office": "U.S. Representative (R-OK)",
-      "amount_text": "$100K–$250K; $50K–$100K; $50K–$100K",
-      "traded": [
-        "2026-11-16",
-        "2026-11-17"
-      ],
-      "filed": "2026-11-24",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/kevin-hern?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-11-30-congress-trade-ROK-d07b8e#trades",
-      "allowed_numbers": [
-        "$100K–$250K",
-        "$50K–$100K",
-        "$100K",
-        "$250K",
-        "$50K",
-        "$100,001–$250,000",
-        "$50,001–$100,000",
-        "$100,001",
-        "$250,000",
-        "$50,001",
-        "$100,000",
-        "2026-11-24",
-        "Nov 24, 2026",
-        "Nov 24",
-        "2026-11-16",
-        "Nov 16, 2026",
-        "Nov 16",
-        "2026-11-17",
-        "Nov 17, 2026",
-        "Nov 17",
-        "3"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint).",
-      "dedupe_key": "ptr:20036875:ROK:sell",
-      "claim_phrases": [],
-      "company": "Rockwell Automation, Inc.",
-      "side": "sell",
-      "owner": [
-        "joint"
-      ],
-      "figure_slug": "kevin-hern",
-      "amount_exact_text": "$100,001–$250,000; $50,001–$100,000; $50,001–$100,000",
-      "rows": 3,
-      "amount_top_usd": 450000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/kevin-hern/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint)."
-        },
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/2026-11-30-congress-trade-ROK-d07b8e/reel_9x16.mp4",
-          "kind": "reel",
-          "alt": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint)."
-        }
-      ],
-      "rank": 6.15,
-      "rank_why": "congress_trade 2; large cap $42.25B +2.5; magnitude (top $450K) +1.65; filed 2026-11-24 (age 4) +0",
-      "pillar": "P3",
-      "market_cap_usd": 42247208960.0,
-      "market_cap_source": "market_map",
-      "cap_tier": "large",
-      "in_500": true,
-      "context_numbers": [
-        "2026-11-27",
-        "Nov 27, 2026",
-        "Nov 27",
-        "$42.2B",
-        "+2.43%",
-        "2.43%",
-        "+2.4%",
-        "2.4%",
-        "139",
-        "200",
-        "32",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "ROK"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "ROK": "Industrials"
-      },
-      "ticker_names": {
-        "ROK": "Rockwell Automation, Inc."
-      },
-      "context": {
-        "market_cap": "$42.2B",
-        "market_cap_session": "2026-11-27",
-        "last_session_move": {
-          "pct": "+2.43%",
-          "session": "2026-11-27"
-        },
-        "congress_30d": {
-          "buys": 139,
-          "sells": 200,
-          "members": 32,
-          "days": 30
-        }
-      },
-      "angles": [
-        "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
-        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
-        "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
-        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
-        "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K.",
-        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by Kevin Hern.",
-        "Kevin Hern's $ROK sales were traded Nov 16 and Nov 17 and disclosed on Nov 24.",
-        "Traded Nov 16 and Nov 17, Kevin Hern's $ROK sales were disclosed on Nov 24.",
-        "$ROK had a market value of $42.2B at the Nov 27 close.",
-        "$ROK's market value at the Nov 27 close was $42.2B.",
-        "At the Nov 27 close, $ROK had a market value of $42.2B.",
-        "$ROK moved +2.43% on Friday, Nov 27.",
-        "$ROK's move on Friday, Nov 27: +2.43%.",
-        "On Friday, Nov 27, $ROK moved +2.43%.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-501348.a",
-          "fact": "congresstr-501348",
-          "variant": "a",
-          "text": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-501348.h1",
-          "fact": "congresstr-501348",
-          "variant": "h1",
-          "text": "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-605964.a",
-          "fact": "congresstr-605964",
-          "variant": "a",
-          "text": "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-605964.h1",
-          "fact": "congresstr-605964",
-          "variant": "h1",
-          "text": "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by Kevin Hern.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-8ad8c8.a",
-          "fact": "congresstr-8ad8c8",
-          "variant": "a",
-          "text": "Kevin Hern's $ROK sales were traded Nov 16 and Nov 17 and disclosed on Nov 24.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-8ad8c8.h1",
-          "fact": "congresstr-8ad8c8",
-          "variant": "h1",
-          "text": "Traded Nov 16 and Nov 17, Kevin Hern's $ROK sales were disclosed on Nov 24.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
-          "variant": "a",
-          "text": "$ROK had a market value of $42.2B at the Nov 27 close.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
-          "variant": "h1",
-          "text": "$ROK's market value at the Nov 27 close was $42.2B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
-          "variant": "t",
-          "text": "At the Nov 27 close, $ROK had a market value of $42.2B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
-          "variant": "a",
-          "text": "$ROK moved +2.43% on Friday, Nov 27.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
-          "variant": "h1",
-          "text": "$ROK's move on Friday, Nov 27: +2.43%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
-          "variant": "t",
-          "text": "On Friday, Nov 27, $ROK moved +2.43%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "2.43%": "+",
-          "2.4%": "+"
-        },
-        "subjects": {
-          "ROK": "up"
-        }
-      },
-      "subject_numbers": {
-        "ROK": [
-          [
-            "%",
-            2.43,
-            2,
-            1.0,
-            1
-          ],
-          [
-            "$",
-            42.2,
-            1,
             1000000000.0,
             0
           ]
@@ -9261,8 +9247,8 @@
         "0.80%",
         "+0.8%",
         "0.8%",
-        "139",
-        "200",
+        "140",
+        "202",
         "32",
         "30",
         "11",
@@ -9293,8 +9279,8 @@
           "session": "2026-11-27"
         },
         "congress_30d": {
-          "buys": 139,
-          "sells": 200,
+          "buys": 140,
+          "sells": 202,
           "members": 32,
           "days": 30
         },
@@ -9323,9 +9309,9 @@
         "$NVDA moved +0.80% on Friday, Nov 27.",
         "$NVDA's move on Friday, Nov 27: +0.80%.",
         "On Friday, Nov 27, $NVDA moved +0.80%.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
         "Members of Congress disclosed 11 trades in $NVDA over 30 days in our feed: 6 buys and 5 sells by 6 members.",
         "6 members of Congress disclosed 11 trades in $NVDA over 30 days in our feed: 6 buys and 5 sells."
       ],
@@ -9418,21 +9404,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
           "claim": false
         },
         {
@@ -9739,8 +9725,8 @@
         "0.80%",
         "+0.8%",
         "0.8%",
-        "139",
-        "200",
+        "140",
+        "202",
         "32",
         "30",
         "11",
@@ -9771,8 +9757,8 @@
           "session": "2026-11-27"
         },
         "congress_30d": {
-          "buys": 139,
-          "sells": 200,
+          "buys": 140,
+          "sells": 202,
           "members": 32,
           "days": 30
         },
@@ -9801,9 +9787,9 @@
         "$NVDA moved +0.80% on Friday, Nov 27.",
         "$NVDA's move on Friday, Nov 27: +0.80%.",
         "On Friday, Nov 27, $NVDA moved +0.80%.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
         "Members of Congress disclosed 11 trades in $NVDA over 30 days in our feed: 6 buys and 5 sells by 6 members.",
         "6 members of Congress disclosed 11 trades in $NVDA over 30 days in our feed: 6 buys and 5 sells."
       ],
@@ -9896,21 +9882,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
           "claim": false
         },
         {
@@ -9958,6 +9944,285 @@
       "cooldown": null,
       "top8": false,
       "top8_out": "repeat: leads with $NVDA like 2026-11-30-congress-flow-NVDA-3bfce9",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-11-30-congress-trade-ROK-d07b8e",
+      "type": "congress_trade",
+      "ticker": "ROK",
+      "tickers": [
+        "ROK"
+      ],
+      "name": "Kevin Hern",
+      "office": "U.S. Representative (R-OK)",
+      "amount_text": "$100K–$250K; $50K–$100K; $50K–$100K",
+      "traded": [
+        "2026-11-16",
+        "2026-11-17"
+      ],
+      "filed": "2026-11-24",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/kevin-hern?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-11-30-congress-trade-ROK-d07b8e#trades",
+      "allowed_numbers": [
+        "$100K–$250K",
+        "$50K–$100K",
+        "$100K",
+        "$250K",
+        "$50K",
+        "$100,001–$250,000",
+        "$50,001–$100,000",
+        "$100,001",
+        "$250,000",
+        "$50,001",
+        "$100,000",
+        "2026-11-24",
+        "Nov 24, 2026",
+        "Nov 24",
+        "2026-11-16",
+        "Nov 16, 2026",
+        "Nov 16",
+        "2026-11-17",
+        "Nov 17, 2026",
+        "Nov 17",
+        "3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint).",
+      "dedupe_key": "ptr:20036875:ROK:sell",
+      "claim_phrases": [],
+      "company": "Rockwell Automation, Inc.",
+      "side": "sell",
+      "owner": [
+        "joint"
+      ],
+      "figure_slug": "kevin-hern",
+      "amount_exact_text": "$100,001–$250,000; $50,001–$100,000; $50,001–$100,000",
+      "rows": 3,
+      "amount_top_usd": 450000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/kevin-hern/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint)."
+        },
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/2026-11-30-congress-trade-ROK-d07b8e/reel_9x16.mp4",
+          "kind": "reel",
+          "alt": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of ROK (Rockwell Automation, Inc.), $100K–$250K; $50K–$100K; $50K–$100K, traded 2026-11-16, 2026-11-17; filed 2026-11-24 (owner: joint)."
+        }
+      ],
+      "rank": 6.15,
+      "rank_why": "congress_trade 2; large cap $42.25B +2.5; magnitude (top $450K) +1.65; filed 2026-11-24 (age 4) +0",
+      "pillar": "P3",
+      "market_cap_usd": 42247208960.0,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-11-27",
+        "Nov 27, 2026",
+        "Nov 27",
+        "$42.2B",
+        "+2.43%",
+        "2.43%",
+        "+2.4%",
+        "2.4%",
+        "140",
+        "202",
+        "32",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "ROK"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "ROK": "Industrials"
+      },
+      "ticker_names": {
+        "ROK": "Rockwell Automation, Inc."
+      },
+      "context": {
+        "market_cap": "$42.2B",
+        "market_cap_session": "2026-11-27",
+        "last_session_move": {
+          "pct": "+2.43%",
+          "session": "2026-11-27"
+        },
+        "congress_30d": {
+          "buys": 140,
+          "sells": 202,
+          "members": 32,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
+        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
+        "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
+        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
+        "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K.",
+        "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by Kevin Hern.",
+        "Kevin Hern's $ROK sales were traded Nov 16 and Nov 17 and disclosed on Nov 24.",
+        "Traded Nov 16 and Nov 17, Kevin Hern's $ROK sales were disclosed on Nov 24.",
+        "$ROK had a market value of $42.2B at the Nov 27 close.",
+        "$ROK's market value at the Nov 27 close was $42.2B.",
+        "At the Nov 27 close, $ROK had a market value of $42.2B.",
+        "$ROK moved +2.43% on Friday, Nov 27.",
+        "$ROK's move on Friday, Nov 27: +2.43%.",
+        "On Friday, Nov 27, $ROK moved +2.43%.",
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-501348.a",
+          "fact": "congresstr-501348",
+          "variant": "a",
+          "text": "U.S. Representative Kevin Hern (R-OK) disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K (filed Nov 24).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-501348.h1",
+          "fact": "congresstr-501348",
+          "variant": "h1",
+          "text": "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by U.S. Representative Kevin Hern (R-OK) (filed Nov 24).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-605964.a",
+          "fact": "congresstr-605964",
+          "variant": "a",
+          "text": "Kevin Hern disclosed 3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-605964.h1",
+          "fact": "congresstr-605964",
+          "variant": "h1",
+          "text": "3 sales of $ROK (owner: joint), $100K–$250K, $50K–$100K, $50K–$100K, were disclosed by Kevin Hern.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.a",
+          "fact": "congresstr-8ad8c8",
+          "variant": "a",
+          "text": "Kevin Hern's $ROK sales were traded Nov 16 and Nov 17 and disclosed on Nov 24.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.h1",
+          "fact": "congresstr-8ad8c8",
+          "variant": "h1",
+          "text": "Traded Nov 16 and Nov 17, Kevin Hern's $ROK sales were disclosed on Nov 24.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$ROK had a market value of $42.2B at the Nov 27 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$ROK's market value at the Nov 27 close was $42.2B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Nov 27 close, $ROK had a market value of $42.2B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$ROK moved +2.43% on Friday, Nov 27.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$ROK's move on Friday, Nov 27: +2.43%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Friday, Nov 27, $ROK moved +2.43%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "2.43%": "+",
+          "2.4%": "+"
+        },
+        "subjects": {
+          "ROK": "up"
+        }
+      },
+      "subject_numbers": {
+        "ROK": [
+          [
+            "%",
+            2.43,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            42.2,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -12032,8 +12297,8 @@
       "cap_tier": "unknown",
       "in_500": null,
       "context_numbers": [
-        "139",
-        "200",
+        "140",
+        "202",
         "32",
         "30"
       ],
@@ -12056,8 +12321,8 @@
       },
       "context": {
         "congress_30d": {
-          "buys": 139,
-          "sells": 200,
+          "buys": 140,
+          "sells": 202,
           "members": 32,
           "days": 30
         }
@@ -12074,9 +12339,9 @@
         "On a report filed Nov 29, John W. Hickenlooper disclosed 3 sales.",
         "The trades John W. Hickenlooper disclosed on Nov 29 include $SIRI and $FWONK.",
         "$SIRI and $FWONK are among the trades John W. Hickenlooper disclosed on Nov 29.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells."
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells."
       ],
       "phrasings": [
         {
@@ -12125,21 +12390,21 @@
           "id": "ptrsummary-f8938e.a",
           "fact": "ptrsummary-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "ptrsummary-f8938e.h1",
           "fact": "ptrsummary-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
           "claim": false
         },
         {
           "id": "ptrsummary-f8938e.t",
           "fact": "ptrsummary-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
           "claim": false
         }
       ],
@@ -13257,7 +13522,7 @@
       "rank": 4.5,
       "rank_why": "moves_like 0.5; large cap $42.25B +2.5; session 2026-11-27 (age 1) +1.5",
       "top8": false,
-      "top8_out": "repeat: leads with $ROK like 2026-11-30-congress-trade-ROK-d07b8e",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -14298,8 +14563,8 @@
       "cap_tier": "unknown",
       "in_500": false,
       "context_numbers": [
-        "139",
-        "200",
+        "140",
+        "202",
         "32",
         "30"
       ],
@@ -14317,8 +14582,8 @@
       "ticker_names": {},
       "context": {
         "congress_30d": {
-          "buys": 139,
-          "sells": 200,
+          "buys": 140,
+          "sells": 202,
           "members": 32,
           "days": 30
         }
@@ -14335,9 +14600,9 @@
         "A sale of $STLN (owner: spouse), $1K–$15K, was disclosed by Richard Blumenthal.",
         "Richard Blumenthal's $STLN sale was traded Nov 4 and disclosed on Nov 24.",
         "Traded Nov 4, Richard Blumenthal's $STLN sale was disclosed on Nov 24.",
-        "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells."
+        "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells."
       ],
       "phrasings": [
         {
@@ -14386,21 +14651,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 139 buys and 200 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 140 buys and 202 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 200 sells and 139 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 202 sells and 140 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 139 buys and 200 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 202 sells.",
           "claim": false
         }
       ],
