@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T19:45:03Z",
-  "as_of": "2026-11-30T19:45:03Z",
+  "generated_at": "2026-11-30T21:15:03Z",
+  "as_of": "2026-11-30T21:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 6,
     "form4_buy": 0,
-    "earnings_result": 0,
+    "earnings_result": 1,
     "earnings_upcoming": 15,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -895,7 +895,6 @@
     "basket_week": 0
   },
   "reasons": {
-    "earnings_result": "no earnings report published between 2026-11-29T19:45Z and 2026-11-30T19:45Z",
     "basket_week": "the 10 largest moved +0.35% equal-weighted (< 2.0%)",
     "earnings_reaction": "the current week's earnings calendar did not load (the API serves no past week)"
   },
@@ -934,13 +933,13 @@
     "form4_buy": {
       "rows_read": 20,
       "filings_passing_filters": 19,
-      "below_minimum": 15,
+      "below_minimum": 17,
       "not_open_market": 0,
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4099,
-      "recent_ready": 5,
+      "archive_reports": 4103,
+      "recent_ready": 6,
       "outside_24h": 5,
       "unreadable": 0
     },
@@ -971,21 +970,19 @@
     "market": {
       "market_session": "2026-11-27",
       "priced_cap_share": 0.9771687266819374,
-      "flows_as_of": "2026-11-30T19:45:12.081055+00:00"
+      "flows_as_of": "2026-11-30T21:15:10.629171+00:00"
     },
     "gates": {
       "weekend_replay": 0,
-      "small_cap": 4,
+      "small_cap": 2,
       "cooldown": 0,
       "reasons": [
         "form4_buy BORR: small cap under $2B and a buy under $10M",
-        "form4_buy DXYZ: small cap under $2B and a buy under $10M",
-        "form4_buy MXF: micro cap",
         "form4_buy LAB: micro cap"
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 43
+        "angles_dropped": 40
       },
       "top8": {
         "stale": 5,
@@ -993,7 +990,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 11,
-        "ranked_below": 16,
+        "ranked_below": 17,
         "pillars": 4
       }
     }
@@ -1030,7 +1027,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 14,
+  "api_requests": 13,
   "items": [
     {
       "item_id": "2026-11-30-congress-flow-NVDA-3bfce9",
@@ -1730,16 +1727,16 @@
       "source_url": null,
       "page_url": "https://www.rapidtradeview.trade/dashboard/RCL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-11-30-insider-flow-RCL-c9ebf3",
       "allowed_numbers": [
-        "$886M",
-        "+$886M",
-        "$886.4M",
-        "+$886.4M",
+        "$887M",
+        "+$887M",
+        "$886.6M",
+        "+$886.6M",
         "$6.5B",
         "+$6.5B",
         "$7B",
         "+$7B",
         "30",
-        "575",
+        "576",
         "769",
         "500",
         "2026-10-31",
@@ -1778,7 +1775,7 @@
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 769 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M.",
+      "facts_text": "Officers and directors reported $887M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 576 companies with buys, 769 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M.",
       "dedupe_key": "insider_flow:2026-11-30:RCL",
       "claim_phrases": [
         "$RCL had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($333M).",
@@ -1864,10 +1861,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$886M",
-            "+$886M",
-            "$886.4M",
-            "+$886.4M",
+            "$887M",
+            "+$887M",
+            "$886.6M",
+            "+$886.6M",
             "$6.5B",
             "+$6.5B",
             "$7B",
@@ -1877,7 +1874,7 @@
             "officers?\\s+and\\s+directors?",
             "open[-\\s]market"
           ],
-          "say": "the 30-day totals ($886M bought, $6.5B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+          "say": "the 30-day totals ($887M bought, $6.5B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
         }
       ],
       "headline": {
@@ -1888,7 +1885,7 @@
         ],
         "numbers": [
           "$6.5B",
-          "$886M"
+          "$887M"
         ]
       },
       "window": {
@@ -1896,9 +1893,9 @@
         "to": "2026-11-30",
         "days": 30
       },
-      "bought_usd": 886444586.37,
+      "bought_usd": 886577726.22,
       "sold_usd": 6509025887.53,
-      "buy_companies": 575,
+      "buy_companies": 576,
       "sell_companies": 769,
       "top_sellers_500": [
         {
@@ -1975,9 +1972,9 @@
         }
       ],
       "angles": [
-        "Officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market over 30 days in our feed.",
-        "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $886M of open-market buys."
+        "Officers and directors sold $6.5B and bought $887M of their own companies' stock on the open market over 30 days in our feed.",
+        "Officers and directors reported $887M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $887M of open-market buys."
       ],
       "market_cap_usd": 84015292416.0,
       "magnitude": 2.720273998215207,
@@ -1994,18 +1991,18 @@
       "banned_words": [],
       "card": {
         "panel": "insiders",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-0c257bb8-b5f72103.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-1cde749e-b5f72103.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
         "date": "2026-11-30",
-        "fingerprint": "0c257bb8",
-        "file": "market-insiders-2026-11-30-0c257bb8.png",
-        "sha256": "e1b1bb0c7c28c924ce8e68838e2358d617aa80d9da39e91a128b24f580a9dd4c"
+        "fingerprint": "1cde749e",
+        "file": "market-insiders-2026-11-30-1cde749e.png",
+        "sha256": "31a4d0ab0a5b5b625e5e4355a36c454a5bf9050d88df365e6ece087f9a733662"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-0c257bb8-b5f72103.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-11-30/cards/market-insiders-2026-11-30-1cde749e-b5f72103.png",
           "kind": "image",
-          "alt": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 575 companies with buys, 769 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M."
+          "alt": "Officers and directors reported $887M of open-market buys and $6.5B of open-market sells over 30 days in our feed (Form 4 filings, filed Oct 31 to Nov 30; 576 companies with buys, 769 with sells). Largest sellers among the 500 largest US-listed companies: $RCL $333M (2 insiders), $ANT $280M (1 insiders), $PLTR $215M (7 insiders). Largest buyers among them: $PLTR $122M, $COHR $51.1M."
         }
       ],
       "market_cap_source": "market_map",
@@ -2024,13 +2021,13 @@
         "COHR": "Coherent Corp."
       },
       "fact_phrases": [
-        "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $886M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $886M of open-market buys and $6.5B of open-market sells.",
-        "Officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market.",
-        "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 769 had open-market sells.",
-        "769 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
+        "Officers and directors reported $887M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $887M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $887M of open-market buys and $6.5B of open-market sells.",
+        "Officers and directors sold $6.5B and bought $887M of their own companies' stock on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $6.5B and bought $887M of their own companies' stock on the open market.",
+        "Over 30 days in our feed, 576 companies had open-market buys by officers and directors and 769 had open-market sells.",
+        "769 companies had open-market sells by officers and directors and 576 had open-market buys over 30 days in our feed.",
         "Officers and directors of $RCL sold $333M on the open market over 30 days in our feed (2 insiders).",
         "2 insiders at $RCL sold $333M on the open market over 30 days in our feed (officers and directors).",
         "Over 30 days in our feed, officers and directors of $RCL sold $333M on the open market (2 insiders).",
@@ -2239,49 +2236,49 @@
           "id": "insiderflo-de8c5a.a",
           "fact": "insiderflo-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $886M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $887M of open-market buys and $6.5B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "insiderflo-de8c5a.h1",
           "fact": "insiderflo-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $886M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $6.5B of open-market sells and $887M of open-market buys.",
           "claim": false
         },
         {
           "id": "insiderflo-de8c5a.t",
           "fact": "insiderflo-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $886M of open-market buys and $6.5B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $887M of open-market buys and $6.5B of open-market sells.",
           "claim": false
         },
         {
           "id": "insiderflo-cc7b17.a",
           "fact": "insiderflo-cc7b17",
           "variant": "a",
-          "text": "Officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market over 30 days in our feed.",
+          "text": "Officers and directors sold $6.5B and bought $887M of their own companies' stock on the open market over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "insiderflo-cc7b17.t",
           "fact": "insiderflo-cc7b17",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors sold $6.5B and bought $886M of their own companies' stock on the open market.",
+          "text": "Over 30 days in our feed, officers and directors sold $6.5B and bought $887M of their own companies' stock on the open market.",
           "claim": false
         },
         {
           "id": "insiderflo-ca45c6.a",
           "fact": "insiderflo-ca45c6",
           "variant": "a",
-          "text": "Over 30 days in our feed, 575 companies had open-market buys by officers and directors and 769 had open-market sells.",
+          "text": "Over 30 days in our feed, 576 companies had open-market buys by officers and directors and 769 had open-market sells.",
           "claim": false
         },
         {
           "id": "insiderflo-ca45c6.h1",
           "fact": "insiderflo-ca45c6",
           "variant": "h1",
-          "text": "769 companies had open-market sells by officers and directors and 575 had open-market buys over 30 days in our feed.",
+          "text": "769 companies had open-market sells by officers and directors and 576 had open-market buys over 30 days in our feed.",
           "claim": false
         },
         {
@@ -2378,8 +2375,8 @@
       ],
       "moves": {
         "numbers": {
-          "$886M": "+",
-          "$886.4M": "+",
+          "$887M": "+",
+          "$886.6M": "+",
           "$6.5B": "+",
           "$7B": "+",
           "$333M": "+",
@@ -9653,6 +9650,543 @@
       "cooldown": null,
       "top8": false,
       "top8_out": "repeat: leads with $MRVL like 2026-11-30-earnings-week-preview-LIST-caf5bb",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-11-30-earnings-result-RBRK-8d0fe6",
+      "type": "earnings_result",
+      "ticker": "RBRK",
+      "tickers": [
+        "RBRK"
+      ],
+      "name": "Rubrik, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-11-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/RBRK?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-11-30-earnings-result-RBRK-8d0fe6#earnings-history",
+      "allowed_numbers": [
+        "$462M",
+        "$430M",
+        "$31.0M",
+        "$0.27",
+        "$0.08",
+        "$0.19",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-11-30",
+        "Nov 30, 2026",
+        "Nov 30"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Rubrik, Inc. (RBRK) published Q3 2027 results on 2026-11-30: Beat estimates. Revenue $462M vs $430M consensus (Beat by $31.0M). Non-GAAP net income per share, diluted $0.27 vs $0.08 consensus (Beat by $0.19).",
+      "dedupe_key": "report:rbrk-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $430M consensus.",
+        "$RBRK beat the Q3 2027 revenue consensus: $462M vs $430M.",
+        "$RBRK Q3 2027 revenue: $462M vs $430M consensus (beat by $31.0M).",
+        "$RBRK Q3 2027 revenue $462M, beat by $31.0M.",
+        "revenue $462M vs $430M consensus (beat by $31.0M).",
+        "revenue $462M vs $430M (beat by $31.0M).",
+        "$RBRK beat Q3 2027 revenue estimates by $31.0M.",
+        "$RBRK beat the Q3 revenue consensus: $462M vs $430M.",
+        "$RBRK Q3 revenue: $462M vs $430M consensus (beat by $31.0M).",
+        "$RBRK Q3 revenue $462M, beat by $31.0M.",
+        "$RBRK beat Q3 revenue estimates by $31.0M.",
+        "EPS came in above the $0.08 consensus.",
+        "$RBRK beat the Q3 2027 EPS consensus: $0.27 vs $0.08.",
+        "$RBRK Q3 2027 EPS: $0.27 vs $0.08 consensus (beat by $0.19).",
+        "$RBRK Q3 2027 EPS $0.27, beat by $0.19.",
+        "EPS $0.27 vs $0.08 consensus (beat by $0.19).",
+        "EPS $0.27 vs $0.08 (beat by $0.19).",
+        "$RBRK beat Q3 2027 EPS estimates by $0.19.",
+        "Non-GAAP net income per share, diluted came in above the $0.08 consensus.",
+        "$RBRK beat the Q3 2027 Non-GAAP net income per share, diluted consensus: $0.27 vs $0.08.",
+        "$RBRK Q3 2027 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus (beat by $0.19).",
+        "$RBRK Q3 2027 Non-GAAP net income per share, diluted $0.27, beat by $0.19.",
+        "Non-GAAP net income per share, diluted $0.27 vs $0.08 consensus (beat by $0.19).",
+        "Non-GAAP net income per share, diluted $0.27 vs $0.08 (beat by $0.19).",
+        "$RBRK beat Q3 2027 Non-GAAP net income per share, diluted estimates by $0.19.",
+        "$RBRK beat the Q3 EPS consensus: $0.27 vs $0.08.",
+        "$RBRK Q3 EPS: $0.27 vs $0.08 consensus (beat by $0.19).",
+        "$RBRK Q3 EPS $0.27, beat by $0.19.",
+        "$RBRK beat Q3 EPS estimates by $0.19.",
+        "$RBRK beat the Q3 Non-GAAP net income per share, diluted consensus: $0.27 vs $0.08.",
+        "$RBRK Q3 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus (beat by $0.19).",
+        "$RBRK Q3 Non-GAAP net income per share, diluted $0.27, beat by $0.19.",
+        "$RBRK beat Q3 Non-GAAP net income per share, diluted estimates by $0.19.",
+        "$RBRK beat Q3 2027 estimates.",
+        "$RBRK beat Q3 estimates."
+      ],
+      "report_id": "rbrk-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-11-30",
+      "published_at": "2026-11-30T21:14:34.833609+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$462M",
+          "consensus": "$430M",
+          "label": "Beat by $31.0M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Non-GAAP net income per share, diluted",
+          "reported": "$0.27",
+          "consensus": "$0.08",
+          "label": "Beat by $0.19",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/RBRK/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for RBRK: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-11-30 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "RBRK"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Rubrik, Inc. ($RBRK) published Q3 2027 results on Nov 30.",
+        "$RBRK (Rubrik, Inc.) reported Q3 2027 results on Nov 30.",
+        "On Nov 30, Rubrik, Inc. ($RBRK) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Rubrik, Inc. ($RBRK) published Q3 2027 results on Nov 30.",
+        "$RBRK (Rubrik, Inc.) reported Q3 2027 results on Nov 30.",
+        "On Nov 30, Rubrik, Inc. ($RBRK) published Q3 2027 results.",
+        "$RBRK published Q3 2027 results on Nov 30.",
+        "Q3 2027 results from $RBRK came out on Nov 30.",
+        "On Nov 30, $RBRK published Q3 2027 results.",
+        "$RBRK Q3 2027 revenue: $462M vs $430M consensus.",
+        "$RBRK reported Q3 2027 revenue of $462M vs $430M consensus.",
+        "$RBRK Q3 2027 revenue was $462M.",
+        "Q3 2027 revenue at $RBRK was $462M.",
+        "$RBRK Q3 2027 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus.",
+        "$RBRK reported Q3 2027 Non-GAAP net income per share, diluted of $0.27 vs $0.08 consensus.",
+        "$RBRK Q3 2027 Non-GAAP net income per share, diluted was $0.27.",
+        "Q3 2027 Non-GAAP net income per share, diluted at $RBRK was $0.27."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $430M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 2027 revenue consensus: $462M vs $430M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 revenue: $462M vs $430M consensus (beat by $31.0M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 revenue $462M, beat by $31.0M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $462M vs $430M consensus (beat by $31.0M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $462M vs $430M (beat by $31.0M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$RBRK beat Q3 2027 revenue estimates by $31.0M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 revenue consensus: $462M vs $430M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$RBRK Q3 revenue: $462M vs $430M consensus (beat by $31.0M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$RBRK Q3 revenue $462M, beat by $31.0M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$RBRK beat Q3 revenue estimates by $31.0M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $0.08 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 2027 EPS consensus: $0.27 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 EPS: $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 EPS $0.27, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $0.27 vs $0.08 (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$RBRK beat Q3 2027 EPS estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-a46621.a",
+          "fact": "earningsre-a46621",
+          "variant": "a",
+          "text": "Non-GAAP net income per share, diluted came in above the $0.08 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f21380.a",
+          "fact": "earningsre-f21380",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 2027 Non-GAAP net income per share, diluted consensus: $0.27 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cc1d4c.a",
+          "fact": "earningsre-cc1d4c",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-72066d.a",
+          "fact": "earningsre-72066d",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 Non-GAAP net income per share, diluted $0.27, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c091ee.a",
+          "fact": "earningsre-c091ee",
+          "variant": "a",
+          "text": "Non-GAAP net income per share, diluted $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-667770.a",
+          "fact": "earningsre-667770",
+          "variant": "a",
+          "text": "Non-GAAP net income per share, diluted $0.27 vs $0.08 (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6667df.a",
+          "fact": "earningsre-6667df",
+          "variant": "a",
+          "text": "$RBRK beat Q3 2027 Non-GAAP net income per share, diluted estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 EPS consensus: $0.27 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$RBRK Q3 EPS: $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$RBRK Q3 EPS $0.27, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$RBRK beat Q3 EPS estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-092639.a",
+          "fact": "earningsre-092639",
+          "variant": "a",
+          "text": "$RBRK beat the Q3 Non-GAAP net income per share, diluted consensus: $0.27 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-5d7d3a.a",
+          "fact": "earningsre-5d7d3a",
+          "variant": "a",
+          "text": "$RBRK Q3 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8c3c4a.a",
+          "fact": "earningsre-8c3c4a",
+          "variant": "a",
+          "text": "$RBRK Q3 Non-GAAP net income per share, diluted $0.27, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c1541d.a",
+          "fact": "earningsre-c1541d",
+          "variant": "a",
+          "text": "$RBRK beat Q3 Non-GAAP net income per share, diluted estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$RBRK beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$RBRK beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Rubrik, Inc. ($RBRK) published Q3 2027 results on Nov 30.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$RBRK (Rubrik, Inc.) reported Q3 2027 results on Nov 30.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Nov 30, Rubrik, Inc. ($RBRK) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$RBRK published Q3 2027 results on Nov 30.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $RBRK came out on Nov 30.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Nov 30, $RBRK published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 revenue: $462M vs $430M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$RBRK reported Q3 2027 revenue of $462M vs $430M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 revenue was $462M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $RBRK was $462M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-861b7e.a",
+          "fact": "earningsre-861b7e",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 Non-GAAP net income per share, diluted: $0.27 vs $0.08 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-861b7e.h1",
+          "fact": "earningsre-861b7e",
+          "variant": "h1",
+          "text": "$RBRK reported Q3 2027 Non-GAAP net income per share, diluted of $0.27 vs $0.08 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-443a1d.a",
+          "fact": "earningsre-443a1d",
+          "variant": "a",
+          "text": "$RBRK Q3 2027 Non-GAAP net income per share, diluted was $0.27.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-443a1d.h1",
+          "fact": "earningsre-443a1d",
+          "variant": "h1",
+          "text": "Q3 2027 Non-GAAP net income per share, diluted at $RBRK was $0.27.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "RBRK": [
+          [
+            "$",
+            462.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            430.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            31.0,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.27,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.08,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.19,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
