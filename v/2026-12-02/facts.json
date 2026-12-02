@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T12:00:03Z",
-  "as_of": "2026-12-02T12:00:03Z",
+  "generated_at": "2026-12-02T12:30:03Z",
+  "as_of": "2026-12-02T12:30:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 1,
     "form4_buy": 0,
-    "earnings_result": 14,
+    "earnings_result": 13,
     "earnings_upcoming": 25,
     "picks_ready": 0,
     "chart_pattern": 1,
@@ -939,10 +939,14 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4126,
-      "recent_ready": 16,
-      "outside_24h": 2,
-      "unreadable": 0
+      "archive_reports": 4132,
+      "recent_ready": 18,
+      "outside_24h": 4,
+      "unreadable": 0,
+      "consensus_mismatch_hold": 1,
+      "held": [
+        "SIG: eps_adjusted reported vs consensus differs by more than 20% (revenue) / 40% (EPS) (report data to check)"
+      ]
     },
     "earnings_upcoming": {
       "listed": 43,
@@ -957,7 +961,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 37,
+      "tickers_in_items": 36,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -971,7 +975,7 @@
     "market": {
       "market_session": "2026-12-01",
       "priced_cap_share": 0.9852327089762596,
-      "flows_as_of": "2026-12-02T12:00:15.942223+00:00"
+      "flows_as_of": "2026-12-02T12:30:15.782696+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -982,15 +986,15 @@
       ],
       "self_check": {
         "items_not_built": 1,
-        "angles_dropped": 52
+        "angles_dropped": 51
       },
       "top8": {
-        "stale": 7,
+        "stale": 5,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
         "repeat": 9,
-        "ranked_below": 30,
+        "ranked_below": 31,
         "pillars": 3
       }
     }
@@ -8826,6 +8830,451 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-02-earnings-result-M-e1581e",
+      "type": "earnings_result",
+      "ticker": "M",
+      "tickers": [
+        "M"
+      ],
+      "name": "Macy's, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/M?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-02-earnings-result-M-e1581e#earnings-history",
+      "allowed_numbers": [
+        "$4.7B",
+        "$4.69B",
+        "$10.4M",
+        "−$0.06",
+        "−$0.17",
+        "$0.11",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Macy's, Inc. (M) published Q3 2026 results on 2026-12-02: Mixed vs estimates. Revenue $4.7B vs $4.69B consensus (In line (+$10.4M)). Adjusted diluted EPS −$0.06 vs −$0.17 consensus (Beat by $0.11).",
+      "dedupe_key": "report:m-2026-q3",
+      "claim_phrases": [
+        "$M Q3 2026 revenue was in line with the consensus: $4.7B vs $4.69B.",
+        "$M Q3 revenue was in line with the consensus: $4.7B vs $4.69B.",
+        "EPS came in above the −$0.17 consensus.",
+        "$M beat the Q3 2026 EPS consensus: −$0.06 vs −$0.17.",
+        "$M Q3 2026 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "$M Q3 2026 EPS −$0.06, beat by $0.11.",
+        "EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "EPS −$0.06 vs −$0.17 (beat by $0.11).",
+        "$M beat Q3 2026 EPS estimates by $0.11.",
+        "Adjusted diluted EPS came in above the −$0.17 consensus.",
+        "$M beat the Q3 2026 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
+        "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "$M Q3 2026 Adjusted diluted EPS −$0.06, beat by $0.11.",
+        "Adjusted diluted EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "Adjusted diluted EPS −$0.06 vs −$0.17 (beat by $0.11).",
+        "$M beat Q3 2026 Adjusted diluted EPS estimates by $0.11.",
+        "$M beat the Q3 EPS consensus: −$0.06 vs −$0.17.",
+        "$M Q3 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "$M Q3 EPS −$0.06, beat by $0.11.",
+        "$M beat Q3 EPS estimates by $0.11.",
+        "$M beat the Q3 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
+        "$M Q3 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+        "$M Q3 Adjusted diluted EPS −$0.06, beat by $0.11.",
+        "$M beat Q3 Adjusted diluted EPS estimates by $0.11."
+      ],
+      "report_id": "m-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-02",
+      "published_at": "2026-12-02T12:06:50.434597+00:00",
+      "tile_label": "Mixed vs estimates",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$4.7B",
+          "consensus": "$4.69B",
+          "label": "In line (+$10.4M)",
+          "verdict": "in_line"
+        },
+        "eps": {
+          "basis": "Adjusted diluted EPS",
+          "reported": "−$0.06",
+          "consensus": "−$0.17",
+          "label": "Beat by $0.11",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/M/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for M: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "M"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
+        "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
+        "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
+        "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
+        "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results.",
+        "$M published Q3 2026 results on Dec 2.",
+        "Q3 2026 results from $M came out on Dec 2.",
+        "On Dec 2, $M published Q3 2026 results.",
+        "$M Q3 2026 revenue: $4.7B vs $4.69B consensus.",
+        "$M reported Q3 2026 revenue of $4.7B vs $4.69B consensus.",
+        "$M Q3 2026 revenue was $4.7B.",
+        "Q3 2026 revenue at $M was $4.7B.",
+        "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus.",
+        "$M reported Q3 2026 Adjusted diluted EPS of −$0.06 vs −$0.17 consensus.",
+        "$M Q3 2026 Adjusted diluted EPS was −$0.06.",
+        "Q3 2026 Adjusted diluted EPS at $M was −$0.06."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-0a67cc.a",
+          "fact": "earningsre-0a67cc",
+          "variant": "a",
+          "text": "$M Q3 2026 revenue was in line with the consensus: $4.7B vs $4.69B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-5b24bf.a",
+          "fact": "earningsre-5b24bf",
+          "variant": "a",
+          "text": "$M Q3 revenue was in line with the consensus: $4.7B vs $4.69B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the −$0.17 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$M beat the Q3 2026 EPS consensus: −$0.06 vs −$0.17.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$M Q3 2026 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$M Q3 2026 EPS −$0.06, beat by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS −$0.06 vs −$0.17 (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$M beat Q3 2026 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-ff47ea.a",
+          "fact": "earningsre-ff47ea",
+          "variant": "a",
+          "text": "Adjusted diluted EPS came in above the −$0.17 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e14ec3.a",
+          "fact": "earningsre-e14ec3",
+          "variant": "a",
+          "text": "$M beat the Q3 2026 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-45fb6a.a",
+          "fact": "earningsre-45fb6a",
+          "variant": "a",
+          "text": "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-232670.a",
+          "fact": "earningsre-232670",
+          "variant": "a",
+          "text": "$M Q3 2026 Adjusted diluted EPS −$0.06, beat by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70ceb5.a",
+          "fact": "earningsre-70ceb5",
+          "variant": "a",
+          "text": "Adjusted diluted EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8eaab8.a",
+          "fact": "earningsre-8eaab8",
+          "variant": "a",
+          "text": "Adjusted diluted EPS −$0.06 vs −$0.17 (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-5f3d81.a",
+          "fact": "earningsre-5f3d81",
+          "variant": "a",
+          "text": "$M beat Q3 2026 Adjusted diluted EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$M beat the Q3 EPS consensus: −$0.06 vs −$0.17.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$M Q3 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$M Q3 EPS −$0.06, beat by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$M beat Q3 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9782f7.a",
+          "fact": "earningsre-9782f7",
+          "variant": "a",
+          "text": "$M beat the Q3 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8c6dd9.a",
+          "fact": "earningsre-8c6dd9",
+          "variant": "a",
+          "text": "$M Q3 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40cd69.a",
+          "fact": "earningsre-40cd69",
+          "variant": "a",
+          "text": "$M Q3 Adjusted diluted EPS −$0.06, beat by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0083ff.a",
+          "fact": "earningsre-0083ff",
+          "variant": "a",
+          "text": "$M beat Q3 Adjusted diluted EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$M published Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $M came out on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 2, $M published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$M Q3 2026 revenue: $4.7B vs $4.69B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$M reported Q3 2026 revenue of $4.7B vs $4.69B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$M Q3 2026 revenue was $4.7B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $M was $4.7B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-ac6524.a",
+          "fact": "earningsre-ac6524",
+          "variant": "a",
+          "text": "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-ac6524.h1",
+          "fact": "earningsre-ac6524",
+          "variant": "h1",
+          "text": "$M reported Q3 2026 Adjusted diluted EPS of −$0.06 vs −$0.17 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0237e4.a",
+          "fact": "earningsre-0237e4",
+          "variant": "a",
+          "text": "$M Q3 2026 Adjusted diluted EPS was −$0.06.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0237e4.h1",
+          "fact": "earningsre-0237e4",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted diluted EPS at $M was −$0.06.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.06": "-",
+          "$0.17": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "M": [
+          [
+            "$",
+            4.7,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            4.69,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            0.06,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.17,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.11,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-02-earnings-result-DCI-6cee25",
       "type": "earnings_result",
       "ticker": "DCI",
@@ -12610,602 +13059,6 @@
       "cooldown": null,
       "top8": false,
       "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-02-earnings-result-VSTS-7ede61",
-      "type": "earnings_result",
-      "ticker": "VSTS",
-      "tickers": [
-        "VSTS"
-      ],
-      "name": "Vestis Corporation",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-01",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/VSTS?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-02-earnings-result-VSTS-7ede61#earnings-history",
-      "allowed_numbers": [
-        "$662M",
-        "$666M",
-        "$4.28M",
-        "$0.21",
-        "$0.17",
-        "$0.04",
-        "FY2026 (Q4)",
-        "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-01",
-        "Dec 1, 2026",
-        "Dec 1"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Vestis Corporation (VSTS) published FY2026 (Q4) results on 2026-12-01: Mixed vs estimates. Revenue $662M vs $666M consensus (Missed by $4.28M). Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) $0.21 vs $0.17 consensus (Beat by $0.04).",
-      "dedupe_key": "report:vsts-2026-q4",
-      "claim_phrases": [
-        "revenue came in below the $666M consensus.",
-        "$VSTS missed the FY2026 (Q4) revenue consensus: $662M vs $666M.",
-        "$VSTS FY2026 (Q4) revenue: $662M vs $666M consensus (missed by $4.28M).",
-        "$VSTS FY2026 (Q4) revenue $662M, missed by $4.28M.",
-        "revenue $662M vs $666M consensus (missed by $4.28M).",
-        "revenue $662M vs $666M (missed by $4.28M).",
-        "$VSTS missed FY2026 (Q4) revenue estimates by $4.28M.",
-        "EPS came in above the $0.17 consensus.",
-        "$VSTS beat the FY2026 (Q4) EPS consensus: $0.21 vs $0.17.",
-        "$VSTS FY2026 (Q4) EPS: $0.21 vs $0.17 consensus (beat by $0.04).",
-        "$VSTS FY2026 (Q4) EPS $0.21, beat by $0.04.",
-        "EPS $0.21 vs $0.17 consensus (beat by $0.04).",
-        "EPS $0.21 vs $0.17 (beat by $0.04).",
-        "$VSTS beat FY2026 (Q4) EPS estimates by $0.04."
-      ],
-      "report_id": "vsts-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-01",
-      "published_at": "2026-12-01T12:08:32.957895+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$662M",
-          "consensus": "$666M",
-          "label": "Missed by $4.28M",
-          "verdict": "miss"
-        },
-        "eps": {
-          "basis": "Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP)",
-          "reported": "$0.21",
-          "consensus": "$0.17",
-          "label": "Beat by $0.04",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/VSTS/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for VSTS: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-01 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "VSTS"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Vestis Corporation ($VSTS) published FY2026 (Q4) results on Dec 1.",
-        "$VSTS (Vestis Corporation) reported FY2026 (Q4) results on Dec 1.",
-        "On Dec 1, Vestis Corporation ($VSTS) published FY2026 (Q4) results."
-      ],
-      "fact_phrases": [
-        "Vestis Corporation ($VSTS) published FY2026 (Q4) results on Dec 1.",
-        "$VSTS (Vestis Corporation) reported FY2026 (Q4) results on Dec 1.",
-        "On Dec 1, Vestis Corporation ($VSTS) published FY2026 (Q4) results.",
-        "$VSTS published FY2026 (Q4) results on Dec 1.",
-        "FY2026 (Q4) results from $VSTS came out on Dec 1.",
-        "On Dec 1, $VSTS published FY2026 (Q4) results.",
-        "$VSTS FY2026 (Q4) revenue: $662M vs $666M consensus.",
-        "$VSTS reported FY2026 (Q4) revenue of $662M vs $666M consensus.",
-        "$VSTS FY2026 (Q4) revenue was $662M.",
-        "FY2026 (Q4) revenue at $VSTS was $662M.",
-        "$VSTS FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP): $0.21 vs $0.17 consensus.",
-        "$VSTS reported FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) of $0.21 vs $0.17 consensus.",
-        "$VSTS FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) was $0.21.",
-        "FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) at $VSTS was $0.21."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-d07e43.a",
-          "fact": "earningsre-d07e43",
-          "variant": "a",
-          "text": "revenue came in below the $666M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9087c6.a",
-          "fact": "earningsre-9087c6",
-          "variant": "a",
-          "text": "$VSTS missed the FY2026 (Q4) revenue consensus: $662M vs $666M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-37dbea.a",
-          "fact": "earningsre-37dbea",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) revenue: $662M vs $666M consensus (missed by $4.28M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bff5fa.a",
-          "fact": "earningsre-bff5fa",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) revenue $662M, missed by $4.28M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a577.a",
-          "fact": "earningsre-96a577",
-          "variant": "a",
-          "text": "revenue $662M vs $666M consensus (missed by $4.28M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7c4659.a",
-          "fact": "earningsre-7c4659",
-          "variant": "a",
-          "text": "revenue $662M vs $666M (missed by $4.28M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b91b42.a",
-          "fact": "earningsre-b91b42",
-          "variant": "a",
-          "text": "$VSTS missed FY2026 (Q4) revenue estimates by $4.28M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $0.17 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-81b25b.a",
-          "fact": "earningsre-81b25b",
-          "variant": "a",
-          "text": "$VSTS beat the FY2026 (Q4) EPS consensus: $0.21 vs $0.17.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-de676d.a",
-          "fact": "earningsre-de676d",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) EPS: $0.21 vs $0.17 consensus (beat by $0.04).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-262e38.a",
-          "fact": "earningsre-262e38",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) EPS $0.21, beat by $0.04.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $0.21 vs $0.17 consensus (beat by $0.04).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $0.21 vs $0.17 (beat by $0.04).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14b02f.a",
-          "fact": "earningsre-14b02f",
-          "variant": "a",
-          "text": "$VSTS beat FY2026 (Q4) EPS estimates by $0.04.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c8f923.a",
-          "fact": "earningsre-c8f923",
-          "variant": "a",
-          "text": "Vestis Corporation ($VSTS) published FY2026 (Q4) results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.h1",
-          "fact": "earningsre-c8f923",
-          "variant": "h1",
-          "text": "$VSTS (Vestis Corporation) reported FY2026 (Q4) results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.t",
-          "fact": "earningsre-c8f923",
-          "variant": "t",
-          "text": "On Dec 1, Vestis Corporation ($VSTS) published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
-          "variant": "a",
-          "text": "$VSTS published FY2026 (Q4) results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
-          "variant": "h1",
-          "text": "FY2026 (Q4) results from $VSTS came out on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
-          "variant": "t",
-          "text": "On Dec 1, $VSTS published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.a",
-          "fact": "earningsre-8c456a",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) revenue: $662M vs $666M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.h1",
-          "fact": "earningsre-8c456a",
-          "variant": "h1",
-          "text": "$VSTS reported FY2026 (Q4) revenue of $662M vs $666M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) revenue was $662M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
-          "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $VSTS was $662M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.a",
-          "fact": "earningsre-b47db5",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP): $0.21 vs $0.17 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.h1",
-          "fact": "earningsre-b47db5",
-          "variant": "h1",
-          "text": "$VSTS reported FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) of $0.21 vs $0.17 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.a",
-          "fact": "earningsre-1df3d9",
-          "variant": "a",
-          "text": "$VSTS FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) was $0.21.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.h1",
-          "fact": "earningsre-1df3d9",
-          "variant": "h1",
-          "text": "FY2026 (Q4) Adjusted Diluted (Loss) Earnings Per Share (Non-GAAP) at $VSTS was $0.21.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "VSTS": [
-          [
-            "$",
-            662.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            666.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            4.28,
-            2,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            0.21,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.17,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.04,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "stale: the 2026-12-01 release posted on 2026-12-02: its release day only (the next session day after an after-close release) (#652)",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-02-earnings-result-NIO-141a6c",
-      "type": "earnings_result",
-      "ticker": "NIO",
-      "tickers": [
-        "NIO"
-      ],
-      "name": "NIO Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-01",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/NIO?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-02-earnings-result-NIO-141a6c#earnings-history",
-      "allowed_numbers": [
-        "$33.95B",
-        "$33.16B",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-01",
-        "Dec 1, 2026",
-        "Dec 1"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "NIO Inc. (NIO) published Q3 2026 results on 2026-12-01: Revenue beat. Revenue $33.95B vs $33.16B consensus (Beat by CNY 790M).",
-      "dedupe_key": "report:nio-2026-q3",
-      "claim_phrases": [
-        "revenue came in above the $33.16B consensus.",
-        "$NIO beat the Q3 2026 revenue consensus: $33.95B vs $33.16B.",
-        "$NIO beat the Q3 revenue consensus: $33.95B vs $33.16B.",
-        "$NIO beat Q3 2026 estimates.",
-        "$NIO beat Q3 estimates."
-      ],
-      "report_id": "nio-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-01",
-      "published_at": "2026-12-01T12:01:41.752134+00:00",
-      "tile_label": "Revenue beat",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$33.95B",
-          "consensus": "$33.16B",
-          "label": "Beat by CNY 790M",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/NIO/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for NIO: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-01 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "NIO"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "NIO Inc. ($NIO) published Q3 2026 results on Dec 1.",
-        "$NIO (NIO Inc.) reported Q3 2026 results on Dec 1.",
-        "On Dec 1, NIO Inc. ($NIO) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "NIO Inc. ($NIO) published Q3 2026 results on Dec 1.",
-        "$NIO (NIO Inc.) reported Q3 2026 results on Dec 1.",
-        "On Dec 1, NIO Inc. ($NIO) published Q3 2026 results.",
-        "$NIO published Q3 2026 results on Dec 1.",
-        "Q3 2026 results from $NIO came out on Dec 1.",
-        "On Dec 1, $NIO published Q3 2026 results.",
-        "$NIO Q3 2026 revenue: $33.95B vs $33.16B consensus.",
-        "$NIO reported Q3 2026 revenue of $33.95B vs $33.16B consensus.",
-        "$NIO Q3 2026 revenue was $33.95B.",
-        "Q3 2026 revenue at $NIO was $33.95B."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $33.16B consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa792b.a",
-          "fact": "earningsre-fa792b",
-          "variant": "a",
-          "text": "$NIO beat the Q3 2026 revenue consensus: $33.95B vs $33.16B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-69adf4.a",
-          "fact": "earningsre-69adf4",
-          "variant": "a",
-          "text": "$NIO beat the Q3 revenue consensus: $33.95B vs $33.16B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70113f.a",
-          "fact": "earningsre-70113f",
-          "variant": "a",
-          "text": "$NIO beat Q3 2026 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40f2c5.a",
-          "fact": "earningsre-40f2c5",
-          "variant": "a",
-          "text": "$NIO beat Q3 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "NIO Inc. ($NIO) published Q3 2026 results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$NIO (NIO Inc.) reported Q3 2026 results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 1, NIO Inc. ($NIO) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$NIO published Q3 2026 results on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $NIO came out on Dec 1.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 1, $NIO published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$NIO Q3 2026 revenue: $33.95B vs $33.16B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$NIO reported Q3 2026 revenue of $33.95B vs $33.16B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$NIO Q3 2026 revenue was $33.95B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $NIO was $33.95B.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "NIO": [
-          [
-            "$",
-            33.95,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            33.16,
-            2,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "stale: the 2026-12-01 release posted on 2026-12-02: its release day only (the next session day after an after-close release) (#652)",
       "rotation": null
     },
     {
