@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:00:01Z",
-  "as_of": "2026-12-03T10:00:01Z",
+  "generated_at": "2026-12-03T12:00:03Z",
+  "as_of": "2026-12-03T12:00:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 2,
     "form4_buy": 1,
-    "earnings_result": 11,
+    "earnings_result": 15,
     "earnings_upcoming": 3,
     "picks_ready": 0,
     "chart_pattern": 1,
@@ -943,9 +943,9 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4146,
-      "recent_ready": 27,
-      "outside_24h": 15,
+      "archive_reports": 4151,
+      "recent_ready": 32,
+      "outside_24h": 16,
       "unreadable": 0,
       "not_compared": 1,
       "not_compared_metrics": [
@@ -969,7 +969,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 14,
+      "tickers_in_items": 18,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -983,39 +983,39 @@
     "market": {
       "market_session": "2026-12-02",
       "priced_cap_share": 0.9866991278788322,
-      "flows_as_of": "2026-12-03T10:00:10.951049+00:00"
+      "flows_as_of": "2026-12-03T12:00:13.212242+00:00"
     },
     "gates": {
       "weekend_replay": 0,
       "small_cap": 1,
       "cooldown": 0,
       "reasons": [
-        "form4_buy DXYZ: small cap under $2B and a buy under $10M"
+        "form4_buy ABTC: micro cap"
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 48
+        "angles_dropped": 66
       },
       "top8": {
-        "stale": 8,
+        "stale": 7,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
         "repeat": 1,
-        "ranked_below": 10,
+        "ranked_below": 15,
         "pillars": 3
       }
     },
     "card_unpinned": {
       "dropped": 1,
       "reasons": [
-        "mega_mover NVDA: share card not pinned (the card draws 2026-12-03T09:47:17.928447+00:00 (X-Card-Date), the item 2026-12-02)"
+        "mega_mover NVDA: share card not pinned (the card draws 2026-12-03T11:47:16.023305+00:00 (X-Card-Date), the item 2026-12-02)"
       ]
     }
   },
   "errors": [
     "post history: FileNotFoundError",
-    "not published: mega_mover NVDA: share card not pinned (the card draws 2026-12-03T09:47:17.928447+00:00 (X-Card-Date), the item 2026-12-02)"
+    "not published: mega_mover NVDA: share card not pinned (the card draws 2026-12-03T11:47:16.023305+00:00 (X-Card-Date), the item 2026-12-02)"
   ],
   "partial_sources": [],
   "moves_like_checked": {
@@ -1046,8 +1046,341 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 24,
+  "api_requests": 28,
   "items": [
+    {
+      "item_id": "2026-12-03-earnings-result-DG-0a8c7e",
+      "type": "earnings_result",
+      "ticker": "DG",
+      "tickers": [
+        "DG"
+      ],
+      "name": "Dollar General Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/DG?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-DG-0a8c7e#earnings-history",
+      "allowed_numbers": [
+        "$11.13B",
+        "$11.14B",
+        "−$5.59M",
+        "$1.49",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Dollar General Corporation (DG) published Q3 2026 results on 2026-12-02: Revenue in line. Revenue $11.13B vs $11.14B consensus (In line (−$5.59M)). GAAP EPS $1.49.",
+      "dedupe_key": "report:dg-2026-q3",
+      "claim_phrases": [
+        "$DG Q3 2026 revenue was in line with the consensus: $11.13B vs $11.14B.",
+        "$DG Q3 revenue was in line with the consensus: $11.13B vs $11.14B."
+      ],
+      "report_id": "dg-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-02",
+      "published_at": "2026-12-03T11:56:35.102183+00:00",
+      "tile_label": "Revenue in line",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$11.13B",
+          "consensus": "$11.14B",
+          "label": "In line (−$5.59M)",
+          "verdict": "in_line"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$1.49"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/DG/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for DG: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 8.5,
+      "rank_why": "earnings_result 3; large cap $29.66B +2.5; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
+      "pillar": "P5",
+      "market_cap_usd": 29657515165.609364,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2",
+        "$29.7B",
+        "−0.83%",
+        "0.83%",
+        "−0.8%",
+        "0.8%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "DG"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "DG": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "DG": "Dollar General Corporation"
+      },
+      "context": {
+        "market_cap": "$29.7B",
+        "market_cap_session": "2026-12-02",
+        "last_session_move": {
+          "pct": "−0.83%",
+          "session": "2026-12-02"
+        }
+      },
+      "angles": [
+        "Dollar General Corporation ($DG) published Q3 2026 results on Dec 2.",
+        "$DG (Dollar General Corporation) reported Q3 2026 results on Dec 2.",
+        "On Dec 2, Dollar General Corporation ($DG) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Dollar General Corporation ($DG) published Q3 2026 results on Dec 2.",
+        "$DG (Dollar General Corporation) reported Q3 2026 results on Dec 2.",
+        "On Dec 2, Dollar General Corporation ($DG) published Q3 2026 results.",
+        "$DG published Q3 2026 results on Dec 2.",
+        "Q3 2026 results from $DG came out on Dec 2.",
+        "On Dec 2, $DG published Q3 2026 results.",
+        "$DG Q3 2026 revenue: $11.13B vs $11.14B consensus.",
+        "$DG reported Q3 2026 revenue of $11.13B vs $11.14B consensus.",
+        "$DG Q3 2026 revenue was $11.13B.",
+        "Q3 2026 revenue at $DG was $11.13B.",
+        "$DG Q3 2026 GAAP EPS: $1.49.",
+        "$DG reported Q3 2026 GAAP EPS of $1.49.",
+        "$DG Q3 2026 GAAP EPS was $1.49.",
+        "Q3 2026 GAAP EPS at $DG was $1.49.",
+        "$DG had a market value of $29.7B at the Dec 2 close.",
+        "$DG's market value at the Dec 2 close was $29.7B.",
+        "At the Dec 2 close, $DG had a market value of $29.7B.",
+        "$DG moved −0.83% on Wednesday, Dec 2.",
+        "$DG's move on Wednesday, Dec 2: −0.83%.",
+        "On Wednesday, Dec 2, $DG moved −0.83%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-0a67cc.a",
+          "fact": "earningsre-0a67cc",
+          "variant": "a",
+          "text": "$DG Q3 2026 revenue was in line with the consensus: $11.13B vs $11.14B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-5b24bf.a",
+          "fact": "earningsre-5b24bf",
+          "variant": "a",
+          "text": "$DG Q3 revenue was in line with the consensus: $11.13B vs $11.14B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Dollar General Corporation ($DG) published Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$DG (Dollar General Corporation) reported Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 2, Dollar General Corporation ($DG) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$DG published Q3 2026 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $DG came out on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 2, $DG published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$DG Q3 2026 revenue: $11.13B vs $11.14B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$DG reported Q3 2026 revenue of $11.13B vs $11.14B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$DG Q3 2026 revenue was $11.13B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $DG was $11.13B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$DG Q3 2026 GAAP EPS: $1.49.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$DG reported Q3 2026 GAAP EPS of $1.49.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$DG Q3 2026 GAAP EPS was $1.49.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 GAAP EPS at $DG was $1.49.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.a",
+          "fact": "earningsre-426192",
+          "variant": "a",
+          "text": "$DG had a market value of $29.7B at the Dec 2 close.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.h1",
+          "fact": "earningsre-426192",
+          "variant": "h1",
+          "text": "$DG's market value at the Dec 2 close was $29.7B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.t",
+          "fact": "earningsre-426192",
+          "variant": "t",
+          "text": "At the Dec 2 close, $DG had a market value of $29.7B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.a",
+          "fact": "earningsre-061727",
+          "variant": "a",
+          "text": "$DG moved −0.83% on Wednesday, Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.h1",
+          "fact": "earningsre-061727",
+          "variant": "h1",
+          "text": "$DG's move on Wednesday, Dec 2: −0.83%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.t",
+          "fact": "earningsre-061727",
+          "variant": "t",
+          "text": "On Wednesday, Dec 2, $DG moved −0.83%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$5.59M": "-",
+          "0.83%": "-",
+          "0.8%": "-"
+        },
+        "subjects": {
+          "DG": "down"
+        }
+      },
+      "subject_numbers": {
+        "DG": [
+          [
+            "$",
+            11.13,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            11.14,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            0.83,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            29.7,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
     {
       "item_id": "2026-12-03-earnings-result-SNOW-8a8b06",
       "type": "earnings_result",
@@ -2444,10 +2777,10 @@
       "in_500": false,
       "context_numbers": [
         "$3.4B",
-        "$961M",
-        "+$961M",
-        "$961.1M",
-        "+$961.1M",
+        "$965M",
+        "+$965M",
+        "$965.2M",
+        "+$965.2M",
         "$7.1B",
         "+$7.1B",
         "$7B",
@@ -2469,10 +2802,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$961M",
-            "+$961M",
-            "$961.1M",
-            "+$961.1M",
+            "$965M",
+            "+$965M",
+            "$965.2M",
+            "+$965.2M",
             "$7.1B",
             "+$7.1B",
             "$7B",
@@ -2488,7 +2821,7 @@
       "context": {
         "market_cap": "$3.4B",
         "insiders_30d": {
-          "bought": "$961M",
+          "bought": "$965M",
           "sold": "$7.1B",
           "days": 30
         }
@@ -2512,9 +2845,9 @@
         "On a Form 4 filed Dec 2, Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of $LRN totaling $5.07M.",
         "Dylan G. Haggart's $LRN purchase was traded Nov 30 and reported on a Form 4 filed Dec 2.",
         "Traded Nov 30, Dylan G. Haggart's $LRN purchase was reported on a Form 4 filed Dec 2.",
-        "Officers and directors reported $961M of open-market buys and $7.1B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $7.1B of open-market sells and $961M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $961M of open-market buys and $7.1B of open-market sells."
+        "Officers and directors reported $965M of open-market buys and $7.1B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.1B of open-market sells and $965M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $965M of open-market buys and $7.1B of open-market sells."
       ],
       "phrasings": [
         {
@@ -2612,28 +2945,28 @@
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $961M of open-market buys and $7.1B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $965M of open-market buys and $7.1B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $7.1B of open-market sells and $961M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $7.1B of open-market sells and $965M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $961M of open-market buys and $7.1B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $965M of open-market buys and $7.1B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "$961M": "+",
-          "$961.1M": "+",
+          "$965M": "+",
+          "$965.2M": "+",
           "$7.1B": "+",
           "$7B": "+"
         },
@@ -2918,86 +3251,94 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-03-earnings-result-BLBD-1b4d47",
+      "item_id": "2026-12-03-earnings-result-BBW-0f6377",
       "type": "earnings_result",
-      "ticker": "BLBD",
+      "ticker": "BBW",
       "tickers": [
-        "BLBD"
+        "BBW"
       ],
-      "name": "Blue Bird Corporation",
+      "name": "Build-A-Bear Workshop, Inc.",
       "office": null,
       "amount_text": null,
       "traded": [],
-      "filed": "2026-12-02",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/BLBD?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-BLBD-1b4d47#earnings-history",
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/BBW?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-BBW-0f6377#earnings-history",
       "allowed_numbers": [
-        "$603M",
-        "$549M",
-        "$53.6M",
-        "$1.48",
-        "$1.40",
-        "$0.08",
-        "FY2026 (Q4)",
+        "$113M",
+        "$117M",
+        "$4.86M",
+        "$0.27",
+        "$0.39",
+        "$0.11",
+        "Q3 2026",
+        "Q3",
         "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-02",
-        "Dec 2, 2026",
-        "Dec 2"
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Blue Bird Corporation (BLBD) published FY2026 (Q4) results on 2026-12-02: Beat estimates. Revenue $603M vs $549M consensus (Beat by $53.6M). Adjusted diluted earnings per share, non-GAAP $1.48 vs $1.40 consensus (Beat by $0.08).",
-      "dedupe_key": "report:blbd-2026-q4",
+      "facts_text": "Build-A-Bear Workshop, Inc. (BBW) published Q3 2026 results on 2026-12-03: Missed estimates. Revenue $113M vs $117M consensus (Missed by $4.86M). Adjusted net income per diluted share (adjusted EPS) $0.27 vs $0.39 consensus (Missed by $0.11).",
+      "dedupe_key": "report:bbw-2026-q3",
       "claim_phrases": [
-        "revenue came in above the $549M consensus.",
-        "$BLBD beat the FY2026 (Q4) revenue consensus: $603M vs $549M.",
-        "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus (beat by $53.6M).",
-        "$BLBD FY2026 (Q4) revenue $603M, beat by $53.6M.",
-        "revenue $603M vs $549M consensus (beat by $53.6M).",
-        "revenue $603M vs $549M (beat by $53.6M).",
-        "$BLBD beat FY2026 (Q4) revenue estimates by $53.6M.",
-        "EPS came in above the $1.40 consensus.",
-        "$BLBD beat the FY2026 (Q4) EPS consensus: $1.48 vs $1.40.",
-        "$BLBD FY2026 (Q4) EPS: $1.48 vs $1.40 consensus (beat by $0.08).",
-        "$BLBD FY2026 (Q4) EPS $1.48, beat by $0.08.",
-        "EPS $1.48 vs $1.40 consensus (beat by $0.08).",
-        "EPS $1.48 vs $1.40 (beat by $0.08).",
-        "$BLBD beat FY2026 (Q4) EPS estimates by $0.08.",
-        "$BLBD beat FY2026 (Q4) estimates."
+        "revenue came in below the $117M consensus.",
+        "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
+        "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
+        "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
+        "revenue $113M vs $117M consensus (missed by $4.86M).",
+        "revenue $113M vs $117M (missed by $4.86M).",
+        "$BBW missed Q3 2026 revenue estimates by $4.86M.",
+        "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
+        "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
+        "$BBW Q3 revenue $113M, missed by $4.86M.",
+        "$BBW missed Q3 revenue estimates by $4.86M.",
+        "EPS came in below the $0.39 consensus.",
+        "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
+        "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+        "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
+        "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
+        "EPS $0.27 vs $0.39 (missed by $0.11).",
+        "$BBW missed Q3 2026 EPS estimates by $0.11.",
+        "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
+        "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+        "$BBW Q3 EPS $0.27, missed by $0.11.",
+        "$BBW missed Q3 EPS estimates by $0.11.",
+        "$BBW missed Q3 2026 estimates.",
+        "$BBW missed Q3 estimates."
       ],
-      "report_id": "blbd-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-02",
-      "published_at": "2026-12-02T21:16:32.645486+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
+      "report_id": "bbw-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T11:56:44.518700+00:00",
+      "tile_label": "Missed estimates",
+      "tile_state": "miss",
       "results": {
         "revenue": {
-          "reported": "$603M",
-          "consensus": "$549M",
-          "label": "Beat by $53.6M",
-          "verdict": "beat"
+          "reported": "$113M",
+          "consensus": "$117M",
+          "label": "Missed by $4.86M",
+          "verdict": "miss"
         },
         "eps": {
-          "basis": "Adjusted diluted earnings per share, non-GAAP",
-          "reported": "$1.48",
-          "consensus": "$1.40",
-          "label": "Beat by $0.08",
-          "verdict": "beat"
+          "basis": "Adjusted net income per diluted share (adjusted EPS)",
+          "reported": "$0.27",
+          "consensus": "$0.39",
+          "label": "Missed by $0.11",
+          "verdict": "miss"
         }
       },
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/dashboard/BLBD/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/dashboard/BBW/opengraph-image",
           "kind": "image",
-          "alt": "RapidTradeView research card for BLBD: recent price, trend, analyst and filing summary."
+          "alt": "RapidTradeView research card for BBW: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
       "pillar": "P5",
       "cap_tier": "unknown",
       "in_500": false,
@@ -3008,235 +3349,298 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "BLBD"
+          "BBW"
         ],
         "numbers": []
       },
       "ticker_sectors": {},
       "ticker_names": {},
       "angles": [
-        "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
-        "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
-        "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results."
+        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
+        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results."
       ],
       "fact_phrases": [
-        "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
-        "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
-        "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results.",
-        "$BLBD published FY2026 (Q4) results on Dec 2.",
-        "FY2026 (Q4) results from $BLBD came out on Dec 2.",
-        "On Dec 2, $BLBD published FY2026 (Q4) results.",
-        "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus.",
-        "$BLBD reported FY2026 (Q4) revenue of $603M vs $549M consensus.",
-        "$BLBD FY2026 (Q4) revenue was $603M.",
-        "FY2026 (Q4) revenue at $BLBD was $603M.",
-        "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP: $1.48 vs $1.40 consensus.",
-        "$BLBD reported FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP of $1.48 vs $1.40 consensus.",
-        "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP was $1.48.",
-        "FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP at $BLBD was $1.48."
+        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
+        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
+        "$BBW published Q3 2026 results on Dec 3.",
+        "Q3 2026 results from $BBW came out on Dec 3.",
+        "On Dec 3, $BBW published Q3 2026 results.",
+        "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
+        "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
+        "$BBW Q3 2026 revenue was $113M.",
+        "Q3 2026 revenue at $BBW was $113M.",
+        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
+        "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
+        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
+        "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27."
       ],
       "phrasings": [
         {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
+          "id": "earningsre-d07e43.a",
+          "fact": "earningsre-d07e43",
           "variant": "a",
-          "text": "revenue came in above the $549M consensus.",
+          "text": "revenue came in below the $117M consensus.",
           "claim": true
         },
         {
-          "id": "earningsre-fe5e72.a",
-          "fact": "earningsre-fe5e72",
+          "id": "earningsre-39974b.a",
+          "fact": "earningsre-39974b",
           "variant": "a",
-          "text": "$BLBD beat the FY2026 (Q4) revenue consensus: $603M vs $549M.",
+          "text": "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
           "claim": true
         },
         {
-          "id": "earningsre-c73b4a.a",
-          "fact": "earningsre-c73b4a",
+          "id": "earningsre-832d86.a",
+          "fact": "earningsre-832d86",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus (beat by $53.6M).",
+          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
           "claim": true
         },
         {
-          "id": "earningsre-c84ebe.a",
-          "fact": "earningsre-c84ebe",
+          "id": "earningsre-1c6ba4.a",
+          "fact": "earningsre-1c6ba4",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) revenue $603M, beat by $53.6M.",
+          "text": "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
           "claim": true
         },
         {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
+          "id": "earningsre-96a577.a",
+          "fact": "earningsre-96a577",
           "variant": "a",
-          "text": "revenue $603M vs $549M consensus (beat by $53.6M).",
+          "text": "revenue $113M vs $117M consensus (missed by $4.86M).",
           "claim": true
         },
         {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
+          "id": "earningsre-7c4659.a",
+          "fact": "earningsre-7c4659",
           "variant": "a",
-          "text": "revenue $603M vs $549M (beat by $53.6M).",
+          "text": "revenue $113M vs $117M (missed by $4.86M).",
           "claim": true
         },
         {
-          "id": "earningsre-292430.a",
-          "fact": "earningsre-292430",
+          "id": "earningsre-3da506.a",
+          "fact": "earningsre-3da506",
           "variant": "a",
-          "text": "$BLBD beat FY2026 (Q4) revenue estimates by $53.6M.",
+          "text": "$BBW missed Q3 2026 revenue estimates by $4.86M.",
           "claim": true
         },
         {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
+          "id": "earningsre-b5f6a9.a",
+          "fact": "earningsre-b5f6a9",
           "variant": "a",
-          "text": "EPS came in above the $1.40 consensus.",
+          "text": "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
           "claim": true
         },
         {
-          "id": "earningsre-81b25b.a",
-          "fact": "earningsre-81b25b",
+          "id": "earningsre-f542e8.a",
+          "fact": "earningsre-f542e8",
           "variant": "a",
-          "text": "$BLBD beat the FY2026 (Q4) EPS consensus: $1.48 vs $1.40.",
+          "text": "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
           "claim": true
         },
         {
-          "id": "earningsre-de676d.a",
-          "fact": "earningsre-de676d",
+          "id": "earningsre-90244e.a",
+          "fact": "earningsre-90244e",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) EPS: $1.48 vs $1.40 consensus (beat by $0.08).",
+          "text": "$BBW Q3 revenue $113M, missed by $4.86M.",
           "claim": true
         },
         {
-          "id": "earningsre-262e38.a",
-          "fact": "earningsre-262e38",
+          "id": "earningsre-01ded6.a",
+          "fact": "earningsre-01ded6",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) EPS $1.48, beat by $0.08.",
+          "text": "$BBW missed Q3 revenue estimates by $4.86M.",
           "claim": true
         },
         {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
           "variant": "a",
-          "text": "EPS $1.48 vs $1.40 consensus (beat by $0.08).",
+          "text": "EPS came in below the $0.39 consensus.",
           "claim": true
         },
         {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
+          "id": "earningsre-3982e5.a",
+          "fact": "earningsre-3982e5",
           "variant": "a",
-          "text": "EPS $1.48 vs $1.40 (beat by $0.08).",
+          "text": "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
           "claim": true
         },
         {
-          "id": "earningsre-14b02f.a",
-          "fact": "earningsre-14b02f",
+          "id": "earningsre-cf8f92.a",
+          "fact": "earningsre-cf8f92",
           "variant": "a",
-          "text": "$BLBD beat FY2026 (Q4) EPS estimates by $0.08.",
+          "text": "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
           "claim": true
         },
         {
-          "id": "earningsre-232122.a",
-          "fact": "earningsre-232122",
+          "id": "earningsre-1ed72e.a",
+          "fact": "earningsre-1ed72e",
           "variant": "a",
-          "text": "$BLBD beat FY2026 (Q4) estimates.",
+          "text": "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
           "claim": true
         },
         {
-          "id": "earningsre-c8f923.a",
-          "fact": "earningsre-c8f923",
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
           "variant": "a",
-          "text": "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
+          "text": "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS $0.27 vs $0.39 (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-54e1d8.a",
+          "fact": "earningsre-54e1d8",
+          "variant": "a",
+          "text": "$BBW missed Q3 2026 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-355c5f.a",
+          "fact": "earningsre-355c5f",
+          "variant": "a",
+          "text": "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-83f6a0.a",
+          "fact": "earningsre-83f6a0",
+          "variant": "a",
+          "text": "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d4f8ff.a",
+          "fact": "earningsre-d4f8ff",
+          "variant": "a",
+          "text": "$BBW Q3 EPS $0.27, missed by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4ffa7a.a",
+          "fact": "earningsre-4ffa7a",
+          "variant": "a",
+          "text": "$BBW missed Q3 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0bb625.a",
+          "fact": "earningsre-0bb625",
+          "variant": "a",
+          "text": "$BBW missed Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-49ee3c.a",
+          "fact": "earningsre-49ee3c",
+          "variant": "a",
+          "text": "$BBW missed Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
           "claim": false
         },
         {
-          "id": "earningsre-c8f923.h1",
-          "fact": "earningsre-c8f923",
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
           "variant": "h1",
-          "text": "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
+          "text": "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
           "claim": false
         },
         {
-          "id": "earningsre-c8f923.t",
-          "fact": "earningsre-c8f923",
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
           "variant": "t",
-          "text": "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results.",
+          "text": "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
           "claim": false
         },
         {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
           "variant": "a",
-          "text": "$BLBD published FY2026 (Q4) results on Dec 2.",
+          "text": "$BBW published Q3 2026 results on Dec 3.",
           "claim": false
         },
         {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
           "variant": "h1",
-          "text": "FY2026 (Q4) results from $BLBD came out on Dec 2.",
+          "text": "Q3 2026 results from $BBW came out on Dec 3.",
           "claim": false
         },
         {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
           "variant": "t",
-          "text": "On Dec 2, $BLBD published FY2026 (Q4) results.",
+          "text": "On Dec 3, $BBW published Q3 2026 results.",
           "claim": false
         },
         {
-          "id": "earningsre-8c456a.a",
-          "fact": "earningsre-8c456a",
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus.",
+          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-8c456a.h1",
-          "fact": "earningsre-8c456a",
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
           "variant": "h1",
-          "text": "$BLBD reported FY2026 (Q4) revenue of $603M vs $549M consensus.",
+          "text": "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) revenue was $603M.",
+          "text": "$BBW Q3 2026 revenue was $113M.",
           "claim": false
         },
         {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
           "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $BLBD was $603M.",
+          "text": "Q3 2026 revenue at $BBW was $113M.",
           "claim": false
         },
         {
-          "id": "earningsre-62a4db.a",
-          "fact": "earningsre-62a4db",
+          "id": "earningsre-117217.a",
+          "fact": "earningsre-117217",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP: $1.48 vs $1.40 consensus.",
+          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-62a4db.h1",
-          "fact": "earningsre-62a4db",
+          "id": "earningsre-117217.h1",
+          "fact": "earningsre-117217",
           "variant": "h1",
-          "text": "$BLBD reported FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP of $1.48 vs $1.40 consensus.",
+          "text": "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-35f019.a",
-          "fact": "earningsre-35f019",
+          "id": "earningsre-bc3baa.a",
+          "fact": "earningsre-bc3baa",
           "variant": "a",
-          "text": "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP was $1.48.",
+          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
           "claim": false
         },
         {
-          "id": "earningsre-35f019.h1",
-          "fact": "earningsre-35f019",
+          "id": "earningsre-bc3baa.h1",
+          "fact": "earningsre-bc3baa",
           "variant": "h1",
-          "text": "FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP at $BLBD was $1.48.",
+          "text": "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27.",
           "claim": false
         }
       ],
@@ -3245,584 +3649,45 @@
         "subjects": {}
       },
       "subject_numbers": {
-        "BLBD": [
+        "BBW": [
           [
             "$",
-            603.0,
+            113.0,
             0,
             1000000.0,
             0
           ],
           [
             "$",
-            549.0,
+            117.0,
             0,
             1000000.0,
             0
           ],
           [
             "$",
-            53.6,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            1.48,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            1.4,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.08,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-03-earnings-result-NTSK-2250be",
-      "type": "earnings_result",
-      "ticker": "NTSK",
-      "tickers": [
-        "NTSK"
-      ],
-      "name": "Netskope, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-02",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/NTSK?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-NTSK-2250be#earnings-history",
-      "allowed_numbers": [
-        "$233M",
-        "$228M",
-        "$5.05M",
-        "−$0.01",
-        "−$0.03",
-        "$0.02",
-        "Q3 2027",
-        "Q3",
-        "FY2027",
-        "2026-12-02",
-        "Dec 2, 2026",
-        "Dec 2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Netskope, Inc. (NTSK) published Q3 2027 results on 2026-12-02: Beat estimates. Revenue $233M vs $228M consensus (Beat by $5.05M). Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (Beat by $0.02).",
-      "dedupe_key": "report:ntsk-2027-q3",
-      "claim_phrases": [
-        "revenue came in above the $228M consensus.",
-        "$NTSK beat the Q3 2027 revenue consensus: $233M vs $228M.",
-        "$NTSK Q3 2027 revenue: $233M vs $228M consensus (beat by $5.05M).",
-        "$NTSK Q3 2027 revenue $233M, beat by $5.05M.",
-        "revenue $233M vs $228M consensus (beat by $5.05M).",
-        "revenue $233M vs $228M (beat by $5.05M).",
-        "$NTSK beat Q3 2027 revenue estimates by $5.05M.",
-        "$NTSK beat the Q3 revenue consensus: $233M vs $228M.",
-        "$NTSK Q3 revenue: $233M vs $228M consensus (beat by $5.05M).",
-        "$NTSK Q3 revenue $233M, beat by $5.05M.",
-        "$NTSK beat Q3 revenue estimates by $5.05M.",
-        "EPS came in above the −$0.03 consensus.",
-        "$NTSK beat the Q3 2027 EPS consensus: −$0.01 vs −$0.03.",
-        "$NTSK Q3 2027 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "$NTSK Q3 2027 EPS −$0.01, beat by $0.02.",
-        "EPS −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "EPS −$0.01 vs −$0.03 (beat by $0.02).",
-        "$NTSK beat Q3 2027 EPS estimates by $0.02.",
-        "Non-GAAP net loss per share came in above the −$0.03 consensus.",
-        "$NTSK beat the Q3 2027 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
-        "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "$NTSK Q3 2027 Non-GAAP net loss per share −$0.01, beat by $0.02.",
-        "Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "Non-GAAP net loss per share −$0.01 vs −$0.03 (beat by $0.02).",
-        "$NTSK beat Q3 2027 Non-GAAP net loss per share estimates by $0.02.",
-        "$NTSK beat the Q3 EPS consensus: −$0.01 vs −$0.03.",
-        "$NTSK Q3 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "$NTSK Q3 EPS −$0.01, beat by $0.02.",
-        "$NTSK beat Q3 EPS estimates by $0.02.",
-        "$NTSK beat the Q3 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
-        "$NTSK Q3 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-        "$NTSK Q3 Non-GAAP net loss per share −$0.01, beat by $0.02.",
-        "$NTSK beat Q3 Non-GAAP net loss per share estimates by $0.02.",
-        "$NTSK beat Q3 2027 estimates.",
-        "$NTSK beat Q3 estimates."
-      ],
-      "report_id": "ntsk-2027-q3",
-      "fiscal_label": "Q3 2027",
-      "release_date": "2026-12-02",
-      "published_at": "2026-12-02T21:13:21.037651+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$233M",
-          "consensus": "$228M",
-          "label": "Beat by $5.05M",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "Non-GAAP net loss per share",
-          "reported": "−$0.01",
-          "consensus": "−$0.03",
-          "label": "Beat by $0.02",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/NTSK/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for NTSK: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "NTSK"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
-        "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
-        "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results."
-      ],
-      "fact_phrases": [
-        "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
-        "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
-        "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results.",
-        "$NTSK published Q3 2027 results on Dec 2.",
-        "Q3 2027 results from $NTSK came out on Dec 2.",
-        "On Dec 2, $NTSK published Q3 2027 results.",
-        "$NTSK Q3 2027 revenue: $233M vs $228M consensus.",
-        "$NTSK reported Q3 2027 revenue of $233M vs $228M consensus.",
-        "$NTSK Q3 2027 revenue was $233M.",
-        "Q3 2027 revenue at $NTSK was $233M.",
-        "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus.",
-        "$NTSK reported Q3 2027 Non-GAAP net loss per share of −$0.01 vs −$0.03 consensus.",
-        "$NTSK Q3 2027 Non-GAAP net loss per share was −$0.01.",
-        "Q3 2027 Non-GAAP net loss per share at $NTSK was −$0.01."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $228M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa792b.a",
-          "fact": "earningsre-fa792b",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 2027 revenue consensus: $233M vs $228M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-838a1e.a",
-          "fact": "earningsre-838a1e",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 revenue: $233M vs $228M consensus (beat by $5.05M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14d721.a",
-          "fact": "earningsre-14d721",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 revenue $233M, beat by $5.05M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $233M vs $228M consensus (beat by $5.05M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $233M vs $228M (beat by $5.05M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-07b50f.a",
-          "fact": "earningsre-07b50f",
-          "variant": "a",
-          "text": "$NTSK beat Q3 2027 revenue estimates by $5.05M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-69adf4.a",
-          "fact": "earningsre-69adf4",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 revenue consensus: $233M vs $228M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7f9dff.a",
-          "fact": "earningsre-7f9dff",
-          "variant": "a",
-          "text": "$NTSK Q3 revenue: $233M vs $228M consensus (beat by $5.05M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bf7116.a",
-          "fact": "earningsre-bf7116",
-          "variant": "a",
-          "text": "$NTSK Q3 revenue $233M, beat by $5.05M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6ea266.a",
-          "fact": "earningsre-6ea266",
-          "variant": "a",
-          "text": "$NTSK beat Q3 revenue estimates by $5.05M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the −$0.03 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 2027 EPS consensus: −$0.01 vs −$0.03.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 EPS −$0.01, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS −$0.01 vs −$0.03 (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$NTSK beat Q3 2027 EPS estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-651b6b.a",
-          "fact": "earningsre-651b6b",
-          "variant": "a",
-          "text": "Non-GAAP net loss per share came in above the −$0.03 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0c03eb.a",
-          "fact": "earningsre-0c03eb",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 2027 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-73388d.a",
-          "fact": "earningsre-73388d",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70b1ec.a",
-          "fact": "earningsre-70b1ec",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 Non-GAAP net loss per share −$0.01, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-59d60f.a",
-          "fact": "earningsre-59d60f",
-          "variant": "a",
-          "text": "Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-03503a.a",
-          "fact": "earningsre-03503a",
-          "variant": "a",
-          "text": "Non-GAAP net loss per share −$0.01 vs −$0.03 (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a06d.a",
-          "fact": "earningsre-96a06d",
-          "variant": "a",
-          "text": "$NTSK beat Q3 2027 Non-GAAP net loss per share estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 EPS consensus: −$0.01 vs −$0.03.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$NTSK Q3 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$NTSK Q3 EPS −$0.01, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$NTSK beat Q3 EPS estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f9528a.a",
-          "fact": "earningsre-f9528a",
-          "variant": "a",
-          "text": "$NTSK beat the Q3 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d8b73d.a",
-          "fact": "earningsre-d8b73d",
-          "variant": "a",
-          "text": "$NTSK Q3 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6f5aa4.a",
-          "fact": "earningsre-6f5aa4",
-          "variant": "a",
-          "text": "$NTSK Q3 Non-GAAP net loss per share −$0.01, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-ccade1.a",
-          "fact": "earningsre-ccade1",
-          "variant": "a",
-          "text": "$NTSK beat Q3 Non-GAAP net loss per share estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70113f.a",
-          "fact": "earningsre-70113f",
-          "variant": "a",
-          "text": "$NTSK beat Q3 2027 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40f2c5.a",
-          "fact": "earningsre-40f2c5",
-          "variant": "a",
-          "text": "$NTSK beat Q3 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$NTSK published Q3 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2027 results from $NTSK came out on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 2, $NTSK published Q3 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 revenue: $233M vs $228M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$NTSK reported Q3 2027 revenue of $233M vs $228M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 revenue was $233M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2027 revenue at $NTSK was $233M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-5fb166.a",
-          "fact": "earningsre-5fb166",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-5fb166.h1",
-          "fact": "earningsre-5fb166",
-          "variant": "h1",
-          "text": "$NTSK reported Q3 2027 Non-GAAP net loss per share of −$0.01 vs −$0.03 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-24f95d.a",
-          "fact": "earningsre-24f95d",
-          "variant": "a",
-          "text": "$NTSK Q3 2027 Non-GAAP net loss per share was −$0.01.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-24f95d.h1",
-          "fact": "earningsre-24f95d",
-          "variant": "h1",
-          "text": "Q3 2027 Non-GAAP net loss per share at $NTSK was −$0.01.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$0.01": "-",
-          "$0.03": "-"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "NTSK": [
-          [
-            "$",
-            233.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            228.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            5.05,
+            4.86,
             2,
             1000000.0,
             0
           ],
           [
             "$",
-            0.01,
+            0.27,
             2,
             1.0,
-            -1
+            0
           ],
           [
             "$",
-            0.03,
+            0.39,
             2,
             1.0,
-            -1
+            0
           ],
           [
             "$",
-            0.02,
+            0.11,
             2,
             1.0,
             0
@@ -6720,6 +6585,2378 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-03-earnings-result-SAIC-589148",
+      "type": "earnings_result",
+      "ticker": "SAIC",
+      "tickers": [
+        "SAIC"
+      ],
+      "name": "Science Applications International Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/SAIC?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-SAIC-589148#earnings-history",
+      "allowed_numbers": [
+        "$1.93B",
+        "$1.82B",
+        "$114M",
+        "$3.07",
+        "$2.35",
+        "$0.72",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Science Applications International Corporation (SAIC) published Q3 2027 results on 2026-12-03: Beat estimates. Revenue $1.93B vs $1.82B consensus (Beat by $114M). Adjusted diluted earnings per share $3.07 vs $2.35 consensus (Beat by $0.72).",
+      "dedupe_key": "report:saic-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $1.82B consensus.",
+        "$SAIC beat the Q3 2027 revenue consensus: $1.93B vs $1.82B.",
+        "$SAIC Q3 2027 revenue: $1.93B vs $1.82B consensus (beat by $114M).",
+        "$SAIC Q3 2027 revenue $1.93B, beat by $114M.",
+        "revenue $1.93B vs $1.82B consensus (beat by $114M).",
+        "revenue $1.93B vs $1.82B (beat by $114M).",
+        "$SAIC beat Q3 2027 revenue estimates by $114M.",
+        "$SAIC beat the Q3 revenue consensus: $1.93B vs $1.82B.",
+        "$SAIC Q3 revenue: $1.93B vs $1.82B consensus (beat by $114M).",
+        "$SAIC Q3 revenue $1.93B, beat by $114M.",
+        "$SAIC beat Q3 revenue estimates by $114M.",
+        "EPS came in above the $2.35 consensus.",
+        "$SAIC beat the Q3 2027 EPS consensus: $3.07 vs $2.35.",
+        "$SAIC Q3 2027 EPS: $3.07 vs $2.35 consensus (beat by $0.72).",
+        "$SAIC Q3 2027 EPS $3.07, beat by $0.72.",
+        "EPS $3.07 vs $2.35 consensus (beat by $0.72).",
+        "EPS $3.07 vs $2.35 (beat by $0.72).",
+        "$SAIC beat Q3 2027 EPS estimates by $0.72.",
+        "Adjusted diluted earnings per share came in above the $2.35 consensus.",
+        "$SAIC beat the Q3 2027 Adjusted diluted earnings per share consensus: $3.07 vs $2.35.",
+        "$SAIC Q3 2027 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus (beat by $0.72).",
+        "$SAIC Q3 2027 Adjusted diluted earnings per share $3.07, beat by $0.72.",
+        "Adjusted diluted earnings per share $3.07 vs $2.35 consensus (beat by $0.72).",
+        "Adjusted diluted earnings per share $3.07 vs $2.35 (beat by $0.72).",
+        "$SAIC beat Q3 2027 Adjusted diluted earnings per share estimates by $0.72.",
+        "$SAIC beat the Q3 EPS consensus: $3.07 vs $2.35.",
+        "$SAIC Q3 EPS: $3.07 vs $2.35 consensus (beat by $0.72).",
+        "$SAIC Q3 EPS $3.07, beat by $0.72.",
+        "$SAIC beat Q3 EPS estimates by $0.72.",
+        "$SAIC beat the Q3 Adjusted diluted earnings per share consensus: $3.07 vs $2.35.",
+        "$SAIC Q3 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus (beat by $0.72).",
+        "$SAIC Q3 Adjusted diluted earnings per share $3.07, beat by $0.72.",
+        "$SAIC beat Q3 Adjusted diluted earnings per share estimates by $0.72.",
+        "$SAIC beat Q3 2027 estimates.",
+        "$SAIC beat Q3 estimates."
+      ],
+      "report_id": "saic-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T11:56:37.544815+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$1.93B",
+          "consensus": "$1.82B",
+          "label": "Beat by $114M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Adjusted diluted earnings per share",
+          "reported": "$3.07",
+          "consensus": "$2.35",
+          "label": "Beat by $0.72",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/SAIC/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for SAIC: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "SAIC"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Science Applications International Corporation ($SAIC) published Q3 2027 results on Dec 3.",
+        "$SAIC (Science Applications International Corporation) reported Q3 2027 results on Dec 3.",
+        "On Dec 3, Science Applications International Corporation ($SAIC) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Science Applications International Corporation ($SAIC) published Q3 2027 results on Dec 3.",
+        "$SAIC (Science Applications International Corporation) reported Q3 2027 results on Dec 3.",
+        "On Dec 3, Science Applications International Corporation ($SAIC) published Q3 2027 results.",
+        "$SAIC published Q3 2027 results on Dec 3.",
+        "Q3 2027 results from $SAIC came out on Dec 3.",
+        "On Dec 3, $SAIC published Q3 2027 results.",
+        "$SAIC Q3 2027 revenue: $1.93B vs $1.82B consensus.",
+        "$SAIC reported Q3 2027 revenue of $1.93B vs $1.82B consensus.",
+        "$SAIC Q3 2027 revenue was $1.93B.",
+        "Q3 2027 revenue at $SAIC was $1.93B.",
+        "$SAIC Q3 2027 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus.",
+        "$SAIC reported Q3 2027 Adjusted diluted earnings per share of $3.07 vs $2.35 consensus.",
+        "$SAIC Q3 2027 Adjusted diluted earnings per share was $3.07.",
+        "Q3 2027 Adjusted diluted earnings per share at $SAIC was $3.07."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $1.82B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 2027 revenue consensus: $1.93B vs $1.82B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 revenue: $1.93B vs $1.82B consensus (beat by $114M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 revenue $1.93B, beat by $114M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $1.93B vs $1.82B consensus (beat by $114M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $1.93B vs $1.82B (beat by $114M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$SAIC beat Q3 2027 revenue estimates by $114M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 revenue consensus: $1.93B vs $1.82B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$SAIC Q3 revenue: $1.93B vs $1.82B consensus (beat by $114M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$SAIC Q3 revenue $1.93B, beat by $114M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$SAIC beat Q3 revenue estimates by $114M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $2.35 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 2027 EPS consensus: $3.07 vs $2.35.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 EPS: $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 EPS $3.07, beat by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $3.07 vs $2.35 (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$SAIC beat Q3 2027 EPS estimates by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-ffaa25.a",
+          "fact": "earningsre-ffaa25",
+          "variant": "a",
+          "text": "Adjusted diluted earnings per share came in above the $2.35 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d1e8a7.a",
+          "fact": "earningsre-d1e8a7",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 2027 Adjusted diluted earnings per share consensus: $3.07 vs $2.35.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e26387.a",
+          "fact": "earningsre-e26387",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-802f9a.a",
+          "fact": "earningsre-802f9a",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 Adjusted diluted earnings per share $3.07, beat by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3f523d.a",
+          "fact": "earningsre-3f523d",
+          "variant": "a",
+          "text": "Adjusted diluted earnings per share $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cc1fe3.a",
+          "fact": "earningsre-cc1fe3",
+          "variant": "a",
+          "text": "Adjusted diluted earnings per share $3.07 vs $2.35 (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8911a4.a",
+          "fact": "earningsre-8911a4",
+          "variant": "a",
+          "text": "$SAIC beat Q3 2027 Adjusted diluted earnings per share estimates by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 EPS consensus: $3.07 vs $2.35.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$SAIC Q3 EPS: $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$SAIC Q3 EPS $3.07, beat by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$SAIC beat Q3 EPS estimates by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-37e9f2.a",
+          "fact": "earningsre-37e9f2",
+          "variant": "a",
+          "text": "$SAIC beat the Q3 Adjusted diluted earnings per share consensus: $3.07 vs $2.35.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-12da86.a",
+          "fact": "earningsre-12da86",
+          "variant": "a",
+          "text": "$SAIC Q3 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus (beat by $0.72).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-2c7861.a",
+          "fact": "earningsre-2c7861",
+          "variant": "a",
+          "text": "$SAIC Q3 Adjusted diluted earnings per share $3.07, beat by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-67a421.a",
+          "fact": "earningsre-67a421",
+          "variant": "a",
+          "text": "$SAIC beat Q3 Adjusted diluted earnings per share estimates by $0.72.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$SAIC beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$SAIC beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Science Applications International Corporation ($SAIC) published Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$SAIC (Science Applications International Corporation) reported Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 3, Science Applications International Corporation ($SAIC) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$SAIC published Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $SAIC came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $SAIC published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 revenue: $1.93B vs $1.82B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$SAIC reported Q3 2027 revenue of $1.93B vs $1.82B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 revenue was $1.93B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $SAIC was $1.93B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c913a3.a",
+          "fact": "earningsre-c913a3",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 Adjusted diluted earnings per share: $3.07 vs $2.35 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c913a3.h1",
+          "fact": "earningsre-c913a3",
+          "variant": "h1",
+          "text": "$SAIC reported Q3 2027 Adjusted diluted earnings per share of $3.07 vs $2.35 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6bdf7c.a",
+          "fact": "earningsre-6bdf7c",
+          "variant": "a",
+          "text": "$SAIC Q3 2027 Adjusted diluted earnings per share was $3.07.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6bdf7c.h1",
+          "fact": "earningsre-6bdf7c",
+          "variant": "h1",
+          "text": "Q3 2027 Adjusted diluted earnings per share at $SAIC was $3.07.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "SAIC": [
+          [
+            "$",
+            1.93,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            1.82,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            114.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            3.07,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            2.35,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.72,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-LE-3ca2e3",
+      "type": "earnings_result",
+      "ticker": "LE",
+      "tickers": [
+        "LE"
+      ],
+      "name": "Lands' End, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/LE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-LE-3ca2e3#earnings-history",
+      "allowed_numbers": [
+        "$299M",
+        "$314M",
+        "$14.8M",
+        "−$0.61",
+        "$0.08",
+        "$0.69",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Lands' End, Inc. (LE) published Q3 2026 results on 2026-12-03: Missed estimates. Revenue $299M vs $314M consensus (Missed by $14.8M). Adjusted loss per share −$0.61 vs $0.08 consensus (Missed by $0.69).",
+      "dedupe_key": "report:le-2026-q3",
+      "claim_phrases": [
+        "revenue came in below the $314M consensus.",
+        "$LE missed the Q3 2026 revenue consensus: $299M vs $314M.",
+        "$LE Q3 2026 revenue: $299M vs $314M consensus (missed by $14.8M).",
+        "$LE Q3 2026 revenue $299M, missed by $14.8M.",
+        "revenue $299M vs $314M consensus (missed by $14.8M).",
+        "revenue $299M vs $314M (missed by $14.8M).",
+        "$LE missed Q3 2026 revenue estimates by $14.8M.",
+        "$LE missed the Q3 revenue consensus: $299M vs $314M.",
+        "$LE Q3 revenue: $299M vs $314M consensus (missed by $14.8M).",
+        "$LE Q3 revenue $299M, missed by $14.8M.",
+        "$LE missed Q3 revenue estimates by $14.8M.",
+        "EPS came in below the $0.08 consensus.",
+        "$LE missed the Q3 2026 EPS consensus: −$0.61 vs $0.08.",
+        "$LE Q3 2026 EPS: −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "$LE Q3 2026 EPS −$0.61, missed by $0.69.",
+        "EPS −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "EPS −$0.61 vs $0.08 (missed by $0.69).",
+        "$LE missed Q3 2026 EPS estimates by $0.69.",
+        "Adjusted loss per share came in below the $0.08 consensus.",
+        "$LE missed the Q3 2026 Adjusted loss per share consensus: −$0.61 vs $0.08.",
+        "$LE Q3 2026 Adjusted loss per share: −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "$LE Q3 2026 Adjusted loss per share −$0.61, missed by $0.69.",
+        "Adjusted loss per share −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "Adjusted loss per share −$0.61 vs $0.08 (missed by $0.69).",
+        "$LE missed Q3 2026 Adjusted loss per share estimates by $0.69.",
+        "$LE missed the Q3 EPS consensus: −$0.61 vs $0.08.",
+        "$LE Q3 EPS: −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "$LE Q3 EPS −$0.61, missed by $0.69.",
+        "$LE missed Q3 EPS estimates by $0.69.",
+        "$LE missed the Q3 Adjusted loss per share consensus: −$0.61 vs $0.08.",
+        "$LE Q3 Adjusted loss per share: −$0.61 vs $0.08 consensus (missed by $0.69).",
+        "$LE Q3 Adjusted loss per share −$0.61, missed by $0.69.",
+        "$LE missed Q3 Adjusted loss per share estimates by $0.69.",
+        "$LE missed Q3 2026 estimates.",
+        "$LE missed Q3 estimates."
+      ],
+      "report_id": "le-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T11:50:35.808232+00:00",
+      "tile_label": "Missed estimates",
+      "tile_state": "miss",
+      "results": {
+        "revenue": {
+          "reported": "$299M",
+          "consensus": "$314M",
+          "label": "Missed by $14.8M",
+          "verdict": "miss"
+        },
+        "eps": {
+          "basis": "Adjusted loss per share",
+          "reported": "−$0.61",
+          "consensus": "$0.08",
+          "label": "Missed by $0.69",
+          "verdict": "miss"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/LE/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for LE: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "LE"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Lands' End, Inc. ($LE) published Q3 2026 results on Dec 3.",
+        "$LE (Lands' End, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Lands' End, Inc. ($LE) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Lands' End, Inc. ($LE) published Q3 2026 results on Dec 3.",
+        "$LE (Lands' End, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Lands' End, Inc. ($LE) published Q3 2026 results.",
+        "$LE published Q3 2026 results on Dec 3.",
+        "Q3 2026 results from $LE came out on Dec 3.",
+        "On Dec 3, $LE published Q3 2026 results.",
+        "$LE Q3 2026 revenue: $299M vs $314M consensus.",
+        "$LE reported Q3 2026 revenue of $299M vs $314M consensus.",
+        "$LE Q3 2026 revenue was $299M.",
+        "Q3 2026 revenue at $LE was $299M.",
+        "$LE Q3 2026 Adjusted loss per share: −$0.61 vs $0.08 consensus.",
+        "$LE reported Q3 2026 Adjusted loss per share of −$0.61 vs $0.08 consensus.",
+        "$LE Q3 2026 Adjusted loss per share was −$0.61.",
+        "Q3 2026 Adjusted loss per share at $LE was −$0.61."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-d07e43.a",
+          "fact": "earningsre-d07e43",
+          "variant": "a",
+          "text": "revenue came in below the $314M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-39974b.a",
+          "fact": "earningsre-39974b",
+          "variant": "a",
+          "text": "$LE missed the Q3 2026 revenue consensus: $299M vs $314M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-832d86.a",
+          "fact": "earningsre-832d86",
+          "variant": "a",
+          "text": "$LE Q3 2026 revenue: $299M vs $314M consensus (missed by $14.8M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1c6ba4.a",
+          "fact": "earningsre-1c6ba4",
+          "variant": "a",
+          "text": "$LE Q3 2026 revenue $299M, missed by $14.8M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-96a577.a",
+          "fact": "earningsre-96a577",
+          "variant": "a",
+          "text": "revenue $299M vs $314M consensus (missed by $14.8M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7c4659.a",
+          "fact": "earningsre-7c4659",
+          "variant": "a",
+          "text": "revenue $299M vs $314M (missed by $14.8M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3da506.a",
+          "fact": "earningsre-3da506",
+          "variant": "a",
+          "text": "$LE missed Q3 2026 revenue estimates by $14.8M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b5f6a9.a",
+          "fact": "earningsre-b5f6a9",
+          "variant": "a",
+          "text": "$LE missed the Q3 revenue consensus: $299M vs $314M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f542e8.a",
+          "fact": "earningsre-f542e8",
+          "variant": "a",
+          "text": "$LE Q3 revenue: $299M vs $314M consensus (missed by $14.8M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-90244e.a",
+          "fact": "earningsre-90244e",
+          "variant": "a",
+          "text": "$LE Q3 revenue $299M, missed by $14.8M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-01ded6.a",
+          "fact": "earningsre-01ded6",
+          "variant": "a",
+          "text": "$LE missed Q3 revenue estimates by $14.8M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
+          "variant": "a",
+          "text": "EPS came in below the $0.08 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3982e5.a",
+          "fact": "earningsre-3982e5",
+          "variant": "a",
+          "text": "$LE missed the Q3 2026 EPS consensus: −$0.61 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cf8f92.a",
+          "fact": "earningsre-cf8f92",
+          "variant": "a",
+          "text": "$LE Q3 2026 EPS: −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1ed72e.a",
+          "fact": "earningsre-1ed72e",
+          "variant": "a",
+          "text": "$LE Q3 2026 EPS −$0.61, missed by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
+          "variant": "a",
+          "text": "EPS −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS −$0.61 vs $0.08 (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-54e1d8.a",
+          "fact": "earningsre-54e1d8",
+          "variant": "a",
+          "text": "$LE missed Q3 2026 EPS estimates by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8e5f9c.a",
+          "fact": "earningsre-8e5f9c",
+          "variant": "a",
+          "text": "Adjusted loss per share came in below the $0.08 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3f5bf4.a",
+          "fact": "earningsre-3f5bf4",
+          "variant": "a",
+          "text": "$LE missed the Q3 2026 Adjusted loss per share consensus: −$0.61 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9265ca.a",
+          "fact": "earningsre-9265ca",
+          "variant": "a",
+          "text": "$LE Q3 2026 Adjusted loss per share: −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-5c8dea.a",
+          "fact": "earningsre-5c8dea",
+          "variant": "a",
+          "text": "$LE Q3 2026 Adjusted loss per share −$0.61, missed by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7426f7.a",
+          "fact": "earningsre-7426f7",
+          "variant": "a",
+          "text": "Adjusted loss per share −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3be3ee.a",
+          "fact": "earningsre-3be3ee",
+          "variant": "a",
+          "text": "Adjusted loss per share −$0.61 vs $0.08 (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-51be51.a",
+          "fact": "earningsre-51be51",
+          "variant": "a",
+          "text": "$LE missed Q3 2026 Adjusted loss per share estimates by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-355c5f.a",
+          "fact": "earningsre-355c5f",
+          "variant": "a",
+          "text": "$LE missed the Q3 EPS consensus: −$0.61 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-83f6a0.a",
+          "fact": "earningsre-83f6a0",
+          "variant": "a",
+          "text": "$LE Q3 EPS: −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d4f8ff.a",
+          "fact": "earningsre-d4f8ff",
+          "variant": "a",
+          "text": "$LE Q3 EPS −$0.61, missed by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4ffa7a.a",
+          "fact": "earningsre-4ffa7a",
+          "variant": "a",
+          "text": "$LE missed Q3 EPS estimates by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6f4f73.a",
+          "fact": "earningsre-6f4f73",
+          "variant": "a",
+          "text": "$LE missed the Q3 Adjusted loss per share consensus: −$0.61 vs $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-08152d.a",
+          "fact": "earningsre-08152d",
+          "variant": "a",
+          "text": "$LE Q3 Adjusted loss per share: −$0.61 vs $0.08 consensus (missed by $0.69).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-2b2597.a",
+          "fact": "earningsre-2b2597",
+          "variant": "a",
+          "text": "$LE Q3 Adjusted loss per share −$0.61, missed by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cae5cb.a",
+          "fact": "earningsre-cae5cb",
+          "variant": "a",
+          "text": "$LE missed Q3 Adjusted loss per share estimates by $0.69.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0bb625.a",
+          "fact": "earningsre-0bb625",
+          "variant": "a",
+          "text": "$LE missed Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-49ee3c.a",
+          "fact": "earningsre-49ee3c",
+          "variant": "a",
+          "text": "$LE missed Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Lands' End, Inc. ($LE) published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$LE (Lands' End, Inc.) reported Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 3, Lands' End, Inc. ($LE) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$LE published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $LE came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $LE published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$LE Q3 2026 revenue: $299M vs $314M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$LE reported Q3 2026 revenue of $299M vs $314M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$LE Q3 2026 revenue was $299M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $LE was $299M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-78e806.a",
+          "fact": "earningsre-78e806",
+          "variant": "a",
+          "text": "$LE Q3 2026 Adjusted loss per share: −$0.61 vs $0.08 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-78e806.h1",
+          "fact": "earningsre-78e806",
+          "variant": "h1",
+          "text": "$LE reported Q3 2026 Adjusted loss per share of −$0.61 vs $0.08 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-e3d82c.a",
+          "fact": "earningsre-e3d82c",
+          "variant": "a",
+          "text": "$LE Q3 2026 Adjusted loss per share was −$0.61.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-e3d82c.h1",
+          "fact": "earningsre-e3d82c",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted loss per share at $LE was −$0.61.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.61": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "LE": [
+          [
+            "$",
+            299.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            314.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            14.8,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.61,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.08,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.69,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-HRL-028968",
+      "type": "earnings_result",
+      "ticker": "HRL",
+      "tickers": [
+        "HRL"
+      ],
+      "name": "Hormel Foods Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/HRL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-HRL-028968#earnings-history",
+      "allowed_numbers": [
+        "$3.1B",
+        "$3.13B",
+        "$26.1M",
+        "$0.34",
+        "$0.37",
+        "$0.03",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Hormel Foods Corporation (HRL) published FY2026 (Q4) results on 2026-12-03: Missed estimates. Revenue $3.1B vs $3.13B consensus (Missed by $26.1M). Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) $0.34 vs $0.37 consensus (Missed by $0.03).",
+      "dedupe_key": "report:hrl-2026-q4",
+      "claim_phrases": [
+        "revenue came in below the $3.13B consensus.",
+        "$HRL missed the FY2026 (Q4) revenue consensus: $3.1B vs $3.13B.",
+        "$HRL FY2026 (Q4) revenue: $3.1B vs $3.13B consensus (missed by $26.1M).",
+        "$HRL FY2026 (Q4) revenue $3.1B, missed by $26.1M.",
+        "revenue $3.1B vs $3.13B consensus (missed by $26.1M).",
+        "revenue $3.1B vs $3.13B (missed by $26.1M).",
+        "$HRL missed FY2026 (Q4) revenue estimates by $26.1M.",
+        "EPS came in below the $0.37 consensus.",
+        "$HRL missed the FY2026 (Q4) EPS consensus: $0.34 vs $0.37.",
+        "$HRL FY2026 (Q4) EPS: $0.34 vs $0.37 consensus (missed by $0.03).",
+        "$HRL FY2026 (Q4) EPS $0.34, missed by $0.03.",
+        "EPS $0.34 vs $0.37 consensus (missed by $0.03).",
+        "EPS $0.34 vs $0.37 (missed by $0.03).",
+        "$HRL missed FY2026 (Q4) EPS estimates by $0.03.",
+        "$HRL missed FY2026 (Q4) estimates."
+      ],
+      "report_id": "hrl-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T11:02:40.929723+00:00",
+      "tile_label": "Missed estimates",
+      "tile_state": "miss",
+      "results": {
+        "revenue": {
+          "reported": "$3.1B",
+          "consensus": "$3.13B",
+          "label": "Missed by $26.1M",
+          "verdict": "miss"
+        },
+        "eps": {
+          "basis": "Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP)",
+          "reported": "$0.34",
+          "consensus": "$0.37",
+          "label": "Missed by $0.03",
+          "verdict": "miss"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/HRL/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for HRL: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "HRL"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Hormel Foods Corporation ($HRL) published FY2026 (Q4) results on Dec 3.",
+        "$HRL (Hormel Foods Corporation) reported FY2026 (Q4) results on Dec 3.",
+        "On Dec 3, Hormel Foods Corporation ($HRL) published FY2026 (Q4) results."
+      ],
+      "fact_phrases": [
+        "Hormel Foods Corporation ($HRL) published FY2026 (Q4) results on Dec 3.",
+        "$HRL (Hormel Foods Corporation) reported FY2026 (Q4) results on Dec 3.",
+        "On Dec 3, Hormel Foods Corporation ($HRL) published FY2026 (Q4) results.",
+        "$HRL published FY2026 (Q4) results on Dec 3.",
+        "FY2026 (Q4) results from $HRL came out on Dec 3.",
+        "On Dec 3, $HRL published FY2026 (Q4) results.",
+        "$HRL FY2026 (Q4) revenue: $3.1B vs $3.13B consensus.",
+        "$HRL reported FY2026 (Q4) revenue of $3.1B vs $3.13B consensus.",
+        "$HRL FY2026 (Q4) revenue was $3.1B.",
+        "FY2026 (Q4) revenue at $HRL was $3.1B.",
+        "$HRL FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP): $0.34 vs $0.37 consensus.",
+        "$HRL reported FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) of $0.34 vs $0.37 consensus.",
+        "$HRL FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) was $0.34.",
+        "FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) at $HRL was $0.34."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-d07e43.a",
+          "fact": "earningsre-d07e43",
+          "variant": "a",
+          "text": "revenue came in below the $3.13B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9087c6.a",
+          "fact": "earningsre-9087c6",
+          "variant": "a",
+          "text": "$HRL missed the FY2026 (Q4) revenue consensus: $3.1B vs $3.13B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-37dbea.a",
+          "fact": "earningsre-37dbea",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) revenue: $3.1B vs $3.13B consensus (missed by $26.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bff5fa.a",
+          "fact": "earningsre-bff5fa",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) revenue $3.1B, missed by $26.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-96a577.a",
+          "fact": "earningsre-96a577",
+          "variant": "a",
+          "text": "revenue $3.1B vs $3.13B consensus (missed by $26.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7c4659.a",
+          "fact": "earningsre-7c4659",
+          "variant": "a",
+          "text": "revenue $3.1B vs $3.13B (missed by $26.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b91b42.a",
+          "fact": "earningsre-b91b42",
+          "variant": "a",
+          "text": "$HRL missed FY2026 (Q4) revenue estimates by $26.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
+          "variant": "a",
+          "text": "EPS came in below the $0.37 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-91527d.a",
+          "fact": "earningsre-91527d",
+          "variant": "a",
+          "text": "$HRL missed the FY2026 (Q4) EPS consensus: $0.34 vs $0.37.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f04ffc.a",
+          "fact": "earningsre-f04ffc",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) EPS: $0.34 vs $0.37 consensus (missed by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fe93e9.a",
+          "fact": "earningsre-fe93e9",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) EPS $0.34, missed by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
+          "variant": "a",
+          "text": "EPS $0.34 vs $0.37 consensus (missed by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS $0.34 vs $0.37 (missed by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b36953.a",
+          "fact": "earningsre-b36953",
+          "variant": "a",
+          "text": "$HRL missed FY2026 (Q4) EPS estimates by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-822636.a",
+          "fact": "earningsre-822636",
+          "variant": "a",
+          "text": "$HRL missed FY2026 (Q4) estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
+          "variant": "a",
+          "text": "Hormel Foods Corporation ($HRL) published FY2026 (Q4) results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
+          "variant": "h1",
+          "text": "$HRL (Hormel Foods Corporation) reported FY2026 (Q4) results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
+          "variant": "t",
+          "text": "On Dec 3, Hormel Foods Corporation ($HRL) published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
+          "variant": "a",
+          "text": "$HRL published FY2026 (Q4) results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
+          "variant": "h1",
+          "text": "FY2026 (Q4) results from $HRL came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
+          "variant": "t",
+          "text": "On Dec 3, $HRL published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-8c456a.a",
+          "fact": "earningsre-8c456a",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) revenue: $3.1B vs $3.13B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-8c456a.h1",
+          "fact": "earningsre-8c456a",
+          "variant": "h1",
+          "text": "$HRL reported FY2026 (Q4) revenue of $3.1B vs $3.13B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) revenue was $3.1B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $HRL was $3.1B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b47db5.a",
+          "fact": "earningsre-b47db5",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP): $0.34 vs $0.37 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b47db5.h1",
+          "fact": "earningsre-b47db5",
+          "variant": "h1",
+          "text": "$HRL reported FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) of $0.34 vs $0.37 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.a",
+          "fact": "earningsre-1df3d9",
+          "variant": "a",
+          "text": "$HRL FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) was $0.34.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.h1",
+          "fact": "earningsre-1df3d9",
+          "variant": "h1",
+          "text": "FY2026 (Q4) Adjusted Diluted Earnings (Loss) Per Share (Non-GAAP) at $HRL was $0.34.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "HRL": [
+          [
+            "$",
+            3.1,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            3.13,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            26.1,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.34,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.37,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.03,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-BLBD-1b4d47",
+      "type": "earnings_result",
+      "ticker": "BLBD",
+      "tickers": [
+        "BLBD"
+      ],
+      "name": "Blue Bird Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/BLBD?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-BLBD-1b4d47#earnings-history",
+      "allowed_numbers": [
+        "$603M",
+        "$549M",
+        "$53.6M",
+        "$1.48",
+        "$1.40",
+        "$0.08",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Blue Bird Corporation (BLBD) published FY2026 (Q4) results on 2026-12-02: Beat estimates. Revenue $603M vs $549M consensus (Beat by $53.6M). Adjusted diluted earnings per share, non-GAAP $1.48 vs $1.40 consensus (Beat by $0.08).",
+      "dedupe_key": "report:blbd-2026-q4",
+      "claim_phrases": [
+        "revenue came in above the $549M consensus.",
+        "$BLBD beat the FY2026 (Q4) revenue consensus: $603M vs $549M.",
+        "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus (beat by $53.6M).",
+        "$BLBD FY2026 (Q4) revenue $603M, beat by $53.6M.",
+        "revenue $603M vs $549M consensus (beat by $53.6M).",
+        "revenue $603M vs $549M (beat by $53.6M).",
+        "$BLBD beat FY2026 (Q4) revenue estimates by $53.6M.",
+        "EPS came in above the $1.40 consensus.",
+        "$BLBD beat the FY2026 (Q4) EPS consensus: $1.48 vs $1.40.",
+        "$BLBD FY2026 (Q4) EPS: $1.48 vs $1.40 consensus (beat by $0.08).",
+        "$BLBD FY2026 (Q4) EPS $1.48, beat by $0.08.",
+        "EPS $1.48 vs $1.40 consensus (beat by $0.08).",
+        "EPS $1.48 vs $1.40 (beat by $0.08).",
+        "$BLBD beat FY2026 (Q4) EPS estimates by $0.08.",
+        "$BLBD beat FY2026 (Q4) estimates."
+      ],
+      "report_id": "blbd-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-02",
+      "published_at": "2026-12-02T21:16:32.645486+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$603M",
+          "consensus": "$549M",
+          "label": "Beat by $53.6M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Adjusted diluted earnings per share, non-GAAP",
+          "reported": "$1.48",
+          "consensus": "$1.40",
+          "label": "Beat by $0.08",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/BLBD/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for BLBD: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "BLBD"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
+        "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
+        "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results."
+      ],
+      "fact_phrases": [
+        "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
+        "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
+        "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results.",
+        "$BLBD published FY2026 (Q4) results on Dec 2.",
+        "FY2026 (Q4) results from $BLBD came out on Dec 2.",
+        "On Dec 2, $BLBD published FY2026 (Q4) results.",
+        "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus.",
+        "$BLBD reported FY2026 (Q4) revenue of $603M vs $549M consensus.",
+        "$BLBD FY2026 (Q4) revenue was $603M.",
+        "FY2026 (Q4) revenue at $BLBD was $603M.",
+        "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP: $1.48 vs $1.40 consensus.",
+        "$BLBD reported FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP of $1.48 vs $1.40 consensus.",
+        "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP was $1.48.",
+        "FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP at $BLBD was $1.48."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $549M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fe5e72.a",
+          "fact": "earningsre-fe5e72",
+          "variant": "a",
+          "text": "$BLBD beat the FY2026 (Q4) revenue consensus: $603M vs $549M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c73b4a.a",
+          "fact": "earningsre-c73b4a",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus (beat by $53.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c84ebe.a",
+          "fact": "earningsre-c84ebe",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) revenue $603M, beat by $53.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $603M vs $549M consensus (beat by $53.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $603M vs $549M (beat by $53.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-292430.a",
+          "fact": "earningsre-292430",
+          "variant": "a",
+          "text": "$BLBD beat FY2026 (Q4) revenue estimates by $53.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $1.40 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-81b25b.a",
+          "fact": "earningsre-81b25b",
+          "variant": "a",
+          "text": "$BLBD beat the FY2026 (Q4) EPS consensus: $1.48 vs $1.40.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-de676d.a",
+          "fact": "earningsre-de676d",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) EPS: $1.48 vs $1.40 consensus (beat by $0.08).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-262e38.a",
+          "fact": "earningsre-262e38",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) EPS $1.48, beat by $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $1.48 vs $1.40 consensus (beat by $0.08).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $1.48 vs $1.40 (beat by $0.08).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14b02f.a",
+          "fact": "earningsre-14b02f",
+          "variant": "a",
+          "text": "$BLBD beat FY2026 (Q4) EPS estimates by $0.08.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-232122.a",
+          "fact": "earningsre-232122",
+          "variant": "a",
+          "text": "$BLBD beat FY2026 (Q4) estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
+          "variant": "a",
+          "text": "Blue Bird Corporation ($BLBD) published FY2026 (Q4) results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
+          "variant": "h1",
+          "text": "$BLBD (Blue Bird Corporation) reported FY2026 (Q4) results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
+          "variant": "t",
+          "text": "On Dec 2, Blue Bird Corporation ($BLBD) published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
+          "variant": "a",
+          "text": "$BLBD published FY2026 (Q4) results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
+          "variant": "h1",
+          "text": "FY2026 (Q4) results from $BLBD came out on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
+          "variant": "t",
+          "text": "On Dec 2, $BLBD published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-8c456a.a",
+          "fact": "earningsre-8c456a",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) revenue: $603M vs $549M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-8c456a.h1",
+          "fact": "earningsre-8c456a",
+          "variant": "h1",
+          "text": "$BLBD reported FY2026 (Q4) revenue of $603M vs $549M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) revenue was $603M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $BLBD was $603M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-62a4db.a",
+          "fact": "earningsre-62a4db",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP: $1.48 vs $1.40 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-62a4db.h1",
+          "fact": "earningsre-62a4db",
+          "variant": "h1",
+          "text": "$BLBD reported FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP of $1.48 vs $1.40 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-35f019.a",
+          "fact": "earningsre-35f019",
+          "variant": "a",
+          "text": "$BLBD FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP was $1.48.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-35f019.h1",
+          "fact": "earningsre-35f019",
+          "variant": "h1",
+          "text": "FY2026 (Q4) Adjusted diluted earnings per share, non-GAAP at $BLBD was $1.48.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "BLBD": [
+          [
+            "$",
+            603.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            549.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            53.6,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            1.48,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            1.4,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.08,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-NTSK-2250be",
+      "type": "earnings_result",
+      "ticker": "NTSK",
+      "tickers": [
+        "NTSK"
+      ],
+      "name": "Netskope, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/NTSK?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-NTSK-2250be#earnings-history",
+      "allowed_numbers": [
+        "$233M",
+        "$228M",
+        "$5.05M",
+        "−$0.01",
+        "−$0.03",
+        "$0.02",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Netskope, Inc. (NTSK) published Q3 2027 results on 2026-12-02: Beat estimates. Revenue $233M vs $228M consensus (Beat by $5.05M). Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (Beat by $0.02).",
+      "dedupe_key": "report:ntsk-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $228M consensus.",
+        "$NTSK beat the Q3 2027 revenue consensus: $233M vs $228M.",
+        "$NTSK Q3 2027 revenue: $233M vs $228M consensus (beat by $5.05M).",
+        "$NTSK Q3 2027 revenue $233M, beat by $5.05M.",
+        "revenue $233M vs $228M consensus (beat by $5.05M).",
+        "revenue $233M vs $228M (beat by $5.05M).",
+        "$NTSK beat Q3 2027 revenue estimates by $5.05M.",
+        "$NTSK beat the Q3 revenue consensus: $233M vs $228M.",
+        "$NTSK Q3 revenue: $233M vs $228M consensus (beat by $5.05M).",
+        "$NTSK Q3 revenue $233M, beat by $5.05M.",
+        "$NTSK beat Q3 revenue estimates by $5.05M.",
+        "EPS came in above the −$0.03 consensus.",
+        "$NTSK beat the Q3 2027 EPS consensus: −$0.01 vs −$0.03.",
+        "$NTSK Q3 2027 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "$NTSK Q3 2027 EPS −$0.01, beat by $0.02.",
+        "EPS −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "EPS −$0.01 vs −$0.03 (beat by $0.02).",
+        "$NTSK beat Q3 2027 EPS estimates by $0.02.",
+        "Non-GAAP net loss per share came in above the −$0.03 consensus.",
+        "$NTSK beat the Q3 2027 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
+        "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "$NTSK Q3 2027 Non-GAAP net loss per share −$0.01, beat by $0.02.",
+        "Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "Non-GAAP net loss per share −$0.01 vs −$0.03 (beat by $0.02).",
+        "$NTSK beat Q3 2027 Non-GAAP net loss per share estimates by $0.02.",
+        "$NTSK beat the Q3 EPS consensus: −$0.01 vs −$0.03.",
+        "$NTSK Q3 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "$NTSK Q3 EPS −$0.01, beat by $0.02.",
+        "$NTSK beat Q3 EPS estimates by $0.02.",
+        "$NTSK beat the Q3 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
+        "$NTSK Q3 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+        "$NTSK Q3 Non-GAAP net loss per share −$0.01, beat by $0.02.",
+        "$NTSK beat Q3 Non-GAAP net loss per share estimates by $0.02.",
+        "$NTSK beat Q3 2027 estimates.",
+        "$NTSK beat Q3 estimates."
+      ],
+      "report_id": "ntsk-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-12-02",
+      "published_at": "2026-12-02T21:13:21.037651+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$233M",
+          "consensus": "$228M",
+          "label": "Beat by $5.05M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Non-GAAP net loss per share",
+          "reported": "−$0.01",
+          "consensus": "−$0.03",
+          "label": "Beat by $0.02",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/NTSK/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for NTSK: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "NTSK"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
+        "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
+        "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
+        "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
+        "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results.",
+        "$NTSK published Q3 2027 results on Dec 2.",
+        "Q3 2027 results from $NTSK came out on Dec 2.",
+        "On Dec 2, $NTSK published Q3 2027 results.",
+        "$NTSK Q3 2027 revenue: $233M vs $228M consensus.",
+        "$NTSK reported Q3 2027 revenue of $233M vs $228M consensus.",
+        "$NTSK Q3 2027 revenue was $233M.",
+        "Q3 2027 revenue at $NTSK was $233M.",
+        "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus.",
+        "$NTSK reported Q3 2027 Non-GAAP net loss per share of −$0.01 vs −$0.03 consensus.",
+        "$NTSK Q3 2027 Non-GAAP net loss per share was −$0.01.",
+        "Q3 2027 Non-GAAP net loss per share at $NTSK was −$0.01."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $228M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 2027 revenue consensus: $233M vs $228M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 revenue: $233M vs $228M consensus (beat by $5.05M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 revenue $233M, beat by $5.05M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $233M vs $228M consensus (beat by $5.05M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $233M vs $228M (beat by $5.05M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$NTSK beat Q3 2027 revenue estimates by $5.05M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 revenue consensus: $233M vs $228M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$NTSK Q3 revenue: $233M vs $228M consensus (beat by $5.05M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$NTSK Q3 revenue $233M, beat by $5.05M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$NTSK beat Q3 revenue estimates by $5.05M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the −$0.03 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 2027 EPS consensus: −$0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 EPS −$0.01, beat by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS −$0.01 vs −$0.03 (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$NTSK beat Q3 2027 EPS estimates by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-651b6b.a",
+          "fact": "earningsre-651b6b",
+          "variant": "a",
+          "text": "Non-GAAP net loss per share came in above the −$0.03 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0c03eb.a",
+          "fact": "earningsre-0c03eb",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 2027 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-73388d.a",
+          "fact": "earningsre-73388d",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70b1ec.a",
+          "fact": "earningsre-70b1ec",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 Non-GAAP net loss per share −$0.01, beat by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-59d60f.a",
+          "fact": "earningsre-59d60f",
+          "variant": "a",
+          "text": "Non-GAAP net loss per share −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-03503a.a",
+          "fact": "earningsre-03503a",
+          "variant": "a",
+          "text": "Non-GAAP net loss per share −$0.01 vs −$0.03 (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-96a06d.a",
+          "fact": "earningsre-96a06d",
+          "variant": "a",
+          "text": "$NTSK beat Q3 2027 Non-GAAP net loss per share estimates by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 EPS consensus: −$0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$NTSK Q3 EPS: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$NTSK Q3 EPS −$0.01, beat by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$NTSK beat Q3 EPS estimates by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f9528a.a",
+          "fact": "earningsre-f9528a",
+          "variant": "a",
+          "text": "$NTSK beat the Q3 Non-GAAP net loss per share consensus: −$0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d8b73d.a",
+          "fact": "earningsre-d8b73d",
+          "variant": "a",
+          "text": "$NTSK Q3 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus (beat by $0.02).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6f5aa4.a",
+          "fact": "earningsre-6f5aa4",
+          "variant": "a",
+          "text": "$NTSK Q3 Non-GAAP net loss per share −$0.01, beat by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-ccade1.a",
+          "fact": "earningsre-ccade1",
+          "variant": "a",
+          "text": "$NTSK beat Q3 Non-GAAP net loss per share estimates by $0.02.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$NTSK beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$NTSK beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Netskope, Inc. ($NTSK) published Q3 2027 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$NTSK (Netskope, Inc.) reported Q3 2027 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 2, Netskope, Inc. ($NTSK) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$NTSK published Q3 2027 results on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $NTSK came out on Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 2, $NTSK published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 revenue: $233M vs $228M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$NTSK reported Q3 2027 revenue of $233M vs $228M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 revenue was $233M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $NTSK was $233M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-5fb166.a",
+          "fact": "earningsre-5fb166",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 Non-GAAP net loss per share: −$0.01 vs −$0.03 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-5fb166.h1",
+          "fact": "earningsre-5fb166",
+          "variant": "h1",
+          "text": "$NTSK reported Q3 2027 Non-GAAP net loss per share of −$0.01 vs −$0.03 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-24f95d.a",
+          "fact": "earningsre-24f95d",
+          "variant": "a",
+          "text": "$NTSK Q3 2027 Non-GAAP net loss per share was −$0.01.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-24f95d.h1",
+          "fact": "earningsre-24f95d",
+          "variant": "h1",
+          "text": "Q3 2027 Non-GAAP net loss per share at $NTSK was −$0.01.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.01": "-",
+          "$0.03": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "NTSK": [
+          [
+            "$",
+            233.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            228.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            5.05,
+            2,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.01,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.03,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.02,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-03-earnings-result-AI-ba58f9",
       "type": "earnings_result",
       "ticker": "AI",
@@ -9196,543 +11433,6 @@
           [
             "$",
             0.11,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "stale: the 2026-12-02 release posted on 2026-12-03: its release day only (the next session day after an after-close release) (#652)",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-03-earnings-result-DCI-6cee25",
-      "type": "earnings_result",
-      "ticker": "DCI",
-      "tickers": [
-        "DCI"
-      ],
-      "name": "Donaldson Company, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-02",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/DCI?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-DCI-6cee25#earnings-history",
-      "allowed_numbers": [
-        "$1.03B",
-        "$1.02B",
-        "$12.9M",
-        "$1.07",
-        "$0.97",
-        "$0.10",
-        "Q1 2027",
-        "Q1",
-        "FY2027",
-        "2026-12-02",
-        "Dec 2, 2026",
-        "Dec 2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Donaldson Company, Inc. (DCI) published Q1 2027 results on 2026-12-02: Beat estimates. Revenue $1.03B vs $1.02B consensus (Beat by $12.9M). Adjusted diluted EPS $1.07 vs $0.97 consensus (Beat by $0.10).",
-      "dedupe_key": "report:dci-2027-q1",
-      "claim_phrases": [
-        "revenue came in above the $1.02B consensus.",
-        "$DCI beat the Q1 2027 revenue consensus: $1.03B vs $1.02B.",
-        "$DCI Q1 2027 revenue: $1.03B vs $1.02B consensus (beat by $12.9M).",
-        "$DCI Q1 2027 revenue $1.03B, beat by $12.9M.",
-        "revenue $1.03B vs $1.02B consensus (beat by $12.9M).",
-        "revenue $1.03B vs $1.02B (beat by $12.9M).",
-        "$DCI beat Q1 2027 revenue estimates by $12.9M.",
-        "$DCI beat the Q1 revenue consensus: $1.03B vs $1.02B.",
-        "$DCI Q1 revenue: $1.03B vs $1.02B consensus (beat by $12.9M).",
-        "$DCI Q1 revenue $1.03B, beat by $12.9M.",
-        "$DCI beat Q1 revenue estimates by $12.9M.",
-        "EPS came in above the $0.97 consensus.",
-        "$DCI beat the Q1 2027 EPS consensus: $1.07 vs $0.97.",
-        "$DCI Q1 2027 EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-        "$DCI Q1 2027 EPS $1.07, beat by $0.10.",
-        "EPS $1.07 vs $0.97 consensus (beat by $0.10).",
-        "EPS $1.07 vs $0.97 (beat by $0.10).",
-        "$DCI beat Q1 2027 EPS estimates by $0.10.",
-        "Adjusted diluted EPS came in above the $0.97 consensus.",
-        "$DCI beat the Q1 2027 Adjusted diluted EPS consensus: $1.07 vs $0.97.",
-        "$DCI Q1 2027 Adjusted diluted EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-        "$DCI Q1 2027 Adjusted diluted EPS $1.07, beat by $0.10.",
-        "Adjusted diluted EPS $1.07 vs $0.97 consensus (beat by $0.10).",
-        "Adjusted diluted EPS $1.07 vs $0.97 (beat by $0.10).",
-        "$DCI beat Q1 2027 Adjusted diluted EPS estimates by $0.10.",
-        "$DCI beat the Q1 EPS consensus: $1.07 vs $0.97.",
-        "$DCI Q1 EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-        "$DCI Q1 EPS $1.07, beat by $0.10.",
-        "$DCI beat Q1 EPS estimates by $0.10.",
-        "$DCI beat the Q1 Adjusted diluted EPS consensus: $1.07 vs $0.97.",
-        "$DCI Q1 Adjusted diluted EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-        "$DCI Q1 Adjusted diluted EPS $1.07, beat by $0.10.",
-        "$DCI beat Q1 Adjusted diluted EPS estimates by $0.10.",
-        "$DCI beat Q1 2027 estimates.",
-        "$DCI beat Q1 estimates."
-      ],
-      "report_id": "dci-2027-q1",
-      "fiscal_label": "Q1 2027",
-      "release_date": "2026-12-02",
-      "published_at": "2026-12-02T11:02:32.099627+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$1.03B",
-          "consensus": "$1.02B",
-          "label": "Beat by $12.9M",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "Adjusted diluted EPS",
-          "reported": "$1.07",
-          "consensus": "$0.97",
-          "label": "Beat by $0.10",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/DCI/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for DCI: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "DCI"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Donaldson Company, Inc. ($DCI) published Q1 2027 results on Dec 2.",
-        "$DCI (Donaldson Company, Inc.) reported Q1 2027 results on Dec 2.",
-        "On Dec 2, Donaldson Company, Inc. ($DCI) published Q1 2027 results."
-      ],
-      "fact_phrases": [
-        "Donaldson Company, Inc. ($DCI) published Q1 2027 results on Dec 2.",
-        "$DCI (Donaldson Company, Inc.) reported Q1 2027 results on Dec 2.",
-        "On Dec 2, Donaldson Company, Inc. ($DCI) published Q1 2027 results.",
-        "$DCI published Q1 2027 results on Dec 2.",
-        "Q1 2027 results from $DCI came out on Dec 2.",
-        "On Dec 2, $DCI published Q1 2027 results.",
-        "$DCI Q1 2027 revenue: $1.03B vs $1.02B consensus.",
-        "$DCI reported Q1 2027 revenue of $1.03B vs $1.02B consensus.",
-        "$DCI Q1 2027 revenue was $1.03B.",
-        "Q1 2027 revenue at $DCI was $1.03B.",
-        "$DCI Q1 2027 Adjusted diluted EPS: $1.07 vs $0.97 consensus.",
-        "$DCI reported Q1 2027 Adjusted diluted EPS of $1.07 vs $0.97 consensus.",
-        "$DCI Q1 2027 Adjusted diluted EPS was $1.07.",
-        "Q1 2027 Adjusted diluted EPS at $DCI was $1.07."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $1.02B consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa792b.a",
-          "fact": "earningsre-fa792b",
-          "variant": "a",
-          "text": "$DCI beat the Q1 2027 revenue consensus: $1.03B vs $1.02B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-838a1e.a",
-          "fact": "earningsre-838a1e",
-          "variant": "a",
-          "text": "$DCI Q1 2027 revenue: $1.03B vs $1.02B consensus (beat by $12.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14d721.a",
-          "fact": "earningsre-14d721",
-          "variant": "a",
-          "text": "$DCI Q1 2027 revenue $1.03B, beat by $12.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $1.03B vs $1.02B consensus (beat by $12.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $1.03B vs $1.02B (beat by $12.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-07b50f.a",
-          "fact": "earningsre-07b50f",
-          "variant": "a",
-          "text": "$DCI beat Q1 2027 revenue estimates by $12.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-69adf4.a",
-          "fact": "earningsre-69adf4",
-          "variant": "a",
-          "text": "$DCI beat the Q1 revenue consensus: $1.03B vs $1.02B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7f9dff.a",
-          "fact": "earningsre-7f9dff",
-          "variant": "a",
-          "text": "$DCI Q1 revenue: $1.03B vs $1.02B consensus (beat by $12.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bf7116.a",
-          "fact": "earningsre-bf7116",
-          "variant": "a",
-          "text": "$DCI Q1 revenue $1.03B, beat by $12.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6ea266.a",
-          "fact": "earningsre-6ea266",
-          "variant": "a",
-          "text": "$DCI beat Q1 revenue estimates by $12.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $0.97 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$DCI beat the Q1 2027 EPS consensus: $1.07 vs $0.97.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$DCI Q1 2027 EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$DCI Q1 2027 EPS $1.07, beat by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $1.07 vs $0.97 (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$DCI beat Q1 2027 EPS estimates by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-ff47ea.a",
-          "fact": "earningsre-ff47ea",
-          "variant": "a",
-          "text": "Adjusted diluted EPS came in above the $0.97 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e14ec3.a",
-          "fact": "earningsre-e14ec3",
-          "variant": "a",
-          "text": "$DCI beat the Q1 2027 Adjusted diluted EPS consensus: $1.07 vs $0.97.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-45fb6a.a",
-          "fact": "earningsre-45fb6a",
-          "variant": "a",
-          "text": "$DCI Q1 2027 Adjusted diluted EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-232670.a",
-          "fact": "earningsre-232670",
-          "variant": "a",
-          "text": "$DCI Q1 2027 Adjusted diluted EPS $1.07, beat by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70ceb5.a",
-          "fact": "earningsre-70ceb5",
-          "variant": "a",
-          "text": "Adjusted diluted EPS $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8eaab8.a",
-          "fact": "earningsre-8eaab8",
-          "variant": "a",
-          "text": "Adjusted diluted EPS $1.07 vs $0.97 (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5f3d81.a",
-          "fact": "earningsre-5f3d81",
-          "variant": "a",
-          "text": "$DCI beat Q1 2027 Adjusted diluted EPS estimates by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$DCI beat the Q1 EPS consensus: $1.07 vs $0.97.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$DCI Q1 EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$DCI Q1 EPS $1.07, beat by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$DCI beat Q1 EPS estimates by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9782f7.a",
-          "fact": "earningsre-9782f7",
-          "variant": "a",
-          "text": "$DCI beat the Q1 Adjusted diluted EPS consensus: $1.07 vs $0.97.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8c6dd9.a",
-          "fact": "earningsre-8c6dd9",
-          "variant": "a",
-          "text": "$DCI Q1 Adjusted diluted EPS: $1.07 vs $0.97 consensus (beat by $0.10).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40cd69.a",
-          "fact": "earningsre-40cd69",
-          "variant": "a",
-          "text": "$DCI Q1 Adjusted diluted EPS $1.07, beat by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0083ff.a",
-          "fact": "earningsre-0083ff",
-          "variant": "a",
-          "text": "$DCI beat Q1 Adjusted diluted EPS estimates by $0.10.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70113f.a",
-          "fact": "earningsre-70113f",
-          "variant": "a",
-          "text": "$DCI beat Q1 2027 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40f2c5.a",
-          "fact": "earningsre-40f2c5",
-          "variant": "a",
-          "text": "$DCI beat Q1 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Donaldson Company, Inc. ($DCI) published Q1 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$DCI (Donaldson Company, Inc.) reported Q1 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 2, Donaldson Company, Inc. ($DCI) published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$DCI published Q1 2027 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q1 2027 results from $DCI came out on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 2, $DCI published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$DCI Q1 2027 revenue: $1.03B vs $1.02B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$DCI reported Q1 2027 revenue of $1.03B vs $1.02B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$DCI Q1 2027 revenue was $1.03B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q1 2027 revenue at $DCI was $1.03B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ac6524.a",
-          "fact": "earningsre-ac6524",
-          "variant": "a",
-          "text": "$DCI Q1 2027 Adjusted diluted EPS: $1.07 vs $0.97 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ac6524.h1",
-          "fact": "earningsre-ac6524",
-          "variant": "h1",
-          "text": "$DCI reported Q1 2027 Adjusted diluted EPS of $1.07 vs $0.97 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-0237e4.a",
-          "fact": "earningsre-0237e4",
-          "variant": "a",
-          "text": "$DCI Q1 2027 Adjusted diluted EPS was $1.07.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-0237e4.h1",
-          "fact": "earningsre-0237e4",
-          "variant": "h1",
-          "text": "Q1 2027 Adjusted diluted EPS at $DCI was $1.07.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "DCI": [
-          [
-            "$",
-            1.03,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            1.02,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            12.9,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            1.07,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.97,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.1,
             2,
             1.0,
             0
