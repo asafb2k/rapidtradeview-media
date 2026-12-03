@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T12:00:03Z",
-  "as_of": "2026-12-03T12:00:03Z",
+  "generated_at": "2026-12-03T12:30:03Z",
+  "as_of": "2026-12-03T12:30:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 2,
     "form4_buy": 1,
-    "earnings_result": 15,
+    "earnings_result": 17,
     "earnings_upcoming": 3,
     "picks_ready": 0,
     "chart_pattern": 1,
@@ -943,17 +943,13 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4151,
-      "recent_ready": 32,
-      "outside_24h": 16,
+      "archive_reports": 4158,
+      "recent_ready": 35,
+      "outside_24h": 18,
       "unreadable": 0,
       "not_compared": 1,
       "not_compared_metrics": [
         "FIVE: eps_adjusted (eps_basis_mismatch)"
-      ],
-      "consensus_mismatch_hold": 1,
-      "held": [
-        "SIG: eps_adjusted reported vs consensus differs by more than 20% (revenue) / 40% (EPS) (report data to check)"
       ]
     },
     "earnings_upcoming": {
@@ -969,7 +965,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 18,
+      "tickers_in_items": 20,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -983,7 +979,7 @@
     "market": {
       "market_session": "2026-12-02",
       "priced_cap_share": 0.9866991278788322,
-      "flows_as_of": "2026-12-03T12:00:13.212242+00:00"
+      "flows_as_of": "2026-12-03T12:30:13.945302+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -994,28 +990,28 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 66
+        "angles_dropped": 70
       },
       "top8": {
-        "stale": 7,
+        "stale": 6,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
         "repeat": 1,
-        "ranked_below": 15,
+        "ranked_below": 18,
         "pillars": 3
       }
     },
     "card_unpinned": {
       "dropped": 1,
       "reasons": [
-        "mega_mover NVDA: share card not pinned (the card draws 2026-12-03T11:47:16.023305+00:00 (X-Card-Date), the item 2026-12-02)"
+        "mega_mover NVDA: share card not pinned (the card draws 2026-12-03T12:17:29.516049+00:00 (X-Card-Date), the item 2026-12-02)"
       ]
     }
   },
   "errors": [
     "post history: FileNotFoundError",
-    "not published: mega_mover NVDA: share card not pinned (the card draws 2026-12-03T11:47:16.023305+00:00 (X-Card-Date), the item 2026-12-02)"
+    "not published: mega_mover NVDA: share card not pinned (the card draws 2026-12-03T12:17:29.516049+00:00 (X-Card-Date), the item 2026-12-02)"
   ],
   "partial_sources": [],
   "moves_like_checked": {
@@ -1046,8 +1042,634 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 28,
+  "api_requests": 29,
   "items": [
+    {
+      "item_id": "2026-12-03-earnings-result-KR-430301",
+      "type": "earnings_result",
+      "ticker": "KR",
+      "tickers": [
+        "KR"
+      ],
+      "name": "The Kroger Co.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/KR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-KR-430301#earnings-history",
+      "allowed_numbers": [
+        "$34.87B",
+        "$34.59B",
+        "$282M",
+        "$1.23",
+        "$1.16",
+        "$0.07",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "The Kroger Co. (KR) published Q3 2026 results on 2026-12-03: Beat estimates. Revenue $34.87B vs $34.59B consensus (Beat by $282M). Adjusted EPS $1.23 vs $1.16 consensus (Beat by $0.07).",
+      "dedupe_key": "report:kr-2026-q3",
+      "claim_phrases": [
+        "revenue came in above the $34.59B consensus.",
+        "$KR beat the Q3 2026 revenue consensus: $34.87B vs $34.59B.",
+        "$KR Q3 2026 revenue: $34.87B vs $34.59B consensus (beat by $282M).",
+        "$KR Q3 2026 revenue $34.87B, beat by $282M.",
+        "revenue $34.87B vs $34.59B consensus (beat by $282M).",
+        "revenue $34.87B vs $34.59B (beat by $282M).",
+        "$KR beat Q3 2026 revenue estimates by $282M.",
+        "$KR beat the Q3 revenue consensus: $34.87B vs $34.59B.",
+        "$KR Q3 revenue: $34.87B vs $34.59B consensus (beat by $282M).",
+        "$KR Q3 revenue $34.87B, beat by $282M.",
+        "$KR beat Q3 revenue estimates by $282M.",
+        "EPS came in above the $1.16 consensus.",
+        "$KR beat the Q3 2026 EPS consensus: $1.23 vs $1.16.",
+        "$KR Q3 2026 EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+        "$KR Q3 2026 EPS $1.23, beat by $0.07.",
+        "EPS $1.23 vs $1.16 consensus (beat by $0.07).",
+        "EPS $1.23 vs $1.16 (beat by $0.07).",
+        "$KR beat Q3 2026 EPS estimates by $0.07.",
+        "Adjusted EPS came in above the $1.16 consensus.",
+        "$KR beat the Q3 2026 Adjusted EPS consensus: $1.23 vs $1.16.",
+        "$KR Q3 2026 Adjusted EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+        "$KR Q3 2026 Adjusted EPS $1.23, beat by $0.07.",
+        "Adjusted EPS $1.23 vs $1.16 consensus (beat by $0.07).",
+        "Adjusted EPS $1.23 vs $1.16 (beat by $0.07).",
+        "$KR beat Q3 2026 Adjusted EPS estimates by $0.07.",
+        "$KR beat the Q3 EPS consensus: $1.23 vs $1.16.",
+        "$KR Q3 EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+        "$KR Q3 EPS $1.23, beat by $0.07.",
+        "$KR beat Q3 EPS estimates by $0.07.",
+        "$KR beat the Q3 Adjusted EPS consensus: $1.23 vs $1.16.",
+        "$KR Q3 Adjusted EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+        "$KR Q3 Adjusted EPS $1.23, beat by $0.07.",
+        "$KR beat Q3 Adjusted EPS estimates by $0.07.",
+        "$KR beat Q3 2026 estimates.",
+        "$KR beat Q3 estimates."
+      ],
+      "report_id": "kr-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T12:06:35.872626+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$34.87B",
+          "consensus": "$34.59B",
+          "label": "Beat by $282M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Adjusted EPS",
+          "reported": "$1.23",
+          "consensus": "$1.16",
+          "label": "Beat by $0.07",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/KR/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for KR: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 9.0,
+      "rank_why": "earnings_result 3; large cap $39.16B +2.5; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "market_cap_usd": 39161933772.08231,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-02",
+        "Dec 2, 2026",
+        "Dec 2",
+        "$39.2B",
+        "+0.95%",
+        "0.95%",
+        "+1.0%",
+        "1.0%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "KR"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "KR": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "KR": "The Kroger Co."
+      },
+      "context": {
+        "market_cap": "$39.2B",
+        "market_cap_session": "2026-12-02",
+        "last_session_move": {
+          "pct": "+0.95%",
+          "session": "2026-12-02"
+        }
+      },
+      "angles": [
+        "The Kroger Co. ($KR) published Q3 2026 results on Dec 3.",
+        "$KR (The Kroger Co.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, the Kroger Co. ($KR) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "The Kroger Co. ($KR) published Q3 2026 results on Dec 3.",
+        "$KR (The Kroger Co.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, the Kroger Co. ($KR) published Q3 2026 results.",
+        "$KR published Q3 2026 results on Dec 3.",
+        "Q3 2026 results from $KR came out on Dec 3.",
+        "On Dec 3, $KR published Q3 2026 results.",
+        "$KR Q3 2026 revenue: $34.87B vs $34.59B consensus.",
+        "$KR reported Q3 2026 revenue of $34.87B vs $34.59B consensus.",
+        "$KR Q3 2026 revenue was $34.87B.",
+        "Q3 2026 revenue at $KR was $34.87B.",
+        "$KR Q3 2026 Adjusted EPS: $1.23 vs $1.16 consensus.",
+        "$KR reported Q3 2026 Adjusted EPS of $1.23 vs $1.16 consensus.",
+        "$KR Q3 2026 Adjusted EPS was $1.23.",
+        "Q3 2026 Adjusted EPS at $KR was $1.23.",
+        "$KR had a market value of $39.2B at the Dec 2 close.",
+        "$KR's market value at the Dec 2 close was $39.2B.",
+        "At the Dec 2 close, $KR had a market value of $39.2B.",
+        "$KR moved +0.95% on Wednesday, Dec 2.",
+        "$KR's move on Wednesday, Dec 2: +0.95%.",
+        "On Wednesday, Dec 2, $KR moved +0.95%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $34.59B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$KR beat the Q3 2026 revenue consensus: $34.87B vs $34.59B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$KR Q3 2026 revenue: $34.87B vs $34.59B consensus (beat by $282M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$KR Q3 2026 revenue $34.87B, beat by $282M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $34.87B vs $34.59B consensus (beat by $282M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $34.87B vs $34.59B (beat by $282M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$KR beat Q3 2026 revenue estimates by $282M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$KR beat the Q3 revenue consensus: $34.87B vs $34.59B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$KR Q3 revenue: $34.87B vs $34.59B consensus (beat by $282M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$KR Q3 revenue $34.87B, beat by $282M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$KR beat Q3 revenue estimates by $282M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $1.16 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$KR beat the Q3 2026 EPS consensus: $1.23 vs $1.16.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$KR Q3 2026 EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$KR Q3 2026 EPS $1.23, beat by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $1.23 vs $1.16 (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$KR beat Q3 2026 EPS estimates by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "Adjusted EPS came in above the $1.16 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$KR beat the Q3 2026 Adjusted EPS consensus: $1.23 vs $1.16.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$KR Q3 2026 Adjusted EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$KR Q3 2026 Adjusted EPS $1.23, beat by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "Adjusted EPS $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "Adjusted EPS $1.23 vs $1.16 (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$KR beat Q3 2026 Adjusted EPS estimates by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$KR beat the Q3 EPS consensus: $1.23 vs $1.16.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$KR Q3 EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$KR Q3 EPS $1.23, beat by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$KR beat Q3 EPS estimates by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$KR beat the Q3 Adjusted EPS consensus: $1.23 vs $1.16.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$KR Q3 Adjusted EPS: $1.23 vs $1.16 consensus (beat by $0.07).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$KR Q3 Adjusted EPS $1.23, beat by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$KR beat Q3 Adjusted EPS estimates by $0.07.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$KR beat Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$KR beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b384b8.a",
+          "fact": "earningsre-b384b8",
+          "variant": "a",
+          "text": "The Kroger Co. ($KR) published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b384b8.h1",
+          "fact": "earningsre-b384b8",
+          "variant": "h1",
+          "text": "$KR (The Kroger Co.) reported Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b384b8.t",
+          "fact": "earningsre-b384b8",
+          "variant": "t",
+          "text": "On Dec 3, the Kroger Co. ($KR) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$KR published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $KR came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $KR published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$KR Q3 2026 revenue: $34.87B vs $34.59B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$KR reported Q3 2026 revenue of $34.87B vs $34.59B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$KR Q3 2026 revenue was $34.87B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $KR was $34.87B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-938394.a",
+          "fact": "earningsre-938394",
+          "variant": "a",
+          "text": "$KR Q3 2026 Adjusted EPS: $1.23 vs $1.16 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-938394.h1",
+          "fact": "earningsre-938394",
+          "variant": "h1",
+          "text": "$KR reported Q3 2026 Adjusted EPS of $1.23 vs $1.16 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$KR Q3 2026 Adjusted EPS was $1.23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted EPS at $KR was $1.23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.a",
+          "fact": "earningsre-426192",
+          "variant": "a",
+          "text": "$KR had a market value of $39.2B at the Dec 2 close.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.h1",
+          "fact": "earningsre-426192",
+          "variant": "h1",
+          "text": "$KR's market value at the Dec 2 close was $39.2B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.t",
+          "fact": "earningsre-426192",
+          "variant": "t",
+          "text": "At the Dec 2 close, $KR had a market value of $39.2B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.a",
+          "fact": "earningsre-061727",
+          "variant": "a",
+          "text": "$KR moved +0.95% on Wednesday, Dec 2.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.h1",
+          "fact": "earningsre-061727",
+          "variant": "h1",
+          "text": "$KR's move on Wednesday, Dec 2: +0.95%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.t",
+          "fact": "earningsre-061727",
+          "variant": "t",
+          "text": "On Wednesday, Dec 2, $KR moved +0.95%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.95%": "+",
+          "1.0%": "+"
+        },
+        "subjects": {
+          "KR": "up"
+        }
+      },
+      "subject_numbers": {
+        "KR": [
+          [
+            "$",
+            34.87,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            34.59,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            282.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            1.23,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            1.16,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.07,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.95,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            39.2,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
     {
       "item_id": "2026-12-03-earnings-result-DG-0a8c7e",
       "type": "earnings_result",
@@ -2779,8 +3401,8 @@
         "$3.4B",
         "$965M",
         "+$965M",
-        "$965.2M",
-        "+$965.2M",
+        "$965.3M",
+        "+$965.3M",
         "$7.1B",
         "+$7.1B",
         "$7B",
@@ -2804,8 +3426,8 @@
           "numbers": [
             "$965M",
             "+$965M",
-            "$965.2M",
-            "+$965.2M",
+            "$965.3M",
+            "+$965.3M",
             "$7.1B",
             "+$7.1B",
             "$7B",
@@ -2966,7 +3588,7 @@
       "moves": {
         "numbers": {
           "$965M": "+",
-          "$965.2M": "+",
+          "$965.3M": "+",
           "$7.1B": "+",
           "$7B": "+"
         },
@@ -3242,454 +3864,6 @@
             259.0,
             0,
             1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-03-earnings-result-BBW-0f6377",
-      "type": "earnings_result",
-      "ticker": "BBW",
-      "tickers": [
-        "BBW"
-      ],
-      "name": "Build-A-Bear Workshop, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-03",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/BBW?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-BBW-0f6377#earnings-history",
-      "allowed_numbers": [
-        "$113M",
-        "$117M",
-        "$4.86M",
-        "$0.27",
-        "$0.39",
-        "$0.11",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-03",
-        "Dec 3, 2026",
-        "Dec 3"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Build-A-Bear Workshop, Inc. (BBW) published Q3 2026 results on 2026-12-03: Missed estimates. Revenue $113M vs $117M consensus (Missed by $4.86M). Adjusted net income per diluted share (adjusted EPS) $0.27 vs $0.39 consensus (Missed by $0.11).",
-      "dedupe_key": "report:bbw-2026-q3",
-      "claim_phrases": [
-        "revenue came in below the $117M consensus.",
-        "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
-        "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
-        "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
-        "revenue $113M vs $117M consensus (missed by $4.86M).",
-        "revenue $113M vs $117M (missed by $4.86M).",
-        "$BBW missed Q3 2026 revenue estimates by $4.86M.",
-        "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
-        "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
-        "$BBW Q3 revenue $113M, missed by $4.86M.",
-        "$BBW missed Q3 revenue estimates by $4.86M.",
-        "EPS came in below the $0.39 consensus.",
-        "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
-        "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
-        "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
-        "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
-        "EPS $0.27 vs $0.39 (missed by $0.11).",
-        "$BBW missed Q3 2026 EPS estimates by $0.11.",
-        "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
-        "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
-        "$BBW Q3 EPS $0.27, missed by $0.11.",
-        "$BBW missed Q3 EPS estimates by $0.11.",
-        "$BBW missed Q3 2026 estimates.",
-        "$BBW missed Q3 estimates."
-      ],
-      "report_id": "bbw-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-03",
-      "published_at": "2026-12-03T11:56:44.518700+00:00",
-      "tile_label": "Missed estimates",
-      "tile_state": "miss",
-      "results": {
-        "revenue": {
-          "reported": "$113M",
-          "consensus": "$117M",
-          "label": "Missed by $4.86M",
-          "verdict": "miss"
-        },
-        "eps": {
-          "basis": "Adjusted net income per diluted share (adjusted EPS)",
-          "reported": "$0.27",
-          "consensus": "$0.39",
-          "label": "Missed by $0.11",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/BBW/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for BBW: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.5,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "BBW"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
-        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
-        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
-        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
-        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
-        "$BBW published Q3 2026 results on Dec 3.",
-        "Q3 2026 results from $BBW came out on Dec 3.",
-        "On Dec 3, $BBW published Q3 2026 results.",
-        "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
-        "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
-        "$BBW Q3 2026 revenue was $113M.",
-        "Q3 2026 revenue at $BBW was $113M.",
-        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
-        "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
-        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
-        "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-d07e43.a",
-          "fact": "earningsre-d07e43",
-          "variant": "a",
-          "text": "revenue came in below the $117M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-39974b.a",
-          "fact": "earningsre-39974b",
-          "variant": "a",
-          "text": "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-832d86.a",
-          "fact": "earningsre-832d86",
-          "variant": "a",
-          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1c6ba4.a",
-          "fact": "earningsre-1c6ba4",
-          "variant": "a",
-          "text": "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a577.a",
-          "fact": "earningsre-96a577",
-          "variant": "a",
-          "text": "revenue $113M vs $117M consensus (missed by $4.86M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7c4659.a",
-          "fact": "earningsre-7c4659",
-          "variant": "a",
-          "text": "revenue $113M vs $117M (missed by $4.86M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3da506.a",
-          "fact": "earningsre-3da506",
-          "variant": "a",
-          "text": "$BBW missed Q3 2026 revenue estimates by $4.86M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b5f6a9.a",
-          "fact": "earningsre-b5f6a9",
-          "variant": "a",
-          "text": "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f542e8.a",
-          "fact": "earningsre-f542e8",
-          "variant": "a",
-          "text": "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-90244e.a",
-          "fact": "earningsre-90244e",
-          "variant": "a",
-          "text": "$BBW Q3 revenue $113M, missed by $4.86M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-01ded6.a",
-          "fact": "earningsre-01ded6",
-          "variant": "a",
-          "text": "$BBW missed Q3 revenue estimates by $4.86M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the $0.39 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3982e5.a",
-          "fact": "earningsre-3982e5",
-          "variant": "a",
-          "text": "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cf8f92.a",
-          "fact": "earningsre-cf8f92",
-          "variant": "a",
-          "text": "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1ed72e.a",
-          "fact": "earningsre-1ed72e",
-          "variant": "a",
-          "text": "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS $0.27 vs $0.39 (missed by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-54e1d8.a",
-          "fact": "earningsre-54e1d8",
-          "variant": "a",
-          "text": "$BBW missed Q3 2026 EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-355c5f.a",
-          "fact": "earningsre-355c5f",
-          "variant": "a",
-          "text": "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-83f6a0.a",
-          "fact": "earningsre-83f6a0",
-          "variant": "a",
-          "text": "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d4f8ff.a",
-          "fact": "earningsre-d4f8ff",
-          "variant": "a",
-          "text": "$BBW Q3 EPS $0.27, missed by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4ffa7a.a",
-          "fact": "earningsre-4ffa7a",
-          "variant": "a",
-          "text": "$BBW missed Q3 EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0bb625.a",
-          "fact": "earningsre-0bb625",
-          "variant": "a",
-          "text": "$BBW missed Q3 2026 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-49ee3c.a",
-          "fact": "earningsre-49ee3c",
-          "variant": "a",
-          "text": "$BBW missed Q3 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$BBW published Q3 2026 results on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $BBW came out on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 3, $BBW published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$BBW Q3 2026 revenue was $113M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $BBW was $113M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-117217.a",
-          "fact": "earningsre-117217",
-          "variant": "a",
-          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-117217.h1",
-          "fact": "earningsre-117217",
-          "variant": "h1",
-          "text": "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-bc3baa.a",
-          "fact": "earningsre-bc3baa",
-          "variant": "a",
-          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-bc3baa.h1",
-          "fact": "earningsre-bc3baa",
-          "variant": "h1",
-          "text": "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "BBW": [
-          [
-            "$",
-            113.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            117.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            4.86,
-            2,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            0.27,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.39,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.11,
-            2,
-            1.0,
             0
           ]
         ]
@@ -6582,6 +6756,1327 @@
       "rank_why": "earnings_reaction 2; large cap $35.3B +2.5; magnitude (market) +3; session_date 2026-12-02 (age 1) +1.5",
       "top8": false,
       "top8_out": "stale: a price move of the 2026-12-02 session posted on 2026-12-03: same session day only, after the close (owner 10-22) (#652)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-GCO-b57846",
+      "type": "earnings_result",
+      "ticker": "GCO",
+      "tickers": [
+        "GCO"
+      ],
+      "name": "Genesco Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526485933/gco-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/GCO?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-GCO-b57846#earnings-history",
+      "allowed_numbers": [
+        "$598M",
+        "$589M",
+        "$8.52M",
+        "$1.20",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Genesco Inc. (GCO) published Q3 2027 results on 2026-12-03: Revenue beat. Revenue $598M vs $589M consensus (Beat by $8.52M). GAAP EPS $1.20.",
+      "dedupe_key": "report:gco-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $589M consensus.",
+        "$GCO beat the Q3 2027 revenue consensus: $598M vs $589M.",
+        "$GCO Q3 2027 revenue: $598M vs $589M consensus (beat by $8.52M).",
+        "$GCO Q3 2027 revenue $598M, beat by $8.52M.",
+        "revenue $598M vs $589M consensus (beat by $8.52M).",
+        "revenue $598M vs $589M (beat by $8.52M).",
+        "$GCO beat Q3 2027 revenue estimates by $8.52M.",
+        "$GCO beat the Q3 revenue consensus: $598M vs $589M.",
+        "$GCO Q3 revenue: $598M vs $589M consensus (beat by $8.52M).",
+        "$GCO Q3 revenue $598M, beat by $8.52M.",
+        "$GCO beat Q3 revenue estimates by $8.52M.",
+        "$GCO beat Q3 2027 estimates.",
+        "$GCO beat Q3 estimates."
+      ],
+      "report_id": "gco-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T12:06:37.841805+00:00",
+      "tile_label": "Revenue beat",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$598M",
+          "consensus": "$589M",
+          "label": "Beat by $8.52M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$1.20"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/GCO/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for GCO: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "GCO"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Genesco Inc. ($GCO) published Q3 2027 results on Dec 3.",
+        "$GCO (Genesco Inc.) reported Q3 2027 results on Dec 3.",
+        "On Dec 3, Genesco Inc. ($GCO) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Genesco Inc. ($GCO) published Q3 2027 results on Dec 3.",
+        "$GCO (Genesco Inc.) reported Q3 2027 results on Dec 3.",
+        "On Dec 3, Genesco Inc. ($GCO) published Q3 2027 results.",
+        "$GCO published Q3 2027 results on Dec 3.",
+        "Q3 2027 results from $GCO came out on Dec 3.",
+        "On Dec 3, $GCO published Q3 2027 results.",
+        "$GCO Q3 2027 revenue: $598M vs $589M consensus.",
+        "$GCO reported Q3 2027 revenue of $598M vs $589M consensus.",
+        "$GCO Q3 2027 revenue was $598M.",
+        "Q3 2027 revenue at $GCO was $598M.",
+        "$GCO Q3 2027 GAAP EPS: $1.20.",
+        "$GCO reported Q3 2027 GAAP EPS of $1.20.",
+        "$GCO Q3 2027 GAAP EPS was $1.20.",
+        "Q3 2027 GAAP EPS at $GCO was $1.20."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $589M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$GCO beat the Q3 2027 revenue consensus: $598M vs $589M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$GCO Q3 2027 revenue: $598M vs $589M consensus (beat by $8.52M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$GCO Q3 2027 revenue $598M, beat by $8.52M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $598M vs $589M consensus (beat by $8.52M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $598M vs $589M (beat by $8.52M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$GCO beat Q3 2027 revenue estimates by $8.52M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$GCO beat the Q3 revenue consensus: $598M vs $589M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$GCO Q3 revenue: $598M vs $589M consensus (beat by $8.52M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$GCO Q3 revenue $598M, beat by $8.52M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$GCO beat Q3 revenue estimates by $8.52M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$GCO beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$GCO beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Genesco Inc. ($GCO) published Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$GCO (Genesco Inc.) reported Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 3, Genesco Inc. ($GCO) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$GCO published Q3 2027 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $GCO came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $GCO published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$GCO Q3 2027 revenue: $598M vs $589M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$GCO reported Q3 2027 revenue of $598M vs $589M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$GCO Q3 2027 revenue was $598M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $GCO was $598M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$GCO Q3 2027 GAAP EPS: $1.20.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$GCO reported Q3 2027 GAAP EPS of $1.20.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$GCO Q3 2027 GAAP EPS was $1.20.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2027 GAAP EPS at $GCO was $1.20.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "GCO": [
+          [
+            "$",
+            598.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            589.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            8.52,
+            2,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-PVH-95d3bb",
+      "type": "earnings_result",
+      "ticker": "PVH",
+      "tickers": [
+        "PVH"
+      ],
+      "name": "PVH Corp.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/ex99120263q8k.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/PVH?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-PVH-95d3bb#earnings-history",
+      "allowed_numbers": [
+        "$2.27B",
+        "$2.26B",
+        "$12.5M",
+        "$2.87",
+        "$2.62",
+        "$0.25",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "PVH Corp. (PVH) published Q3 2026 results on 2026-12-03: Beat estimates. Revenue $2.27B vs $2.26B consensus (Beat by $12.5M). Non-GAAP basis $2.87 vs $2.62 consensus (Beat by $0.25).",
+      "dedupe_key": "report:pvh-2026-q3",
+      "claim_phrases": [
+        "revenue came in above the $2.26B consensus.",
+        "$PVH beat the Q3 2026 revenue consensus: $2.27B vs $2.26B.",
+        "$PVH Q3 2026 revenue: $2.27B vs $2.26B consensus (beat by $12.5M).",
+        "$PVH Q3 2026 revenue $2.27B, beat by $12.5M.",
+        "revenue $2.27B vs $2.26B consensus (beat by $12.5M).",
+        "revenue $2.27B vs $2.26B (beat by $12.5M).",
+        "$PVH beat Q3 2026 revenue estimates by $12.5M.",
+        "$PVH beat the Q3 revenue consensus: $2.27B vs $2.26B.",
+        "$PVH Q3 revenue: $2.27B vs $2.26B consensus (beat by $12.5M).",
+        "$PVH Q3 revenue $2.27B, beat by $12.5M.",
+        "$PVH beat Q3 revenue estimates by $12.5M.",
+        "EPS came in above the $2.62 consensus.",
+        "$PVH beat the Q3 2026 EPS consensus: $2.87 vs $2.62.",
+        "$PVH Q3 2026 EPS: $2.87 vs $2.62 consensus (beat by $0.25).",
+        "$PVH Q3 2026 EPS $2.87, beat by $0.25.",
+        "EPS $2.87 vs $2.62 consensus (beat by $0.25).",
+        "EPS $2.87 vs $2.62 (beat by $0.25).",
+        "$PVH beat Q3 2026 EPS estimates by $0.25.",
+        "Non-GAAP basis came in above the $2.62 consensus.",
+        "$PVH beat the Q3 2026 Non-GAAP basis consensus: $2.87 vs $2.62.",
+        "$PVH Q3 2026 Non-GAAP basis: $2.87 vs $2.62 consensus (beat by $0.25).",
+        "$PVH Q3 2026 Non-GAAP basis $2.87, beat by $0.25.",
+        "Non-GAAP basis $2.87 vs $2.62 consensus (beat by $0.25).",
+        "Non-GAAP basis $2.87 vs $2.62 (beat by $0.25).",
+        "$PVH beat Q3 2026 Non-GAAP basis estimates by $0.25.",
+        "$PVH beat the Q3 EPS consensus: $2.87 vs $2.62.",
+        "$PVH Q3 EPS: $2.87 vs $2.62 consensus (beat by $0.25).",
+        "$PVH Q3 EPS $2.87, beat by $0.25.",
+        "$PVH beat Q3 EPS estimates by $0.25.",
+        "$PVH beat the Q3 Non-GAAP basis consensus: $2.87 vs $2.62.",
+        "$PVH Q3 Non-GAAP basis: $2.87 vs $2.62 consensus (beat by $0.25).",
+        "$PVH Q3 Non-GAAP basis $2.87, beat by $0.25.",
+        "$PVH beat Q3 Non-GAAP basis estimates by $0.25.",
+        "$PVH beat Q3 2026 estimates.",
+        "$PVH beat Q3 estimates."
+      ],
+      "report_id": "pvh-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T12:04:57.559639+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$2.27B",
+          "consensus": "$2.26B",
+          "label": "Beat by $12.5M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Non-GAAP basis",
+          "reported": "$2.87",
+          "consensus": "$2.62",
+          "label": "Beat by $0.25",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/PVH/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for PVH: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PVH"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "PVH Corp. ($PVH) published Q3 2026 results on Dec 3.",
+        "$PVH (PVH Corp.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, PVH Corp. ($PVH) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "PVH Corp. ($PVH) published Q3 2026 results on Dec 3.",
+        "$PVH (PVH Corp.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, PVH Corp. ($PVH) published Q3 2026 results.",
+        "$PVH published Q3 2026 results on Dec 3.",
+        "Q3 2026 results from $PVH came out on Dec 3.",
+        "On Dec 3, $PVH published Q3 2026 results.",
+        "$PVH Q3 2026 revenue: $2.27B vs $2.26B consensus.",
+        "$PVH reported Q3 2026 revenue of $2.27B vs $2.26B consensus.",
+        "$PVH Q3 2026 revenue was $2.27B.",
+        "Q3 2026 revenue at $PVH was $2.27B.",
+        "$PVH Q3 2026 Non-GAAP basis: $2.87 vs $2.62 consensus.",
+        "$PVH reported Q3 2026 Non-GAAP basis of $2.87 vs $2.62 consensus.",
+        "$PVH Q3 2026 Non-GAAP basis was $2.87.",
+        "Q3 2026 Non-GAAP basis at $PVH was $2.87."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $2.26B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$PVH beat the Q3 2026 revenue consensus: $2.27B vs $2.26B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$PVH Q3 2026 revenue: $2.27B vs $2.26B consensus (beat by $12.5M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$PVH Q3 2026 revenue $2.27B, beat by $12.5M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $2.27B vs $2.26B consensus (beat by $12.5M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $2.27B vs $2.26B (beat by $12.5M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$PVH beat Q3 2026 revenue estimates by $12.5M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$PVH beat the Q3 revenue consensus: $2.27B vs $2.26B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$PVH Q3 revenue: $2.27B vs $2.26B consensus (beat by $12.5M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$PVH Q3 revenue $2.27B, beat by $12.5M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$PVH beat Q3 revenue estimates by $12.5M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $2.62 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$PVH beat the Q3 2026 EPS consensus: $2.87 vs $2.62.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$PVH Q3 2026 EPS: $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$PVH Q3 2026 EPS $2.87, beat by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $2.87 vs $2.62 (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$PVH beat Q3 2026 EPS estimates by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-378f40.a",
+          "fact": "earningsre-378f40",
+          "variant": "a",
+          "text": "Non-GAAP basis came in above the $2.62 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9f84e8.a",
+          "fact": "earningsre-9f84e8",
+          "variant": "a",
+          "text": "$PVH beat the Q3 2026 Non-GAAP basis consensus: $2.87 vs $2.62.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9a90af.a",
+          "fact": "earningsre-9a90af",
+          "variant": "a",
+          "text": "$PVH Q3 2026 Non-GAAP basis: $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e39738.a",
+          "fact": "earningsre-e39738",
+          "variant": "a",
+          "text": "$PVH Q3 2026 Non-GAAP basis $2.87, beat by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4bba96.a",
+          "fact": "earningsre-4bba96",
+          "variant": "a",
+          "text": "Non-GAAP basis $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9fcc1c.a",
+          "fact": "earningsre-9fcc1c",
+          "variant": "a",
+          "text": "Non-GAAP basis $2.87 vs $2.62 (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e1c44e.a",
+          "fact": "earningsre-e1c44e",
+          "variant": "a",
+          "text": "$PVH beat Q3 2026 Non-GAAP basis estimates by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$PVH beat the Q3 EPS consensus: $2.87 vs $2.62.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$PVH Q3 EPS: $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$PVH Q3 EPS $2.87, beat by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$PVH beat Q3 EPS estimates by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7c26ba.a",
+          "fact": "earningsre-7c26ba",
+          "variant": "a",
+          "text": "$PVH beat the Q3 Non-GAAP basis consensus: $2.87 vs $2.62.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-15b59f.a",
+          "fact": "earningsre-15b59f",
+          "variant": "a",
+          "text": "$PVH Q3 Non-GAAP basis: $2.87 vs $2.62 consensus (beat by $0.25).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4b1a7e.a",
+          "fact": "earningsre-4b1a7e",
+          "variant": "a",
+          "text": "$PVH Q3 Non-GAAP basis $2.87, beat by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8b8691.a",
+          "fact": "earningsre-8b8691",
+          "variant": "a",
+          "text": "$PVH beat Q3 Non-GAAP basis estimates by $0.25.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$PVH beat Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$PVH beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "PVH Corp. ($PVH) published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$PVH (PVH Corp.) reported Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 3, PVH Corp. ($PVH) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$PVH published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $PVH came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $PVH published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$PVH Q3 2026 revenue: $2.27B vs $2.26B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$PVH reported Q3 2026 revenue of $2.27B vs $2.26B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$PVH Q3 2026 revenue was $2.27B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $PVH was $2.27B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-20a478.a",
+          "fact": "earningsre-20a478",
+          "variant": "a",
+          "text": "$PVH Q3 2026 Non-GAAP basis: $2.87 vs $2.62 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-20a478.h1",
+          "fact": "earningsre-20a478",
+          "variant": "h1",
+          "text": "$PVH reported Q3 2026 Non-GAAP basis of $2.87 vs $2.62 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-5d6c6a.a",
+          "fact": "earningsre-5d6c6a",
+          "variant": "a",
+          "text": "$PVH Q3 2026 Non-GAAP basis was $2.87.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-5d6c6a.h1",
+          "fact": "earningsre-5d6c6a",
+          "variant": "h1",
+          "text": "Q3 2026 Non-GAAP basis at $PVH was $2.87.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "PVH": [
+          [
+            "$",
+            2.27,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            2.26,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            12.5,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            2.87,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            2.62,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.25,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-03-earnings-result-BBW-0f6377",
+      "type": "earnings_result",
+      "ticker": "BBW",
+      "tickers": [
+        "BBW"
+      ],
+      "name": "Build-A-Bear Workshop, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/BBW?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-BBW-0f6377#earnings-history",
+      "allowed_numbers": [
+        "$113M",
+        "$117M",
+        "$4.86M",
+        "$0.27",
+        "$0.39",
+        "$0.11",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Build-A-Bear Workshop, Inc. (BBW) published Q3 2026 results on 2026-12-03: Missed estimates. Revenue $113M vs $117M consensus (Missed by $4.86M). Adjusted net income per diluted share (adjusted EPS) $0.27 vs $0.39 consensus (Missed by $0.11).",
+      "dedupe_key": "report:bbw-2026-q3",
+      "claim_phrases": [
+        "revenue came in below the $117M consensus.",
+        "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
+        "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
+        "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
+        "revenue $113M vs $117M consensus (missed by $4.86M).",
+        "revenue $113M vs $117M (missed by $4.86M).",
+        "$BBW missed Q3 2026 revenue estimates by $4.86M.",
+        "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
+        "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
+        "$BBW Q3 revenue $113M, missed by $4.86M.",
+        "$BBW missed Q3 revenue estimates by $4.86M.",
+        "EPS came in below the $0.39 consensus.",
+        "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
+        "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+        "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
+        "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
+        "EPS $0.27 vs $0.39 (missed by $0.11).",
+        "$BBW missed Q3 2026 EPS estimates by $0.11.",
+        "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
+        "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+        "$BBW Q3 EPS $0.27, missed by $0.11.",
+        "$BBW missed Q3 EPS estimates by $0.11.",
+        "$BBW missed Q3 2026 estimates.",
+        "$BBW missed Q3 estimates."
+      ],
+      "report_id": "bbw-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-03",
+      "published_at": "2026-12-03T11:56:44.518700+00:00",
+      "tile_label": "Missed estimates",
+      "tile_state": "miss",
+      "results": {
+        "revenue": {
+          "reported": "$113M",
+          "consensus": "$117M",
+          "label": "Missed by $4.86M",
+          "verdict": "miss"
+        },
+        "eps": {
+          "basis": "Adjusted net income per diluted share (adjusted EPS)",
+          "reported": "$0.27",
+          "consensus": "$0.39",
+          "label": "Missed by $0.11",
+          "verdict": "miss"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/BBW/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for BBW: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-03 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "BBW"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
+        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
+        "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
+        "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
+        "$BBW published Q3 2026 results on Dec 3.",
+        "Q3 2026 results from $BBW came out on Dec 3.",
+        "On Dec 3, $BBW published Q3 2026 results.",
+        "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
+        "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
+        "$BBW Q3 2026 revenue was $113M.",
+        "Q3 2026 revenue at $BBW was $113M.",
+        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
+        "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
+        "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
+        "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-d07e43.a",
+          "fact": "earningsre-d07e43",
+          "variant": "a",
+          "text": "revenue came in below the $117M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-39974b.a",
+          "fact": "earningsre-39974b",
+          "variant": "a",
+          "text": "$BBW missed the Q3 2026 revenue consensus: $113M vs $117M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-832d86.a",
+          "fact": "earningsre-832d86",
+          "variant": "a",
+          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus (missed by $4.86M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1c6ba4.a",
+          "fact": "earningsre-1c6ba4",
+          "variant": "a",
+          "text": "$BBW Q3 2026 revenue $113M, missed by $4.86M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-96a577.a",
+          "fact": "earningsre-96a577",
+          "variant": "a",
+          "text": "revenue $113M vs $117M consensus (missed by $4.86M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7c4659.a",
+          "fact": "earningsre-7c4659",
+          "variant": "a",
+          "text": "revenue $113M vs $117M (missed by $4.86M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3da506.a",
+          "fact": "earningsre-3da506",
+          "variant": "a",
+          "text": "$BBW missed Q3 2026 revenue estimates by $4.86M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b5f6a9.a",
+          "fact": "earningsre-b5f6a9",
+          "variant": "a",
+          "text": "$BBW missed the Q3 revenue consensus: $113M vs $117M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f542e8.a",
+          "fact": "earningsre-f542e8",
+          "variant": "a",
+          "text": "$BBW Q3 revenue: $113M vs $117M consensus (missed by $4.86M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-90244e.a",
+          "fact": "earningsre-90244e",
+          "variant": "a",
+          "text": "$BBW Q3 revenue $113M, missed by $4.86M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-01ded6.a",
+          "fact": "earningsre-01ded6",
+          "variant": "a",
+          "text": "$BBW missed Q3 revenue estimates by $4.86M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
+          "variant": "a",
+          "text": "EPS came in below the $0.39 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3982e5.a",
+          "fact": "earningsre-3982e5",
+          "variant": "a",
+          "text": "$BBW missed the Q3 2026 EPS consensus: $0.27 vs $0.39.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cf8f92.a",
+          "fact": "earningsre-cf8f92",
+          "variant": "a",
+          "text": "$BBW Q3 2026 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1ed72e.a",
+          "fact": "earningsre-1ed72e",
+          "variant": "a",
+          "text": "$BBW Q3 2026 EPS $0.27, missed by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
+          "variant": "a",
+          "text": "EPS $0.27 vs $0.39 consensus (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS $0.27 vs $0.39 (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-54e1d8.a",
+          "fact": "earningsre-54e1d8",
+          "variant": "a",
+          "text": "$BBW missed Q3 2026 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-355c5f.a",
+          "fact": "earningsre-355c5f",
+          "variant": "a",
+          "text": "$BBW missed the Q3 EPS consensus: $0.27 vs $0.39.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-83f6a0.a",
+          "fact": "earningsre-83f6a0",
+          "variant": "a",
+          "text": "$BBW Q3 EPS: $0.27 vs $0.39 consensus (missed by $0.11).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d4f8ff.a",
+          "fact": "earningsre-d4f8ff",
+          "variant": "a",
+          "text": "$BBW Q3 EPS $0.27, missed by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4ffa7a.a",
+          "fact": "earningsre-4ffa7a",
+          "variant": "a",
+          "text": "$BBW missed Q3 EPS estimates by $0.11.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0bb625.a",
+          "fact": "earningsre-0bb625",
+          "variant": "a",
+          "text": "$BBW missed Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-49ee3c.a",
+          "fact": "earningsre-49ee3c",
+          "variant": "a",
+          "text": "$BBW missed Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$BBW (Build-A-Bear Workshop, Inc.) reported Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 3, Build-A-Bear Workshop, Inc. ($BBW) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$BBW published Q3 2026 results on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $BBW came out on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 3, $BBW published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$BBW Q3 2026 revenue: $113M vs $117M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$BBW reported Q3 2026 revenue of $113M vs $117M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$BBW Q3 2026 revenue was $113M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $BBW was $113M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-117217.a",
+          "fact": "earningsre-117217",
+          "variant": "a",
+          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS): $0.27 vs $0.39 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-117217.h1",
+          "fact": "earningsre-117217",
+          "variant": "h1",
+          "text": "$BBW reported Q3 2026 Adjusted net income per diluted share (adjusted EPS) of $0.27 vs $0.39 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-bc3baa.a",
+          "fact": "earningsre-bc3baa",
+          "variant": "a",
+          "text": "$BBW Q3 2026 Adjusted net income per diluted share (adjusted EPS) was $0.27.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-bc3baa.h1",
+          "fact": "earningsre-bc3baa",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted net income per diluted share (adjusted EPS) at $BBW was $0.27.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "BBW": [
+          [
+            "$",
+            113.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            117.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            4.86,
+            2,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.27,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.39,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.11,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -10988,451 +12483,6 @@
           [
             "$",
             0.63,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "stale: the 2026-12-02 release posted on 2026-12-03: its release day only (the next session day after an after-close release) (#652)",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-03-earnings-result-M-e1581e",
-      "type": "earnings_result",
-      "ticker": "M",
-      "tickers": [
-        "M"
-      ],
-      "name": "Macy's, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-02",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/M?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-03-earnings-result-M-e1581e#earnings-history",
-      "allowed_numbers": [
-        "$4.7B",
-        "$4.69B",
-        "$10.4M",
-        "−$0.06",
-        "−$0.17",
-        "$0.11",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-02",
-        "Dec 2, 2026",
-        "Dec 2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Macy's, Inc. (M) published Q3 2026 results on 2026-12-02: Mixed vs estimates. Revenue $4.7B vs $4.69B consensus (In line (+$10.4M)). Adjusted diluted EPS −$0.06 vs −$0.17 consensus (Beat by $0.11).",
-      "dedupe_key": "report:m-2026-q3",
-      "claim_phrases": [
-        "$M Q3 2026 revenue was in line with the consensus: $4.7B vs $4.69B.",
-        "$M Q3 revenue was in line with the consensus: $4.7B vs $4.69B.",
-        "EPS came in above the −$0.17 consensus.",
-        "$M beat the Q3 2026 EPS consensus: −$0.06 vs −$0.17.",
-        "$M Q3 2026 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "$M Q3 2026 EPS −$0.06, beat by $0.11.",
-        "EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "EPS −$0.06 vs −$0.17 (beat by $0.11).",
-        "$M beat Q3 2026 EPS estimates by $0.11.",
-        "Adjusted diluted EPS came in above the −$0.17 consensus.",
-        "$M beat the Q3 2026 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
-        "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "$M Q3 2026 Adjusted diluted EPS −$0.06, beat by $0.11.",
-        "Adjusted diluted EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "Adjusted diluted EPS −$0.06 vs −$0.17 (beat by $0.11).",
-        "$M beat Q3 2026 Adjusted diluted EPS estimates by $0.11.",
-        "$M beat the Q3 EPS consensus: −$0.06 vs −$0.17.",
-        "$M Q3 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "$M Q3 EPS −$0.06, beat by $0.11.",
-        "$M beat Q3 EPS estimates by $0.11.",
-        "$M beat the Q3 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
-        "$M Q3 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-        "$M Q3 Adjusted diluted EPS −$0.06, beat by $0.11.",
-        "$M beat Q3 Adjusted diluted EPS estimates by $0.11."
-      ],
-      "report_id": "m-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-02",
-      "published_at": "2026-12-02T12:06:50.434597+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$4.7B",
-          "consensus": "$4.69B",
-          "label": "In line (+$10.4M)",
-          "verdict": "in_line"
-        },
-        "eps": {
-          "basis": "Adjusted diluted EPS",
-          "reported": "−$0.06",
-          "consensus": "−$0.17",
-          "label": "Beat by $0.11",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/M/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for M: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-02 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "M"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
-        "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
-        "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
-        "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
-        "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results.",
-        "$M published Q3 2026 results on Dec 2.",
-        "Q3 2026 results from $M came out on Dec 2.",
-        "On Dec 2, $M published Q3 2026 results.",
-        "$M Q3 2026 revenue: $4.7B vs $4.69B consensus.",
-        "$M reported Q3 2026 revenue of $4.7B vs $4.69B consensus.",
-        "$M Q3 2026 revenue was $4.7B.",
-        "Q3 2026 revenue at $M was $4.7B.",
-        "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus.",
-        "$M reported Q3 2026 Adjusted diluted EPS of −$0.06 vs −$0.17 consensus.",
-        "$M Q3 2026 Adjusted diluted EPS was −$0.06.",
-        "Q3 2026 Adjusted diluted EPS at $M was −$0.06."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-0a67cc.a",
-          "fact": "earningsre-0a67cc",
-          "variant": "a",
-          "text": "$M Q3 2026 revenue was in line with the consensus: $4.7B vs $4.69B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5b24bf.a",
-          "fact": "earningsre-5b24bf",
-          "variant": "a",
-          "text": "$M Q3 revenue was in line with the consensus: $4.7B vs $4.69B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the −$0.17 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$M beat the Q3 2026 EPS consensus: −$0.06 vs −$0.17.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$M Q3 2026 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$M Q3 2026 EPS −$0.06, beat by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS −$0.06 vs −$0.17 (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$M beat Q3 2026 EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-ff47ea.a",
-          "fact": "earningsre-ff47ea",
-          "variant": "a",
-          "text": "Adjusted diluted EPS came in above the −$0.17 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e14ec3.a",
-          "fact": "earningsre-e14ec3",
-          "variant": "a",
-          "text": "$M beat the Q3 2026 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-45fb6a.a",
-          "fact": "earningsre-45fb6a",
-          "variant": "a",
-          "text": "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-232670.a",
-          "fact": "earningsre-232670",
-          "variant": "a",
-          "text": "$M Q3 2026 Adjusted diluted EPS −$0.06, beat by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70ceb5.a",
-          "fact": "earningsre-70ceb5",
-          "variant": "a",
-          "text": "Adjusted diluted EPS −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8eaab8.a",
-          "fact": "earningsre-8eaab8",
-          "variant": "a",
-          "text": "Adjusted diluted EPS −$0.06 vs −$0.17 (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5f3d81.a",
-          "fact": "earningsre-5f3d81",
-          "variant": "a",
-          "text": "$M beat Q3 2026 Adjusted diluted EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$M beat the Q3 EPS consensus: −$0.06 vs −$0.17.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$M Q3 EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$M Q3 EPS −$0.06, beat by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$M beat Q3 EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9782f7.a",
-          "fact": "earningsre-9782f7",
-          "variant": "a",
-          "text": "$M beat the Q3 Adjusted diluted EPS consensus: −$0.06 vs −$0.17.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8c6dd9.a",
-          "fact": "earningsre-8c6dd9",
-          "variant": "a",
-          "text": "$M Q3 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus (beat by $0.11).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40cd69.a",
-          "fact": "earningsre-40cd69",
-          "variant": "a",
-          "text": "$M Q3 Adjusted diluted EPS −$0.06, beat by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0083ff.a",
-          "fact": "earningsre-0083ff",
-          "variant": "a",
-          "text": "$M beat Q3 Adjusted diluted EPS estimates by $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Macy's, Inc. ($M) published Q3 2026 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$M (Macy's, Inc.) reported Q3 2026 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 2, Macy's, Inc. ($M) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$M published Q3 2026 results on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $M came out on Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 2, $M published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$M Q3 2026 revenue: $4.7B vs $4.69B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$M reported Q3 2026 revenue of $4.7B vs $4.69B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$M Q3 2026 revenue was $4.7B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $M was $4.7B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ac6524.a",
-          "fact": "earningsre-ac6524",
-          "variant": "a",
-          "text": "$M Q3 2026 Adjusted diluted EPS: −$0.06 vs −$0.17 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ac6524.h1",
-          "fact": "earningsre-ac6524",
-          "variant": "h1",
-          "text": "$M reported Q3 2026 Adjusted diluted EPS of −$0.06 vs −$0.17 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-0237e4.a",
-          "fact": "earningsre-0237e4",
-          "variant": "a",
-          "text": "$M Q3 2026 Adjusted diluted EPS was −$0.06.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-0237e4.h1",
-          "fact": "earningsre-0237e4",
-          "variant": "h1",
-          "text": "Q3 2026 Adjusted diluted EPS at $M was −$0.06.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$0.06": "-",
-          "$0.17": "-"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "M": [
-          [
-            "$",
-            4.7,
-            1,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            4.69,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            0.06,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            0.17,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            0.11,
             2,
             1.0,
             0
