@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:46:31Z",
-  "as_of": "2026-12-04T21:46:31Z",
+  "generated_at": "2026-12-04T22:15:01Z",
+  "as_of": "2026-12-04T22:15:01Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -875,7 +875,7 @@
   },
   "counts": {
     "congress_trade": 3,
-    "form4_buy": 2,
+    "form4_buy": 1,
     "earnings_result": 3,
     "earnings_upcoming": 3,
     "picks_ready": 1,
@@ -886,7 +886,7 @@
     "market_move": 1,
     "mega_mover": 2,
     "congress_flow": 0,
-    "insider_flow": 0,
+    "insider_flow": 1,
     "reddit_buzz": 1,
     "earnings_week_preview": 0,
     "earnings_reaction": 1,
@@ -898,7 +898,6 @@
     "ptr_summary": "2 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
     "basket_week": "the 10 largest moved −1.21% equal-weighted (< 2.0%)",
     "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
-    "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "earnings_week_preview": "built on Sunday and Monday facts only"
   },
   "left_out": {
@@ -936,7 +935,7 @@
     "form4_buy": {
       "rows_read": 20,
       "filings_passing_filters": 16,
-      "below_minimum": 12,
+      "below_minimum": 11,
       "not_open_market": 0,
       "no_sec_index": 0
     },
@@ -959,7 +958,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 11,
+      "tickers_in_items": 12,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -973,19 +972,21 @@
     "market": {
       "market_session": "2026-12-04",
       "priced_cap_share": 0.9849314646764735,
-      "flows_as_of": "2026-12-04T21:46:41.984065+00:00"
+      "flows_as_of": "2026-12-04T22:15:12.966269+00:00"
     },
     "gates": {
       "weekend_replay": 0,
-      "small_cap": 2,
+      "small_cap": 4,
       "cooldown": 0,
       "reasons": [
+        "form4_buy CTEV: small cap under $2B and a buy under $10M",
         "form4_buy ABTC: small cap under $2B and a buy under $10M",
+        "form4_buy XRN: small cap under $2B and a buy under $10M",
         "form4_buy FUN: small cap under $2B and a buy under $10M"
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 58
+        "angles_dropped": 71
       },
       "top8": {
         "stale": 0,
@@ -1021,16 +1022,16 @@
     "insider_sell_top5": [
       "ANT",
       "RCL",
-      "PLTR",
       "MSI",
-      "SYK"
+      "MRNA",
+      "PLTR"
     ]
   },
   "post_history": {
     "read": false,
     "own_posts": null
   },
-  "api_requests": 22,
+  "api_requests": 23,
   "items": [
     {
       "item_id": "2026-12-04-market-move-LIST-b4a9cd",
@@ -2369,6 +2370,685 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-04-insider-flow-ANT-4a693b",
+      "type": "insider_flow",
+      "ticker": "ANT",
+      "tickers": [
+        "ANT",
+        "RCL",
+        "MSI",
+        "PLTR"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/ANT?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-04-insider-flow-ANT-4a693b",
+      "allowed_numbers": [
+        "$864M",
+        "+$864M",
+        "$863.6M",
+        "+$863.6M",
+        "$7.7B",
+        "+$7.7B",
+        "$8B",
+        "+$8B",
+        "30",
+        "624",
+        "854",
+        "500",
+        "2026-11-04",
+        "Nov 4, 2026",
+        "Nov 4",
+        "2026-12-04",
+        "Dec 4, 2026",
+        "Dec 4",
+        "$356M",
+        "+$356M",
+        "$355.6M",
+        "+$355.6M",
+        "$332M",
+        "+$332M",
+        "$332.5M",
+        "+$332.5M",
+        "$258M",
+        "+$258M",
+        "$257.8M",
+        "+$257.8M",
+        "$122M",
+        "+$122M",
+        "$122.3M",
+        "+$122.3M",
+        "$53.3M",
+        "+$53.3M",
+        "$53M",
+        "+$53M",
+        "2",
+        "1",
+        "10",
+        "3",
+        "8.9",
+        "$1"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 4 to Dec 4; 624 companies with buys, 854 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $RCL $332M (1 insiders), $MSI $258M (10 insiders). Largest buyers among them: $PLTR $122M, $COHR $53.3M.",
+      "dedupe_key": "insider_flow:2026-12-04:ANT",
+      "claim_phrases": [
+        "$ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M).",
+        "Over 30 days in our feed, $ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($356M).",
+        "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M): $ANT.",
+        "$RCL had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($332M).",
+        "Over 30 days in our feed, $RCL had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($332M).",
+        "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($332M): $RCL.",
+        "$MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M).",
+        "Over 30 days in our feed, $MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($258M).",
+        "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M): $MSI.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $RCL ($332M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $RCL ($332M).",
+        "$ANT ($356M) and $RCL ($332M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $RCL ($332M), $MSI ($258M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $RCL ($332M), $MSI ($258M).",
+        "$ANT ($356M), $RCL ($332M) and $MSI ($258M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "$PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M).",
+        "Over 30 days in our feed, $PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($122M).",
+        "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M): $PLTR.",
+        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $8.9.",
+        "Officers and directors sold $8.9 for every $1 they bought on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $8.9 on the open market for every $1 they bought."
+      ],
+      "pillar": "P3",
+      "claims": [
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "ANT",
+            "RCL",
+            "MSI"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "sell|sold",
+          "says": "largest open-market sellers among the 500 largest, in order: $ANT, $RCL, $MSI"
+        },
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "PLTR",
+            "COHR"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "buy|bought",
+          "says": "largest open-market buyers among the 500 largest, in order: $PLTR, $COHR"
+        }
+      ],
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$864M",
+            "+$864M",
+            "$863.6M",
+            "+$863.6M",
+            "$7.7B",
+            "+$7.7B",
+            "$8B",
+            "+$8B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals ($864M bought, $7.7B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "ANT",
+          "RCL",
+          "MSI"
+        ],
+        "numbers": [
+          "$7.7B",
+          "$864M"
+        ]
+      },
+      "window": {
+        "from": "2026-11-04",
+        "to": "2026-12-04",
+        "days": 30
+      },
+      "bought_usd": 863610215.13,
+      "sold_usd": 7656818057.98,
+      "buy_companies": 624,
+      "sell_companies": 854,
+      "top_sellers_500": [
+        {
+          "ticker": "ANT",
+          "name": "Anthropic, PBC Class A Common Stock",
+          "sector": "Technology",
+          "total_usd": 355603749.6,
+          "insider_count": 2,
+          "roles": {
+            "officer": 2,
+            "director": 0
+          },
+          "row_count": 3,
+          "first_trade": "2026-11-20",
+          "last_trade": "2026-11-27"
+        },
+        {
+          "ticker": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "sector": "Consumer Cyclical",
+          "total_usd": 332497326.78,
+          "insider_count": 1,
+          "roles": {
+            "officer": 0,
+            "director": 1
+          },
+          "row_count": 69,
+          "first_trade": "2026-11-04",
+          "last_trade": "2026-11-13"
+        },
+        {
+          "ticker": "MSI",
+          "name": "Motorola Solutions, Inc.",
+          "sector": "Technology",
+          "total_usd": 257844956.65,
+          "insider_count": 10,
+          "roles": {
+            "officer": 9,
+            "director": 1
+          },
+          "row_count": 124,
+          "first_trade": "2026-11-06",
+          "last_trade": "2026-12-03"
+        }
+      ],
+      "top_buyers_500": [
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies Inc.",
+          "sector": "Technology",
+          "total_usd": 122253519.33,
+          "insider_count": 1,
+          "roles": {
+            "officer": 0,
+            "director": 1
+          },
+          "row_count": 3,
+          "first_trade": "2026-11-20",
+          "last_trade": "2026-11-20"
+        },
+        {
+          "ticker": "COHR",
+          "name": "Coherent Corp.",
+          "sector": "Technology",
+          "total_usd": 53293152.51,
+          "insider_count": 3,
+          "roles": {
+            "officer": 1,
+            "director": 2
+          },
+          "row_count": 36,
+          "first_trade": "2026-11-09",
+          "last_trade": "2026-11-25"
+        }
+      ],
+      "angles": [
+        "Officers and directors sold $7.7B and bought $864M of their own companies' stock on the open market over 30 days in our feed.",
+        "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.7B of open-market sells and $864M of open-market buys."
+      ],
+      "market_cap_usd": 1106624380928.0,
+      "magnitude": 2.8260724912062525,
+      "trigger": "$MRNA entered the top 5",
+      "top5": [
+        "ANT",
+        "RCL",
+        "MSI",
+        "MRNA",
+        "PLTR"
+      ],
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "card": {
+        "panel": "insiders",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-04/cards/market-insiders-2026-12-04-e914f5b5-b5f72103.png",
+        "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
+        "date": "2026-12-04",
+        "fingerprint": "e914f5b5",
+        "file": "market-insiders-2026-12-04-e914f5b5.png",
+        "sha256": "0b340695e4828b84662b4fa609103affcf85f58122146ddc03705896aa7071a3"
+      },
+      "media": [
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-04/cards/market-insiders-2026-12-04-e914f5b5-b5f72103.png",
+          "kind": "image",
+          "alt": "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 4 to Dec 4; 624 companies with buys, 854 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $RCL $332M (1 insiders), $MSI $258M (10 insiders). Largest buyers among them: $PLTR $122M, $COHR $53.3M."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "ANT": "Technology",
+        "RCL": "Consumer Cyclical",
+        "MSI": "Technology",
+        "PLTR": "Technology"
+      },
+      "ticker_names": {
+        "ANT": "Anthropic, PBC Class A Common Stock",
+        "RCL": "Royal Caribbean Cruises Ltd.",
+        "MSI": "Motorola Solutions, Inc.",
+        "PLTR": "Palantir Technologies Inc."
+      },
+      "fact_phrases": [
+        "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.7B of open-market sells and $864M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $864M of open-market buys and $7.7B of open-market sells.",
+        "Officers and directors sold $7.7B and bought $864M of their own companies' stock on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $7.7B and bought $864M of their own companies' stock on the open market.",
+        "Over 30 days in our feed, 624 companies had open-market buys by officers and directors and 854 had open-market sells.",
+        "854 companies had open-market sells by officers and directors and 624 had open-market buys over 30 days in our feed.",
+        "Officers and directors of $ANT sold $356M on the open market over 30 days in our feed (2 insiders).",
+        "2 insiders at $ANT sold $356M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $ANT sold $356M on the open market (2 insiders).",
+        "Officers and directors of $RCL sold $332M on the open market over 30 days in our feed (1 insider).",
+        "1 insider at $RCL sold $332M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $RCL sold $332M on the open market (1 insider).",
+        "Officers and directors of $MSI sold $258M on the open market over 30 days in our feed (10 insiders).",
+        "10 insiders at $MSI sold $258M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $MSI sold $258M on the open market (10 insiders).",
+        "Officers and directors of $PLTR bought $122M on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors of $PLTR bought $122M on the open market."
+      ],
+      "phrasings": [
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($356M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M): $ANT.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.a",
+          "fact": "insiderflo-c019d4",
+          "variant": "a",
+          "text": "$RCL had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($332M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.t",
+          "fact": "insiderflo-c019d4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $RCL had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($332M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.o",
+          "fact": "insiderflo-c019d4",
+          "variant": "o",
+          "text": "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($332M): $RCL.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.a",
+          "fact": "insiderflo-1641a4",
+          "variant": "a",
+          "text": "$MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.t",
+          "fact": "insiderflo-1641a4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.o",
+          "fact": "insiderflo-1641a4",
+          "variant": "o",
+          "text": "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M): $MSI.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.a",
+          "fact": "insiderflo-2a8e57",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $RCL ($332M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.t",
+          "fact": "insiderflo-2a8e57",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $RCL ($332M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.l",
+          "fact": "insiderflo-2a8e57",
+          "variant": "l",
+          "text": "$ANT ($356M) and $RCL ($332M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.a",
+          "fact": "insiderflo-76de2d",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $RCL ($332M), $MSI ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.t",
+          "fact": "insiderflo-76de2d",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $RCL ($332M), $MSI ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.l",
+          "fact": "insiderflo-76de2d",
+          "variant": "l",
+          "text": "$ANT ($356M), $RCL ($332M) and $MSI ($258M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($122M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M): $PLTR.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.a",
+          "fact": "insiderflo-eeeffc",
+          "variant": "a",
+          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $8.9.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h1",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h1",
+          "text": "Officers and directors sold $8.9 for every $1 they bought on the open market over 30 days in our feed.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h2",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h2",
+          "text": "Over 30 days in our feed, officers and directors sold $8.9 on the open market for every $1 they bought.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-de8c5a.a",
+          "fact": "insiderflo-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.h1",
+          "fact": "insiderflo-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $7.7B of open-market sells and $864M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.t",
+          "fact": "insiderflo-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $864M of open-market buys and $7.7B of open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.a",
+          "fact": "insiderflo-cc7b17",
+          "variant": "a",
+          "text": "Officers and directors sold $7.7B and bought $864M of their own companies' stock on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.t",
+          "fact": "insiderflo-cc7b17",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors sold $7.7B and bought $864M of their own companies' stock on the open market.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.a",
+          "fact": "insiderflo-ca45c6",
+          "variant": "a",
+          "text": "Over 30 days in our feed, 624 companies had open-market buys by officers and directors and 854 had open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.h1",
+          "fact": "insiderflo-ca45c6",
+          "variant": "h1",
+          "text": "854 companies had open-market sells by officers and directors and 624 had open-market buys over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $ANT sold $356M on the open market over 30 days in our feed (2 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "2 insiders at $ANT sold $356M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $ANT sold $356M on the open market (2 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.a",
+          "fact": "insiderflo-942c9b",
+          "variant": "a",
+          "text": "Officers and directors of $RCL sold $332M on the open market over 30 days in our feed (1 insider).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.h1",
+          "fact": "insiderflo-942c9b",
+          "variant": "h1",
+          "text": "1 insider at $RCL sold $332M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.t",
+          "fact": "insiderflo-942c9b",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $RCL sold $332M on the open market (1 insider).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $MSI sold $258M on the open market over 30 days in our feed (10 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "10 insiders at $MSI sold $258M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $MSI sold $258M on the open market (10 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.a",
+          "fact": "insiderflo-04cc5b",
+          "variant": "a",
+          "text": "Officers and directors of $PLTR bought $122M on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.t",
+          "fact": "insiderflo-04cc5b",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $PLTR bought $122M on the open market.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$864M": "+",
+          "$863.6M": "+",
+          "$7.7B": "+",
+          "$8B": "+",
+          "$356M": "+",
+          "$355.6M": "+",
+          "$332M": "+",
+          "$332.5M": "+",
+          "$258M": "+",
+          "$257.8M": "+",
+          "$122M": "+",
+          "$122.3M": "+",
+          "$53.3M": "+",
+          "$53M": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "ANT": [
+          [
+            "$",
+            356.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            8.9,
+            1,
+            1.0,
+            0
+          ]
+        ],
+        "RCL": [
+          [
+            "$",
+            332.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "MSI": [
+          [
+            "$",
+            258.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "PLTR": [
+          [
+            "$",
+            122.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "COHR": [
+          [
+            "$",
+            53.3,
+            1,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 12.83,
+      "rank_why": "insider_flow 4; mega cap $1106.62B +4; magnitude (market) +2.83; today 2026-12-04 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-04-mega-mover-ARM-32591e",
       "type": "mega_mover",
       "ticker": "ARM",
@@ -3656,14 +4336,14 @@
       "in_500": false,
       "context_numbers": [
         "$6.0B",
-        "$858M",
-        "+$858M",
-        "$858.3M",
-        "+$858.3M",
-        "$7.3B",
-        "+$7.3B",
-        "$7B",
-        "+$7B",
+        "$864M",
+        "+$864M",
+        "$863.6M",
+        "+$863.6M",
+        "$7.7B",
+        "+$7.7B",
+        "$8B",
+        "+$8B",
         "30"
       ],
       "context_tickers": [],
@@ -3681,14 +4361,14 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$858M",
-            "+$858M",
-            "$858.3M",
-            "+$858.3M",
-            "$7.3B",
-            "+$7.3B",
-            "$7B",
-            "+$7B"
+            "$864M",
+            "+$864M",
+            "$863.6M",
+            "+$863.6M",
+            "$7.7B",
+            "+$7.7B",
+            "$8B",
+            "+$8B"
           ],
           "require": [
             "officers?\\s+and\\s+directors?",
@@ -3700,8 +4380,8 @@
       "context": {
         "market_cap": "$6.0B",
         "insiders_30d": {
-          "bought": "$858M",
-          "sold": "$7.3B",
+          "bought": "$864M",
+          "sold": "$7.7B",
           "days": 30
         }
       },
@@ -3724,9 +4404,9 @@
         "On a Form 4 filed Dec 3, Arthur Kuan (Chief Executive Officer at CG Oncology, Inc.) reported an open-market purchase of $CGON totaling $1.71M.",
         "Arthur Kuan's $CGON purchase was traded Dec 3 and reported on a Form 4 filed Dec 3.",
         "Traded Dec 3, Arthur Kuan's $CGON purchase was reported on a Form 4 filed Dec 3.",
-        "Officers and directors reported $858M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $858M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $7.3B of open-market sells."
+        "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.7B of open-market sells and $864M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $864M of open-market buys and $7.7B of open-market sells."
       ],
       "phrasings": [
         {
@@ -3824,30 +4504,30 @@
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $858M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $864M of open-market buys and $7.7B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $858M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $7.7B of open-market sells and $864M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $7.3B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $864M of open-market buys and $7.7B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "$858M": "+",
-          "$858.3M": "+",
-          "$7.3B": "+",
-          "$7B": "+"
+          "$864M": "+",
+          "$863.6M": "+",
+          "$7.7B": "+",
+          "$8B": "+"
         },
         "subjects": {}
       },
@@ -4541,275 +5221,6 @@
           [
             "$",
             112.3,
-            1,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-04-congress-trade-PEP-fba314",
-      "type": "congress_trade",
-      "ticker": "PEP",
-      "tickers": [
-        "PEP"
-      ],
-      "name": "Harriet M. Hageman",
-      "office": "U.S. Representative (R-WY)",
-      "amount_text": "$1K–$15K; $15K–$50K",
-      "traded": [
-        "2026-11-09"
-      ],
-      "filed": "2026-12-03",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/harriet-m-hageman?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-04-congress-trade-PEP-fba314#trades",
-      "allowed_numbers": [
-        "$1K–$15K",
-        "$15K–$50K",
-        "$1K",
-        "$15K",
-        "$50K",
-        "$1,001–$15,000",
-        "$15,001–$50,000",
-        "$1,001",
-        "$15,000",
-        "$15,001",
-        "$50,000",
-        "2026-12-03",
-        "Dec 3, 2026",
-        "Dec 3",
-        "2026-11-09",
-        "Nov 9, 2026",
-        "Nov 9",
-        "2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of PEP (PepsiCo, Inc.), $1K–$15K; $15K–$50K, traded 2026-11-09; filed 2026-12-03 (owner: spouse).",
-      "dedupe_key": "ptr:20037952:PEP:buy",
-      "claim_phrases": [],
-      "company": "PepsiCo, Inc.",
-      "side": "buy",
-      "owner": [
-        "spouse"
-      ],
-      "figure_slug": "harriet-m-hageman",
-      "amount_exact_text": "$1,001–$15,000; $15,001–$50,000",
-      "rows": 2,
-      "amount_top_usd": 65000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/harriet-m-hageman/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of PEP (PepsiCo, Inc.), $1K–$15K; $15K–$50K, traded 2026-11-09; filed 2026-12-03 (owner: spouse)."
-        }
-      ],
-      "rank": 7.81,
-      "rank_why": "congress_trade 2; large cap $190.12B +2.5; magnitude (top $65K, buy +1) +1.81; filed 2026-12-03 (age 1) +1.5",
-      "pillar": "P3",
-      "market_cap_usd": 190116003840.0,
-      "market_cap_source": "market_map",
-      "cap_tier": "large",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-04",
-        "Dec 4, 2026",
-        "Dec 4",
-        "$190.1B",
-        "−0.96%",
-        "0.96%",
-        "−1.0%",
-        "1.0%",
-        "140",
-        "248",
-        "32",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "PEP"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "PEP": "Consumer Defensive"
-      },
-      "ticker_names": {
-        "PEP": "PepsiCo, Inc."
-      },
-      "context": {
-        "market_cap": "$190.1B",
-        "market_cap_session": "2026-12-04",
-        "last_session_move": {
-          "pct": "−0.96%",
-          "session": "2026-12-04"
-        },
-        "congress_30d": {
-          "buys": 140,
-          "sells": 248,
-          "members": 32,
-          "days": 30
-        }
-      },
-      "angles": [
-        "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
-        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
-        "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
-        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
-        "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K.",
-        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by Harriet M. Hageman.",
-        "Harriet M. Hageman's $PEP purchases were traded Nov 9 and disclosed on Dec 3.",
-        "Traded Nov 9, Harriet M. Hageman's $PEP purchases were disclosed on Dec 3.",
-        "$PEP had a market value of $190.1B at the Dec 4 close.",
-        "$PEP's market value at the Dec 4 close was $190.1B.",
-        "At the Dec 4 close, $PEP had a market value of $190.1B.",
-        "$PEP moved −0.96% on Friday, Dec 4.",
-        "$PEP's move on Friday, Dec 4: −0.96%.",
-        "On Friday, Dec 4, $PEP moved −0.96%.",
-        "Members of Congress disclosed 140 buys and 248 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 248 sells and 140 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 140 buys and 248 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-07244f.a",
-          "fact": "congresstr-07244f",
-          "variant": "a",
-          "text": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-07244f.h1",
-          "fact": "congresstr-07244f",
-          "variant": "h1",
-          "text": "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-76b510.a",
-          "fact": "congresstr-76b510",
-          "variant": "a",
-          "text": "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-76b510.h1",
-          "fact": "congresstr-76b510",
-          "variant": "h1",
-          "text": "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by Harriet M. Hageman.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-2918d0.a",
-          "fact": "congresstr-2918d0",
-          "variant": "a",
-          "text": "Harriet M. Hageman's $PEP purchases were traded Nov 9 and disclosed on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-2918d0.h1",
-          "fact": "congresstr-2918d0",
-          "variant": "h1",
-          "text": "Traded Nov 9, Harriet M. Hageman's $PEP purchases were disclosed on Dec 3.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
-          "variant": "a",
-          "text": "$PEP had a market value of $190.1B at the Dec 4 close.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
-          "variant": "h1",
-          "text": "$PEP's market value at the Dec 4 close was $190.1B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
-          "variant": "t",
-          "text": "At the Dec 4 close, $PEP had a market value of $190.1B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
-          "variant": "a",
-          "text": "$PEP moved −0.96% on Friday, Dec 4.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
-          "variant": "h1",
-          "text": "$PEP's move on Friday, Dec 4: −0.96%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
-          "variant": "t",
-          "text": "On Friday, Dec 4, $PEP moved −0.96%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 140 buys and 248 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 248 sells and 140 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 248 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "0.96%": "-",
-          "1.0%": "-"
-        },
-        "subjects": {
-          "PEP": "down"
-        }
-      },
-      "subject_numbers": {
-        "PEP": [
-          [
-            "%",
-            0.96,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            190.1,
             1,
             1000000000.0,
             0
@@ -7964,6 +8375,276 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-04-congress-trade-PEP-fba314",
+      "type": "congress_trade",
+      "ticker": "PEP",
+      "tickers": [
+        "PEP"
+      ],
+      "name": "Harriet M. Hageman",
+      "office": "U.S. Representative (R-WY)",
+      "amount_text": "$1K–$15K; $15K–$50K",
+      "traded": [
+        "2026-11-09"
+      ],
+      "filed": "2026-12-03",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/harriet-m-hageman?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-04-congress-trade-PEP-fba314#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$15K–$50K",
+        "$1K",
+        "$15K",
+        "$50K",
+        "$1,001–$15,000",
+        "$15,001–$50,000",
+        "$1,001",
+        "$15,000",
+        "$15,001",
+        "$50,000",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "Dec 3",
+        "2026-11-09",
+        "Nov 9, 2026",
+        "Nov 9",
+        "2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of PEP (PepsiCo, Inc.), $1K–$15K; $15K–$50K, traded 2026-11-09; filed 2026-12-03 (owner: spouse).",
+      "dedupe_key": "ptr:20037952:PEP:buy",
+      "claim_phrases": [],
+      "company": "PepsiCo, Inc.",
+      "side": "buy",
+      "owner": [
+        "spouse"
+      ],
+      "figure_slug": "harriet-m-hageman",
+      "amount_exact_text": "$1,001–$15,000; $15,001–$50,000",
+      "rows": 2,
+      "amount_top_usd": 65000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/harriet-m-hageman/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of PEP (PepsiCo, Inc.), $1K–$15K; $15K–$50K, traded 2026-11-09; filed 2026-12-03 (owner: spouse)."
+        }
+      ],
+      "rank": 7.81,
+      "rank_why": "congress_trade 2; large cap $190.12B +2.5; magnitude (top $65K, buy +1) +1.81; filed 2026-12-03 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 190116003840.0,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-04",
+        "Dec 4, 2026",
+        "Dec 4",
+        "$190.1B",
+        "−0.96%",
+        "0.96%",
+        "−1.0%",
+        "1.0%",
+        "140",
+        "248",
+        "32",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PEP"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "PEP": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "PEP": "PepsiCo, Inc."
+      },
+      "context": {
+        "market_cap": "$190.1B",
+        "market_cap_session": "2026-12-04",
+        "last_session_move": {
+          "pct": "−0.96%",
+          "session": "2026-12-04"
+        },
+        "congress_30d": {
+          "buys": 140,
+          "sells": 248,
+          "members": 32,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
+        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
+        "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
+        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
+        "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K.",
+        "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by Harriet M. Hageman.",
+        "Harriet M. Hageman's $PEP purchases were traded Nov 9 and disclosed on Dec 3.",
+        "Traded Nov 9, Harriet M. Hageman's $PEP purchases were disclosed on Dec 3.",
+        "$PEP had a market value of $190.1B at the Dec 4 close.",
+        "$PEP's market value at the Dec 4 close was $190.1B.",
+        "At the Dec 4 close, $PEP had a market value of $190.1B.",
+        "$PEP moved −0.96% on Friday, Dec 4.",
+        "$PEP's move on Friday, Dec 4: −0.96%.",
+        "On Friday, Dec 4, $PEP moved −0.96%.",
+        "Members of Congress disclosed 140 buys and 248 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 248 sells and 140 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 140 buys and 248 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-07244f.a",
+          "fact": "congresstr-07244f",
+          "variant": "a",
+          "text": "U.S. Representative Harriet M. Hageman (R-WY) disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K (filed Dec 3).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-07244f.h1",
+          "fact": "congresstr-07244f",
+          "variant": "h1",
+          "text": "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by U.S. Representative Harriet M. Hageman (R-WY) (filed Dec 3).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-76b510.a",
+          "fact": "congresstr-76b510",
+          "variant": "a",
+          "text": "Harriet M. Hageman disclosed 2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-76b510.h1",
+          "fact": "congresstr-76b510",
+          "variant": "h1",
+          "text": "2 purchases of $PEP (owner: spouse), $1K–$15K, $15K–$50K, were disclosed by Harriet M. Hageman.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-2918d0.a",
+          "fact": "congresstr-2918d0",
+          "variant": "a",
+          "text": "Harriet M. Hageman's $PEP purchases were traded Nov 9 and disclosed on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-2918d0.h1",
+          "fact": "congresstr-2918d0",
+          "variant": "h1",
+          "text": "Traded Nov 9, Harriet M. Hageman's $PEP purchases were disclosed on Dec 3.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$PEP had a market value of $190.1B at the Dec 4 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$PEP's market value at the Dec 4 close was $190.1B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 4 close, $PEP had a market value of $190.1B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$PEP moved −0.96% on Friday, Dec 4.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$PEP's move on Friday, Dec 4: −0.96%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Friday, Dec 4, $PEP moved −0.96%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 140 buys and 248 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 248 sells and 140 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 140 buys and 248 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.96%": "-",
+          "1.0%": "-"
+        },
+        "subjects": {
+          "PEP": "down"
+        }
+      },
+      "subject_numbers": {
+        "PEP": [
+          [
+            "%",
+            0.96,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            190.1,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-04-congress-trade-KO-2fee57",
       "type": "congress_trade",
       "ticker": "KO",
@@ -8934,273 +9615,6 @@
       "cooldown": null,
       "top8": false,
       "top8_out": "repeat: leads with $MSFT like 2026-12-04-market-move-LIST-b4a9cd",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-04-form4-buy-LRN-9dc800",
-      "type": "form4_buy",
-      "ticker": "LRN",
-      "tickers": [
-        "LRN"
-      ],
-      "name": "Dylan G. Haggart",
-      "office": "Director at Stride, Inc.",
-      "amount_text": "$5.07M",
-      "traded": [
-        "2026-11-30"
-      ],
-      "filed": "2026-12-02",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026126134/0001213900-26-126134-index.htm",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/haggart-dylan-g-1684185?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-04-form4-buy-LRN-9dc800#trades",
-      "allowed_numbers": [
-        "$5.07M",
-        "2026-12-02",
-        "Dec 2, 2026",
-        "Dec 2",
-        "2026-11-30",
-        "Nov 30, 2026",
-        "Nov 30"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of LRN totaling $5.07M on a Form 4 filed 2026-12-02, traded 2026-11-30.",
-      "dedupe_key": "form4:0001213900-26-126134:LRN",
-      "claim_phrases": [],
-      "company": "Stride, Inc.",
-      "side": "buy",
-      "accession": "0001213900-26-126134",
-      "rows": 1,
-      "figure_slug": "haggart-dylan-g-1684185",
-      "amount_top_usd": 5069350.0,
-      "market_cap_usd": 3409320960.0,
-      "famous_person": null,
-      "row_amounts": [
-        "$5.07M"
-      ],
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/haggart-dylan-g-1684185/opengraph-image",
-          "kind": "image",
-          "alt": "Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of LRN totaling $5.07M on a Form 4 filed 2026-12-02, traded 2026-11-30."
-        }
-      ],
-      "rank": 6.7,
-      "rank_why": "form4_buy 2; mid cap $3.41B +1; magnitude (top $5.07M) +2.7; filed 2026-12-02 (age 2) +1",
-      "pillar": "P3",
-      "cap_tier": "mid",
-      "in_500": false,
-      "context_numbers": [
-        "$3.4B",
-        "$858M",
-        "+$858M",
-        "$858.3M",
-        "+$858.3M",
-        "$7.3B",
-        "+$7.3B",
-        "$7B",
-        "+$7B",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "LRN"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "scoped_numbers": [
-        {
-          "numbers": [
-            "$858M",
-            "+$858M",
-            "$858.3M",
-            "+$858.3M",
-            "$7.3B",
-            "+$7.3B",
-            "$7B",
-            "+$7B"
-          ],
-          "require": [
-            "officers?\\s+and\\s+directors?",
-            "open[-\\s]market"
-          ],
-          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
-        }
-      ],
-      "context": {
-        "market_cap": "$3.4B",
-        "insiders_30d": {
-          "bought": "$858M",
-          "sold": "$7.3B",
-          "days": 30
-        }
-      },
-      "angles": [
-        "Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-        "Dylan G. Haggart, director at Stride, Inc., bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-        "An open-market purchase of $LRN totaling $5.07M by Stride, Inc. director Dylan G. Haggart was reported on a Form 4 filed Dec 2."
-      ],
-      "fact_phrases": [
-        "Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-        "Dylan G. Haggart, director at Stride, Inc., bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-        "An open-market purchase of $LRN totaling $5.07M by Stride, Inc. director Dylan G. Haggart was reported on a Form 4 filed Dec 2.",
-        "Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN on the open market.",
-        "Dylan G. Haggart, director at Stride, Inc., bought $5.07M of $LRN on the open market.",
-        "On the open market, Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN.",
-        "Dylan G. Haggart bought $5.07M of $LRN on the open market.",
-        "On the open market, Dylan G. Haggart bought $5.07M of $LRN.",
-        "Dylan G. Haggart made an open-market purchase of $LRN: $5.07M.",
-        "Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of $LRN totaling $5.07M on a Form 4 filed Dec 2.",
-        "On a Form 4 filed Dec 2, Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of $LRN totaling $5.07M.",
-        "Dylan G. Haggart's $LRN purchase was traded Nov 30 and reported on a Form 4 filed Dec 2.",
-        "Traded Nov 30, Dylan G. Haggart's $LRN purchase was reported on a Form 4 filed Dec 2.",
-        "Officers and directors reported $858M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $858M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $7.3B of open-market sells."
-      ],
-      "phrasings": [
-        {
-          "id": "form4buy-3a6ae8.a",
-          "fact": "form4buy-3a6ae8",
-          "variant": "a",
-          "text": "Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-          "claim": false
-        },
-        {
-          "id": "form4buy-3a6ae8.h1",
-          "fact": "form4buy-3a6ae8",
-          "variant": "h1",
-          "text": "Dylan G. Haggart, director at Stride, Inc., bought $5.07M of $LRN on the open market (Form 4, filed Dec 2).",
-          "claim": false
-        },
-        {
-          "id": "form4buy-3a6ae8.h2",
-          "fact": "form4buy-3a6ae8",
-          "variant": "h2",
-          "text": "An open-market purchase of $LRN totaling $5.07M by Stride, Inc. director Dylan G. Haggart was reported on a Form 4 filed Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.a",
-          "fact": "form4buy-736a9f",
-          "variant": "a",
-          "text": "Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.h1",
-          "fact": "form4buy-736a9f",
-          "variant": "h1",
-          "text": "Dylan G. Haggart, director at Stride, Inc., bought $5.07M of $LRN on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.h2",
-          "fact": "form4buy-736a9f",
-          "variant": "h2",
-          "text": "On the open market, Stride, Inc. director Dylan G. Haggart bought $5.07M of $LRN.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.a",
-          "fact": "form4buy-1bee24",
-          "variant": "a",
-          "text": "Dylan G. Haggart bought $5.07M of $LRN on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.h1",
-          "fact": "form4buy-1bee24",
-          "variant": "h1",
-          "text": "On the open market, Dylan G. Haggart bought $5.07M of $LRN.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.h2",
-          "fact": "form4buy-1bee24",
-          "variant": "h2",
-          "text": "Dylan G. Haggart made an open-market purchase of $LRN: $5.07M.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-39fdef.a",
-          "fact": "form4buy-39fdef",
-          "variant": "a",
-          "text": "Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of $LRN totaling $5.07M on a Form 4 filed Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-39fdef.h1",
-          "fact": "form4buy-39fdef",
-          "variant": "h1",
-          "text": "On a Form 4 filed Dec 2, Dylan G. Haggart (Director at Stride, Inc.) reported an open-market purchase of $LRN totaling $5.07M.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-bfe464.a",
-          "fact": "form4buy-bfe464",
-          "variant": "a",
-          "text": "Dylan G. Haggart's $LRN purchase was traded Nov 30 and reported on a Form 4 filed Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-bfe464.h1",
-          "fact": "form4buy-bfe464",
-          "variant": "h1",
-          "text": "Traded Nov 30, Dylan G. Haggart's $LRN purchase was reported on a Form 4 filed Dec 2.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.a",
-          "fact": "form4buy-de8c5a",
-          "variant": "a",
-          "text": "Officers and directors reported $858M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.h1",
-          "fact": "form4buy-de8c5a",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $858M of open-market buys.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.t",
-          "fact": "form4buy-de8c5a",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $7.3B of open-market sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$858M": "+",
-          "$858.3M": "+",
-          "$7.3B": "+",
-          "$7B": "+"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "LRN": [
-          [
-            "$",
-            3.4,
-            1,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
