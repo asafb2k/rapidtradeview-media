@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T20:45:03Z",
-  "as_of": "2026-12-08T20:45:03Z",
+  "generated_at": "2026-12-08T21:15:03Z",
+  "as_of": "2026-12-08T21:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 5,
     "form4_buy": 1,
-    "earnings_result": 14,
+    "earnings_result": 18,
     "earnings_upcoming": 11,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -886,7 +886,7 @@
     "market_move": 1,
     "mega_mover": 2,
     "congress_flow": 0,
-    "insider_flow": 0,
+    "insider_flow": 1,
     "reddit_buzz": 1,
     "earnings_week_preview": 0,
     "earnings_reaction": 0,
@@ -932,16 +932,20 @@
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 17,
-      "below_minimum": 14,
+      "filings_passing_filters": 16,
+      "below_minimum": 13,
       "not_open_market": 0,
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4255,
-      "recent_ready": 45,
-      "outside_24h": 31,
-      "unreadable": 0
+      "archive_reports": 4261,
+      "recent_ready": 51,
+      "outside_24h": 32,
+      "unreadable": 0,
+      "consensus_mismatch_hold": 1,
+      "held": [
+        "AVAV: eps_adjusted reported vs consensus differs by more than 20% (revenue) / 40% (EPS) (report data to check)"
+      ]
     },
     "earnings_upcoming": {
       "listed": 26,
@@ -956,7 +960,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 29,
+      "tickers_in_items": 33,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -970,7 +974,7 @@
     "market": {
       "market_session": "2026-12-07",
       "priced_cap_share": 0.9787029189019344,
-      "flows_as_of": "2026-12-08T20:45:16.143500+00:00"
+      "flows_as_of": "2026-12-08T21:15:17.775217+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -982,7 +986,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 84
+        "angles_dropped": 92
       },
       "top8": {
         "stale": 5,
@@ -990,20 +994,13 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 5,
-        "ranked_below": 28,
+        "ranked_below": 32,
         "pillars": 4
       }
-    },
-    "card_unpinned": {
-      "dropped": 1,
-      "reasons": [
-        "insider_flow ANT: share card not pinned (not served by Pages yet)"
-      ]
     }
   },
   "errors": [
-    "post history: FileNotFoundError",
-    "not published: insider_flow ANT: share card not pinned (not served by Pages yet)"
+    "post history: FileNotFoundError"
   ],
   "partial_sources": [],
   "moves_like_checked": {
@@ -1034,8 +1031,688 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 26,
+  "api_requests": 31,
   "items": [
+    {
+      "item_id": "2026-12-08-insider-flow-ANT-2506f1",
+      "type": "insider_flow",
+      "ticker": "ANT",
+      "tickers": [
+        "ANT",
+        "ANET",
+        "MSI",
+        "PLTR"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/ANT?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-insider-flow-ANT-2506f1",
+      "allowed_numbers": [
+        "$769M",
+        "+$769M",
+        "$769.4M",
+        "+$769.4M",
+        "$7.0B",
+        "+$7.0B",
+        "$7B",
+        "+$7B",
+        "30",
+        "609",
+        "818",
+        "500",
+        "2026-11-08",
+        "Nov 8, 2026",
+        "Nov 8",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "$356M",
+        "+$356M",
+        "$355.6M",
+        "+$355.6M",
+        "$339M",
+        "+$339M",
+        "$339.1M",
+        "+$339.1M",
+        "$258M",
+        "+$258M",
+        "$257.8M",
+        "+$257.8M",
+        "$122M",
+        "+$122M",
+        "$122.3M",
+        "+$122.3M",
+        "$53.3M",
+        "+$53.3M",
+        "$53M",
+        "+$53M",
+        "2",
+        "7",
+        "10",
+        "1",
+        "3",
+        "9.1",
+        "$1"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Officers and directors reported $769M of open-market buys and $7.0B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 8 to Dec 8; 609 companies with buys, 818 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $339M (7 insiders), $MSI $258M (10 insiders). Largest buyers among them: $PLTR $122M, $COHR $53.3M.",
+      "dedupe_key": "insider_flow:2026-12-08:ANT",
+      "claim_phrases": [
+        "$ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M).",
+        "Over 30 days in our feed, $ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($356M).",
+        "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M): $ANT.",
+        "$ANET had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($339M).",
+        "Over 30 days in our feed, $ANET had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($339M).",
+        "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($339M): $ANET.",
+        "$MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M).",
+        "Over 30 days in our feed, $MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($258M).",
+        "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M): $MSI.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $ANET ($339M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $ANET ($339M).",
+        "$ANT ($356M) and $ANET ($339M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $ANET ($339M), $MSI ($258M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $ANET ($339M), $MSI ($258M).",
+        "$ANT ($356M), $ANET ($339M) and $MSI ($258M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "$PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M).",
+        "Over 30 days in our feed, $PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($122M).",
+        "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M): $PLTR.",
+        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $9.1.",
+        "Officers and directors sold $9.1 for every $1 they bought on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $9.1 on the open market for every $1 they bought."
+      ],
+      "pillar": "P3",
+      "claims": [
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "ANT",
+            "ANET",
+            "MSI"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "sell|sold",
+          "says": "largest open-market sellers among the 500 largest, in order: $ANT, $ANET, $MSI"
+        },
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "PLTR",
+            "COHR"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "buy|bought",
+          "says": "largest open-market buyers among the 500 largest, in order: $PLTR, $COHR"
+        }
+      ],
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$769M",
+            "+$769M",
+            "$769.4M",
+            "+$769.4M",
+            "$7.0B",
+            "+$7.0B",
+            "$7B",
+            "+$7B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals ($769M bought, $7.0B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "ANT",
+          "ANET",
+          "MSI"
+        ],
+        "numbers": [
+          "$7.0B",
+          "$769M"
+        ]
+      },
+      "window": {
+        "from": "2026-11-08",
+        "to": "2026-12-08",
+        "days": 30
+      },
+      "bought_usd": 769417594.0,
+      "sold_usd": 7022678020.62,
+      "buy_companies": 609,
+      "sell_companies": 818,
+      "top_sellers_500": [
+        {
+          "ticker": "ANT",
+          "name": "Anthropic, PBC Class A Common Stock",
+          "sector": "Technology",
+          "total_usd": 355603749.6,
+          "insider_count": 2,
+          "roles": {
+            "officer": 2,
+            "director": 0
+          },
+          "row_count": 3,
+          "first_trade": "2026-11-20",
+          "last_trade": "2026-11-27"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks, Inc.",
+          "sector": "Technology",
+          "total_usd": 339146401.32,
+          "insider_count": 7,
+          "roles": {
+            "officer": 3,
+            "director": 4
+          },
+          "row_count": 99,
+          "first_trade": "2026-11-13",
+          "last_trade": "2026-12-03"
+        },
+        {
+          "ticker": "MSI",
+          "name": "Motorola Solutions, Inc.",
+          "sector": "Technology",
+          "total_usd": 257844956.65,
+          "insider_count": 10,
+          "roles": {
+            "officer": 9,
+            "director": 1
+          },
+          "row_count": 124,
+          "first_trade": "2026-11-06",
+          "last_trade": "2026-12-03"
+        }
+      ],
+      "top_buyers_500": [
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies Inc.",
+          "sector": "Technology",
+          "total_usd": 122253519.33,
+          "insider_count": 1,
+          "roles": {
+            "officer": 0,
+            "director": 1
+          },
+          "row_count": 3,
+          "first_trade": "2026-11-20",
+          "last_trade": "2026-11-20"
+        },
+        {
+          "ticker": "COHR",
+          "name": "Coherent Corp.",
+          "sector": "Technology",
+          "total_usd": 53293152.51,
+          "insider_count": 3,
+          "roles": {
+            "officer": 1,
+            "director": 2
+          },
+          "row_count": 36,
+          "first_trade": "2026-11-09",
+          "last_trade": "2026-11-25"
+        }
+      ],
+      "angles": [
+        "Officers and directors sold $7.0B and bought $769M of their own companies' stock on the open market over 30 days in our feed.",
+        "Officers and directors reported $769M of open-market buys and $7.0B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.0B of open-market sells and $769M of open-market buys."
+      ],
+      "market_cap_usd": 1684196950016.0,
+      "magnitude": 2.7697541356715125,
+      "trigger": "$ANET entered the top 5",
+      "top5": [
+        "ANT",
+        "ANET",
+        "MSI",
+        "RCL",
+        "MRNA"
+      ],
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "card": {
+        "panel": "insiders",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-08/cards/market-insiders-2026-12-08-764a9afd-b5f72103.png",
+        "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
+        "date": "2026-12-08",
+        "fingerprint": "764a9afd",
+        "file": "market-insiders-2026-12-08-764a9afd.png",
+        "sha256": "27b89945fbd827a34f045c80912c0846ab5d92eccaf46e6b70d3a8cfd29d43c3"
+      },
+      "media": [
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-08/cards/market-insiders-2026-12-08-764a9afd-b5f72103.png",
+          "kind": "image",
+          "alt": "Officers and directors reported $769M of open-market buys and $7.0B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 8 to Dec 8; 609 companies with buys, 818 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $339M (7 insiders), $MSI $258M (10 insiders). Largest buyers among them: $PLTR $122M, $COHR $53.3M."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "ANT": "Technology",
+        "ANET": "Technology",
+        "MSI": "Technology",
+        "PLTR": "Technology"
+      },
+      "ticker_names": {
+        "ANT": "Anthropic, PBC Class A Common Stock",
+        "ANET": "Arista Networks, Inc.",
+        "MSI": "Motorola Solutions, Inc.",
+        "PLTR": "Palantir Technologies Inc."
+      },
+      "fact_phrases": [
+        "Officers and directors reported $769M of open-market buys and $7.0B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.0B of open-market sells and $769M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $769M of open-market buys and $7.0B of open-market sells.",
+        "Officers and directors sold $7.0B and bought $769M of their own companies' stock on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $7.0B and bought $769M of their own companies' stock on the open market.",
+        "Over 30 days in our feed, 609 companies had open-market buys by officers and directors and 818 had open-market sells.",
+        "818 companies had open-market sells by officers and directors and 609 had open-market buys over 30 days in our feed.",
+        "Officers and directors of $ANT sold $356M on the open market over 30 days in our feed (2 insiders).",
+        "2 insiders at $ANT sold $356M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $ANT sold $356M on the open market (2 insiders).",
+        "Officers and directors of $ANET sold $339M on the open market over 30 days in our feed (7 insiders).",
+        "7 insiders at $ANET sold $339M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $ANET sold $339M on the open market (7 insiders).",
+        "Officers and directors of $MSI sold $258M on the open market over 30 days in our feed (10 insiders).",
+        "10 insiders at $MSI sold $258M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $MSI sold $258M on the open market (10 insiders).",
+        "Officers and directors of $PLTR bought $122M on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors of $PLTR bought $122M on the open market."
+      ],
+      "phrasings": [
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($356M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M): $ANT.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.a",
+          "fact": "insiderflo-c019d4",
+          "variant": "a",
+          "text": "$ANET had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($339M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.t",
+          "fact": "insiderflo-c019d4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $ANET had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($339M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.o",
+          "fact": "insiderflo-c019d4",
+          "variant": "o",
+          "text": "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($339M): $ANET.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.a",
+          "fact": "insiderflo-1641a4",
+          "variant": "a",
+          "text": "$MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.t",
+          "fact": "insiderflo-1641a4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $MSI had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.o",
+          "fact": "insiderflo-1641a4",
+          "variant": "o",
+          "text": "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($258M): $MSI.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.a",
+          "fact": "insiderflo-2a8e57",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $ANET ($339M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.t",
+          "fact": "insiderflo-2a8e57",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $ANET ($339M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.l",
+          "fact": "insiderflo-2a8e57",
+          "variant": "l",
+          "text": "$ANT ($356M) and $ANET ($339M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.a",
+          "fact": "insiderflo-76de2d",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANT ($356M), $ANET ($339M), $MSI ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.t",
+          "fact": "insiderflo-76de2d",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANT ($356M), $ANET ($339M), $MSI ($258M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.l",
+          "fact": "insiderflo-76de2d",
+          "variant": "l",
+          "text": "$ANT ($356M), $ANET ($339M) and $MSI ($258M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($122M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M): $PLTR.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.a",
+          "fact": "insiderflo-eeeffc",
+          "variant": "a",
+          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $9.1.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h1",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h1",
+          "text": "Officers and directors sold $9.1 for every $1 they bought on the open market over 30 days in our feed.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h2",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h2",
+          "text": "Over 30 days in our feed, officers and directors sold $9.1 on the open market for every $1 they bought.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-de8c5a.a",
+          "fact": "insiderflo-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $769M of open-market buys and $7.0B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.h1",
+          "fact": "insiderflo-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $7.0B of open-market sells and $769M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.t",
+          "fact": "insiderflo-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $769M of open-market buys and $7.0B of open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.a",
+          "fact": "insiderflo-cc7b17",
+          "variant": "a",
+          "text": "Officers and directors sold $7.0B and bought $769M of their own companies' stock on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.t",
+          "fact": "insiderflo-cc7b17",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors sold $7.0B and bought $769M of their own companies' stock on the open market.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.a",
+          "fact": "insiderflo-ca45c6",
+          "variant": "a",
+          "text": "Over 30 days in our feed, 609 companies had open-market buys by officers and directors and 818 had open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.h1",
+          "fact": "insiderflo-ca45c6",
+          "variant": "h1",
+          "text": "818 companies had open-market sells by officers and directors and 609 had open-market buys over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $ANT sold $356M on the open market over 30 days in our feed (2 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "2 insiders at $ANT sold $356M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $ANT sold $356M on the open market (2 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $ANET sold $339M on the open market over 30 days in our feed (7 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "7 insiders at $ANET sold $339M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $ANET sold $339M on the open market (7 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $MSI sold $258M on the open market over 30 days in our feed (10 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "10 insiders at $MSI sold $258M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $MSI sold $258M on the open market (10 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.a",
+          "fact": "insiderflo-04cc5b",
+          "variant": "a",
+          "text": "Officers and directors of $PLTR bought $122M on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.t",
+          "fact": "insiderflo-04cc5b",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $PLTR bought $122M on the open market.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$769M": "+",
+          "$769.4M": "+",
+          "$7.0B": "+",
+          "$7B": "+",
+          "$356M": "+",
+          "$355.6M": "+",
+          "$339M": "+",
+          "$339.1M": "+",
+          "$258M": "+",
+          "$257.8M": "+",
+          "$122M": "+",
+          "$122.3M": "+",
+          "$53.3M": "+",
+          "$53M": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "ANT": [
+          [
+            "$",
+            356.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            9.1,
+            1,
+            1.0,
+            0
+          ]
+        ],
+        "ANET": [
+          [
+            "$",
+            339.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "MSI": [
+          [
+            "$",
+            258.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "PLTR": [
+          [
+            "$",
+            122.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "COHR": [
+          [
+            "$",
+            53.3,
+            1,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 12.77,
+      "rank_why": "insider_flow 4; mega cap $1684.2B +4; magnitude (market) +2.77; today 2026-12-08 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
     {
       "item_id": "2026-12-08-reddit-buzz-TSLA-0ec59f",
       "type": "reddit_buzz",
@@ -9534,6 +10211,1895 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-08-earnings-result-WOOF-061ec8",
+      "type": "earnings_result",
+      "ticker": "WOOF",
+      "tickers": [
+        "WOOF"
+      ],
+      "name": "Petco Health and Wellness Company, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/WOOF?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-WOOF-061ec8#earnings-history",
+      "allowed_numbers": [
+        "$1.46B",
+        "$1.47B",
+        "$14.6M",
+        "$0.00",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Petco Health and Wellness Company, Inc. (WOOF) published Q3 2026 results on 2026-12-08: Revenue miss. Revenue $1.46B vs $1.47B consensus (Missed by $14.6M). GAAP EPS $0.00.",
+      "dedupe_key": "report:woof-2026-q3",
+      "claim_phrases": [
+        "revenue came in below the $1.47B consensus.",
+        "$WOOF missed the Q3 2026 revenue consensus: $1.46B vs $1.47B.",
+        "$WOOF Q3 2026 revenue: $1.46B vs $1.47B consensus (missed by $14.6M).",
+        "$WOOF Q3 2026 revenue $1.46B, missed by $14.6M.",
+        "revenue $1.46B vs $1.47B consensus (missed by $14.6M).",
+        "revenue $1.46B vs $1.47B (missed by $14.6M).",
+        "$WOOF missed Q3 2026 revenue estimates by $14.6M.",
+        "$WOOF missed the Q3 revenue consensus: $1.46B vs $1.47B.",
+        "$WOOF Q3 revenue: $1.46B vs $1.47B consensus (missed by $14.6M).",
+        "$WOOF Q3 revenue $1.46B, missed by $14.6M.",
+        "$WOOF missed Q3 revenue estimates by $14.6M.",
+        "$WOOF missed Q3 2026 estimates.",
+        "$WOOF missed Q3 estimates."
+      ],
+      "report_id": "woof-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-08",
+      "published_at": "2026-12-08T21:12:39.421563+00:00",
+      "tile_label": "Revenue miss",
+      "tile_state": "miss",
+      "results": {
+        "revenue": {
+          "reported": "$1.46B",
+          "consensus": "$1.47B",
+          "label": "Missed by $14.6M",
+          "verdict": "miss"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$0.00"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/WOOF/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for WOOF: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-08 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "WOOF"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results on Dec 8.",
+        "$WOOF (Petco Health and Wellness Company, Inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results on Dec 8.",
+        "$WOOF (Petco Health and Wellness Company, Inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results.",
+        "$WOOF published Q3 2026 results on Dec 8.",
+        "Q3 2026 results from $WOOF came out on Dec 8.",
+        "On Dec 8, $WOOF published Q3 2026 results.",
+        "$WOOF Q3 2026 revenue: $1.46B vs $1.47B consensus.",
+        "$WOOF reported Q3 2026 revenue of $1.46B vs $1.47B consensus.",
+        "$WOOF Q3 2026 revenue was $1.46B.",
+        "Q3 2026 revenue at $WOOF was $1.46B.",
+        "$WOOF Q3 2026 GAAP EPS: $0.00.",
+        "$WOOF reported Q3 2026 GAAP EPS of $0.00.",
+        "$WOOF Q3 2026 GAAP EPS was $0.00.",
+        "Q3 2026 GAAP EPS at $WOOF was $0.00."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-d07e43.a",
+          "fact": "earningsre-d07e43",
+          "variant": "a",
+          "text": "revenue came in below the $1.47B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-39974b.a",
+          "fact": "earningsre-39974b",
+          "variant": "a",
+          "text": "$WOOF missed the Q3 2026 revenue consensus: $1.46B vs $1.47B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-832d86.a",
+          "fact": "earningsre-832d86",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 revenue: $1.46B vs $1.47B consensus (missed by $14.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1c6ba4.a",
+          "fact": "earningsre-1c6ba4",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 revenue $1.46B, missed by $14.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-96a577.a",
+          "fact": "earningsre-96a577",
+          "variant": "a",
+          "text": "revenue $1.46B vs $1.47B consensus (missed by $14.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7c4659.a",
+          "fact": "earningsre-7c4659",
+          "variant": "a",
+          "text": "revenue $1.46B vs $1.47B (missed by $14.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3da506.a",
+          "fact": "earningsre-3da506",
+          "variant": "a",
+          "text": "$WOOF missed Q3 2026 revenue estimates by $14.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b5f6a9.a",
+          "fact": "earningsre-b5f6a9",
+          "variant": "a",
+          "text": "$WOOF missed the Q3 revenue consensus: $1.46B vs $1.47B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f542e8.a",
+          "fact": "earningsre-f542e8",
+          "variant": "a",
+          "text": "$WOOF Q3 revenue: $1.46B vs $1.47B consensus (missed by $14.6M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-90244e.a",
+          "fact": "earningsre-90244e",
+          "variant": "a",
+          "text": "$WOOF Q3 revenue $1.46B, missed by $14.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-01ded6.a",
+          "fact": "earningsre-01ded6",
+          "variant": "a",
+          "text": "$WOOF missed Q3 revenue estimates by $14.6M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0bb625.a",
+          "fact": "earningsre-0bb625",
+          "variant": "a",
+          "text": "$WOOF missed Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-49ee3c.a",
+          "fact": "earningsre-49ee3c",
+          "variant": "a",
+          "text": "$WOOF missed Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f01db.a",
+          "fact": "earningsre-7f01db",
+          "variant": "a",
+          "text": "Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-7f01db.h1",
+          "fact": "earningsre-7f01db",
+          "variant": "h1",
+          "text": "$WOOF (Petco Health and Wellness Company, Inc.) reported Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-7f01db.t",
+          "fact": "earningsre-7f01db",
+          "variant": "t",
+          "text": "On Dec 8, Petco Health and Wellness Company, Inc. ($WOOF) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$WOOF published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $WOOF came out on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 8, $WOOF published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 revenue: $1.46B vs $1.47B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$WOOF reported Q3 2026 revenue of $1.46B vs $1.47B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 revenue was $1.46B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $WOOF was $1.46B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 GAAP EPS: $0.00.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$WOOF reported Q3 2026 GAAP EPS of $0.00.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$WOOF Q3 2026 GAAP EPS was $0.00.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 GAAP EPS at $WOOF was $0.00.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "WOOF": [
+          [
+            "$",
+            1.46,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            1.47,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            14.6,
+            1,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-08-earnings-result-GLOO-5e3f78",
+      "type": "earnings_result",
+      "ticker": "GLOO",
+      "tickers": [
+        "GLOO"
+      ],
+      "name": "Gloo Holdings, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/gloo-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/GLOO?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-GLOO-5e3f78#earnings-history",
+      "allowed_numbers": [
+        "$60.7M",
+        "$55.1M",
+        "$5.63M",
+        "−$0.14",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Gloo Holdings, Inc. (GLOO) published Q3 2026 results on 2026-12-08: Revenue beat. Revenue $60.7M vs $55.1M consensus (Beat by $5.63M). GAAP EPS −$0.14.",
+      "dedupe_key": "report:gloo-2026-q3",
+      "claim_phrases": [
+        "revenue came in above the $55.1M consensus.",
+        "$GLOO beat the Q3 2026 revenue consensus: $60.7M vs $55.1M.",
+        "$GLOO Q3 2026 revenue: $60.7M vs $55.1M consensus (beat by $5.63M).",
+        "$GLOO Q3 2026 revenue $60.7M, beat by $5.63M.",
+        "revenue $60.7M vs $55.1M consensus (beat by $5.63M).",
+        "revenue $60.7M vs $55.1M (beat by $5.63M).",
+        "$GLOO beat Q3 2026 revenue estimates by $5.63M.",
+        "$GLOO beat the Q3 revenue consensus: $60.7M vs $55.1M.",
+        "$GLOO Q3 revenue: $60.7M vs $55.1M consensus (beat by $5.63M).",
+        "$GLOO Q3 revenue $60.7M, beat by $5.63M.",
+        "$GLOO beat Q3 revenue estimates by $5.63M.",
+        "$GLOO beat Q3 2026 estimates.",
+        "$GLOO beat Q3 estimates."
+      ],
+      "report_id": "gloo-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-08",
+      "published_at": "2026-12-08T21:10:48.080090+00:00",
+      "tile_label": "Revenue beat",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$60.7M",
+          "consensus": "$55.1M",
+          "label": "Beat by $5.63M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "−$0.14"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/GLOO/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for GLOO: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-08 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "GLOO"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Gloo Holdings, Inc. ($GLOO) published Q3 2026 results on Dec 8.",
+        "$GLOO (Gloo Holdings, Inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, Gloo Holdings, Inc. ($GLOO) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Gloo Holdings, Inc. ($GLOO) published Q3 2026 results on Dec 8.",
+        "$GLOO (Gloo Holdings, Inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, Gloo Holdings, Inc. ($GLOO) published Q3 2026 results.",
+        "$GLOO published Q3 2026 results on Dec 8.",
+        "Q3 2026 results from $GLOO came out on Dec 8.",
+        "On Dec 8, $GLOO published Q3 2026 results.",
+        "$GLOO Q3 2026 revenue: $60.7M vs $55.1M consensus.",
+        "$GLOO reported Q3 2026 revenue of $60.7M vs $55.1M consensus.",
+        "$GLOO Q3 2026 revenue was $60.7M.",
+        "Q3 2026 revenue at $GLOO was $60.7M.",
+        "$GLOO Q3 2026 GAAP EPS: −$0.14.",
+        "$GLOO reported Q3 2026 GAAP EPS of −$0.14.",
+        "$GLOO Q3 2026 GAAP EPS was −$0.14.",
+        "Q3 2026 GAAP EPS at $GLOO was −$0.14."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $55.1M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$GLOO beat the Q3 2026 revenue consensus: $60.7M vs $55.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 revenue: $60.7M vs $55.1M consensus (beat by $5.63M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 revenue $60.7M, beat by $5.63M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $60.7M vs $55.1M consensus (beat by $5.63M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $60.7M vs $55.1M (beat by $5.63M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$GLOO beat Q3 2026 revenue estimates by $5.63M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$GLOO beat the Q3 revenue consensus: $60.7M vs $55.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$GLOO Q3 revenue: $60.7M vs $55.1M consensus (beat by $5.63M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$GLOO Q3 revenue $60.7M, beat by $5.63M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$GLOO beat Q3 revenue estimates by $5.63M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$GLOO beat Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$GLOO beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Gloo Holdings, Inc. ($GLOO) published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$GLOO (Gloo Holdings, Inc.) reported Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 8, Gloo Holdings, Inc. ($GLOO) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$GLOO published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $GLOO came out on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 8, $GLOO published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 revenue: $60.7M vs $55.1M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$GLOO reported Q3 2026 revenue of $60.7M vs $55.1M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 revenue was $60.7M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $GLOO was $60.7M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 GAAP EPS: −$0.14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$GLOO reported Q3 2026 GAAP EPS of −$0.14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$GLOO Q3 2026 GAAP EPS was −$0.14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 GAAP EPS at $GLOO was −$0.14.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.14": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "GLOO": [
+          [
+            "$",
+            60.7,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            55.1,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            5.63,
+            2,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-08-earnings-result-LULU-0400d8",
+      "type": "earnings_result",
+      "ticker": "LULU",
+      "tickers": [
+        "LULU"
+      ],
+      "name": "lululemon athletica inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/LULU?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-LULU-0400d8#earnings-history",
+      "allowed_numbers": [
+        "$2.34B",
+        "$2.31B",
+        "$30.1M",
+        "$1.74",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "lululemon athletica inc. (LULU) published Q3 2026 results on 2026-12-08: Revenue beat. Revenue $2.34B vs $2.31B consensus (Beat by $30.1M). GAAP EPS $1.74.",
+      "dedupe_key": "report:lulu-2026-q3",
+      "claim_phrases": [
+        "revenue came in above the $2.31B consensus.",
+        "$LULU beat the Q3 2026 revenue consensus: $2.34B vs $2.31B.",
+        "$LULU Q3 2026 revenue: $2.34B vs $2.31B consensus (beat by $30.1M).",
+        "$LULU Q3 2026 revenue $2.34B, beat by $30.1M.",
+        "revenue $2.34B vs $2.31B consensus (beat by $30.1M).",
+        "revenue $2.34B vs $2.31B (beat by $30.1M).",
+        "$LULU beat Q3 2026 revenue estimates by $30.1M.",
+        "$LULU beat the Q3 revenue consensus: $2.34B vs $2.31B.",
+        "$LULU Q3 revenue: $2.34B vs $2.31B consensus (beat by $30.1M).",
+        "$LULU Q3 revenue $2.34B, beat by $30.1M.",
+        "$LULU beat Q3 revenue estimates by $30.1M.",
+        "$LULU beat Q3 2026 estimates.",
+        "$LULU beat Q3 estimates."
+      ],
+      "report_id": "lulu-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-08",
+      "published_at": "2026-12-08T21:10:46.899264+00:00",
+      "tile_label": "Revenue beat",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$2.34B",
+          "consensus": "$2.31B",
+          "label": "Beat by $30.1M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$1.74"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/LULU/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for LULU: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-08 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "LULU"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "lululemon athletica inc. ($LULU) published Q3 2026 results on Dec 8.",
+        "$LULU (lululemon athletica inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, lululemon athletica inc. ($LULU) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "lululemon athletica inc. ($LULU) published Q3 2026 results on Dec 8.",
+        "$LULU (lululemon athletica inc.) reported Q3 2026 results on Dec 8.",
+        "On Dec 8, lululemon athletica inc. ($LULU) published Q3 2026 results.",
+        "$LULU published Q3 2026 results on Dec 8.",
+        "Q3 2026 results from $LULU came out on Dec 8.",
+        "On Dec 8, $LULU published Q3 2026 results.",
+        "$LULU Q3 2026 revenue: $2.34B vs $2.31B consensus.",
+        "$LULU reported Q3 2026 revenue of $2.34B vs $2.31B consensus.",
+        "$LULU Q3 2026 revenue was $2.34B.",
+        "Q3 2026 revenue at $LULU was $2.34B.",
+        "$LULU Q3 2026 GAAP EPS: $1.74.",
+        "$LULU reported Q3 2026 GAAP EPS of $1.74.",
+        "$LULU Q3 2026 GAAP EPS was $1.74.",
+        "Q3 2026 GAAP EPS at $LULU was $1.74."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $2.31B consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$LULU beat the Q3 2026 revenue consensus: $2.34B vs $2.31B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$LULU Q3 2026 revenue: $2.34B vs $2.31B consensus (beat by $30.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$LULU Q3 2026 revenue $2.34B, beat by $30.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $2.34B vs $2.31B consensus (beat by $30.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $2.34B vs $2.31B (beat by $30.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$LULU beat Q3 2026 revenue estimates by $30.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$LULU beat the Q3 revenue consensus: $2.34B vs $2.31B.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$LULU Q3 revenue: $2.34B vs $2.31B consensus (beat by $30.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$LULU Q3 revenue $2.34B, beat by $30.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$LULU beat Q3 revenue estimates by $30.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$LULU beat Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$LULU beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-9cbd12.a",
+          "fact": "earningsre-9cbd12",
+          "variant": "a",
+          "text": "lululemon athletica inc. ($LULU) published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-9cbd12.h1",
+          "fact": "earningsre-9cbd12",
+          "variant": "h1",
+          "text": "$LULU (lululemon athletica inc.) reported Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-9cbd12.t",
+          "fact": "earningsre-9cbd12",
+          "variant": "t",
+          "text": "On Dec 8, lululemon athletica inc. ($LULU) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$LULU published Q3 2026 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $LULU came out on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 8, $LULU published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$LULU Q3 2026 revenue: $2.34B vs $2.31B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$LULU reported Q3 2026 revenue of $2.34B vs $2.31B consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$LULU Q3 2026 revenue was $2.34B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $LULU was $2.34B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$LULU Q3 2026 GAAP EPS: $1.74.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$LULU reported Q3 2026 GAAP EPS of $1.74.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$LULU Q3 2026 GAAP EPS was $1.74.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 GAAP EPS at $LULU was $1.74.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "LULU": [
+          [
+            "$",
+            2.34,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            2.31,
+            2,
+            1000000000.0,
+            0
+          ],
+          [
+            "$",
+            30.1,
+            1,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-08-earnings-result-BRZE-aae576",
+      "type": "earnings_result",
+      "ticker": "BRZE",
+      "tickers": [
+        "BRZE"
+      ],
+      "name": "Braze, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/a20261031-brazeincxq327ear.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/BRZE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-BRZE-aae576#earnings-history",
+      "allowed_numbers": [
+        "$237M",
+        "$230M",
+        "$6.85M",
+        "$0.17",
+        "$0.14",
+        "$0.03",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Braze, Inc. (BRZE) published Q3 2027 results on 2026-12-08: Beat estimates. Revenue $237M vs $230M consensus (Beat by $6.85M). Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted $0.17 vs $0.14 consensus (Beat by $0.03).",
+      "dedupe_key": "report:brze-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $230M consensus.",
+        "$BRZE beat the Q3 2027 revenue consensus: $237M vs $230M.",
+        "$BRZE Q3 2027 revenue: $237M vs $230M consensus (beat by $6.85M).",
+        "$BRZE Q3 2027 revenue $237M, beat by $6.85M.",
+        "revenue $237M vs $230M consensus (beat by $6.85M).",
+        "revenue $237M vs $230M (beat by $6.85M).",
+        "$BRZE beat Q3 2027 revenue estimates by $6.85M.",
+        "$BRZE beat the Q3 revenue consensus: $237M vs $230M.",
+        "$BRZE Q3 revenue: $237M vs $230M consensus (beat by $6.85M).",
+        "$BRZE Q3 revenue $237M, beat by $6.85M.",
+        "$BRZE beat Q3 revenue estimates by $6.85M.",
+        "EPS came in above the $0.14 consensus.",
+        "$BRZE beat the Q3 2027 EPS consensus: $0.17 vs $0.14.",
+        "$BRZE Q3 2027 EPS: $0.17 vs $0.14 consensus (beat by $0.03).",
+        "$BRZE Q3 2027 EPS $0.17, beat by $0.03.",
+        "EPS $0.17 vs $0.14 consensus (beat by $0.03).",
+        "EPS $0.17 vs $0.14 (beat by $0.03).",
+        "$BRZE beat Q3 2027 EPS estimates by $0.03.",
+        "$BRZE beat the Q3 EPS consensus: $0.17 vs $0.14.",
+        "$BRZE Q3 EPS: $0.17 vs $0.14 consensus (beat by $0.03).",
+        "$BRZE Q3 EPS $0.17, beat by $0.03.",
+        "$BRZE beat Q3 EPS estimates by $0.03.",
+        "$BRZE beat Q3 2027 estimates.",
+        "$BRZE beat Q3 estimates."
+      ],
+      "report_id": "brze-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-12-08",
+      "published_at": "2026-12-08T21:08:38.989870+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$237M",
+          "consensus": "$230M",
+          "label": "Beat by $6.85M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted",
+          "reported": "$0.17",
+          "consensus": "$0.14",
+          "label": "Beat by $0.03",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/BRZE/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for BRZE: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-08 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "BRZE"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Braze, Inc. ($BRZE) published Q3 2027 results on Dec 8.",
+        "$BRZE (Braze, Inc.) reported Q3 2027 results on Dec 8.",
+        "On Dec 8, Braze, Inc. ($BRZE) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Braze, Inc. ($BRZE) published Q3 2027 results on Dec 8.",
+        "$BRZE (Braze, Inc.) reported Q3 2027 results on Dec 8.",
+        "On Dec 8, Braze, Inc. ($BRZE) published Q3 2027 results.",
+        "$BRZE published Q3 2027 results on Dec 8.",
+        "Q3 2027 results from $BRZE came out on Dec 8.",
+        "On Dec 8, $BRZE published Q3 2027 results.",
+        "$BRZE Q3 2027 revenue: $237M vs $230M consensus.",
+        "$BRZE reported Q3 2027 revenue of $237M vs $230M consensus.",
+        "$BRZE Q3 2027 revenue was $237M.",
+        "Q3 2027 revenue at $BRZE was $237M.",
+        "$BRZE Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted: $0.17 vs $0.14 consensus.",
+        "$BRZE reported Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted of $0.17 vs $0.14 consensus.",
+        "$BRZE Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted was $0.17.",
+        "Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted at $BRZE was $0.17."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $230M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$BRZE beat the Q3 2027 revenue consensus: $237M vs $230M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 revenue: $237M vs $230M consensus (beat by $6.85M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 revenue $237M, beat by $6.85M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $237M vs $230M consensus (beat by $6.85M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $237M vs $230M (beat by $6.85M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$BRZE beat Q3 2027 revenue estimates by $6.85M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$BRZE beat the Q3 revenue consensus: $237M vs $230M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$BRZE Q3 revenue: $237M vs $230M consensus (beat by $6.85M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$BRZE Q3 revenue $237M, beat by $6.85M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$BRZE beat Q3 revenue estimates by $6.85M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $0.14 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$BRZE beat the Q3 2027 EPS consensus: $0.17 vs $0.14.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 EPS: $0.17 vs $0.14 consensus (beat by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 EPS $0.17, beat by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $0.17 vs $0.14 consensus (beat by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $0.17 vs $0.14 (beat by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$BRZE beat Q3 2027 EPS estimates by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$BRZE beat the Q3 EPS consensus: $0.17 vs $0.14.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$BRZE Q3 EPS: $0.17 vs $0.14 consensus (beat by $0.03).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$BRZE Q3 EPS $0.17, beat by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$BRZE beat Q3 EPS estimates by $0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$BRZE beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$BRZE beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Braze, Inc. ($BRZE) published Q3 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$BRZE (Braze, Inc.) reported Q3 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 8, Braze, Inc. ($BRZE) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$BRZE published Q3 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $BRZE came out on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 8, $BRZE published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 revenue: $237M vs $230M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$BRZE reported Q3 2027 revenue of $237M vs $230M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 revenue was $237M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $BRZE was $237M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0bc596.a",
+          "fact": "earningsre-0bc596",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted: $0.17 vs $0.14 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0bc596.h1",
+          "fact": "earningsre-0bc596",
+          "variant": "h1",
+          "text": "$BRZE reported Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted of $0.17 vs $0.14 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-570a37.a",
+          "fact": "earningsre-570a37",
+          "variant": "a",
+          "text": "$BRZE Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted was $0.17.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-570a37.h1",
+          "fact": "earningsre-570a37",
+          "variant": "h1",
+          "text": "Q3 2027 Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted at $BRZE was $0.17.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "BRZE": [
+          [
+            "$",
+            0.17,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.14,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.03,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            237.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            230.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            6.85,
+            2,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-08-earnings-result-WLY-3ac1a1",
+      "type": "earnings_result",
+      "ticker": "WLY",
+      "tickers": [
+        "WLY"
+      ],
+      "name": "John Wiley & Sons, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-08",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/WLY?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-WLY-3ac1a1#earnings-history",
+      "allowed_numbers": [
+        "$457M",
+        "$448M",
+        "$9.49M",
+        "$1.19",
+        "$1.24",
+        "$0.05",
+        "Q2 2027",
+        "Q2",
+        "FY2027",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "John Wiley & Sons, Inc. (WLY) published Q2 2027 results on 2026-12-08: Mixed vs estimates. Revenue $457M vs $448M consensus (Beat by $9.49M). Non-GAAP Adjusted Earnings Per Share - Diluted $1.19 vs $1.24 consensus (Missed by $0.05).",
+      "dedupe_key": "report:wly-2027-q2",
+      "claim_phrases": [
+        "revenue came in above the $448M consensus.",
+        "$WLY beat the Q2 2027 revenue consensus: $457M vs $448M.",
+        "$WLY Q2 2027 revenue: $457M vs $448M consensus (beat by $9.49M).",
+        "$WLY Q2 2027 revenue $457M, beat by $9.49M.",
+        "revenue $457M vs $448M consensus (beat by $9.49M).",
+        "revenue $457M vs $448M (beat by $9.49M).",
+        "$WLY beat Q2 2027 revenue estimates by $9.49M.",
+        "$WLY beat the Q2 revenue consensus: $457M vs $448M.",
+        "$WLY Q2 revenue: $457M vs $448M consensus (beat by $9.49M).",
+        "$WLY Q2 revenue $457M, beat by $9.49M.",
+        "$WLY beat Q2 revenue estimates by $9.49M.",
+        "EPS came in below the $1.24 consensus.",
+        "$WLY missed the Q2 2027 EPS consensus: $1.19 vs $1.24.",
+        "$WLY Q2 2027 EPS: $1.19 vs $1.24 consensus (missed by $0.05).",
+        "$WLY Q2 2027 EPS $1.19, missed by $0.05.",
+        "EPS $1.19 vs $1.24 consensus (missed by $0.05).",
+        "EPS $1.19 vs $1.24 (missed by $0.05).",
+        "$WLY missed Q2 2027 EPS estimates by $0.05.",
+        "$WLY missed the Q2 EPS consensus: $1.19 vs $1.24.",
+        "$WLY Q2 EPS: $1.19 vs $1.24 consensus (missed by $0.05).",
+        "$WLY Q2 EPS $1.19, missed by $0.05.",
+        "$WLY missed Q2 EPS estimates by $0.05."
+      ],
+      "report_id": "wly-2027-q2",
+      "fiscal_label": "Q2 2027",
+      "release_date": "2026-12-08",
+      "published_at": "2026-12-08T21:00:51.076111+00:00",
+      "tile_label": "Mixed vs estimates",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$457M",
+          "consensus": "$448M",
+          "label": "Beat by $9.49M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Non-GAAP Adjusted Earnings Per Share - Diluted",
+          "reported": "$1.19",
+          "consensus": "$1.24",
+          "label": "Missed by $0.05",
+          "verdict": "miss"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/WLY/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for WLY: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-08 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "WLY"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "John Wiley & Sons, Inc. ($WLY) published Q2 2027 results on Dec 8.",
+        "$WLY (John Wiley & Sons, Inc.) reported Q2 2027 results on Dec 8.",
+        "On Dec 8, John Wiley & Sons, Inc. ($WLY) published Q2 2027 results."
+      ],
+      "fact_phrases": [
+        "John Wiley & Sons, Inc. ($WLY) published Q2 2027 results on Dec 8.",
+        "$WLY (John Wiley & Sons, Inc.) reported Q2 2027 results on Dec 8.",
+        "On Dec 8, John Wiley & Sons, Inc. ($WLY) published Q2 2027 results.",
+        "$WLY published Q2 2027 results on Dec 8.",
+        "Q2 2027 results from $WLY came out on Dec 8.",
+        "On Dec 8, $WLY published Q2 2027 results.",
+        "$WLY Q2 2027 revenue: $457M vs $448M consensus.",
+        "$WLY reported Q2 2027 revenue of $457M vs $448M consensus.",
+        "$WLY Q2 2027 revenue was $457M.",
+        "Q2 2027 revenue at $WLY was $457M.",
+        "$WLY Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted: $1.19 vs $1.24 consensus.",
+        "$WLY reported Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted of $1.19 vs $1.24 consensus.",
+        "$WLY Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted was $1.19.",
+        "Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted at $WLY was $1.19."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $448M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$WLY beat the Q2 2027 revenue consensus: $457M vs $448M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$WLY Q2 2027 revenue: $457M vs $448M consensus (beat by $9.49M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$WLY Q2 2027 revenue $457M, beat by $9.49M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $457M vs $448M consensus (beat by $9.49M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $457M vs $448M (beat by $9.49M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$WLY beat Q2 2027 revenue estimates by $9.49M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$WLY beat the Q2 revenue consensus: $457M vs $448M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$WLY Q2 revenue: $457M vs $448M consensus (beat by $9.49M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$WLY Q2 revenue $457M, beat by $9.49M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$WLY beat Q2 revenue estimates by $9.49M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
+          "variant": "a",
+          "text": "EPS came in below the $1.24 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3982e5.a",
+          "fact": "earningsre-3982e5",
+          "variant": "a",
+          "text": "$WLY missed the Q2 2027 EPS consensus: $1.19 vs $1.24.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-cf8f92.a",
+          "fact": "earningsre-cf8f92",
+          "variant": "a",
+          "text": "$WLY Q2 2027 EPS: $1.19 vs $1.24 consensus (missed by $0.05).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1ed72e.a",
+          "fact": "earningsre-1ed72e",
+          "variant": "a",
+          "text": "$WLY Q2 2027 EPS $1.19, missed by $0.05.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
+          "variant": "a",
+          "text": "EPS $1.19 vs $1.24 consensus (missed by $0.05).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS $1.19 vs $1.24 (missed by $0.05).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-54e1d8.a",
+          "fact": "earningsre-54e1d8",
+          "variant": "a",
+          "text": "$WLY missed Q2 2027 EPS estimates by $0.05.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-355c5f.a",
+          "fact": "earningsre-355c5f",
+          "variant": "a",
+          "text": "$WLY missed the Q2 EPS consensus: $1.19 vs $1.24.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-83f6a0.a",
+          "fact": "earningsre-83f6a0",
+          "variant": "a",
+          "text": "$WLY Q2 EPS: $1.19 vs $1.24 consensus (missed by $0.05).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d4f8ff.a",
+          "fact": "earningsre-d4f8ff",
+          "variant": "a",
+          "text": "$WLY Q2 EPS $1.19, missed by $0.05.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4ffa7a.a",
+          "fact": "earningsre-4ffa7a",
+          "variant": "a",
+          "text": "$WLY missed Q2 EPS estimates by $0.05.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-aa39fc.a",
+          "fact": "earningsre-aa39fc",
+          "variant": "a",
+          "text": "John Wiley & Sons, Inc. ($WLY) published Q2 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-aa39fc.h1",
+          "fact": "earningsre-aa39fc",
+          "variant": "h1",
+          "text": "$WLY (John Wiley & Sons, Inc.) reported Q2 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-aa39fc.t",
+          "fact": "earningsre-aa39fc",
+          "variant": "t",
+          "text": "On Dec 8, John Wiley & Sons, Inc. ($WLY) published Q2 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$WLY published Q2 2027 results on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q2 2027 results from $WLY came out on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 8, $WLY published Q2 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$WLY Q2 2027 revenue: $457M vs $448M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$WLY reported Q2 2027 revenue of $457M vs $448M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$WLY Q2 2027 revenue was $457M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q2 2027 revenue at $WLY was $457M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6754c4.a",
+          "fact": "earningsre-6754c4",
+          "variant": "a",
+          "text": "$WLY Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted: $1.19 vs $1.24 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6754c4.h1",
+          "fact": "earningsre-6754c4",
+          "variant": "h1",
+          "text": "$WLY reported Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted of $1.19 vs $1.24 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-2a2603.a",
+          "fact": "earningsre-2a2603",
+          "variant": "a",
+          "text": "$WLY Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted was $1.19.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-2a2603.h1",
+          "fact": "earningsre-2a2603",
+          "variant": "h1",
+          "text": "Q2 2027 Non-GAAP Adjusted Earnings Per Share - Diluted at $WLY was $1.19.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "WLY": [
+          [
+            "$",
+            457.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            448.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            9.49,
+            2,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            1.19,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            1.24,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.05,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-08-earnings-result-YEXT-ffac98",
       "type": "earnings_result",
       "ticker": "YEXT",
@@ -13629,304 +16195,6 @@
             "$",
             126.0,
             0,
-            1000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-08-earnings-result-VIRC-4f3f87",
-      "type": "earnings_result",
-      "ticker": "VIRC",
-      "tickers": [
-        "VIRC"
-      ],
-      "name": "Virco Mfg. Corporation",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-07",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/VIRC?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-08-earnings-result-VIRC-4f3f87#earnings-history",
-      "allowed_numbers": [
-        "$46.7M",
-        "$49.5M",
-        "$2.76M",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-07",
-        "Dec 7, 2026",
-        "Dec 7"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Virco Mfg. Corporation (VIRC) published Q3 2026 results on 2026-12-07: Revenue miss. Revenue $46.7M vs $49.5M consensus (Missed by $2.76M).",
-      "dedupe_key": "report:virc-2026-q3",
-      "claim_phrases": [
-        "revenue came in below the $49.5M consensus.",
-        "$VIRC missed the Q3 2026 revenue consensus: $46.7M vs $49.5M.",
-        "$VIRC Q3 2026 revenue: $46.7M vs $49.5M consensus (missed by $2.76M).",
-        "$VIRC Q3 2026 revenue $46.7M, missed by $2.76M.",
-        "revenue $46.7M vs $49.5M consensus (missed by $2.76M).",
-        "revenue $46.7M vs $49.5M (missed by $2.76M).",
-        "$VIRC missed Q3 2026 revenue estimates by $2.76M.",
-        "$VIRC missed the Q3 revenue consensus: $46.7M vs $49.5M.",
-        "$VIRC Q3 revenue: $46.7M vs $49.5M consensus (missed by $2.76M).",
-        "$VIRC Q3 revenue $46.7M, missed by $2.76M.",
-        "$VIRC missed Q3 revenue estimates by $2.76M.",
-        "$VIRC missed Q3 2026 estimates.",
-        "$VIRC missed Q3 estimates."
-      ],
-      "report_id": "virc-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-07",
-      "published_at": "2026-12-07T21:00:39.642780+00:00",
-      "tile_label": "Revenue miss",
-      "tile_state": "miss",
-      "results": {
-        "revenue": {
-          "reported": "$46.7M",
-          "consensus": "$49.5M",
-          "label": "Missed by $2.76M",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/VIRC/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for VIRC: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-07 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "VIRC"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Virco Mfg. Corporation ($VIRC) published Q3 2026 results on Dec 7.",
-        "$VIRC (Virco Mfg. Corporation) reported Q3 2026 results on Dec 7.",
-        "On Dec 7, Virco Mfg. Corporation ($VIRC) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Virco Mfg. Corporation ($VIRC) published Q3 2026 results on Dec 7.",
-        "$VIRC (Virco Mfg. Corporation) reported Q3 2026 results on Dec 7.",
-        "On Dec 7, Virco Mfg. Corporation ($VIRC) published Q3 2026 results.",
-        "$VIRC published Q3 2026 results on Dec 7.",
-        "Q3 2026 results from $VIRC came out on Dec 7.",
-        "On Dec 7, $VIRC published Q3 2026 results.",
-        "$VIRC Q3 2026 revenue: $46.7M vs $49.5M consensus.",
-        "$VIRC reported Q3 2026 revenue of $46.7M vs $49.5M consensus.",
-        "$VIRC Q3 2026 revenue was $46.7M.",
-        "Q3 2026 revenue at $VIRC was $46.7M."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-d07e43.a",
-          "fact": "earningsre-d07e43",
-          "variant": "a",
-          "text": "revenue came in below the $49.5M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-39974b.a",
-          "fact": "earningsre-39974b",
-          "variant": "a",
-          "text": "$VIRC missed the Q3 2026 revenue consensus: $46.7M vs $49.5M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-832d86.a",
-          "fact": "earningsre-832d86",
-          "variant": "a",
-          "text": "$VIRC Q3 2026 revenue: $46.7M vs $49.5M consensus (missed by $2.76M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1c6ba4.a",
-          "fact": "earningsre-1c6ba4",
-          "variant": "a",
-          "text": "$VIRC Q3 2026 revenue $46.7M, missed by $2.76M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a577.a",
-          "fact": "earningsre-96a577",
-          "variant": "a",
-          "text": "revenue $46.7M vs $49.5M consensus (missed by $2.76M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7c4659.a",
-          "fact": "earningsre-7c4659",
-          "variant": "a",
-          "text": "revenue $46.7M vs $49.5M (missed by $2.76M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3da506.a",
-          "fact": "earningsre-3da506",
-          "variant": "a",
-          "text": "$VIRC missed Q3 2026 revenue estimates by $2.76M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b5f6a9.a",
-          "fact": "earningsre-b5f6a9",
-          "variant": "a",
-          "text": "$VIRC missed the Q3 revenue consensus: $46.7M vs $49.5M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f542e8.a",
-          "fact": "earningsre-f542e8",
-          "variant": "a",
-          "text": "$VIRC Q3 revenue: $46.7M vs $49.5M consensus (missed by $2.76M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-90244e.a",
-          "fact": "earningsre-90244e",
-          "variant": "a",
-          "text": "$VIRC Q3 revenue $46.7M, missed by $2.76M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-01ded6.a",
-          "fact": "earningsre-01ded6",
-          "variant": "a",
-          "text": "$VIRC missed Q3 revenue estimates by $2.76M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0bb625.a",
-          "fact": "earningsre-0bb625",
-          "variant": "a",
-          "text": "$VIRC missed Q3 2026 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-49ee3c.a",
-          "fact": "earningsre-49ee3c",
-          "variant": "a",
-          "text": "$VIRC missed Q3 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Virco Mfg. Corporation ($VIRC) published Q3 2026 results on Dec 7.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$VIRC (Virco Mfg. Corporation) reported Q3 2026 results on Dec 7.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 7, Virco Mfg. Corporation ($VIRC) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$VIRC published Q3 2026 results on Dec 7.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $VIRC came out on Dec 7.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 7, $VIRC published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$VIRC Q3 2026 revenue: $46.7M vs $49.5M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$VIRC reported Q3 2026 revenue of $46.7M vs $49.5M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$VIRC Q3 2026 revenue was $46.7M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $VIRC was $46.7M.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "VIRC": [
-          [
-            "$",
-            46.7,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            49.5,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            2.76,
-            2,
             1000000.0,
             0
           ]
