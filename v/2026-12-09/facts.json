@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T16:00:03Z",
-  "as_of": "2026-12-09T16:00:03Z",
+  "generated_at": "2026-12-09T18:30:02Z",
+  "as_of": "2026-12-09T18:30:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -874,7 +874,7 @@
     "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
   },
   "counts": {
-    "congress_trade": 6,
+    "congress_trade": 8,
     "form4_buy": 2,
     "earnings_result": 13,
     "earnings_upcoming": 14,
@@ -885,7 +885,7 @@
     "ptr_summary": 0,
     "market_move": 0,
     "mega_mover": 2,
-    "congress_flow": 0,
+    "congress_flow": 1,
     "insider_flow": 0,
     "reddit_buzz": 0,
     "earnings_week_preview": 0,
@@ -895,21 +895,20 @@
     "basket_week": 0
   },
   "reasons": {
-    "ptr_summary": "2 member summary(ies) lost to a higher-ranked congress_trade of the same filer (left_out.per_filer_cap)",
+    "ptr_summary": "4 member summary(ies) lost to a higher-ranked congress_trade of the same filer (left_out.per_filer_cap)",
     "picks_ready": "the published list (2026-12-08) expires 2026-12-09T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
     "market_move": "|move| 0.60% < 0.75% (a quiet day: no market-day post)",
     "sector_rotation": "day: best minus worst sector 2.4 pp < 3.0 pp; week: the session is not a Friday",
     "breadth_day": "advancers:decliners 1.20 < 2.0 and no divergence (cap-weighted +0.60%, median +0.12%)",
     "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
     "reddit_buzz": "the most unusual, $MSFT, is 1.8x usual (< 3.0x; 2.0x for a top-20 name)",
-    "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "earnings_week_preview": "built on Sunday and Monday facts only"
   },
   "left_out": {
     "congress_trade": {
       "rows_read": 50,
-      "out_of_window": 33,
+      "out_of_window": 8,
       "not_congress": 0,
       "other_side": 0,
       "late_filing_over_90d": 0,
@@ -920,7 +919,7 @@
       "no_official_source": 0
     },
     "ptr_summary": {
-      "members_filing_dates": 6,
+      "members_filing_dates": 8,
       "single_item": 4
     },
     "ptr_summary_incomplete": {
@@ -930,15 +929,15 @@
       "reasons": []
     },
     "per_filer_cap": {
-      "dropped": 11,
-      "filers": 6,
-      "dropped_congress_trade": 9,
-      "dropped_ptr_summary": 2
+      "dropped": 28,
+      "filers": 8,
+      "dropped_congress_trade": 24,
+      "dropped_ptr_summary": 4
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 15,
-      "below_minimum": 11,
+      "filings_passing_filters": 16,
+      "below_minimum": 12,
       "not_open_market": 0,
       "no_sec_index": 0
     },
@@ -965,7 +964,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 33,
+      "tickers_in_items": 35,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -979,7 +978,7 @@
     "market": {
       "market_session": "2026-12-08",
       "priced_cap_share": 0.9784635398297636,
-      "flows_as_of": "2026-12-09T16:00:18.385221+00:00"
+      "flows_as_of": "2026-12-09T18:30:18.816046+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -991,15 +990,15 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 75
+        "angles_dropped": 82
       },
       "top8": {
         "stale": 5,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
-        "repeat": 9,
-        "ranked_below": 24,
+        "repeat": 7,
+        "ranked_below": 29,
         "pillars": 3
       }
     }
@@ -1018,11 +1017,11 @@
   "market_state": {
     "session_date": "2026-12-08",
     "congress_top5": [
+      "NVDA",
       "ACN",
       "PG",
-      "NVDA",
-      "CVS",
-      "LLY"
+      "MSFT",
+      "AMZN"
     ],
     "insider_sell_top5": [
       "ANT",
@@ -1036,8 +1035,316 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 30,
+  "api_requests": 31,
   "items": [
+    {
+      "item_id": "2026-12-09-congress-flow-NVDA-5c5523",
+      "type": "congress_flow",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA",
+        "ACN",
+        "PG"
+      ],
+      "name": "NVIDIA Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/congress-trades?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-congress-flow-NVDA-5c5523",
+      "allowed_numbers": [
+        "12",
+        "7",
+        "5",
+        "159",
+        "246",
+        "215",
+        "33",
+        "30",
+        "9",
+        "2",
+        "500",
+        "2026-11-09",
+        "Nov 9, 2026",
+        "Nov 9",
+        "2026-12-09",
+        "Dec 9, 2026",
+        "Dec 9",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "1.5"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Nov 9 to Dec 8, by disclosure): 12 trades by 7 members, 7 buys and 5 sells. All members: 159 buys, 246 sells in 215 tickers by 33 members. Also busy: $ACN 9 trades, $PG 9 trades.",
+      "dedupe_key": "congress_flow:2026-12-08:NVDA",
+      "claim_phrases": [
+        "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (12 trades).",
+        "In Congress over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks (12 trades).",
+        "Over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks in Congress (12 trades)."
+      ],
+      "pillar": "P3",
+      "window": {
+        "from": "2026-11-09",
+        "to": "2026-12-09",
+        "days": 30
+      },
+      "totals": {
+        "buys": 159,
+        "sells": 246,
+        "members": 33,
+        "tickers": 215
+      },
+      "leader": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "sector": "Technology",
+        "trades": 12,
+        "members": 7,
+        "buys": 7,
+        "sells": 5
+      },
+      "others": [
+        {
+          "ticker": "ACN",
+          "name": "Accenture plc",
+          "sector": "Technology",
+          "trades": 9,
+          "members": 2,
+          "buys": 4,
+          "sells": 5
+        },
+        {
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "Consumer Defensive",
+          "trades": 9,
+          "members": 5,
+          "buys": 5,
+          "sells": 4
+        }
+      ],
+      "angles": [
+        "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (12 trades).",
+        "Congress disclosed 246 sells and 159 buys over 30 days.",
+        "Members of Congress disclosed 12 trades in $NVDA over 30 days: 7 buys and 5 sells by 7 members."
+      ],
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "led",
+            "biggest"
+          ],
+          "subjects": [
+            "NVDA"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "trades",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "trad",
+          "says": "$NVDA was the most-traded 500-largest stock in Congress over 30 days (by trades)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "market_cap_usd": 3160117907536.25,
+      "magnitude": 3.0,
+      "trigger": "$MSFT, $AMZN entered the top 5",
+      "top5": [
+        "NVDA",
+        "ACN",
+        "PG",
+        "MSFT",
+        "AMZN"
+      ],
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "card": {
+        "panel": "congress",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-09/cards/market-congress-2026-12-08-adf05745-b5f72103.png",
+        "live_url": "https://www.rapidtradeview.trade/market/card/congress",
+        "date": "2026-12-08",
+        "fingerprint": "adf05745",
+        "file": "market-congress-2026-12-08-adf05745.png",
+        "sha256": "e6ac1a0546b50a4169ed318a3dc0fd39cbe47f4bf29ed79a62ea8866f8ce11b7"
+      },
+      "media": [
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-09/cards/market-congress-2026-12-08-adf05745-b5f72103.png",
+          "kind": "image",
+          "alt": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Nov 9 to Dec 8, by disclosure): 12 trades by 7 members, 7 buys and 5 sells. All members: 159 buys, 246 sells in 215 tickers by 33 members. Also busy: $ACN 9 trades, $PG 9 trades."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "NVDA": "Technology",
+        "ACN": "Technology",
+        "PG": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation",
+        "ACN": "Accenture plc",
+        "PG": "The Procter & Gamble Company"
+      },
+      "fact_phrases": [
+        "Members of Congress disclosed 12 trades in $NVDA over 30 days: 7 buys and 5 sells by 7 members.",
+        "7 members of Congress disclosed 12 trades in $NVDA over 30 days: 7 buys and 5 sells.",
+        "Over 30 days, $NVDA drew 12 trades from 7 members of Congress: 7 buys and 5 sells.",
+        "7 members of Congress disclosed trades in $NVDA over 30 days.",
+        "Over 30 days, 7 members of Congress disclosed trades in $NVDA.",
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days, in 215 tickers.",
+        "Over 30 days, members of Congress disclosed 159 buys and 246 sells in 215 tickers.",
+        "Congress disclosed 246 sells and 159 buys over 30 days.",
+        "Over 30 days, Congress disclosed 246 sells and 159 buys.",
+        "Members of Congress disclosed 9 trades in $ACN over 30 days.",
+        "Over 30 days, members of Congress disclosed 9 trades in $ACN.",
+        "Members of Congress disclosed 9 trades in $PG over 30 days.",
+        "Over 30 days, members of Congress disclosed 9 trades in $PG."
+      ],
+      "phrasings": [
+        {
+          "id": "congressfl-cdd42b.a",
+          "fact": "congressfl-cdd42b",
+          "variant": "a",
+          "text": "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (12 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-cdd42b.h1",
+          "fact": "congressfl-cdd42b",
+          "variant": "h1",
+          "text": "In Congress over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks (12 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-cdd42b.t",
+          "fact": "congressfl-cdd42b",
+          "variant": "t",
+          "text": "Over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks in Congress (12 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-10cf3f.a",
+          "fact": "congressfl-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 12 trades in $NVDA over 30 days: 7 buys and 5 sells by 7 members.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-10cf3f.h1",
+          "fact": "congressfl-10cf3f",
+          "variant": "h1",
+          "text": "7 members of Congress disclosed 12 trades in $NVDA over 30 days: 7 buys and 5 sells.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-10cf3f.h2",
+          "fact": "congressfl-10cf3f",
+          "variant": "h2",
+          "text": "Over 30 days, $NVDA drew 12 trades from 7 members of Congress: 7 buys and 5 sells.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-b482a8.a",
+          "fact": "congressfl-b482a8",
+          "variant": "a",
+          "text": "7 members of Congress disclosed trades in $NVDA over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-b482a8.t",
+          "fact": "congressfl-b482a8",
+          "variant": "t",
+          "text": "Over 30 days, 7 members of Congress disclosed trades in $NVDA.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-c951da.a",
+          "fact": "congressfl-c951da",
+          "variant": "a",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days, in 215 tickers.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-c951da.h1",
+          "fact": "congressfl-c951da",
+          "variant": "h1",
+          "text": "Over 30 days, members of Congress disclosed 159 buys and 246 sells in 215 tickers.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-93e602.a",
+          "fact": "congressfl-93e602",
+          "variant": "a",
+          "text": "Congress disclosed 246 sells and 159 buys over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-93e602.t",
+          "fact": "congressfl-93e602",
+          "variant": "t",
+          "text": "Over 30 days, Congress disclosed 246 sells and 159 buys.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.a",
+          "fact": "congressfl-f9b626",
+          "variant": "a",
+          "text": "Members of Congress disclosed 9 trades in $ACN over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.t",
+          "fact": "congressfl-f9b626",
+          "variant": "t",
+          "text": "Over 30 days, members of Congress disclosed 9 trades in $ACN.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.a",
+          "fact": "congressfl-f9b626",
+          "variant": "a",
+          "text": "Members of Congress disclosed 9 trades in $PG over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.t",
+          "fact": "congressfl-f9b626",
+          "variant": "t",
+          "text": "Over 30 days, members of Congress disclosed 9 trades in $PG.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "rank": 13.0,
+      "rank_why": "congress_flow 4; mega cap $3160.12B +4; magnitude (market) +3; today 2026-12-09 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
     {
       "item_id": "2026-12-09-form4-buy-GLXY-c7ebab",
       "type": "form4_buy",
@@ -1091,10 +1398,10 @@
       "in_500": false,
       "context_numbers": [
         "$15.5B",
-        "$806M",
-        "+$806M",
-        "$806.5M",
-        "+$806.5M",
+        "$808M",
+        "+$808M",
+        "$807.6M",
+        "+$807.6M",
         "$7.3B",
         "+$7.3B",
         "$7B",
@@ -1116,10 +1423,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$806M",
-            "+$806M",
-            "$806.5M",
-            "+$806.5M",
+            "$808M",
+            "+$808M",
+            "$807.6M",
+            "+$807.6M",
             "$7.3B",
             "+$7.3B",
             "$7B",
@@ -1135,7 +1442,7 @@
       "context": {
         "market_cap": "$15.5B",
         "insiders_30d": {
-          "bought": "$806M",
+          "bought": "$808M",
           "sold": "$7.3B",
           "days": 30
         }
@@ -1159,9 +1466,9 @@
         "On a Form 4 filed Dec 8, Michael Novogratz (Chief Executive Officer at Galaxy Digital) reported an open-market purchase of $GLXY totaling $4.02M.",
         "Michael Novogratz's $GLXY purchase was traded Dec 8 and reported on a Form 4 filed Dec 8.",
         "Traded Dec 8, Michael Novogratz's $GLXY purchase was reported on a Form 4 filed Dec 8.",
-        "Officers and directors reported $806M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $806M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $806M of open-market buys and $7.3B of open-market sells."
+        "Officers and directors reported $808M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $808M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $808M of open-market buys and $7.3B of open-market sells."
       ],
       "phrasings": [
         {
@@ -1259,28 +1566,28 @@
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $806M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $808M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $806M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $808M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $806M of open-market buys and $7.3B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $808M of open-market buys and $7.3B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "$806M": "+",
-          "$806.5M": "+",
+          "$808M": "+",
+          "$807.6M": "+",
           "$7.3B": "+",
           "$7B": "+"
         },
@@ -1480,6 +1787,270 @@
         "subjects": {}
       },
       "subject_numbers": {},
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-09-congress-trade-MU-ae86fe",
+      "type": "congress_trade",
+      "ticker": "MU",
+      "tickers": [
+        "MU"
+      ],
+      "name": "John J. McGuire III",
+      "office": "U.S. Representative (R-VA)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-11-12"
+      ],
+      "filed": "2026-12-08",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/john-j-mcguire-iii?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-congress-trade-MU-ae86fe#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "2026-11-12",
+        "Nov 12, 2026",
+        "Nov 12"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative John J. McGuire III (R-VA) disclosed a purchase of MU (Micron Technology, Inc.), $1K–$15K, traded 2026-11-12; filed 2026-12-08 (owner: spouse).",
+      "dedupe_key": "ptr:20037974:MU:buy",
+      "claim_phrases": [],
+      "company": "Micron Technology, Inc.",
+      "side": "buy",
+      "owner": [
+        "spouse"
+      ],
+      "figure_slug": "john-j-mcguire-iii",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/john-j-mcguire-iii/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative John J. McGuire III (R-VA) disclosed a purchase of MU (Micron Technology, Inc.), $1K–$15K, traded 2026-11-12; filed 2026-12-08 (owner: spouse)."
+        }
+      ],
+      "rank": 8.68,
+      "rank_why": "congress_trade 2; mega cap $769.62B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-08 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 769621586856.736,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "$770B",
+        "$0.8T",
+        "−1.91%",
+        "1.91%",
+        "−1.9%",
+        "1.9%",
+        "159",
+        "246",
+        "33",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "MU"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "MU": "Technology"
+      },
+      "ticker_names": {
+        "MU": "Micron Technology, Inc."
+      },
+      "context": {
+        "market_cap": "$770B",
+        "market_cap_session": "2026-12-08",
+        "last_session_move": {
+          "pct": "−1.91%",
+          "session": "2026-12-08"
+        },
+        "congress_30d": {
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative John J. McGuire III (R-VA) disclosed a purchase of $MU (owner: spouse), $1K–$15K (filed Dec 8).",
+        "A purchase of $MU (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John J. McGuire III (R-VA) (filed Dec 8).",
+        "John J. McGuire III disclosed a purchase of $MU (owner: spouse), $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative John J. McGuire III (R-VA) disclosed a purchase of $MU (owner: spouse), $1K–$15K (filed Dec 8).",
+        "A purchase of $MU (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John J. McGuire III (R-VA) (filed Dec 8).",
+        "John J. McGuire III disclosed a purchase of $MU (owner: spouse), $1K–$15K.",
+        "A purchase of $MU (owner: spouse), $1K–$15K, was disclosed by John J. McGuire III.",
+        "John J. McGuire III's $MU purchase was traded Nov 12 and disclosed on Dec 8.",
+        "Traded Nov 12, John J. McGuire III's $MU purchase was disclosed on Dec 8.",
+        "$MU had a market value of $770B at the Dec 8 close.",
+        "$MU's market value at the Dec 8 close was $770B.",
+        "At the Dec 8 close, $MU had a market value of $770B.",
+        "$MU moved −1.91% on Tuesday, Dec 8.",
+        "$MU's move on Tuesday, Dec 8: −1.91%.",
+        "On Tuesday, Dec 8, $MU moved −1.91%.",
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-163ed7.a",
+          "fact": "congresstr-163ed7",
+          "variant": "a",
+          "text": "U.S. Representative John J. McGuire III (R-VA) disclosed a purchase of $MU (owner: spouse), $1K–$15K (filed Dec 8).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-163ed7.h1",
+          "fact": "congresstr-163ed7",
+          "variant": "h1",
+          "text": "A purchase of $MU (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John J. McGuire III (R-VA) (filed Dec 8).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-2208d1.a",
+          "fact": "congresstr-2208d1",
+          "variant": "a",
+          "text": "John J. McGuire III disclosed a purchase of $MU (owner: spouse), $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-2208d1.h1",
+          "fact": "congresstr-2208d1",
+          "variant": "h1",
+          "text": "A purchase of $MU (owner: spouse), $1K–$15K, was disclosed by John J. McGuire III.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "John J. McGuire III's $MU purchase was traded Nov 12 and disclosed on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 12, John J. McGuire III's $MU purchase was disclosed on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$MU had a market value of $770B at the Dec 8 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$MU's market value at the Dec 8 close was $770B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 8 close, $MU had a market value of $770B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$MU moved −1.91% on Tuesday, Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$MU's move on Tuesday, Dec 8: −1.91%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Tuesday, Dec 8, $MU moved −1.91%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "1.91%": "-",
+          "1.9%": "-"
+        },
+        "subjects": {
+          "MU": "down"
+        }
+      },
+      "subject_numbers": {
+        "MU": [
+          [
+            "%",
+            1.91,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            770.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
       "cooldown": null,
       "top8": true,
       "rotation": null
@@ -2497,10 +3068,10 @@
       "in_500": false,
       "context_numbers": [
         "$2.2B",
-        "$806M",
-        "+$806M",
-        "$806.5M",
-        "+$806.5M",
+        "$808M",
+        "+$808M",
+        "$807.6M",
+        "+$807.6M",
         "$7.3B",
         "+$7.3B",
         "$7B",
@@ -2522,10 +3093,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$806M",
-            "+$806M",
-            "$806.5M",
-            "+$806.5M",
+            "$808M",
+            "+$808M",
+            "$807.6M",
+            "+$807.6M",
             "$7.3B",
             "+$7.3B",
             "$7B",
@@ -2541,7 +3112,7 @@
       "context": {
         "market_cap": "$2.2B",
         "insiders_30d": {
-          "bought": "$806M",
+          "bought": "$808M",
           "sold": "$7.3B",
           "days": 30
         }
@@ -2565,9 +3136,9 @@
         "On a Form 4 filed Dec 9, John Yetimoglu (Director at Biohaven Ltd.) reported an open-market purchase of $BHVN totaling $10.97M.",
         "John Yetimoglu's $BHVN purchase was traded Dec 8 and reported on a Form 4 filed Dec 9.",
         "Traded Dec 8, John Yetimoglu's $BHVN purchase was reported on a Form 4 filed Dec 9.",
-        "Officers and directors reported $806M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $806M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $806M of open-market buys and $7.3B of open-market sells."
+        "Officers and directors reported $808M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $808M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $808M of open-market buys and $7.3B of open-market sells."
       ],
       "phrasings": [
         {
@@ -2665,28 +3236,28 @@
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $806M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $808M of open-market buys and $7.3B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $806M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $7.3B of open-market sells and $808M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $806M of open-market buys and $7.3B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $808M of open-market buys and $7.3B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "$806M": "+",
-          "$806.5M": "+",
+          "$808M": "+",
+          "$807.6M": "+",
           "$7.3B": "+",
           "$7B": "+"
         },
@@ -2703,477 +3274,6 @@
           ]
         ]
       },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-09-congress-trade-PG-592889",
-      "type": "congress_trade",
-      "ticker": "PG",
-      "tickers": [
-        "PG"
-      ],
-      "name": "Lloyd Doggett",
-      "office": "U.S. Representative (D-TX)",
-      "amount_text": "$1K–$15K",
-      "traded": [
-        "2026-11-16"
-      ],
-      "filed": "2026-12-04",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-congress-trade-PG-592889#trades",
-      "allowed_numbers": [
-        "$1K–$15K",
-        "$1K",
-        "$15K",
-        "$1,001–$15,000",
-        "$1,001",
-        "$15,000",
-        "2026-12-04",
-        "Dec 4, 2026",
-        "Dec 4",
-        "2026-11-16",
-        "Nov 16, 2026",
-        "Nov 16"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04.",
-      "dedupe_key": "ptr:20037960:PG:buy",
-      "claim_phrases": [],
-      "company": "The Procter & Gamble Company",
-      "side": "buy",
-      "owner": [
-        "self"
-      ],
-      "figure_slug": "lloyd-doggett",
-      "amount_exact_text": "$1,001–$15,000",
-      "rows": 1,
-      "amount_top_usd": 15000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04."
-        }
-      ],
-      "rank": 7.68,
-      "rank_why": "congress_trade 2; mega cap $409.71B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-04 (age 3) +0.5",
-      "pillar": "P3",
-      "market_cap_usd": 409714480077.07776,
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-08",
-        "Dec 8, 2026",
-        "Dec 8",
-        "$410B",
-        "+0.18%",
-        "0.18%",
-        "+0.2%",
-        "0.2%",
-        "136",
-        "244",
-        "31",
-        "30",
-        "9",
-        "5",
-        "4"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "PG"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "PG": "Consumer Defensive"
-      },
-      "ticker_names": {
-        "PG": "The Procter & Gamble Company"
-      },
-      "context": {
-        "market_cap": "$410B",
-        "market_cap_session": "2026-12-08",
-        "last_session_move": {
-          "pct": "+0.18%",
-          "session": "2026-12-08"
-        },
-        "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
-          "days": 30
-        },
-        "ticker_congress_30d": {
-          "trades": 9,
-          "members": 5,
-          "buys": 5,
-          "sells": 4
-        }
-      },
-      "angles": [
-        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
-        "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
-        "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
-        "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
-        "$PG had a market value of $410B at the Dec 8 close.",
-        "$PG's market value at the Dec 8 close was $410B.",
-        "At the Dec 8 close, $PG had a market value of $410B.",
-        "$PG moved +0.18% on Tuesday, Dec 8.",
-        "$PG's move on Tuesday, Dec 8: +0.18%.",
-        "On Tuesday, Dec 8, $PG moved +0.18%.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
-        "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
-        "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-fca6ef.a",
-          "fact": "congresstr-fca6ef",
-          "variant": "a",
-          "text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-fca6ef.h1",
-          "fact": "congresstr-fca6ef",
-          "variant": "h1",
-          "text": "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.a",
-          "fact": "congresstr-0486e5",
-          "variant": "a",
-          "text": "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.h1",
-          "fact": "congresstr-0486e5",
-          "variant": "h1",
-          "text": "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.a",
-          "fact": "congresstr-190851",
-          "variant": "a",
-          "text": "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.h1",
-          "fact": "congresstr-190851",
-          "variant": "h1",
-          "text": "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
-          "variant": "a",
-          "text": "$PG had a market value of $410B at the Dec 8 close.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
-          "variant": "h1",
-          "text": "$PG's market value at the Dec 8 close was $410B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
-          "variant": "t",
-          "text": "At the Dec 8 close, $PG had a market value of $410B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
-          "variant": "a",
-          "text": "$PG moved +0.18% on Tuesday, Dec 8.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
-          "variant": "h1",
-          "text": "$PG's move on Tuesday, Dec 8: +0.18%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
-          "variant": "t",
-          "text": "On Tuesday, Dec 8, $PG moved +0.18%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-10cf3f.a",
-          "fact": "congresstr-10cf3f",
-          "variant": "a",
-          "text": "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-10cf3f.h1",
-          "fact": "congresstr-10cf3f",
-          "variant": "h1",
-          "text": "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "0.18%": "+",
-          "0.2%": "+"
-        },
-        "subjects": {
-          "PG": "up"
-        }
-      },
-      "subject_numbers": {
-        "PG": [
-          [
-            "%",
-            0.18,
-            2,
-            1.0,
-            1
-          ],
-          [
-            "$",
-            410.0,
-            0,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
-      "type": "earnings_tomorrow_roundup",
-      "ticker": null,
-      "tickers": [
-        "CIEN",
-        "BIRK",
-        "UEC",
-        "LOVE"
-      ],
-      "name": null,
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": "https://www.rapidtradeview.trade/earnings/tomorrow",
-      "page_url": "https://www.rapidtradeview.trade/earnings/tomorrow?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
-      "allowed_numbers": [
-        "2026-12-10",
-        "Dec 10, 2026",
-        "Dec 10",
-        "before the open"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Reporting earnings on 2026-12-10, before the open (confirmed dates): $CIEN (Ciena Corporation), $BIRK (Birkenstock Holding plc), $UEC (Uranium Energy Corp.), $LOVE (The Lovesac Company) and more.",
-      "dedupe_key": "roundup:2026-12-10:bmo",
-      "claim_phrases": [],
-      "names": {
-        "CIEN": "Ciena Corporation",
-        "BIRK": "Birkenstock Holding plc",
-        "UEC": "Uranium Energy Corp.",
-        "LOVE": "The Lovesac Company"
-      },
-      "report_date": "2026-12-10",
-      "hour": "bmo",
-      "hour_text": "before the open",
-      "reporters_in_session": 9,
-      "market_cap_usd": 41314496512.0,
-      "item_ids": [
-        "2026-12-09-earnings-upcoming-CIEN-a641e2",
-        "2026-12-09-earnings-upcoming-BIRK-8f5529",
-        "2026-12-09-earnings-upcoming-UEC-882457",
-        "2026-12-09-earnings-upcoming-LOVE-95183a"
-      ],
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/earnings/tomorrow/opengraph-image",
-          "kind": "image",
-          "alt": "Reporting earnings on 2026-12-10, before the open (confirmed dates): $CIEN (Ciena Corporation), $BIRK (Birkenstock Holding plc), $UEC (Uranium Energy Corp.), $LOVE (The Lovesac Company) and more."
-        }
-      ],
-      "rank": 7.5,
-      "rank_why": "earnings_tomorrow_roundup 2; large cap $41.31B +2.5; magnitude (roundup) +1; today 2026-12-09 (age 0) +2",
-      "pillar": "P5",
-      "cap_tier": "large",
-      "in_500": null,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "CIEN",
-          "BIRK",
-          "UEC"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "CIEN": "Technology"
-      },
-      "ticker_names": {
-        "CIEN": "Ciena Corporation"
-      },
-      "angles": [
-        "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
-        "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
-        "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE."
-      ],
-      "fact_phrases": [
-        "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
-        "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
-        "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE.",
-        "$CIEN (Ciena Corporation) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$CIEN (Ciena Corporation) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$BIRK (Birkenstock Holding plc) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$BIRK (Birkenstock Holding plc) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$UEC (Uranium Energy Corp.) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$UEC (Uranium Energy Corp.) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$LOVE (The Lovesac Company) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-        "$LOVE (The Lovesac Company) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date)."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsto-73af92.a",
-          "fact": "earningsto-73af92",
-          "variant": "a",
-          "text": "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-73af92.h1",
-          "fact": "earningsto-73af92",
-          "variant": "h1",
-          "text": "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-73af92.h2",
-          "fact": "earningsto-73af92",
-          "variant": "h2",
-          "text": "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE.",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.a",
-          "fact": "earningsto-0535b5",
-          "variant": "a",
-          "text": "$CIEN (Ciena Corporation) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.h1",
-          "fact": "earningsto-0535b5",
-          "variant": "h1",
-          "text": "$CIEN (Ciena Corporation) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-26e722.a",
-          "fact": "earningsto-26e722",
-          "variant": "a",
-          "text": "$BIRK (Birkenstock Holding plc) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-26e722.h1",
-          "fact": "earningsto-26e722",
-          "variant": "h1",
-          "text": "$BIRK (Birkenstock Holding plc) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.a",
-          "fact": "earningsto-0535b5",
-          "variant": "a",
-          "text": "$UEC (Uranium Energy Corp.) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.h1",
-          "fact": "earningsto-0535b5",
-          "variant": "h1",
-          "text": "$UEC (Uranium Energy Corp.) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.a",
-          "fact": "earningsto-0535b5",
-          "variant": "a",
-          "text": "$LOVE (The Lovesac Company) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        },
-        {
-          "id": "earningsto-0535b5.h1",
-          "fact": "earningsto-0535b5",
-          "variant": "h1",
-          "text": "$LOVE (The Lovesac Company) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
       "cooldown": null,
       "top8": true,
       "rotation": null
@@ -4900,6 +5000,301 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-09-congress-trade-NVDA-f57a92",
+      "type": "congress_trade",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "Maria Elvira Salazar",
+      "office": "U.S. Representative (R-FL)",
+      "amount_text": "$1K–$15K; $1K–$15K; $1K–$15K",
+      "traded": [
+        "2026-11-10",
+        "2026-11-30"
+      ],
+      "filed": "2026-12-08",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/maria-elvira-salazar?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-congress-trade-NVDA-f57a92#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "2026-11-10",
+        "Nov 10, 2026",
+        "Nov 10",
+        "2026-11-30",
+        "Nov 30, 2026",
+        "Nov 30",
+        "3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Maria Elvira Salazar (R-FL) disclosed 3 purchases of NVDA (NVIDIA Corporation), $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-11-10, 2026-11-30; filed 2026-12-08.",
+      "dedupe_key": "ptr:20037940:NVDA:buy",
+      "claim_phrases": [],
+      "company": "NVIDIA Corporation",
+      "side": "buy",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "maria-elvira-salazar",
+      "amount_exact_text": "$1,001–$15,000; $1,001–$15,000; $1,001–$15,000",
+      "rows": 3,
+      "amount_top_usd": 45000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/maria-elvira-salazar/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Maria Elvira Salazar (R-FL) disclosed 3 purchases of NVDA (NVIDIA Corporation), $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-11-10, 2026-11-30; filed 2026-12-08."
+        }
+      ],
+      "rank": 9.15,
+      "rank_why": "congress_trade 2; mega cap $3160.12B +4; magnitude (top $45K, buy +1) +1.65; filed 2026-12-08 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 3160117907536.25,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "$3.16T",
+        "$3.2T",
+        "−0.77%",
+        "0.77%",
+        "−0.8%",
+        "0.8%",
+        "159",
+        "246",
+        "33",
+        "30",
+        "12",
+        "7",
+        "5"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation"
+      },
+      "context": {
+        "market_cap": "$3.16T",
+        "market_cap_session": "2026-12-08",
+        "last_session_move": {
+          "pct": "−0.77%",
+          "session": "2026-12-08"
+        },
+        "congress_30d": {
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 12,
+          "members": 7,
+          "buys": 7,
+          "sells": 5
+        }
+      },
+      "angles": [
+        "U.S. Representative Maria Elvira Salazar (R-FL) disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 8).",
+        "3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Maria Elvira Salazar (R-FL) (filed Dec 8).",
+        "Maria Elvira Salazar disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Maria Elvira Salazar (R-FL) disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 8).",
+        "3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Maria Elvira Salazar (R-FL) (filed Dec 8).",
+        "Maria Elvira Salazar disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K.",
+        "3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Maria Elvira Salazar.",
+        "Maria Elvira Salazar's $NVDA purchases were traded Nov 10 and Nov 30 and disclosed on Dec 8.",
+        "Traded Nov 10 and Nov 30, Maria Elvira Salazar's $NVDA purchases were disclosed on Dec 8.",
+        "$NVDA had a market value of $3.16T at the Dec 8 close.",
+        "$NVDA's market value at the Dec 8 close was $3.16T.",
+        "At the Dec 8 close, $NVDA had a market value of $3.16T.",
+        "$NVDA moved −0.77% on Tuesday, Dec 8.",
+        "$NVDA's move on Tuesday, Dec 8: −0.77%.",
+        "On Tuesday, Dec 8, $NVDA moved −0.77%.",
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
+        "Members of Congress disclosed 12 trades in $NVDA over 30 days in our feed: 7 buys and 5 sells by 7 members.",
+        "7 members of Congress disclosed 12 trades in $NVDA over 30 days in our feed: 7 buys and 5 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-82c27a.a",
+          "fact": "congresstr-82c27a",
+          "variant": "a",
+          "text": "U.S. Representative Maria Elvira Salazar (R-FL) disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 8).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-82c27a.h1",
+          "fact": "congresstr-82c27a",
+          "variant": "h1",
+          "text": "3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Maria Elvira Salazar (R-FL) (filed Dec 8).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-935aef.a",
+          "fact": "congresstr-935aef",
+          "variant": "a",
+          "text": "Maria Elvira Salazar disclosed 3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-935aef.h1",
+          "fact": "congresstr-935aef",
+          "variant": "h1",
+          "text": "3 purchases of $NVDA, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Maria Elvira Salazar.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.a",
+          "fact": "congresstr-8ad8c8",
+          "variant": "a",
+          "text": "Maria Elvira Salazar's $NVDA purchases were traded Nov 10 and Nov 30 and disclosed on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.h1",
+          "fact": "congresstr-8ad8c8",
+          "variant": "h1",
+          "text": "Traded Nov 10 and Nov 30, Maria Elvira Salazar's $NVDA purchases were disclosed on Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.16T at the Dec 8 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 8 close was $3.16T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 8 close, $NVDA had a market value of $3.16T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$NVDA moved −0.77% on Tuesday, Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Tuesday, Dec 8: −0.77%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Tuesday, Dec 8, $NVDA moved −0.77%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 12 trades in $NVDA over 30 days in our feed: 7 buys and 5 sells by 7 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "7 members of Congress disclosed 12 trades in $NVDA over 30 days in our feed: 7 buys and 5 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.77%": "-",
+          "0.8%": "-"
+        },
+        "subjects": {
+          "NVDA": "down"
+        }
+      },
+      "subject_numbers": {
+        "NVDA": [
+          [
+            "%",
+            0.77,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            3.16,
+            2,
+            1000000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "repeat: leads with $NVDA like 2026-12-09-congress-flow-NVDA-5c5523",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-09-earnings-reaction-AZO-43e95e",
       "type": "earnings_reaction",
       "ticker": "AZO",
@@ -5224,6 +5619,479 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-09-congress-trade-PG-592889",
+      "type": "congress_trade",
+      "ticker": "PG",
+      "tickers": [
+        "PG"
+      ],
+      "name": "Lloyd Doggett",
+      "office": "U.S. Representative (D-TX)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-11-16"
+      ],
+      "filed": "2026-12-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-congress-trade-PG-592889#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-04",
+        "Dec 4, 2026",
+        "Dec 4",
+        "2026-11-16",
+        "Nov 16, 2026",
+        "Nov 16"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04.",
+      "dedupe_key": "ptr:20037960:PG:buy",
+      "claim_phrases": [],
+      "company": "The Procter & Gamble Company",
+      "side": "buy",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "lloyd-doggett",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04."
+        }
+      ],
+      "rank": 7.68,
+      "rank_why": "congress_trade 2; mega cap $409.71B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-04 (age 3) +0.5",
+      "pillar": "P3",
+      "market_cap_usd": 409714480077.07776,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-08",
+        "Dec 8, 2026",
+        "Dec 8",
+        "$410B",
+        "+0.18%",
+        "0.18%",
+        "+0.2%",
+        "0.2%",
+        "159",
+        "246",
+        "33",
+        "30",
+        "9",
+        "5",
+        "4"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PG"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "PG": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "PG": "The Procter & Gamble Company"
+      },
+      "context": {
+        "market_cap": "$410B",
+        "market_cap_session": "2026-12-08",
+        "last_session_move": {
+          "pct": "+0.18%",
+          "session": "2026-12-08"
+        },
+        "congress_30d": {
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 9,
+          "members": 5,
+          "buys": 5,
+          "sells": 4
+        }
+      },
+      "angles": [
+        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
+        "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
+        "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
+        "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
+        "$PG had a market value of $410B at the Dec 8 close.",
+        "$PG's market value at the Dec 8 close was $410B.",
+        "At the Dec 8 close, $PG had a market value of $410B.",
+        "$PG moved +0.18% on Tuesday, Dec 8.",
+        "$PG's move on Tuesday, Dec 8: +0.18%.",
+        "On Tuesday, Dec 8, $PG moved +0.18%.",
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
+        "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
+        "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$PG had a market value of $410B at the Dec 8 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$PG's market value at the Dec 8 close was $410B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 8 close, $PG had a market value of $410B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$PG moved +0.18% on Tuesday, Dec 8.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$PG's move on Tuesday, Dec 8: +0.18%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Tuesday, Dec 8, $PG moved +0.18%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.18%": "+",
+          "0.2%": "+"
+        },
+        "subjects": {
+          "PG": "up"
+        }
+      },
+      "subject_numbers": {
+        "PG": [
+          [
+            "%",
+            0.18,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            410.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
+      "type": "earnings_tomorrow_roundup",
+      "ticker": null,
+      "tickers": [
+        "CIEN",
+        "BIRK",
+        "UEC",
+        "LOVE"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/earnings/tomorrow",
+      "page_url": "https://www.rapidtradeview.trade/earnings/tomorrow?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
+      "allowed_numbers": [
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10",
+        "before the open"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Reporting earnings on 2026-12-10, before the open (confirmed dates): $CIEN (Ciena Corporation), $BIRK (Birkenstock Holding plc), $UEC (Uranium Energy Corp.), $LOVE (The Lovesac Company) and more.",
+      "dedupe_key": "roundup:2026-12-10:bmo",
+      "claim_phrases": [],
+      "names": {
+        "CIEN": "Ciena Corporation",
+        "BIRK": "Birkenstock Holding plc",
+        "UEC": "Uranium Energy Corp.",
+        "LOVE": "The Lovesac Company"
+      },
+      "report_date": "2026-12-10",
+      "hour": "bmo",
+      "hour_text": "before the open",
+      "reporters_in_session": 9,
+      "market_cap_usd": 41314496512.0,
+      "item_ids": [
+        "2026-12-09-earnings-upcoming-CIEN-a641e2",
+        "2026-12-09-earnings-upcoming-BIRK-8f5529",
+        "2026-12-09-earnings-upcoming-UEC-882457",
+        "2026-12-09-earnings-upcoming-LOVE-95183a"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/earnings/tomorrow/opengraph-image",
+          "kind": "image",
+          "alt": "Reporting earnings on 2026-12-10, before the open (confirmed dates): $CIEN (Ciena Corporation), $BIRK (Birkenstock Holding plc), $UEC (Uranium Energy Corp.), $LOVE (The Lovesac Company) and more."
+        }
+      ],
+      "rank": 7.5,
+      "rank_why": "earnings_tomorrow_roundup 2; large cap $41.31B +2.5; magnitude (roundup) +1; today 2026-12-09 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "large",
+      "in_500": null,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "CIEN",
+          "BIRK",
+          "UEC"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "CIEN": "Technology"
+      },
+      "ticker_names": {
+        "CIEN": "Ciena Corporation"
+      },
+      "angles": [
+        "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
+        "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
+        "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE."
+      ],
+      "fact_phrases": [
+        "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
+        "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
+        "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE.",
+        "$CIEN (Ciena Corporation) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$CIEN (Ciena Corporation) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$BIRK (Birkenstock Holding plc) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$BIRK (Birkenstock Holding plc) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$UEC (Uranium Energy Corp.) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$UEC (Uranium Energy Corp.) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$LOVE (The Lovesac Company) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+        "$LOVE (The Lovesac Company) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date)."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsto-73af92.a",
+          "fact": "earningsto-73af92",
+          "variant": "a",
+          "text": "$CIEN, $BIRK, $UEC and $LOVE report earnings on Thursday, Dec 10, before the open (confirmed dates).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-73af92.h1",
+          "fact": "earningsto-73af92",
+          "variant": "h1",
+          "text": "On Thursday, Dec 10, before the open: $CIEN, $BIRK, $UEC and $LOVE report earnings (confirmed dates).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-73af92.h2",
+          "fact": "earningsto-73af92",
+          "variant": "h2",
+          "text": "Reporting earnings on Thursday, Dec 10, before the open (confirmed dates): $CIEN, $BIRK, $UEC and $LOVE.",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.a",
+          "fact": "earningsto-0535b5",
+          "variant": "a",
+          "text": "$CIEN (Ciena Corporation) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.h1",
+          "fact": "earningsto-0535b5",
+          "variant": "h1",
+          "text": "$CIEN (Ciena Corporation) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-26e722.a",
+          "fact": "earningsto-26e722",
+          "variant": "a",
+          "text": "$BIRK (Birkenstock Holding plc) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-26e722.h1",
+          "fact": "earningsto-26e722",
+          "variant": "h1",
+          "text": "$BIRK (Birkenstock Holding plc) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.a",
+          "fact": "earningsto-0535b5",
+          "variant": "a",
+          "text": "$UEC (Uranium Energy Corp.) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.h1",
+          "fact": "earningsto-0535b5",
+          "variant": "h1",
+          "text": "$UEC (Uranium Energy Corp.) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.a",
+          "fact": "earningsto-0535b5",
+          "variant": "a",
+          "text": "$LOVE (The Lovesac Company) reports earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        },
+        {
+          "id": "earningsto-0535b5.h1",
+          "fact": "earningsto-0535b5",
+          "variant": "h1",
+          "text": "$LOVE (The Lovesac Company) is scheduled to report earnings on Thursday, Dec 10, before the open (confirmed date).",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-09-congress-trade-SPGI-90be35",
       "type": "congress_trade",
       "ticker": "SPGI",
@@ -5291,9 +6159,9 @@
         "0.69%",
         "+0.7%",
         "0.7%",
-        "136",
-        "244",
-        "31",
+        "159",
+        "246",
+        "33",
         "30"
       ],
       "context_tickers": [],
@@ -5320,9 +6188,9 @@
           "session": "2026-12-08"
         },
         "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
           "days": 30
         }
       },
@@ -5344,9 +6212,9 @@
         "$SPGI moved +0.69% on Tuesday, Dec 8.",
         "$SPGI's move on Tuesday, Dec 8: +0.69%.",
         "On Tuesday, Dec 8, $SPGI moved +0.69%.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells."
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
       ],
       "phrasings": [
         {
@@ -5437,21 +6305,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
           "claim": false
         }
       ],
@@ -5773,9 +6641,9 @@
         "0.25%",
         "−0.3%",
         "0.3%",
-        "136",
-        "244",
-        "31",
+        "159",
+        "246",
+        "33",
         "30"
       ],
       "context_tickers": [],
@@ -5802,9 +6670,9 @@
           "session": "2026-12-08"
         },
         "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
           "days": 30
         }
       },
@@ -5826,9 +6694,9 @@
         "$MCD moved −0.25% on Tuesday, Dec 8.",
         "$MCD's move on Tuesday, Dec 8: −0.25%.",
         "On Tuesday, Dec 8, $MCD moved −0.25%.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells."
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
       ],
       "phrasings": [
         {
@@ -5919,21 +6787,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
           "claim": false
         }
       ],
@@ -6782,9 +7650,9 @@
         "0.40%",
         "−0.4%",
         "0.4%",
-        "136",
-        "244",
-        "31",
+        "159",
+        "246",
+        "33",
         "30"
       ],
       "context_tickers": [],
@@ -6811,9 +7679,9 @@
           "session": "2026-12-08"
         },
         "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
           "days": 30
         }
       },
@@ -6835,9 +7703,9 @@
         "$PEP moved −0.40% on Tuesday, Dec 8.",
         "$PEP's move on Tuesday, Dec 8: −0.40%.",
         "On Tuesday, Dec 8, $PEP moved −0.40%.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells."
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
       ],
       "phrasings": [
         {
@@ -6928,21 +7796,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
           "claim": false
         }
       ],
@@ -11787,7 +12655,7 @@
       },
       "cooldown": null,
       "top8": false,
-      "top8_out": "repeat: leads with $CIEN like 2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -12681,7 +13549,7 @@
       },
       "cooldown": null,
       "top8": false,
-      "top8_out": "repeat: leads with $BIRK like 2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -12961,7 +13829,7 @@
       },
       "cooldown": null,
       "top8": false,
-      "top8_out": "repeat: leads with $UEC like 2026-12-09-earnings-tomorrow-roundup-LIST-61f6d3",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -13022,9 +13890,9 @@
       "cap_tier": "unknown",
       "in_500": false,
       "context_numbers": [
-        "136",
-        "244",
-        "31",
+        "159",
+        "246",
+        "33",
         "30"
       ],
       "context_tickers": [],
@@ -13041,9 +13909,9 @@
       "ticker_names": {},
       "context": {
         "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
           "days": 30
         }
       },
@@ -13059,9 +13927,9 @@
         "A sale of $PNFP (owner: spouse), $15K–$50K, was disclosed by W. Gregory Steube.",
         "W. Gregory Steube's $PNFP sale was traded Oct 29 and disclosed on Dec 4.",
         "Traded Oct 29, W. Gregory Steube's $PNFP sale was disclosed on Dec 4.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells."
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
       ],
       "phrasings": [
         {
@@ -13110,21 +13978,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
           "claim": false
         }
       ],
@@ -13196,9 +14064,9 @@
       "cap_tier": "unknown",
       "in_500": false,
       "context_numbers": [
-        "136",
-        "244",
-        "31",
+        "159",
+        "246",
+        "33",
         "30"
       ],
       "context_tickers": [],
@@ -13215,9 +14083,9 @@
       "ticker_names": {},
       "context": {
         "congress_30d": {
-          "buys": 136,
-          "sells": 244,
-          "members": 31,
+          "buys": 159,
+          "sells": 246,
+          "members": 33,
           "days": 30
         }
       },
@@ -13233,9 +14101,9 @@
         "A sale of $TBLA, $1K–$15K, was disclosed by Daniel S. Goldman.",
         "Daniel S. Goldman's $TBLA sale was traded Nov 16 and disclosed on Dec 7.",
         "Traded Nov 16, Daniel S. Goldman's $TBLA sale was disclosed on Dec 7.",
-        "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells."
+        "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells."
       ],
       "phrasings": [
         {
@@ -13284,21 +14152,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 136 buys and 244 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 159 buys and 246 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 244 sells and 136 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 246 sells and 159 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 136 buys and 244 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 159 buys and 246 sells.",
           "claim": false
         }
       ],
