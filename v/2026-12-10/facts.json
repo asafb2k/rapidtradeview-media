@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T15:00:02Z",
-  "as_of": "2026-12-10T15:00:02Z",
+  "generated_at": "2026-12-10T15:30:02Z",
+  "as_of": "2026-12-10T15:30:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -887,7 +887,7 @@
     "mega_mover": 2,
     "congress_flow": 0,
     "insider_flow": 0,
-    "reddit_buzz": 1,
+    "reddit_buzz": 0,
     "earnings_week_preview": 0,
     "earnings_reaction": 1,
     "sector_rotation": 0,
@@ -938,8 +938,8 @@
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 17,
-      "below_minimum": 15,
+      "filings_passing_filters": 18,
+      "below_minimum": 16,
       "not_open_market": 0,
       "no_sec_index": 0
     },
@@ -985,7 +985,7 @@
     "market": {
       "market_session": "2026-12-09",
       "priced_cap_share": 0.9791925955681356,
-      "flows_as_of": "2026-12-10T15:00:16.774133+00:00"
+      "flows_as_of": "2026-12-10T15:30:19.070231+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -1007,10 +1007,17 @@
         "ranked_below": 12,
         "pillars": 4
       }
+    },
+    "card_unpinned": {
+      "dropped": 1,
+      "reasons": [
+        "reddit_buzz AVGO: share card not pinned (not served by Pages yet)"
+      ]
     }
   },
   "errors": [
-    "post history: FileNotFoundError"
+    "post history: FileNotFoundError",
+    "not published: reddit_buzz AVGO: share card not pinned (not served by Pages yet)"
   ],
   "partial_sources": [],
   "moves_like_checked": {
@@ -1043,409 +1050,6 @@
   },
   "api_requests": 28,
   "items": [
-    {
-      "item_id": "2026-12-10-reddit-buzz-AVGO-11fc3d",
-      "type": "reddit_buzz",
-      "ticker": "AVGO",
-      "tickers": [
-        "AVGO",
-        "MU"
-      ],
-      "name": "Broadcom Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": null,
-      "page_url": "https://www.rapidtradeview.trade/dashboard/AVGO?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-reddit-buzz-AVGO-11fc3d",
-      "allowed_numbers": [
-        "221",
-        "19",
-        "19.1",
-        "12×",
-        "12x",
-        "12",
-        "2.2×",
-        "2.2x",
-        "2.2",
-        "10",
-        "6",
-        "4",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9",
-        "20+",
-        "5+",
-        "2026-12-10",
-        "Dec 10, 2026",
-        "Dec 10",
-        "+1.39%",
-        "1.39%",
-        "+1.4%",
-        "1.4%"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Reddit mentions of $AVGO (Broadcom Inc.): 221 vs a usual day average of 19 (12× usual; capture Dec 10). The stock moved +1.39% on Wednesday, Dec 9. Also running hot: $MU 2.2×. 6 of the 10 most-mentioned stocks with a close for Dec 9 fell that day.",
-      "dedupe_key": "reddit_buzz:2026-12-10:AVGO",
-      "claim_phrases": [
-        "Reddit mentions of $AVGO hit 12× its usual count: 221 vs 19.",
-        "$AVGO drew 221 Reddit mentions vs its usual count of 19 (12×).",
-        "At 221 vs 19, Reddit mentions of $AVGO ran 12× its usual count.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $AVGO had the highest mentions-vs-usual ratio (12× its usual count).",
-        "$AVGO had the highest mentions-vs-usual ratio (12× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $AVGO (12× its usual count).",
-        "6 of the 10 most-mentioned stocks with a close for Dec 9 fell that day.",
-        "On Dec 9, 6 of the 10 most-mentioned stocks with a close that day fell.",
-        "Of the 10 most-mentioned stocks with a close for Dec 9, 6 fell that day."
-      ],
-      "pillar": "P4",
-      "capture_date": "2026-12-10",
-      "price_session": "2026-12-09",
-      "usual": {
-        "day_type": "weekday",
-        "captures": 7,
-        "min_captures": 5,
-        "available": 7,
-        "from": "2026-12-01",
-        "to": "2026-12-09",
-        "dates": [
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-08",
-          "2026-12-09"
-        ]
-      },
-      "lead": {
-        "ticker": "AVGO",
-        "mentions": 221,
-        "usual": 19.14,
-        "ratio": 11.546,
-        "move": 1.39
-      },
-      "others": [
-        {
-          "ticker": "MU",
-          "ratio": 2.189
-        }
-      ],
-      "top_rows": 10,
-      "fell": 6,
-      "with_close": 10,
-      "angles": [
-        "Reddit mentions of $AVGO hit 12× its usual count: 221 vs 19.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $AVGO had the highest mentions-vs-usual ratio (12× its usual count).",
-        "$AVGO moved +1.39% on Wednesday, Dec 9."
-      ],
-      "market_cap_usd": 1489563455223.7263,
-      "magnitude": 3.0,
-      "claims": [
-        {
-          "words": [
-            "most",
-            "top",
-            "led",
-            "biggest"
-          ],
-          "subjects": [
-            "AVGO"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mention_ratio",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": "unusual|usual|normal|average|more than|\\d\\s*[x\\u00d7]",
-          "says": "$AVGO had the highest mentions-vs-usual ratio of the top 10 Reddit stocks (20+ mentions, usual 5+)"
-        },
-        {
-          "words": [
-            "most",
-            "top",
-            "led"
-          ],
-          "subjects": [
-            "NVDA"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mentions",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": "mention|talked|discussed",
-          "says": "$NVDA had the most Reddit mentions of the stocks on the buzz card (ETFs are not ranked there)"
-        },
-        {
-          "words": [
-            "most",
-            "top"
-          ],
-          "subjects": [],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mentions",
-          "universe": null,
-          "date": null,
-          "bare": true,
-          "direction": "mixed",
-          "needs": "mention|talked|discussed",
-          "says": "the 10 most-mentioned stocks on Reddit (the buzz card's rows)"
-        }
-      ],
-      "headline": {
-        "tickers": [
-          "AVGO"
-        ],
-        "numbers": [
-          "12×"
-        ]
-      },
-      "trigger": "$AVGO 12x usual >= 3.0x",
-      "context_tickers": [],
-      "context_numbers": [],
-      "banned_words": [],
-      "card": {
-        "panel": "buzz",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-10/cards/market-buzz-2026-12-09-af319722-b5f72103-live.png",
-        "live_url": "https://www.rapidtradeview.trade/market/card/buzz",
-        "date": "2026-12-09",
-        "fingerprint": "af319722",
-        "file": "market-buzz-2026-12-09-af319722.png",
-        "sha256": "0ecae36345ad3f8992393616a9b64e4ebee1474fb5e1d89cd2193c33cb30fe53",
-        "live": true
-      },
-      "media": [
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-10/cards/market-buzz-2026-12-09-af319722-b5f72103-live.png",
-          "kind": "image",
-          "alt": "Reddit mentions of $AVGO (Broadcom Inc.): 221 vs a usual day average of 19 (12× usual; capture Dec 10). The stock moved +1.39% on Wednesday, Dec 9. Also running hot: $MU 2.2×. 6 of the 10 most-mentioned stocks with a close for Dec 9 fell that day."
-        }
-      ],
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "ticker_sectors": {
-        "AVGO": "Technology",
-        "MU": "Technology"
-      },
-      "ticker_names": {
-        "AVGO": "Broadcom Inc.",
-        "MU": "Micron Technology, Inc."
-      },
-      "fact_phrases": [
-        "Reddit mentions of $AVGO: 221 vs a usual day average of 19.",
-        "$AVGO had 221 Reddit mentions vs a usual day average of 19.",
-        "221 Reddit mentions of $AVGO, against a usual day average of 19.",
-        "Reddit mentions of $AVGO ran at 12× the usual day average of 19.",
-        "$AVGO drew 12× its usual day average of 19 Reddit mentions.",
-        "$AVGO moved +1.39% on Wednesday, Dec 9.",
-        "$AVGO's move on Wednesday, Dec 9: +1.39%.",
-        "On Wednesday, Dec 9, $AVGO moved +1.39%.",
-        "Reddit mentions of $MU hit 2.2× its usual count."
-      ],
-      "phrasings": [
-        {
-          "id": "redditbuzz-1cf398.a",
-          "fact": "redditbuzz-1cf398",
-          "variant": "a",
-          "text": "Reddit mentions of $AVGO hit 12× its usual count: 221 vs 19.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-1cf398.h1",
-          "fact": "redditbuzz-1cf398",
-          "variant": "h1",
-          "text": "$AVGO drew 221 Reddit mentions vs its usual count of 19 (12×).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-1cf398.h2",
-          "fact": "redditbuzz-1cf398",
-          "variant": "h2",
-          "text": "At 221 vs 19, Reddit mentions of $AVGO ran 12× its usual count.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.a",
-          "fact": "redditbuzz-ce7554",
-          "variant": "a",
-          "text": "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $AVGO had the highest mentions-vs-usual ratio (12× its usual count).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.h1",
-          "fact": "redditbuzz-ce7554",
-          "variant": "h1",
-          "text": "$AVGO had the highest mentions-vs-usual ratio (12× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.h2",
-          "fact": "redditbuzz-ce7554",
-          "variant": "h2",
-          "text": "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $AVGO (12× its usual count).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.a",
-          "fact": "redditbuzz-a9866f",
-          "variant": "a",
-          "text": "6 of the 10 most-mentioned stocks with a close for Dec 9 fell that day.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.h1",
-          "fact": "redditbuzz-a9866f",
-          "variant": "h1",
-          "text": "On Dec 9, 6 of the 10 most-mentioned stocks with a close that day fell.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.f",
-          "fact": "redditbuzz-a9866f",
-          "variant": "f",
-          "text": "Of the 10 most-mentioned stocks with a close for Dec 9, 6 fell that day.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-978126.a",
-          "fact": "redditbuzz-978126",
-          "variant": "a",
-          "text": "Reddit mentions of $AVGO: 221 vs a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-978126.h1",
-          "fact": "redditbuzz-978126",
-          "variant": "h1",
-          "text": "$AVGO had 221 Reddit mentions vs a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-978126.h2",
-          "fact": "redditbuzz-978126",
-          "variant": "h2",
-          "text": "221 Reddit mentions of $AVGO, against a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-a07bf1.a",
-          "fact": "redditbuzz-a07bf1",
-          "variant": "a",
-          "text": "Reddit mentions of $AVGO ran at 12× the usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-a07bf1.h1",
-          "fact": "redditbuzz-a07bf1",
-          "variant": "h1",
-          "text": "$AVGO drew 12× its usual day average of 19 Reddit mentions.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.a",
-          "fact": "redditbuzz-061727",
-          "variant": "a",
-          "text": "$AVGO moved +1.39% on Wednesday, Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.h1",
-          "fact": "redditbuzz-061727",
-          "variant": "h1",
-          "text": "$AVGO's move on Wednesday, Dec 9: +1.39%.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.t",
-          "fact": "redditbuzz-061727",
-          "variant": "t",
-          "text": "On Wednesday, Dec 9, $AVGO moved +1.39%.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-5191cf.a",
-          "fact": "redditbuzz-5191cf",
-          "variant": "a",
-          "text": "Reddit mentions of $MU hit 2.2× its usual count.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "1.39%": "+",
-          "1.4%": "+",
-          "6": "-",
-          "4": "+"
-        },
-        "subjects": {
-          "AVGO": "up"
-        }
-      },
-      "subject_numbers": {
-        "AVGO": [
-          [
-            "%",
-            1.39,
-            2,
-            1.0,
-            1
-          ],
-          [
-            "n",
-            221.0,
-            0,
-            1.0,
-            0
-          ],
-          [
-            "x",
-            12.0,
-            0,
-            1.0,
-            0
-          ],
-          [
-            "n",
-            19.0,
-            0,
-            1.0,
-            0
-          ]
-        ],
-        "MU": [
-          [
-            "x",
-            2.2,
-            1,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "rank": 13.0,
-      "rank_why": "reddit_buzz 4; mega cap $1489.56B +4; magnitude (market) +3; capture_date 2026-12-10 (age 0) +2",
-      "top8": true,
-      "rotation": null
-    },
     {
       "item_id": "2026-12-10-congress-trade-NVDA-f57a92",
       "type": "congress_trade",
@@ -2799,6 +2403,291 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-10-chart-pattern-SKHY-4ab0be",
+      "type": "chart_pattern",
+      "ticker": "SKHY",
+      "tickers": [
+        "SKHY"
+      ],
+      "name": "SK hynix Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/SKHY",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/SKHY?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-chart-pattern-SKHY-4ab0be#pattern",
+      "allowed_numbers": [
+        "$127.46",
+        "$119.98",
+        "$166.06",
+        "$145.79",
+        "$128.10",
+        "$130.79",
+        "$122.20",
+        "$102.45",
+        "$101.91",
+        "$133.79",
+        "Nov 30",
+        "Oct 28",
+        "Nov 11",
+        "Nov 23",
+        "Oct 22",
+        "Nov 5",
+        "Nov 20",
+        "Nov 25",
+        "Dec 9",
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10",
+        "2026-10-22",
+        "Oct 22, 2026",
+        "2026-11-25",
+        "Nov 25, 2026",
+        "2026-11-30",
+        "Nov 30, 2026",
+        "2026-12-09",
+        "Dec 9, 2026",
+        "2026-10-28",
+        "Oct 28, 2026",
+        "2026-11-05",
+        "Nov 5, 2026",
+        "2026-11-11",
+        "Nov 11, 2026",
+        "2026-11-20",
+        "Nov 20, 2026",
+        "2026-11-23",
+        "Nov 23, 2026"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Automatic technical analysis flagged a falling wedge on $SKHY (SK hynix Inc.) (scan 2026-12-10): pattern 2026-10-22 to 2026-11-25. Confirmed Nov 30: closed $127.46, clearly above the upper line at $119.98.",
+      "dedupe_key": "pattern:SKHY:falling_wedge:confirmed:2026-11-30",
+      "claim_phrases": [],
+      "scan_date": "2026-12-10",
+      "pattern": {
+        "type": "falling_wedge",
+        "name": "Falling wedge",
+        "status": "confirmed",
+        "direction": "up",
+        "start": "2026-10-22",
+        "end": "2026-11-25",
+        "start_text": "Oct 22, 2026",
+        "end_text": "Nov 25, 2026",
+        "confirmed_on": "2026-11-30",
+        "as_of": "2026-12-09"
+      },
+      "levels": {
+        "key_level_name": "upper line",
+        "key_level": "$119.98",
+        "breakout_close": "$127.46"
+      },
+      "page_text": {
+        "pill": "Falling wedge · Confirmed Nov 30",
+        "chip": "Confirmed Nov 30",
+        "detail": "confirmed by the Nov 30 close of $127.46, clearly above the upper line",
+        "what": "Price sliding between two falling lines that come together.",
+        "key": [
+          "Confirmed Nov 30: closed $127.46, clearly above the upper line at $119.98.",
+          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back below $119.98, where the upper line was on Nov 30."
+        ],
+        "points": [
+          "Highs $166.06 (Oct 28) → $145.79 (Nov 11) → $128.10 (Nov 23)",
+          "Lows $130.79 (Oct 22) → $122.20 (Nov 5) → $102.45 (Nov 20) → $101.91 (Nov 25)",
+          "Nov 30 closed $127.46: confirmed · last close $133.79 (Dec 9)"
+        ]
+      },
+      "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/SKHY/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for SKHY: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 7.5,
+      "rank_why": "chart_pattern 1; mega cap $900.86B +4; magnitude (pattern) +0.5; scan_date 2026-12-10 (age 0) +2",
+      "pillar": "PX",
+      "market_cap_usd": 900858874486.9392,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-09",
+        "Dec 9, 2026",
+        "Dec 9",
+        "$901B",
+        "$0.9T",
+        "+4.73%",
+        "4.73%",
+        "+4.7%",
+        "4.7%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "SKHY"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "SKHY": "Technology"
+      },
+      "ticker_names": {
+        "SKHY": "SK hynix Inc."
+      },
+      "context": {
+        "market_cap": "$901B",
+        "market_cap_session": "2026-12-09",
+        "last_session_move": {
+          "pct": "+4.73%",
+          "session": "2026-12-09"
+        }
+      },
+      "angles": [
+        "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 10).",
+        "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 10).",
+        "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25."
+      ],
+      "fact_phrases": [
+        "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 10).",
+        "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 10).",
+        "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25.",
+        "From Oct 22 to Nov 25, $SKHY formed the falling wedge pattern.",
+        "$SKHY closed at $127.46 on Nov 30, above the $119.98 upper line.",
+        "On Nov 30, $SKHY closed at $127.46, above the $119.98 upper line.",
+        "$SKHY had a market value of $901B at the Dec 9 close.",
+        "$SKHY's market value at the Dec 9 close was $901B.",
+        "At the Dec 9 close, $SKHY had a market value of $901B.",
+        "$SKHY moved +4.73% on Wednesday, Dec 9.",
+        "$SKHY's move on Wednesday, Dec 9: +4.73%.",
+        "On Wednesday, Dec 9, $SKHY moved +4.73%."
+      ],
+      "phrasings": [
+        {
+          "id": "chartpatte-867d18.a",
+          "fact": "chartpatte-867d18",
+          "variant": "a",
+          "text": "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 10).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-867d18.h1",
+          "fact": "chartpatte-867d18",
+          "variant": "h1",
+          "text": "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 10).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-61f1c0.a",
+          "fact": "chartpatte-61f1c0",
+          "variant": "a",
+          "text": "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-61f1c0.h1",
+          "fact": "chartpatte-61f1c0",
+          "variant": "h1",
+          "text": "From Oct 22 to Nov 25, $SKHY formed the falling wedge pattern.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-a03c9e.a",
+          "fact": "chartpatte-a03c9e",
+          "variant": "a",
+          "text": "$SKHY closed at $127.46 on Nov 30, above the $119.98 upper line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-a03c9e.h1",
+          "fact": "chartpatte-a03c9e",
+          "variant": "h1",
+          "text": "On Nov 30, $SKHY closed at $127.46, above the $119.98 upper line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.a",
+          "fact": "chartpatte-426192",
+          "variant": "a",
+          "text": "$SKHY had a market value of $901B at the Dec 9 close.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.h1",
+          "fact": "chartpatte-426192",
+          "variant": "h1",
+          "text": "$SKHY's market value at the Dec 9 close was $901B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.t",
+          "fact": "chartpatte-426192",
+          "variant": "t",
+          "text": "At the Dec 9 close, $SKHY had a market value of $901B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.a",
+          "fact": "chartpatte-061727",
+          "variant": "a",
+          "text": "$SKHY moved +4.73% on Wednesday, Dec 9.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.h1",
+          "fact": "chartpatte-061727",
+          "variant": "h1",
+          "text": "$SKHY's move on Wednesday, Dec 9: +4.73%.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.t",
+          "fact": "chartpatte-061727",
+          "variant": "t",
+          "text": "On Wednesday, Dec 9, $SKHY moved +4.73%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "4.73%": "+",
+          "4.7%": "+"
+        },
+        "subjects": {
+          "SKHY": "up"
+        }
+      },
+      "subject_numbers": {
+        "SKHY": [
+          [
+            "%",
+            4.73,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            901.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-10-congress-trade-PG-592889",
       "type": "congress_trade",
       "ticker": "PG",
@@ -3076,291 +2965,6 @@
           [
             "$",
             410.0,
-            0,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-chart-pattern-SKHY-4ab0be",
-      "type": "chart_pattern",
-      "ticker": "SKHY",
-      "tickers": [
-        "SKHY"
-      ],
-      "name": "SK hynix Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": "https://www.rapidtradeview.trade/dashboard/SKHY",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/SKHY?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-chart-pattern-SKHY-4ab0be#pattern",
-      "allowed_numbers": [
-        "$127.46",
-        "$119.98",
-        "$166.06",
-        "$145.79",
-        "$128.10",
-        "$130.79",
-        "$122.20",
-        "$102.45",
-        "$101.91",
-        "$127.75",
-        "Nov 30",
-        "Oct 28",
-        "Nov 11",
-        "Nov 23",
-        "Oct 22",
-        "Nov 5",
-        "Nov 20",
-        "Nov 25",
-        "Dec 8",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9",
-        "2026-10-22",
-        "Oct 22, 2026",
-        "2026-11-25",
-        "Nov 25, 2026",
-        "2026-11-30",
-        "Nov 30, 2026",
-        "2026-12-08",
-        "Dec 8, 2026",
-        "2026-10-28",
-        "Oct 28, 2026",
-        "2026-11-05",
-        "Nov 5, 2026",
-        "2026-11-11",
-        "Nov 11, 2026",
-        "2026-11-20",
-        "Nov 20, 2026",
-        "2026-11-23",
-        "Nov 23, 2026"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Automatic technical analysis flagged a falling wedge on $SKHY (SK hynix Inc.) (scan 2026-12-09): pattern 2026-10-22 to 2026-11-25. Confirmed Nov 30: closed $127.46, clearly above the upper line at $119.98.",
-      "dedupe_key": "pattern:SKHY:falling_wedge:confirmed:2026-11-30",
-      "claim_phrases": [],
-      "scan_date": "2026-12-09",
-      "pattern": {
-        "type": "falling_wedge",
-        "name": "Falling wedge",
-        "status": "confirmed",
-        "direction": "up",
-        "start": "2026-10-22",
-        "end": "2026-11-25",
-        "start_text": "Oct 22, 2026",
-        "end_text": "Nov 25, 2026",
-        "confirmed_on": "2026-11-30",
-        "as_of": "2026-12-08"
-      },
-      "levels": {
-        "key_level_name": "upper line",
-        "key_level": "$119.98",
-        "breakout_close": "$127.46"
-      },
-      "page_text": {
-        "pill": "Falling wedge · Confirmed Nov 30",
-        "chip": "Confirmed Nov 30",
-        "detail": "confirmed by the Nov 30 close of $127.46, clearly above the upper line",
-        "what": "Price sliding between two falling lines that come together.",
-        "key": [
-          "Confirmed Nov 30: closed $127.46, clearly above the upper line at $119.98.",
-          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back below $119.98, where the upper line was on Nov 30."
-        ],
-        "points": [
-          "Highs $166.06 (Oct 28) → $145.79 (Nov 11) → $128.10 (Nov 23)",
-          "Lows $130.79 (Oct 22) → $122.20 (Nov 5) → $102.45 (Nov 20) → $101.91 (Nov 25)",
-          "Nov 30 closed $127.46: confirmed · last close $127.75 (Dec 8)"
-        ]
-      },
-      "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
-      "banned_words": [
-        "will",
-        "going to"
-      ],
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/SKHY/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for SKHY: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 7.0,
-      "rank_why": "chart_pattern 1; mega cap $900.86B +4; magnitude (pattern) +0.5; scan_date 2026-12-09 (age 1) +1.5",
-      "pillar": "PX",
-      "market_cap_usd": 900858874486.9392,
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9",
-        "$901B",
-        "$0.9T",
-        "+4.73%",
-        "4.73%",
-        "+4.7%",
-        "4.7%"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "SKHY"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "SKHY": "Technology"
-      },
-      "ticker_names": {
-        "SKHY": "SK hynix Inc."
-      },
-      "context": {
-        "market_cap": "$901B",
-        "market_cap_session": "2026-12-09",
-        "last_session_move": {
-          "pct": "+4.73%",
-          "session": "2026-12-09"
-        }
-      },
-      "angles": [
-        "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 9).",
-        "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 9).",
-        "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25."
-      ],
-      "fact_phrases": [
-        "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 9).",
-        "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 9).",
-        "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25.",
-        "From Oct 22 to Nov 25, $SKHY formed the falling wedge pattern.",
-        "$SKHY closed at $127.46 on Nov 30, above the $119.98 upper line.",
-        "On Nov 30, $SKHY closed at $127.46, above the $119.98 upper line.",
-        "$SKHY had a market value of $901B at the Dec 9 close.",
-        "$SKHY's market value at the Dec 9 close was $901B.",
-        "At the Dec 9 close, $SKHY had a market value of $901B.",
-        "$SKHY moved +4.73% on Wednesday, Dec 9.",
-        "$SKHY's move on Wednesday, Dec 9: +4.73%.",
-        "On Wednesday, Dec 9, $SKHY moved +4.73%."
-      ],
-      "phrasings": [
-        {
-          "id": "chartpatte-867d18.a",
-          "fact": "chartpatte-867d18",
-          "variant": "a",
-          "text": "Automatic technical analysis flagged a falling wedge on $SKHY (scan Dec 9).",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-867d18.h1",
-          "fact": "chartpatte-867d18",
-          "variant": "h1",
-          "text": "A falling wedge on $SKHY was flagged by automatic technical analysis (scan Dec 9).",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-61f1c0.a",
-          "fact": "chartpatte-61f1c0",
-          "variant": "a",
-          "text": "The $SKHY falling wedge pattern ran from Oct 22 to Nov 25.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-61f1c0.h1",
-          "fact": "chartpatte-61f1c0",
-          "variant": "h1",
-          "text": "From Oct 22 to Nov 25, $SKHY formed the falling wedge pattern.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-a03c9e.a",
-          "fact": "chartpatte-a03c9e",
-          "variant": "a",
-          "text": "$SKHY closed at $127.46 on Nov 30, above the $119.98 upper line.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-a03c9e.h1",
-          "fact": "chartpatte-a03c9e",
-          "variant": "h1",
-          "text": "On Nov 30, $SKHY closed at $127.46, above the $119.98 upper line.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-426192.a",
-          "fact": "chartpatte-426192",
-          "variant": "a",
-          "text": "$SKHY had a market value of $901B at the Dec 9 close.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-426192.h1",
-          "fact": "chartpatte-426192",
-          "variant": "h1",
-          "text": "$SKHY's market value at the Dec 9 close was $901B.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-426192.t",
-          "fact": "chartpatte-426192",
-          "variant": "t",
-          "text": "At the Dec 9 close, $SKHY had a market value of $901B.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-061727.a",
-          "fact": "chartpatte-061727",
-          "variant": "a",
-          "text": "$SKHY moved +4.73% on Wednesday, Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-061727.h1",
-          "fact": "chartpatte-061727",
-          "variant": "h1",
-          "text": "$SKHY's move on Wednesday, Dec 9: +4.73%.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-061727.t",
-          "fact": "chartpatte-061727",
-          "variant": "t",
-          "text": "On Wednesday, Dec 9, $SKHY moved +4.73%.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "4.73%": "+",
-          "4.7%": "+"
-        },
-        "subjects": {
-          "SKHY": "up"
-        }
-      },
-      "subject_numbers": {
-        "SKHY": [
-          [
-            "%",
-            4.73,
-            2,
-            1.0,
-            1
-          ],
-          [
-            "$",
-            901.0,
             0,
             1000000000.0,
             0
