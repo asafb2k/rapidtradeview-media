@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T20:15:02Z",
-  "as_of": "2026-12-10T20:15:02Z",
+  "generated_at": "2026-12-10T21:15:02Z",
+  "as_of": "2026-12-10T21:15:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 7,
     "form4_buy": 2,
-    "earnings_result": 14,
+    "earnings_result": 9,
     "earnings_upcoming": 0,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -943,13 +943,17 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4332,
-      "recent_ready": 42,
-      "outside_24h": 28,
+      "archive_reports": 4336,
+      "recent_ready": 46,
+      "outside_24h": 36,
       "unreadable": 0,
-      "not_compared": 1,
+      "not_compared": 2,
       "not_compared_metrics": [
-        "JACK: revenue (period_unconfirmed)"
+        "LIVE: revenue (full_year), eps_gaap (full_year)"
+      ],
+      "consensus_mismatch_hold": 1,
+      "held": [
+        "LIVE: revenue (full_year), eps_gaap (full_year) and nothing else compared (report data to check)"
       ]
     },
     "earnings_upcoming": {
@@ -965,7 +969,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 20,
+      "tickers_in_items": 15,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -979,7 +983,7 @@
     "market": {
       "market_session": "2026-12-09",
       "priced_cap_share": 0.9791925955681356,
-      "flows_as_of": "2026-12-10T20:15:19.417368+00:00"
+      "flows_as_of": "2026-12-10T21:15:16.296246+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -990,7 +994,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 74
+        "angles_dropped": 55
       },
       "top8": {
         "stale": 3,
@@ -998,7 +1002,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 3,
-        "ranked_below": 18,
+        "ranked_below": 13,
         "pillars": 4
       }
     }
@@ -1035,7 +1039,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 29,
+  "api_requests": 28,
   "items": [
     {
       "item_id": "2026-12-10-reddit-buzz-AVGO-11fc3d",
@@ -2521,534 +2525,6 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-10-earnings-result-ADBE-92b25d",
-      "type": "earnings_result",
-      "ticker": "ADBE",
-      "tickers": [
-        "ADBE"
-      ],
-      "name": "Adobe Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ADBE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-ADBE-92b25d#earnings-history",
-      "allowed_numbers": [
-        "$6.87B",
-        "$6.83B",
-        "$37.9M",
-        "$6.38",
-        "$6.33",
-        "$0.05",
-        "FY2026 (Q4)",
-        "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Adobe Inc. (ADBE) published FY2026 (Q4) results on 2026-12-09: Beat estimates. Revenue $6.87B vs $6.83B consensus (Beat by $37.9M). non-GAAP $6.38 vs $6.33 consensus (Beat by $0.05).",
-      "dedupe_key": "report:adbe-2026-q4",
-      "claim_phrases": [
-        "revenue came in above the $6.83B consensus.",
-        "$ADBE beat the FY2026 (Q4) revenue consensus: $6.87B vs $6.83B.",
-        "$ADBE FY2026 (Q4) revenue: $6.87B vs $6.83B consensus (beat by $37.9M).",
-        "$ADBE FY2026 (Q4) revenue $6.87B, beat by $37.9M.",
-        "revenue $6.87B vs $6.83B consensus (beat by $37.9M).",
-        "revenue $6.87B vs $6.83B (beat by $37.9M).",
-        "$ADBE beat FY2026 (Q4) revenue estimates by $37.9M.",
-        "EPS came in above the $6.33 consensus.",
-        "$ADBE beat the FY2026 (Q4) EPS consensus: $6.38 vs $6.33.",
-        "$ADBE FY2026 (Q4) EPS: $6.38 vs $6.33 consensus (beat by $0.05).",
-        "$ADBE FY2026 (Q4) EPS $6.38, beat by $0.05.",
-        "EPS $6.38 vs $6.33 consensus (beat by $0.05).",
-        "EPS $6.38 vs $6.33 (beat by $0.05).",
-        "$ADBE beat FY2026 (Q4) EPS estimates by $0.05.",
-        "non-GAAP came in above the $6.33 consensus.",
-        "$ADBE beat the FY2026 (Q4) non-GAAP consensus: $6.38 vs $6.33.",
-        "$ADBE FY2026 (Q4) non-GAAP: $6.38 vs $6.33 consensus (beat by $0.05).",
-        "$ADBE FY2026 (Q4) non-GAAP $6.38, beat by $0.05.",
-        "non-GAAP $6.38 vs $6.33 consensus (beat by $0.05).",
-        "non-GAAP $6.38 vs $6.33 (beat by $0.05).",
-        "$ADBE beat FY2026 (Q4) non-GAAP estimates by $0.05.",
-        "$ADBE beat FY2026 (Q4) estimates."
-      ],
-      "report_id": "adbe-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:10:47.198655+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$6.87B",
-          "consensus": "$6.83B",
-          "label": "Beat by $37.9M",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "non-GAAP",
-          "reported": "$6.38",
-          "consensus": "$6.33",
-          "label": "Beat by $0.05",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/ADBE/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for ADBE: recent price, trend, analyst and filing summary."
-        },
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-10/cards/2026-12-10-earnings-result-ADBE-92b25d/reel_9x16.mp4",
-          "kind": "reel",
-          "alt": "Adobe Inc. (ADBE) published FY2026 (Q4) results on 2026-12-09: Beat estimates. Revenue $6.87B vs $6.83B consensus (Beat by $37.9M). non-GAAP $6.38 vs $6.33 consensus (Beat by $0.05)."
-        }
-      ],
-      "rank": 8.5,
-      "rank_why": "earnings_result 3; large cap $85.85B +2.5; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "market_cap_usd": 85849736982.07153,
-      "market_cap_source": "market_map",
-      "cap_tier": "large",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9",
-        "$85.8B",
-        "−5.66%",
-        "5.66%",
-        "−5.7%",
-        "5.7%"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "ADBE"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "ADBE": "Technology"
-      },
-      "ticker_names": {
-        "ADBE": "Adobe Inc."
-      },
-      "context": {
-        "market_cap": "$85.8B",
-        "market_cap_session": "2026-12-09",
-        "last_session_move": {
-          "pct": "−5.66%",
-          "session": "2026-12-09"
-        }
-      },
-      "angles": [
-        "Adobe Inc. ($ADBE) published FY2026 (Q4) results on Dec 9.",
-        "$ADBE (Adobe Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Adobe Inc. ($ADBE) published FY2026 (Q4) results."
-      ],
-      "fact_phrases": [
-        "Adobe Inc. ($ADBE) published FY2026 (Q4) results on Dec 9.",
-        "$ADBE (Adobe Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Adobe Inc. ($ADBE) published FY2026 (Q4) results.",
-        "$ADBE published FY2026 (Q4) results on Dec 9.",
-        "FY2026 (Q4) results from $ADBE came out on Dec 9.",
-        "On Dec 9, $ADBE published FY2026 (Q4) results.",
-        "$ADBE FY2026 (Q4) revenue: $6.87B vs $6.83B consensus.",
-        "$ADBE reported FY2026 (Q4) revenue of $6.87B vs $6.83B consensus.",
-        "$ADBE FY2026 (Q4) revenue was $6.87B.",
-        "FY2026 (Q4) revenue at $ADBE was $6.87B.",
-        "$ADBE FY2026 (Q4) non-GAAP: $6.38 vs $6.33 consensus.",
-        "$ADBE reported FY2026 (Q4) non-GAAP of $6.38 vs $6.33 consensus.",
-        "$ADBE FY2026 (Q4) non-GAAP was $6.38.",
-        "FY2026 (Q4) non-GAAP at $ADBE was $6.38.",
-        "$ADBE had a market value of $85.8B at the Dec 9 close.",
-        "$ADBE's market value at the Dec 9 close was $85.8B.",
-        "At the Dec 9 close, $ADBE had a market value of $85.8B.",
-        "$ADBE moved −5.66% on Wednesday, Dec 9.",
-        "$ADBE's move on Wednesday, Dec 9: −5.66%.",
-        "On Wednesday, Dec 9, $ADBE moved −5.66%."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $6.83B consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fe5e72.a",
-          "fact": "earningsre-fe5e72",
-          "variant": "a",
-          "text": "$ADBE beat the FY2026 (Q4) revenue consensus: $6.87B vs $6.83B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c73b4a.a",
-          "fact": "earningsre-c73b4a",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) revenue: $6.87B vs $6.83B consensus (beat by $37.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c84ebe.a",
-          "fact": "earningsre-c84ebe",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) revenue $6.87B, beat by $37.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $6.87B vs $6.83B consensus (beat by $37.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $6.87B vs $6.83B (beat by $37.9M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-292430.a",
-          "fact": "earningsre-292430",
-          "variant": "a",
-          "text": "$ADBE beat FY2026 (Q4) revenue estimates by $37.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $6.33 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-81b25b.a",
-          "fact": "earningsre-81b25b",
-          "variant": "a",
-          "text": "$ADBE beat the FY2026 (Q4) EPS consensus: $6.38 vs $6.33.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-de676d.a",
-          "fact": "earningsre-de676d",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) EPS: $6.38 vs $6.33 consensus (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-262e38.a",
-          "fact": "earningsre-262e38",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) EPS $6.38, beat by $0.05.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $6.38 vs $6.33 consensus (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $6.38 vs $6.33 (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14b02f.a",
-          "fact": "earningsre-14b02f",
-          "variant": "a",
-          "text": "$ADBE beat FY2026 (Q4) EPS estimates by $0.05.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "non-GAAP came in above the $6.33 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-81b25b.a",
-          "fact": "earningsre-81b25b",
-          "variant": "a",
-          "text": "$ADBE beat the FY2026 (Q4) non-GAAP consensus: $6.38 vs $6.33.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-de676d.a",
-          "fact": "earningsre-de676d",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) non-GAAP: $6.38 vs $6.33 consensus (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-262e38.a",
-          "fact": "earningsre-262e38",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) non-GAAP $6.38, beat by $0.05.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "non-GAAP $6.38 vs $6.33 consensus (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "non-GAAP $6.38 vs $6.33 (beat by $0.05).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14b02f.a",
-          "fact": "earningsre-14b02f",
-          "variant": "a",
-          "text": "$ADBE beat FY2026 (Q4) non-GAAP estimates by $0.05.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-232122.a",
-          "fact": "earningsre-232122",
-          "variant": "a",
-          "text": "$ADBE beat FY2026 (Q4) estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c8f923.a",
-          "fact": "earningsre-c8f923",
-          "variant": "a",
-          "text": "Adobe Inc. ($ADBE) published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.h1",
-          "fact": "earningsre-c8f923",
-          "variant": "h1",
-          "text": "$ADBE (Adobe Inc.) reported FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.t",
-          "fact": "earningsre-c8f923",
-          "variant": "t",
-          "text": "On Dec 9, Adobe Inc. ($ADBE) published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
-          "variant": "a",
-          "text": "$ADBE published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
-          "variant": "h1",
-          "text": "FY2026 (Q4) results from $ADBE came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
-          "variant": "t",
-          "text": "On Dec 9, $ADBE published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.a",
-          "fact": "earningsre-8c456a",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) revenue: $6.87B vs $6.83B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.h1",
-          "fact": "earningsre-8c456a",
-          "variant": "h1",
-          "text": "$ADBE reported FY2026 (Q4) revenue of $6.87B vs $6.83B consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) revenue was $6.87B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
-          "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $ADBE was $6.87B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.a",
-          "fact": "earningsre-b47db5",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) non-GAAP: $6.38 vs $6.33 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.h1",
-          "fact": "earningsre-b47db5",
-          "variant": "h1",
-          "text": "$ADBE reported FY2026 (Q4) non-GAAP of $6.38 vs $6.33 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.a",
-          "fact": "earningsre-1df3d9",
-          "variant": "a",
-          "text": "$ADBE FY2026 (Q4) non-GAAP was $6.38.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.h1",
-          "fact": "earningsre-1df3d9",
-          "variant": "h1",
-          "text": "FY2026 (Q4) non-GAAP at $ADBE was $6.38.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.a",
-          "fact": "earningsre-426192",
-          "variant": "a",
-          "text": "$ADBE had a market value of $85.8B at the Dec 9 close.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.h1",
-          "fact": "earningsre-426192",
-          "variant": "h1",
-          "text": "$ADBE's market value at the Dec 9 close was $85.8B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.t",
-          "fact": "earningsre-426192",
-          "variant": "t",
-          "text": "At the Dec 9 close, $ADBE had a market value of $85.8B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.a",
-          "fact": "earningsre-061727",
-          "variant": "a",
-          "text": "$ADBE moved −5.66% on Wednesday, Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.h1",
-          "fact": "earningsre-061727",
-          "variant": "h1",
-          "text": "$ADBE's move on Wednesday, Dec 9: −5.66%.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.t",
-          "fact": "earningsre-061727",
-          "variant": "t",
-          "text": "On Wednesday, Dec 9, $ADBE moved −5.66%.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "5.66%": "-",
-          "5.7%": "-"
-        },
-        "subjects": {
-          "ADBE": "down"
-        }
-      },
-      "subject_numbers": {
-        "ADBE": [
-          [
-            "$",
-            6.87,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            6.83,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            37.9,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            6.38,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            6.33,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.05,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "%",
-            5.66,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            85.8,
-            1,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
       "item_id": "2026-12-10-congress-trade-MU-ae86fe",
       "type": "congress_trade",
       "ticker": "MU",
@@ -3853,6 +3329,294 @@
           [
             "$",
             901.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-10-congress-trade-PG-592889",
+      "type": "congress_trade",
+      "ticker": "PG",
+      "tickers": [
+        "PG"
+      ],
+      "name": "Lloyd Doggett",
+      "office": "U.S. Representative (D-TX)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-11-16"
+      ],
+      "filed": "2026-12-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-congress-trade-PG-592889#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-04",
+        "Dec 4, 2026",
+        "Dec 4",
+        "2026-11-16",
+        "Nov 16, 2026",
+        "Nov 16"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04.",
+      "dedupe_key": "ptr:20037960:PG:buy",
+      "claim_phrases": [],
+      "company": "The Procter & Gamble Company",
+      "side": "buy",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "lloyd-doggett",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04."
+        }
+      ],
+      "rank": 7.18,
+      "rank_why": "congress_trade 2; mega cap $410.43B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-04 (age 4) +0",
+      "pillar": "P3",
+      "market_cap_usd": 410432992770.5432,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-09",
+        "Dec 9, 2026",
+        "Dec 9",
+        "$410B",
+        "−0.31%",
+        "0.31%",
+        "−0.3%",
+        "0.3%",
+        "161",
+        "245",
+        "33",
+        "30",
+        "9",
+        "5",
+        "4"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PG"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "PG": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "PG": "The Procter & Gamble Company"
+      },
+      "context": {
+        "market_cap": "$410B",
+        "market_cap_session": "2026-12-09",
+        "last_session_move": {
+          "pct": "−0.31%",
+          "session": "2026-12-09"
+        },
+        "congress_30d": {
+          "buys": 161,
+          "sells": 245,
+          "members": 33,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 9,
+          "members": 5,
+          "buys": 5,
+          "sells": 4
+        }
+      },
+      "angles": [
+        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
+        "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
+        "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
+        "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
+        "$PG had a market value of $410B at the Dec 9 close.",
+        "$PG's market value at the Dec 9 close was $410B.",
+        "At the Dec 9 close, $PG had a market value of $410B.",
+        "$PG moved −0.31% on Wednesday, Dec 9.",
+        "$PG's move on Wednesday, Dec 9: −0.31%.",
+        "On Wednesday, Dec 9, $PG moved −0.31%.",
+        "Members of Congress disclosed 161 buys and 245 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 245 sells and 161 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 161 buys and 245 sells.",
+        "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
+        "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$PG had a market value of $410B at the Dec 9 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$PG's market value at the Dec 9 close was $410B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 9 close, $PG had a market value of $410B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$PG moved −0.31% on Wednesday, Dec 9.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$PG's move on Wednesday, Dec 9: −0.31%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Wednesday, Dec 9, $PG moved −0.31%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 161 buys and 245 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 245 sells and 161 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 161 buys and 245 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.31%": "-",
+          "0.3%": "-"
+        },
+        "subjects": {
+          "PG": "down"
+        }
+      },
+      "subject_numbers": {
+        "PG": [
+          [
+            "%",
+            0.31,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            410.0,
             0,
             1000000000.0,
             0
@@ -6057,295 +5821,6 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-10-congress-trade-PG-592889",
-      "type": "congress_trade",
-      "ticker": "PG",
-      "tickers": [
-        "PG"
-      ],
-      "name": "Lloyd Doggett",
-      "office": "U.S. Representative (D-TX)",
-      "amount_text": "$1K–$15K",
-      "traded": [
-        "2026-11-16"
-      ],
-      "filed": "2026-12-04",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-congress-trade-PG-592889#trades",
-      "allowed_numbers": [
-        "$1K–$15K",
-        "$1K",
-        "$15K",
-        "$1,001–$15,000",
-        "$1,001",
-        "$15,000",
-        "2026-12-04",
-        "Dec 4, 2026",
-        "Dec 4",
-        "2026-11-16",
-        "Nov 16, 2026",
-        "Nov 16"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04.",
-      "dedupe_key": "ptr:20037960:PG:buy",
-      "claim_phrases": [],
-      "company": "The Procter & Gamble Company",
-      "side": "buy",
-      "owner": [
-        "self"
-      ],
-      "figure_slug": "lloyd-doggett",
-      "amount_exact_text": "$1,001–$15,000",
-      "rows": 1,
-      "amount_top_usd": 15000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/lloyd-doggett/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of PG (The Procter & Gamble Company), $1K–$15K, traded 2026-11-16; filed 2026-12-04."
-        }
-      ],
-      "rank": 7.18,
-      "rank_why": "congress_trade 2; mega cap $410.43B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-04 (age 4) +0",
-      "pillar": "P3",
-      "market_cap_usd": 410432992770.5432,
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9",
-        "$410B",
-        "−0.31%",
-        "0.31%",
-        "−0.3%",
-        "0.3%",
-        "161",
-        "245",
-        "33",
-        "30",
-        "9",
-        "5",
-        "4"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "PG"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "PG": "Consumer Defensive"
-      },
-      "ticker_names": {
-        "PG": "The Procter & Gamble Company"
-      },
-      "context": {
-        "market_cap": "$410B",
-        "market_cap_session": "2026-12-09",
-        "last_session_move": {
-          "pct": "−0.31%",
-          "session": "2026-12-09"
-        },
-        "congress_30d": {
-          "buys": 161,
-          "sells": 245,
-          "members": 33,
-          "days": 30
-        },
-        "ticker_congress_30d": {
-          "trades": 9,
-          "members": 5,
-          "buys": 5,
-          "sells": 4
-        }
-      },
-      "angles": [
-        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-        "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-        "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
-        "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
-        "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
-        "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
-        "$PG had a market value of $410B at the Dec 9 close.",
-        "$PG's market value at the Dec 9 close was $410B.",
-        "At the Dec 9 close, $PG had a market value of $410B.",
-        "$PG moved −0.31% on Wednesday, Dec 9.",
-        "$PG's move on Wednesday, Dec 9: −0.31%.",
-        "On Wednesday, Dec 9, $PG moved −0.31%.",
-        "Members of Congress disclosed 161 buys and 245 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 245 sells and 161 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 161 buys and 245 sells.",
-        "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
-        "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-fca6ef.a",
-          "fact": "congresstr-fca6ef",
-          "variant": "a",
-          "text": "U.S. Representative Lloyd Doggett (D-TX) disclosed a purchase of $PG, $1K–$15K (filed Dec 4).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-fca6ef.h1",
-          "fact": "congresstr-fca6ef",
-          "variant": "h1",
-          "text": "A purchase of $PG, $1K–$15K, was disclosed by U.S. Representative Lloyd Doggett (D-TX) (filed Dec 4).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.a",
-          "fact": "congresstr-0486e5",
-          "variant": "a",
-          "text": "Lloyd Doggett disclosed a purchase of $PG, $1K–$15K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.h1",
-          "fact": "congresstr-0486e5",
-          "variant": "h1",
-          "text": "A purchase of $PG, $1K–$15K, was disclosed by Lloyd Doggett.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.a",
-          "fact": "congresstr-190851",
-          "variant": "a",
-          "text": "Lloyd Doggett's $PG purchase was traded Nov 16 and disclosed on Dec 4.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.h1",
-          "fact": "congresstr-190851",
-          "variant": "h1",
-          "text": "Traded Nov 16, Lloyd Doggett's $PG purchase was disclosed on Dec 4.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
-          "variant": "a",
-          "text": "$PG had a market value of $410B at the Dec 9 close.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
-          "variant": "h1",
-          "text": "$PG's market value at the Dec 9 close was $410B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
-          "variant": "t",
-          "text": "At the Dec 9 close, $PG had a market value of $410B.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
-          "variant": "a",
-          "text": "$PG moved −0.31% on Wednesday, Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
-          "variant": "h1",
-          "text": "$PG's move on Wednesday, Dec 9: −0.31%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
-          "variant": "t",
-          "text": "On Wednesday, Dec 9, $PG moved −0.31%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 161 buys and 245 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 245 sells and 161 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 161 buys and 245 sells.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-10cf3f.a",
-          "fact": "congresstr-10cf3f",
-          "variant": "a",
-          "text": "Members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells by 5 members.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-10cf3f.h1",
-          "fact": "congresstr-10cf3f",
-          "variant": "h1",
-          "text": "5 members of Congress disclosed 9 trades in $PG over 30 days in our feed: 5 buys and 4 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "0.31%": "-",
-          "0.3%": "-"
-        },
-        "subjects": {
-          "PG": "down"
-        }
-      },
-      "subject_numbers": {
-        "PG": [
-          [
-            "%",
-            0.31,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            410.0,
-            0,
-            1000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
       "item_id": "2026-12-10-congress-trade-SPGI-90be35",
       "type": "congress_trade",
       "ticker": "SPGI",
@@ -6610,6 +6085,545 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-10-earnings-result-PL-2ce003",
+      "type": "earnings_result",
+      "ticker": "PL",
+      "tickers": [
+        "PL"
+      ],
+      "name": "Planet Labs PBC",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/PL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-PL-2ce003#earnings-history",
+      "allowed_numbers": [
+        "$107M",
+        "$104M",
+        "$2.78M",
+        "$0.01",
+        "−$0.03",
+        "$0.04",
+        "Q3 2027",
+        "Q3",
+        "FY2027",
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Planet Labs PBC (PL) published Q3 2027 results on 2026-12-10: Beat estimates. Revenue $107M vs $104M consensus (Beat by $2.78M). non-GAAP net income per share $0.01 vs −$0.03 consensus (Beat by $0.04).",
+      "dedupe_key": "report:pl-2027-q3",
+      "claim_phrases": [
+        "revenue came in above the $104M consensus.",
+        "$PL beat the Q3 2027 revenue consensus: $107M vs $104M.",
+        "$PL Q3 2027 revenue: $107M vs $104M consensus (beat by $2.78M).",
+        "$PL Q3 2027 revenue $107M, beat by $2.78M.",
+        "revenue $107M vs $104M consensus (beat by $2.78M).",
+        "revenue $107M vs $104M (beat by $2.78M).",
+        "$PL beat Q3 2027 revenue estimates by $2.78M.",
+        "$PL beat the Q3 revenue consensus: $107M vs $104M.",
+        "$PL Q3 revenue: $107M vs $104M consensus (beat by $2.78M).",
+        "$PL Q3 revenue $107M, beat by $2.78M.",
+        "$PL beat Q3 revenue estimates by $2.78M.",
+        "EPS came in above the −$0.03 consensus.",
+        "$PL beat the Q3 2027 EPS consensus: $0.01 vs −$0.03.",
+        "$PL Q3 2027 EPS: $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "$PL Q3 2027 EPS $0.01, beat by $0.04.",
+        "EPS $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "EPS $0.01 vs −$0.03 (beat by $0.04).",
+        "$PL beat Q3 2027 EPS estimates by $0.04.",
+        "non-GAAP net income per share came in above the −$0.03 consensus.",
+        "$PL beat the Q3 2027 non-GAAP net income per share consensus: $0.01 vs −$0.03.",
+        "$PL Q3 2027 non-GAAP net income per share: $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "$PL Q3 2027 non-GAAP net income per share $0.01, beat by $0.04.",
+        "non-GAAP net income per share $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "non-GAAP net income per share $0.01 vs −$0.03 (beat by $0.04).",
+        "$PL beat Q3 2027 non-GAAP net income per share estimates by $0.04.",
+        "$PL beat the Q3 EPS consensus: $0.01 vs −$0.03.",
+        "$PL Q3 EPS: $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "$PL Q3 EPS $0.01, beat by $0.04.",
+        "$PL beat Q3 EPS estimates by $0.04.",
+        "$PL beat the Q3 non-GAAP net income per share consensus: $0.01 vs −$0.03.",
+        "$PL Q3 non-GAAP net income per share: $0.01 vs −$0.03 consensus (beat by $0.04).",
+        "$PL Q3 non-GAAP net income per share $0.01, beat by $0.04.",
+        "$PL beat Q3 non-GAAP net income per share estimates by $0.04.",
+        "$PL beat Q3 2027 estimates.",
+        "$PL beat Q3 estimates."
+      ],
+      "report_id": "pl-2027-q3",
+      "fiscal_label": "Q3 2027",
+      "release_date": "2026-12-10",
+      "published_at": "2026-12-10T21:09:50.783802+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$107M",
+          "consensus": "$104M",
+          "label": "Beat by $2.78M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "non-GAAP net income per share",
+          "reported": "$0.01",
+          "consensus": "−$0.03",
+          "label": "Beat by $0.04",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/PL/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for PL: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-10 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PL"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Planet Labs PBC ($PL) published Q3 2027 results on Dec 10.",
+        "$PL (Planet Labs PBC) reported Q3 2027 results on Dec 10.",
+        "On Dec 10, Planet Labs PBC ($PL) published Q3 2027 results."
+      ],
+      "fact_phrases": [
+        "Planet Labs PBC ($PL) published Q3 2027 results on Dec 10.",
+        "$PL (Planet Labs PBC) reported Q3 2027 results on Dec 10.",
+        "On Dec 10, Planet Labs PBC ($PL) published Q3 2027 results.",
+        "$PL published Q3 2027 results on Dec 10.",
+        "Q3 2027 results from $PL came out on Dec 10.",
+        "On Dec 10, $PL published Q3 2027 results.",
+        "$PL Q3 2027 revenue: $107M vs $104M consensus.",
+        "$PL reported Q3 2027 revenue of $107M vs $104M consensus.",
+        "$PL Q3 2027 revenue was $107M.",
+        "Q3 2027 revenue at $PL was $107M.",
+        "$PL Q3 2027 non-GAAP net income per share: $0.01 vs −$0.03 consensus.",
+        "$PL reported Q3 2027 non-GAAP net income per share of $0.01 vs −$0.03 consensus.",
+        "$PL Q3 2027 non-GAAP net income per share was $0.01.",
+        "Q3 2027 non-GAAP net income per share at $PL was $0.01."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $104M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$PL beat the Q3 2027 revenue consensus: $107M vs $104M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$PL Q3 2027 revenue: $107M vs $104M consensus (beat by $2.78M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$PL Q3 2027 revenue $107M, beat by $2.78M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $107M vs $104M consensus (beat by $2.78M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $107M vs $104M (beat by $2.78M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$PL beat Q3 2027 revenue estimates by $2.78M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$PL beat the Q3 revenue consensus: $107M vs $104M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$PL Q3 revenue: $107M vs $104M consensus (beat by $2.78M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$PL Q3 revenue $107M, beat by $2.78M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$PL beat Q3 revenue estimates by $2.78M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the −$0.03 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$PL beat the Q3 2027 EPS consensus: $0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$PL Q3 2027 EPS: $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$PL Q3 2027 EPS $0.01, beat by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $0.01 vs −$0.03 (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$PL beat Q3 2027 EPS estimates by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0873d3.a",
+          "fact": "earningsre-0873d3",
+          "variant": "a",
+          "text": "non-GAAP net income per share came in above the −$0.03 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e7082e.a",
+          "fact": "earningsre-e7082e",
+          "variant": "a",
+          "text": "$PL beat the Q3 2027 non-GAAP net income per share consensus: $0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-902c04.a",
+          "fact": "earningsre-902c04",
+          "variant": "a",
+          "text": "$PL Q3 2027 non-GAAP net income per share: $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b97d40.a",
+          "fact": "earningsre-b97d40",
+          "variant": "a",
+          "text": "$PL Q3 2027 non-GAAP net income per share $0.01, beat by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-d96467.a",
+          "fact": "earningsre-d96467",
+          "variant": "a",
+          "text": "non-GAAP net income per share $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-59a11b.a",
+          "fact": "earningsre-59a11b",
+          "variant": "a",
+          "text": "non-GAAP net income per share $0.01 vs −$0.03 (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e847b6.a",
+          "fact": "earningsre-e847b6",
+          "variant": "a",
+          "text": "$PL beat Q3 2027 non-GAAP net income per share estimates by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$PL beat the Q3 EPS consensus: $0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$PL Q3 EPS: $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$PL Q3 EPS $0.01, beat by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$PL beat Q3 EPS estimates by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-49d2f6.a",
+          "fact": "earningsre-49d2f6",
+          "variant": "a",
+          "text": "$PL beat the Q3 non-GAAP net income per share consensus: $0.01 vs −$0.03.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bd23b6.a",
+          "fact": "earningsre-bd23b6",
+          "variant": "a",
+          "text": "$PL Q3 non-GAAP net income per share: $0.01 vs −$0.03 consensus (beat by $0.04).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa0a02.a",
+          "fact": "earningsre-fa0a02",
+          "variant": "a",
+          "text": "$PL Q3 non-GAAP net income per share $0.01, beat by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-aa1f93.a",
+          "fact": "earningsre-aa1f93",
+          "variant": "a",
+          "text": "$PL beat Q3 non-GAAP net income per share estimates by $0.04.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$PL beat Q3 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$PL beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Planet Labs PBC ($PL) published Q3 2027 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$PL (Planet Labs PBC) reported Q3 2027 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 10, Planet Labs PBC ($PL) published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$PL published Q3 2027 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2027 results from $PL came out on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 10, $PL published Q3 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$PL Q3 2027 revenue: $107M vs $104M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$PL reported Q3 2027 revenue of $107M vs $104M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$PL Q3 2027 revenue was $107M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2027 revenue at $PL was $107M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-ae2a55.a",
+          "fact": "earningsre-ae2a55",
+          "variant": "a",
+          "text": "$PL Q3 2027 non-GAAP net income per share: $0.01 vs −$0.03 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-ae2a55.h1",
+          "fact": "earningsre-ae2a55",
+          "variant": "h1",
+          "text": "$PL reported Q3 2027 non-GAAP net income per share of $0.01 vs −$0.03 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-7ae148.a",
+          "fact": "earningsre-7ae148",
+          "variant": "a",
+          "text": "$PL Q3 2027 non-GAAP net income per share was $0.01.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-7ae148.h1",
+          "fact": "earningsre-7ae148",
+          "variant": "h1",
+          "text": "Q3 2027 non-GAAP net income per share at $PL was $0.01.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.03": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "PL": [
+          [
+            "$",
+            107.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            104.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            2.78,
+            2,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.01,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.03,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            0.04,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-10-earnings-result-BIRK-0f55fe",
       "type": "earnings_result",
       "ticker": "BIRK",
@@ -6799,6 +6813,375 @@
           ]
         ]
       },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-10-earnings-result-ASPE-91a5a1",
+      "type": "earnings_result",
+      "ticker": "ASPE",
+      "tickers": [
+        "ASPE"
+      ],
+      "name": "Aspen Neuroscience, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/ASPE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-ASPE-91a5a1#earnings-history",
+      "allowed_numbers": [
+        "−$18.50",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Aspen Neuroscience, Inc. (ASPE) published Q3 2026 results on 2026-12-10: Published. GAAP EPS −$18.50.",
+      "dedupe_key": "report:aspe-2026-q3",
+      "claim_phrases": [],
+      "report_id": "aspe-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-10",
+      "published_at": "2026-12-10T21:07:54.018273+00:00",
+      "tile_label": "Published",
+      "tile_state": "neutral",
+      "results": {
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "−$18.50"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/ASPE/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for ASPE: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-10 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "ASPE"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results on Dec 10.",
+        "$ASPE (Aspen Neuroscience, Inc.) reported Q3 2026 results on Dec 10.",
+        "On Dec 10, Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results on Dec 10.",
+        "$ASPE (Aspen Neuroscience, Inc.) reported Q3 2026 results on Dec 10.",
+        "On Dec 10, Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results.",
+        "$ASPE published Q3 2026 results on Dec 10.",
+        "Q3 2026 results from $ASPE came out on Dec 10.",
+        "On Dec 10, $ASPE published Q3 2026 results.",
+        "$ASPE Q3 2026 GAAP EPS: −$18.50.",
+        "$ASPE reported Q3 2026 GAAP EPS of −$18.50.",
+        "$ASPE Q3 2026 GAAP EPS was −$18.50.",
+        "Q3 2026 GAAP EPS at $ASPE was −$18.50."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$ASPE (Aspen Neuroscience, Inc.) reported Q3 2026 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 10, Aspen Neuroscience, Inc. ($ASPE) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$ASPE published Q3 2026 results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $ASPE came out on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 10, $ASPE published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$ASPE Q3 2026 GAAP EPS: −$18.50.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$ASPE reported Q3 2026 GAAP EPS of −$18.50.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$ASPE Q3 2026 GAAP EPS was −$18.50.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 GAAP EPS at $ASPE was −$18.50.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$18.50": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-10-earnings-result-LEE-bd1363",
+      "type": "earnings_result",
+      "ticker": "LEE",
+      "tickers": [
+        "LEE"
+      ],
+      "name": "Lee Enterprises, Incorporated",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/LEE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-LEE-bd1363#earnings-history",
+      "allowed_numbers": [
+        "$123M",
+        "$0.12",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Lee Enterprises, Incorporated (LEE) published FY2026 (Q4) results on 2026-12-10: Published. Revenue $123M. GAAP EPS $0.12.",
+      "dedupe_key": "report:lee-2026-q4",
+      "claim_phrases": [],
+      "report_id": "lee-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-10",
+      "published_at": "2026-12-10T21:01:52.268936+00:00",
+      "tile_label": "Published",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$123M"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$0.12"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/LEE/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for LEE: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-10 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "LEE"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results on Dec 10.",
+        "$LEE (Lee Enterprises, Incorporated) reported FY2026 (Q4) results on Dec 10.",
+        "On Dec 10, Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results."
+      ],
+      "fact_phrases": [
+        "Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results on Dec 10.",
+        "$LEE (Lee Enterprises, Incorporated) reported FY2026 (Q4) results on Dec 10.",
+        "On Dec 10, Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results.",
+        "$LEE published FY2026 (Q4) results on Dec 10.",
+        "FY2026 (Q4) results from $LEE came out on Dec 10.",
+        "On Dec 10, $LEE published FY2026 (Q4) results.",
+        "$LEE FY2026 (Q4) revenue: $123M.",
+        "$LEE reported FY2026 (Q4) revenue of $123M.",
+        "$LEE FY2026 (Q4) revenue was $123M.",
+        "FY2026 (Q4) revenue at $LEE was $123M.",
+        "$LEE FY2026 (Q4) GAAP EPS: $0.12.",
+        "$LEE reported FY2026 (Q4) GAAP EPS of $0.12.",
+        "$LEE FY2026 (Q4) GAAP EPS was $0.12.",
+        "FY2026 (Q4) GAAP EPS at $LEE was $0.12."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
+          "variant": "a",
+          "text": "Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
+          "variant": "h1",
+          "text": "$LEE (Lee Enterprises, Incorporated) reported FY2026 (Q4) results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
+          "variant": "t",
+          "text": "On Dec 10, Lee Enterprises, Incorporated ($LEE) published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
+          "variant": "a",
+          "text": "$LEE published FY2026 (Q4) results on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
+          "variant": "h1",
+          "text": "FY2026 (Q4) results from $LEE came out on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
+          "variant": "t",
+          "text": "On Dec 10, $LEE published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.a",
+          "fact": "earningsre-f047e6",
+          "variant": "a",
+          "text": "$LEE FY2026 (Q4) revenue: $123M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.h1",
+          "fact": "earningsre-f047e6",
+          "variant": "h1",
+          "text": "$LEE reported FY2026 (Q4) revenue of $123M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$LEE FY2026 (Q4) revenue was $123M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $LEE was $123M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.a",
+          "fact": "earningsre-6a3801",
+          "variant": "a",
+          "text": "$LEE FY2026 (Q4) GAAP EPS: $0.12.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.h1",
+          "fact": "earningsre-6a3801",
+          "variant": "h1",
+          "text": "$LEE reported FY2026 (Q4) GAAP EPS of $0.12.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.a",
+          "fact": "earningsre-1df3d9",
+          "variant": "a",
+          "text": "$LEE FY2026 (Q4) GAAP EPS was $0.12.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.h1",
+          "fact": "earningsre-1df3d9",
+          "variant": "h1",
+          "text": "FY2026 (Q4) GAAP EPS at $LEE was $0.12.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
       "cooldown": null,
       "top8": false,
       "top8_out": "ranked below the top 8",
@@ -8152,3137 +8535,6 @@
           [
             "$",
             0.26,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-JACK-d76a33",
-      "type": "earnings_result",
-      "ticker": "JACK",
-      "tickers": [
-        "JACK"
-      ],
-      "name": "Jack in the Box Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/ex991-q426earningsrelease.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/JACK?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-JACK-d76a33#earnings-history",
-      "allowed_numbers": [
-        "$0.37",
-        "$0.43",
-        "$0.06",
-        "FY2026 (Q4)",
-        "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Jack in the Box Inc. (JACK) published FY2026 (Q4) results on 2026-12-09. Operating Earnings Per Share $0.37 vs $0.43 consensus (Missed by $0.06).",
-      "dedupe_key": "report:jack-2026-q4",
-      "claim_phrases": [
-        "EPS came in below the $0.43 consensus.",
-        "$JACK missed the FY2026 (Q4) EPS consensus: $0.37 vs $0.43.",
-        "$JACK FY2026 (Q4) EPS: $0.37 vs $0.43 consensus (missed by $0.06).",
-        "$JACK FY2026 (Q4) EPS $0.37, missed by $0.06.",
-        "EPS $0.37 vs $0.43 consensus (missed by $0.06).",
-        "EPS $0.37 vs $0.43 (missed by $0.06).",
-        "$JACK missed FY2026 (Q4) EPS estimates by $0.06.",
-        "Operating Earnings Per Share came in below the $0.43 consensus.",
-        "$JACK missed the FY2026 (Q4) Operating Earnings Per Share consensus: $0.37 vs $0.43.",
-        "$JACK FY2026 (Q4) Operating Earnings Per Share: $0.37 vs $0.43 consensus (missed by $0.06).",
-        "$JACK FY2026 (Q4) Operating Earnings Per Share $0.37, missed by $0.06.",
-        "Operating Earnings Per Share $0.37 vs $0.43 consensus (missed by $0.06).",
-        "Operating Earnings Per Share $0.37 vs $0.43 (missed by $0.06).",
-        "$JACK missed FY2026 (Q4) Operating Earnings Per Share estimates by $0.06.",
-        "$JACK missed FY2026 (Q4) estimates."
-      ],
-      "report_id": "jack-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:12:50.767900+00:00",
-      "tile_label": null,
-      "tile_state": null,
-      "results": {
-        "eps": {
-          "basis": "Operating Earnings Per Share",
-          "reported": "$0.37",
-          "consensus": "$0.43",
-          "label": "Missed by $0.06",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/JACK/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for JACK: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "JACK"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Jack in the Box Inc. ($JACK) published FY2026 (Q4) results on Dec 9.",
-        "$JACK (Jack in the Box Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Jack in the Box Inc. ($JACK) published FY2026 (Q4) results."
-      ],
-      "fact_phrases": [
-        "Jack in the Box Inc. ($JACK) published FY2026 (Q4) results on Dec 9.",
-        "$JACK (Jack in the Box Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Jack in the Box Inc. ($JACK) published FY2026 (Q4) results.",
-        "$JACK published FY2026 (Q4) results on Dec 9.",
-        "FY2026 (Q4) results from $JACK came out on Dec 9.",
-        "On Dec 9, $JACK published FY2026 (Q4) results.",
-        "$JACK FY2026 (Q4) Operating Earnings Per Share: $0.37 vs $0.43 consensus.",
-        "$JACK reported FY2026 (Q4) Operating Earnings Per Share of $0.37 vs $0.43 consensus.",
-        "$JACK FY2026 (Q4) Operating Earnings Per Share was $0.37.",
-        "FY2026 (Q4) Operating Earnings Per Share at $JACK was $0.37."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the $0.43 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-91527d.a",
-          "fact": "earningsre-91527d",
-          "variant": "a",
-          "text": "$JACK missed the FY2026 (Q4) EPS consensus: $0.37 vs $0.43.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f04ffc.a",
-          "fact": "earningsre-f04ffc",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) EPS: $0.37 vs $0.43 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fe93e9.a",
-          "fact": "earningsre-fe93e9",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) EPS $0.37, missed by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS $0.37 vs $0.43 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS $0.37 vs $0.43 (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b36953.a",
-          "fact": "earningsre-b36953",
-          "variant": "a",
-          "text": "$JACK missed FY2026 (Q4) EPS estimates by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "Operating Earnings Per Share came in below the $0.43 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-91527d.a",
-          "fact": "earningsre-91527d",
-          "variant": "a",
-          "text": "$JACK missed the FY2026 (Q4) Operating Earnings Per Share consensus: $0.37 vs $0.43.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f04ffc.a",
-          "fact": "earningsre-f04ffc",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) Operating Earnings Per Share: $0.37 vs $0.43 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fe93e9.a",
-          "fact": "earningsre-fe93e9",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) Operating Earnings Per Share $0.37, missed by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "Operating Earnings Per Share $0.37 vs $0.43 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "Operating Earnings Per Share $0.37 vs $0.43 (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b36953.a",
-          "fact": "earningsre-b36953",
-          "variant": "a",
-          "text": "$JACK missed FY2026 (Q4) Operating Earnings Per Share estimates by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-822636.a",
-          "fact": "earningsre-822636",
-          "variant": "a",
-          "text": "$JACK missed FY2026 (Q4) estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1918e2.a",
-          "fact": "earningsre-1918e2",
-          "variant": "a",
-          "text": "Jack in the Box Inc. ($JACK) published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1918e2.h1",
-          "fact": "earningsre-1918e2",
-          "variant": "h1",
-          "text": "$JACK (Jack in the Box Inc.) reported FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1918e2.t",
-          "fact": "earningsre-1918e2",
-          "variant": "t",
-          "text": "On Dec 9, Jack in the Box Inc. ($JACK) published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
-          "variant": "a",
-          "text": "$JACK published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
-          "variant": "h1",
-          "text": "FY2026 (Q4) results from $JACK came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
-          "variant": "t",
-          "text": "On Dec 9, $JACK published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.a",
-          "fact": "earningsre-b47db5",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) Operating Earnings Per Share: $0.37 vs $0.43 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b47db5.h1",
-          "fact": "earningsre-b47db5",
-          "variant": "h1",
-          "text": "$JACK reported FY2026 (Q4) Operating Earnings Per Share of $0.37 vs $0.43 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.a",
-          "fact": "earningsre-1df3d9",
-          "variant": "a",
-          "text": "$JACK FY2026 (Q4) Operating Earnings Per Share was $0.37.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.h1",
-          "fact": "earningsre-1df3d9",
-          "variant": "h1",
-          "text": "FY2026 (Q4) Operating Earnings Per Share at $JACK was $0.37.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "JACK": [
-          [
-            "$",
-            0.37,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.43,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.06,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-SPWH-9d824c",
-      "type": "earnings_result",
-      "ticker": "SPWH",
-      "tickers": [
-        "SPWH"
-      ],
-      "name": "Sportsman's Warehouse Holdings, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526492051/spwh-ex99_pr120722.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/SPWH?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-SPWH-9d824c#earnings-history",
-      "allowed_numbers": [
-        "$327M",
-        "$332M",
-        "$5.36M",
-        "$0.13",
-        "$0.11",
-        "$0.02",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Sportsman's Warehouse Holdings, Inc. (SPWH) published Q3 2026 results on 2026-12-09: Mixed vs estimates. Revenue $327M vs $332M consensus (Missed by $5.36M). Adjusted diluted earnings (loss) per share $0.13 vs $0.11 consensus (Beat by $0.02).",
-      "dedupe_key": "report:spwh-2026-q3",
-      "claim_phrases": [
-        "revenue came in below the $332M consensus.",
-        "$SPWH missed the Q3 2026 revenue consensus: $327M vs $332M.",
-        "$SPWH Q3 2026 revenue: $327M vs $332M consensus (missed by $5.36M).",
-        "$SPWH Q3 2026 revenue $327M, missed by $5.36M.",
-        "revenue $327M vs $332M consensus (missed by $5.36M).",
-        "revenue $327M vs $332M (missed by $5.36M).",
-        "$SPWH missed Q3 2026 revenue estimates by $5.36M.",
-        "$SPWH missed the Q3 revenue consensus: $327M vs $332M.",
-        "$SPWH Q3 revenue: $327M vs $332M consensus (missed by $5.36M).",
-        "$SPWH Q3 revenue $327M, missed by $5.36M.",
-        "$SPWH missed Q3 revenue estimates by $5.36M.",
-        "EPS came in above the $0.11 consensus.",
-        "$SPWH beat the Q3 2026 EPS consensus: $0.13 vs $0.11.",
-        "$SPWH Q3 2026 EPS: $0.13 vs $0.11 consensus (beat by $0.02).",
-        "$SPWH Q3 2026 EPS $0.13, beat by $0.02.",
-        "EPS $0.13 vs $0.11 consensus (beat by $0.02).",
-        "EPS $0.13 vs $0.11 (beat by $0.02).",
-        "$SPWH beat Q3 2026 EPS estimates by $0.02.",
-        "$SPWH beat the Q3 EPS consensus: $0.13 vs $0.11.",
-        "$SPWH Q3 EPS: $0.13 vs $0.11 consensus (beat by $0.02).",
-        "$SPWH Q3 EPS $0.13, beat by $0.02.",
-        "$SPWH beat Q3 EPS estimates by $0.02."
-      ],
-      "report_id": "spwh-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:12:42.736772+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$327M",
-          "consensus": "$332M",
-          "label": "Missed by $5.36M",
-          "verdict": "miss"
-        },
-        "eps": {
-          "basis": "Adjusted diluted earnings (loss) per share",
-          "reported": "$0.13",
-          "consensus": "$0.11",
-          "label": "Beat by $0.02",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/SPWH/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for SPWH: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "SPWH"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results on Dec 9.",
-        "$SPWH (Sportsman's Warehouse Holdings, Inc.) reported Q3 2026 results on Dec 9.",
-        "On Dec 9, Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results on Dec 9.",
-        "$SPWH (Sportsman's Warehouse Holdings, Inc.) reported Q3 2026 results on Dec 9.",
-        "On Dec 9, Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results.",
-        "$SPWH published Q3 2026 results on Dec 9.",
-        "Q3 2026 results from $SPWH came out on Dec 9.",
-        "On Dec 9, $SPWH published Q3 2026 results.",
-        "$SPWH Q3 2026 revenue: $327M vs $332M consensus.",
-        "$SPWH reported Q3 2026 revenue of $327M vs $332M consensus.",
-        "$SPWH Q3 2026 revenue was $327M.",
-        "Q3 2026 revenue at $SPWH was $327M.",
-        "$SPWH Q3 2026 Adjusted diluted earnings (loss) per share: $0.13 vs $0.11 consensus.",
-        "$SPWH reported Q3 2026 Adjusted diluted earnings (loss) per share of $0.13 vs $0.11 consensus.",
-        "$SPWH Q3 2026 Adjusted diluted earnings (loss) per share was $0.13.",
-        "Q3 2026 Adjusted diluted earnings (loss) per share at $SPWH was $0.13."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-d07e43.a",
-          "fact": "earningsre-d07e43",
-          "variant": "a",
-          "text": "revenue came in below the $332M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-39974b.a",
-          "fact": "earningsre-39974b",
-          "variant": "a",
-          "text": "$SPWH missed the Q3 2026 revenue consensus: $327M vs $332M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-832d86.a",
-          "fact": "earningsre-832d86",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 revenue: $327M vs $332M consensus (missed by $5.36M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1c6ba4.a",
-          "fact": "earningsre-1c6ba4",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 revenue $327M, missed by $5.36M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a577.a",
-          "fact": "earningsre-96a577",
-          "variant": "a",
-          "text": "revenue $327M vs $332M consensus (missed by $5.36M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7c4659.a",
-          "fact": "earningsre-7c4659",
-          "variant": "a",
-          "text": "revenue $327M vs $332M (missed by $5.36M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3da506.a",
-          "fact": "earningsre-3da506",
-          "variant": "a",
-          "text": "$SPWH missed Q3 2026 revenue estimates by $5.36M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b5f6a9.a",
-          "fact": "earningsre-b5f6a9",
-          "variant": "a",
-          "text": "$SPWH missed the Q3 revenue consensus: $327M vs $332M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f542e8.a",
-          "fact": "earningsre-f542e8",
-          "variant": "a",
-          "text": "$SPWH Q3 revenue: $327M vs $332M consensus (missed by $5.36M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-90244e.a",
-          "fact": "earningsre-90244e",
-          "variant": "a",
-          "text": "$SPWH Q3 revenue $327M, missed by $5.36M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-01ded6.a",
-          "fact": "earningsre-01ded6",
-          "variant": "a",
-          "text": "$SPWH missed Q3 revenue estimates by $5.36M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $0.11 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$SPWH beat the Q3 2026 EPS consensus: $0.13 vs $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 EPS: $0.13 vs $0.11 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 EPS $0.13, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $0.13 vs $0.11 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $0.13 vs $0.11 (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$SPWH beat Q3 2026 EPS estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$SPWH beat the Q3 EPS consensus: $0.13 vs $0.11.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$SPWH Q3 EPS: $0.13 vs $0.11 consensus (beat by $0.02).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$SPWH Q3 EPS $0.13, beat by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$SPWH beat Q3 EPS estimates by $0.02.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$SPWH (Sportsman's Warehouse Holdings, Inc.) reported Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 9, Sportsman's Warehouse Holdings, Inc. ($SPWH) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$SPWH published Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $SPWH came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 9, $SPWH published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 revenue: $327M vs $332M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$SPWH reported Q3 2026 revenue of $327M vs $332M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 revenue was $327M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $SPWH was $327M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-22fa65.a",
-          "fact": "earningsre-22fa65",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 Adjusted diluted earnings (loss) per share: $0.13 vs $0.11 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-22fa65.h1",
-          "fact": "earningsre-22fa65",
-          "variant": "h1",
-          "text": "$SPWH reported Q3 2026 Adjusted diluted earnings (loss) per share of $0.13 vs $0.11 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ed48ab.a",
-          "fact": "earningsre-ed48ab",
-          "variant": "a",
-          "text": "$SPWH Q3 2026 Adjusted diluted earnings (loss) per share was $0.13.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ed48ab.h1",
-          "fact": "earningsre-ed48ab",
-          "variant": "h1",
-          "text": "Q3 2026 Adjusted diluted earnings (loss) per share at $SPWH was $0.13.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "SPWH": [
-          [
-            "$",
-            327.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            332.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            5.36,
-            2,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            0.13,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.11,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.02,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-SKIL-0e1737",
-      "type": "earnings_result",
-      "ticker": "SKIL",
-      "tickers": [
-        "SKIL"
-      ],
-      "name": "Skillsoft Corp.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/ex_1016891.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/SKIL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-SKIL-0e1737#earnings-history",
-      "allowed_numbers": [
-        "$96.7M",
-        "$95.9M",
-        "$768K",
-        "$2.13",
-        "$1.34",
-        "$0.79",
-        "Q3 2027",
-        "Q3",
-        "FY2027",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Skillsoft Corp. (SKIL) published Q3 2027 results on 2026-12-09: Beat estimates. Revenue $96.7M vs $95.9M consensus (Beat by $768K). Adjusted net income per share $2.13 vs $1.34 consensus (Beat by $0.79).",
-      "dedupe_key": "report:skil-2027-q3",
-      "claim_phrases": [
-        "revenue came in above the $95.9M consensus.",
-        "$SKIL beat the Q3 2027 revenue consensus: $96.7M vs $95.9M.",
-        "$SKIL Q3 2027 revenue: $96.7M vs $95.9M consensus (beat by $768K).",
-        "$SKIL Q3 2027 revenue $96.7M, beat by $768K.",
-        "revenue $96.7M vs $95.9M consensus (beat by $768K).",
-        "revenue $96.7M vs $95.9M (beat by $768K).",
-        "$SKIL beat Q3 2027 revenue estimates by $768K.",
-        "$SKIL beat the Q3 revenue consensus: $96.7M vs $95.9M.",
-        "$SKIL Q3 revenue: $96.7M vs $95.9M consensus (beat by $768K).",
-        "$SKIL Q3 revenue $96.7M, beat by $768K.",
-        "$SKIL beat Q3 revenue estimates by $768K.",
-        "EPS came in above the $1.34 consensus.",
-        "$SKIL beat the Q3 2027 EPS consensus: $2.13 vs $1.34.",
-        "$SKIL Q3 2027 EPS: $2.13 vs $1.34 consensus (beat by $0.79).",
-        "$SKIL Q3 2027 EPS $2.13, beat by $0.79.",
-        "EPS $2.13 vs $1.34 consensus (beat by $0.79).",
-        "EPS $2.13 vs $1.34 (beat by $0.79).",
-        "$SKIL beat Q3 2027 EPS estimates by $0.79.",
-        "Adjusted net income per share came in above the $1.34 consensus.",
-        "$SKIL beat the Q3 2027 Adjusted net income per share consensus: $2.13 vs $1.34.",
-        "$SKIL Q3 2027 Adjusted net income per share: $2.13 vs $1.34 consensus (beat by $0.79).",
-        "$SKIL Q3 2027 Adjusted net income per share $2.13, beat by $0.79.",
-        "Adjusted net income per share $2.13 vs $1.34 consensus (beat by $0.79).",
-        "Adjusted net income per share $2.13 vs $1.34 (beat by $0.79).",
-        "$SKIL beat Q3 2027 Adjusted net income per share estimates by $0.79.",
-        "$SKIL beat the Q3 EPS consensus: $2.13 vs $1.34.",
-        "$SKIL Q3 EPS: $2.13 vs $1.34 consensus (beat by $0.79).",
-        "$SKIL Q3 EPS $2.13, beat by $0.79.",
-        "$SKIL beat Q3 EPS estimates by $0.79.",
-        "$SKIL beat the Q3 Adjusted net income per share consensus: $2.13 vs $1.34.",
-        "$SKIL Q3 Adjusted net income per share: $2.13 vs $1.34 consensus (beat by $0.79).",
-        "$SKIL Q3 Adjusted net income per share $2.13, beat by $0.79.",
-        "$SKIL beat Q3 Adjusted net income per share estimates by $0.79.",
-        "$SKIL beat Q3 2027 estimates.",
-        "$SKIL beat Q3 estimates."
-      ],
-      "report_id": "skil-2027-q3",
-      "fiscal_label": "Q3 2027",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:08:58.686172+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$96.7M",
-          "consensus": "$95.9M",
-          "label": "Beat by $768K",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "Adjusted net income per share",
-          "reported": "$2.13",
-          "consensus": "$1.34",
-          "label": "Beat by $0.79",
-          "verdict": "beat"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/SKIL/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for SKIL: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "SKIL"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Skillsoft Corp. ($SKIL) published Q3 2027 results on Dec 9.",
-        "$SKIL (Skillsoft Corp.) reported Q3 2027 results on Dec 9.",
-        "On Dec 9, Skillsoft Corp. ($SKIL) published Q3 2027 results."
-      ],
-      "fact_phrases": [
-        "Skillsoft Corp. ($SKIL) published Q3 2027 results on Dec 9.",
-        "$SKIL (Skillsoft Corp.) reported Q3 2027 results on Dec 9.",
-        "On Dec 9, Skillsoft Corp. ($SKIL) published Q3 2027 results.",
-        "$SKIL published Q3 2027 results on Dec 9.",
-        "Q3 2027 results from $SKIL came out on Dec 9.",
-        "On Dec 9, $SKIL published Q3 2027 results.",
-        "$SKIL Q3 2027 revenue: $96.7M vs $95.9M consensus.",
-        "$SKIL reported Q3 2027 revenue of $96.7M vs $95.9M consensus.",
-        "$SKIL Q3 2027 revenue was $96.7M.",
-        "Q3 2027 revenue at $SKIL was $96.7M.",
-        "$SKIL Q3 2027 Adjusted net income per share: $2.13 vs $1.34 consensus.",
-        "$SKIL reported Q3 2027 Adjusted net income per share of $2.13 vs $1.34 consensus.",
-        "$SKIL Q3 2027 Adjusted net income per share was $2.13.",
-        "Q3 2027 Adjusted net income per share at $SKIL was $2.13."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $95.9M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa792b.a",
-          "fact": "earningsre-fa792b",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 2027 revenue consensus: $96.7M vs $95.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-838a1e.a",
-          "fact": "earningsre-838a1e",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 revenue: $96.7M vs $95.9M consensus (beat by $768K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14d721.a",
-          "fact": "earningsre-14d721",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 revenue $96.7M, beat by $768K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $96.7M vs $95.9M consensus (beat by $768K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $96.7M vs $95.9M (beat by $768K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-07b50f.a",
-          "fact": "earningsre-07b50f",
-          "variant": "a",
-          "text": "$SKIL beat Q3 2027 revenue estimates by $768K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-69adf4.a",
-          "fact": "earningsre-69adf4",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 revenue consensus: $96.7M vs $95.9M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7f9dff.a",
-          "fact": "earningsre-7f9dff",
-          "variant": "a",
-          "text": "$SKIL Q3 revenue: $96.7M vs $95.9M consensus (beat by $768K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bf7116.a",
-          "fact": "earningsre-bf7116",
-          "variant": "a",
-          "text": "$SKIL Q3 revenue $96.7M, beat by $768K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6ea266.a",
-          "fact": "earningsre-6ea266",
-          "variant": "a",
-          "text": "$SKIL beat Q3 revenue estimates by $768K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $1.34 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 2027 EPS consensus: $2.13 vs $1.34.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 EPS: $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 EPS $2.13, beat by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $2.13 vs $1.34 (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$SKIL beat Q3 2027 EPS estimates by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0873d3.a",
-          "fact": "earningsre-0873d3",
-          "variant": "a",
-          "text": "Adjusted net income per share came in above the $1.34 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e7082e.a",
-          "fact": "earningsre-e7082e",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 2027 Adjusted net income per share consensus: $2.13 vs $1.34.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-902c04.a",
-          "fact": "earningsre-902c04",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 Adjusted net income per share: $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b97d40.a",
-          "fact": "earningsre-b97d40",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 Adjusted net income per share $2.13, beat by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d96467.a",
-          "fact": "earningsre-d96467",
-          "variant": "a",
-          "text": "Adjusted net income per share $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-59a11b.a",
-          "fact": "earningsre-59a11b",
-          "variant": "a",
-          "text": "Adjusted net income per share $2.13 vs $1.34 (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e847b6.a",
-          "fact": "earningsre-e847b6",
-          "variant": "a",
-          "text": "$SKIL beat Q3 2027 Adjusted net income per share estimates by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 EPS consensus: $2.13 vs $1.34.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$SKIL Q3 EPS: $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$SKIL Q3 EPS $2.13, beat by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$SKIL beat Q3 EPS estimates by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-49d2f6.a",
-          "fact": "earningsre-49d2f6",
-          "variant": "a",
-          "text": "$SKIL beat the Q3 Adjusted net income per share consensus: $2.13 vs $1.34.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bd23b6.a",
-          "fact": "earningsre-bd23b6",
-          "variant": "a",
-          "text": "$SKIL Q3 Adjusted net income per share: $2.13 vs $1.34 consensus (beat by $0.79).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa0a02.a",
-          "fact": "earningsre-fa0a02",
-          "variant": "a",
-          "text": "$SKIL Q3 Adjusted net income per share $2.13, beat by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-aa1f93.a",
-          "fact": "earningsre-aa1f93",
-          "variant": "a",
-          "text": "$SKIL beat Q3 Adjusted net income per share estimates by $0.79.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70113f.a",
-          "fact": "earningsre-70113f",
-          "variant": "a",
-          "text": "$SKIL beat Q3 2027 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40f2c5.a",
-          "fact": "earningsre-40f2c5",
-          "variant": "a",
-          "text": "$SKIL beat Q3 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Skillsoft Corp. ($SKIL) published Q3 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$SKIL (Skillsoft Corp.) reported Q3 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 9, Skillsoft Corp. ($SKIL) published Q3 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$SKIL published Q3 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2027 results from $SKIL came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 9, $SKIL published Q3 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 revenue: $96.7M vs $95.9M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$SKIL reported Q3 2027 revenue of $96.7M vs $95.9M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 revenue was $96.7M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2027 revenue at $SKIL was $96.7M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ae2a55.a",
-          "fact": "earningsre-ae2a55",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 Adjusted net income per share: $2.13 vs $1.34 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ae2a55.h1",
-          "fact": "earningsre-ae2a55",
-          "variant": "h1",
-          "text": "$SKIL reported Q3 2027 Adjusted net income per share of $2.13 vs $1.34 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-7ae148.a",
-          "fact": "earningsre-7ae148",
-          "variant": "a",
-          "text": "$SKIL Q3 2027 Adjusted net income per share was $2.13.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-7ae148.h1",
-          "fact": "earningsre-7ae148",
-          "variant": "h1",
-          "text": "Q3 2027 Adjusted net income per share at $SKIL was $2.13.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "SKIL": [
-          [
-            "$",
-            96.7,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            95.9,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            768.0,
-            0,
-            1000.0,
-            0
-          ],
-          [
-            "$",
-            2.13,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            1.34,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.79,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-OXM-c1b2db",
-      "type": "earnings_result",
-      "ticker": "OXM",
-      "tickers": [
-        "OXM"
-      ],
-      "name": "Oxford Industries, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/OXM?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-OXM-c1b2db#earnings-history",
-      "allowed_numbers": [
-        "$294M",
-        "$293M",
-        "$429K",
-        "−$1.47",
-        "−$1.31",
-        "$0.16",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Oxford Industries, Inc. (OXM) published Q3 2026 results on 2026-12-09: Mixed vs estimates. Revenue $294M vs $293M consensus (In line (+$429K)). adjusted basis −$1.47 vs −$1.31 consensus (Missed by $0.16).",
-      "dedupe_key": "report:oxm-2026-q3",
-      "claim_phrases": [
-        "$OXM Q3 2026 revenue was in line with the consensus: $294M vs $293M.",
-        "$OXM Q3 revenue was in line with the consensus: $294M vs $293M.",
-        "EPS came in below the −$1.31 consensus.",
-        "$OXM missed the Q3 2026 EPS consensus: −$1.47 vs −$1.31.",
-        "$OXM Q3 2026 EPS: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "$OXM Q3 2026 EPS −$1.47, missed by $0.16.",
-        "EPS −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "EPS −$1.47 vs −$1.31 (missed by $0.16).",
-        "$OXM missed Q3 2026 EPS estimates by $0.16.",
-        "adjusted basis came in below the −$1.31 consensus.",
-        "$OXM missed the Q3 2026 adjusted basis consensus: −$1.47 vs −$1.31.",
-        "$OXM Q3 2026 adjusted basis: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "$OXM Q3 2026 adjusted basis −$1.47, missed by $0.16.",
-        "adjusted basis −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "adjusted basis −$1.47 vs −$1.31 (missed by $0.16).",
-        "$OXM missed Q3 2026 adjusted basis estimates by $0.16.",
-        "$OXM missed the Q3 EPS consensus: −$1.47 vs −$1.31.",
-        "$OXM Q3 EPS: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "$OXM Q3 EPS −$1.47, missed by $0.16.",
-        "$OXM missed Q3 EPS estimates by $0.16.",
-        "$OXM missed the Q3 adjusted basis consensus: −$1.47 vs −$1.31.",
-        "$OXM Q3 adjusted basis: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-        "$OXM Q3 adjusted basis −$1.47, missed by $0.16.",
-        "$OXM missed Q3 adjusted basis estimates by $0.16."
-      ],
-      "report_id": "oxm-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:08:54.885772+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$294M",
-          "consensus": "$293M",
-          "label": "In line (+$429K)",
-          "verdict": "in_line"
-        },
-        "eps": {
-          "basis": "adjusted basis",
-          "reported": "−$1.47",
-          "consensus": "−$1.31",
-          "label": "Missed by $0.16",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/OXM/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for OXM: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "OXM"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Oxford Industries, Inc. ($OXM) published Q3 2026 results on Dec 9.",
-        "$OXM (Oxford Industries, Inc.) reported Q3 2026 results on Dec 9.",
-        "On Dec 9, Oxford Industries, Inc. ($OXM) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Oxford Industries, Inc. ($OXM) published Q3 2026 results on Dec 9.",
-        "$OXM (Oxford Industries, Inc.) reported Q3 2026 results on Dec 9.",
-        "On Dec 9, Oxford Industries, Inc. ($OXM) published Q3 2026 results.",
-        "$OXM published Q3 2026 results on Dec 9.",
-        "Q3 2026 results from $OXM came out on Dec 9.",
-        "On Dec 9, $OXM published Q3 2026 results.",
-        "$OXM Q3 2026 revenue: $294M vs $293M consensus.",
-        "$OXM reported Q3 2026 revenue of $294M vs $293M consensus.",
-        "$OXM Q3 2026 revenue was $294M.",
-        "Q3 2026 revenue at $OXM was $294M.",
-        "$OXM Q3 2026 adjusted basis: −$1.47 vs −$1.31 consensus.",
-        "$OXM reported Q3 2026 adjusted basis of −$1.47 vs −$1.31 consensus.",
-        "$OXM Q3 2026 adjusted basis was −$1.47.",
-        "Q3 2026 adjusted basis at $OXM was −$1.47."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-0a67cc.a",
-          "fact": "earningsre-0a67cc",
-          "variant": "a",
-          "text": "$OXM Q3 2026 revenue was in line with the consensus: $294M vs $293M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5b24bf.a",
-          "fact": "earningsre-5b24bf",
-          "variant": "a",
-          "text": "$OXM Q3 revenue was in line with the consensus: $294M vs $293M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the −$1.31 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3982e5.a",
-          "fact": "earningsre-3982e5",
-          "variant": "a",
-          "text": "$OXM missed the Q3 2026 EPS consensus: −$1.47 vs −$1.31.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cf8f92.a",
-          "fact": "earningsre-cf8f92",
-          "variant": "a",
-          "text": "$OXM Q3 2026 EPS: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1ed72e.a",
-          "fact": "earningsre-1ed72e",
-          "variant": "a",
-          "text": "$OXM Q3 2026 EPS −$1.47, missed by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS −$1.47 vs −$1.31 (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-54e1d8.a",
-          "fact": "earningsre-54e1d8",
-          "variant": "a",
-          "text": "$OXM missed Q3 2026 EPS estimates by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f34237.a",
-          "fact": "earningsre-f34237",
-          "variant": "a",
-          "text": "adjusted basis came in below the −$1.31 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3b8e01.a",
-          "fact": "earningsre-3b8e01",
-          "variant": "a",
-          "text": "$OXM missed the Q3 2026 adjusted basis consensus: −$1.47 vs −$1.31.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-446f7e.a",
-          "fact": "earningsre-446f7e",
-          "variant": "a",
-          "text": "$OXM Q3 2026 adjusted basis: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-80c200.a",
-          "fact": "earningsre-80c200",
-          "variant": "a",
-          "text": "$OXM Q3 2026 adjusted basis −$1.47, missed by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-168dd4.a",
-          "fact": "earningsre-168dd4",
-          "variant": "a",
-          "text": "adjusted basis −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6f3197.a",
-          "fact": "earningsre-6f3197",
-          "variant": "a",
-          "text": "adjusted basis −$1.47 vs −$1.31 (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d24e07.a",
-          "fact": "earningsre-d24e07",
-          "variant": "a",
-          "text": "$OXM missed Q3 2026 adjusted basis estimates by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-355c5f.a",
-          "fact": "earningsre-355c5f",
-          "variant": "a",
-          "text": "$OXM missed the Q3 EPS consensus: −$1.47 vs −$1.31.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-83f6a0.a",
-          "fact": "earningsre-83f6a0",
-          "variant": "a",
-          "text": "$OXM Q3 EPS: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d4f8ff.a",
-          "fact": "earningsre-d4f8ff",
-          "variant": "a",
-          "text": "$OXM Q3 EPS −$1.47, missed by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4ffa7a.a",
-          "fact": "earningsre-4ffa7a",
-          "variant": "a",
-          "text": "$OXM missed Q3 EPS estimates by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17eabd.a",
-          "fact": "earningsre-17eabd",
-          "variant": "a",
-          "text": "$OXM missed the Q3 adjusted basis consensus: −$1.47 vs −$1.31.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-eb4427.a",
-          "fact": "earningsre-eb4427",
-          "variant": "a",
-          "text": "$OXM Q3 adjusted basis: −$1.47 vs −$1.31 consensus (missed by $0.16).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8ac979.a",
-          "fact": "earningsre-8ac979",
-          "variant": "a",
-          "text": "$OXM Q3 adjusted basis −$1.47, missed by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fcf5ff.a",
-          "fact": "earningsre-fcf5ff",
-          "variant": "a",
-          "text": "$OXM missed Q3 adjusted basis estimates by $0.16.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Oxford Industries, Inc. ($OXM) published Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$OXM (Oxford Industries, Inc.) reported Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 9, Oxford Industries, Inc. ($OXM) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$OXM published Q3 2026 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $OXM came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 9, $OXM published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$OXM Q3 2026 revenue: $294M vs $293M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$OXM reported Q3 2026 revenue of $294M vs $293M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$OXM Q3 2026 revenue was $294M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $OXM was $294M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-37bbed.a",
-          "fact": "earningsre-37bbed",
-          "variant": "a",
-          "text": "$OXM Q3 2026 adjusted basis: −$1.47 vs −$1.31 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-37bbed.h1",
-          "fact": "earningsre-37bbed",
-          "variant": "h1",
-          "text": "$OXM reported Q3 2026 adjusted basis of −$1.47 vs −$1.31 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b692eb.a",
-          "fact": "earningsre-b692eb",
-          "variant": "a",
-          "text": "$OXM Q3 2026 adjusted basis was −$1.47.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-b692eb.h1",
-          "fact": "earningsre-b692eb",
-          "variant": "h1",
-          "text": "Q3 2026 adjusted basis at $OXM was −$1.47.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$1.47": "-",
-          "$1.31": "-"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "OXM": [
-          [
-            "$",
-            294.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            293.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            1.47,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            1.31,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            0.16,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-MTN-758dae",
-      "type": "earnings_result",
-      "ticker": "MTN",
-      "tickers": [
-        "MTN"
-      ],
-      "name": "Vail Resorts, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/MTN?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-MTN-758dae#earnings-history",
-      "allowed_numbers": [
-        "$276M",
-        "$440K",
-        "−$5.83",
-        "−$5.57",
-        "$0.26",
-        "Q1 2027",
-        "Q1",
-        "FY2027",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Vail Resorts, Inc. (MTN) published Q1 2027 results on 2026-12-09: Mixed vs estimates. Revenue $276M vs $276M consensus (In line (+$440K)). Diluted EPS (GAAP, street basis) −$5.83 vs −$5.57 consensus (Missed by $0.26).",
-      "dedupe_key": "report:mtn-2027-q1",
-      "claim_phrases": [
-        "$MTN Q1 2027 revenue was in line with the consensus: $276M vs $276M.",
-        "$MTN Q1 revenue was in line with the consensus: $276M vs $276M.",
-        "EPS came in below the −$5.57 consensus.",
-        "$MTN missed the Q1 2027 EPS consensus: −$5.83 vs −$5.57.",
-        "$MTN Q1 2027 EPS: −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "$MTN Q1 2027 EPS −$5.83, missed by $0.26.",
-        "EPS −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "EPS −$5.83 vs −$5.57 (missed by $0.26).",
-        "$MTN missed Q1 2027 EPS estimates by $0.26.",
-        "Diluted EPS (GAAP, street basis) came in below the −$5.57 consensus.",
-        "$MTN missed the Q1 2027 Diluted EPS (GAAP, street basis) consensus: −$5.83 vs −$5.57.",
-        "$MTN Q1 2027 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "$MTN Q1 2027 Diluted EPS (GAAP, street basis) −$5.83, missed by $0.26.",
-        "Diluted EPS (GAAP, street basis) −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "Diluted EPS (GAAP, street basis) −$5.83 vs −$5.57 (missed by $0.26).",
-        "$MTN missed Q1 2027 Diluted EPS (GAAP, street basis) estimates by $0.26.",
-        "$MTN missed the Q1 EPS consensus: −$5.83 vs −$5.57.",
-        "$MTN Q1 EPS: −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "$MTN Q1 EPS −$5.83, missed by $0.26.",
-        "$MTN missed Q1 EPS estimates by $0.26.",
-        "$MTN missed the Q1 Diluted EPS (GAAP, street basis) consensus: −$5.83 vs −$5.57.",
-        "$MTN Q1 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus (missed by $0.26).",
-        "$MTN Q1 Diluted EPS (GAAP, street basis) −$5.83, missed by $0.26.",
-        "$MTN missed Q1 Diluted EPS (GAAP, street basis) estimates by $0.26."
-      ],
-      "report_id": "mtn-2027-q1",
-      "fiscal_label": "Q1 2027",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:08:51.251282+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$276M",
-          "consensus": "$276M",
-          "label": "In line (+$440K)",
-          "verdict": "in_line"
-        },
-        "eps": {
-          "basis": "Diluted EPS (GAAP, street basis)",
-          "reported": "−$5.83",
-          "consensus": "−$5.57",
-          "label": "Missed by $0.26",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/MTN/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for MTN: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "MTN"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Vail Resorts, Inc. ($MTN) published Q1 2027 results on Dec 9.",
-        "$MTN (Vail Resorts, Inc.) reported Q1 2027 results on Dec 9.",
-        "On Dec 9, Vail Resorts, Inc. ($MTN) published Q1 2027 results."
-      ],
-      "fact_phrases": [
-        "Vail Resorts, Inc. ($MTN) published Q1 2027 results on Dec 9.",
-        "$MTN (Vail Resorts, Inc.) reported Q1 2027 results on Dec 9.",
-        "On Dec 9, Vail Resorts, Inc. ($MTN) published Q1 2027 results.",
-        "$MTN published Q1 2027 results on Dec 9.",
-        "Q1 2027 results from $MTN came out on Dec 9.",
-        "On Dec 9, $MTN published Q1 2027 results.",
-        "$MTN Q1 2027 revenue: $276M vs $276M consensus.",
-        "$MTN reported Q1 2027 revenue of $276M vs $276M consensus.",
-        "$MTN Q1 2027 revenue was $276M.",
-        "Q1 2027 revenue at $MTN was $276M.",
-        "$MTN Q1 2027 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus.",
-        "$MTN reported Q1 2027 Diluted EPS (GAAP, street basis) of −$5.83 vs −$5.57 consensus.",
-        "$MTN Q1 2027 Diluted EPS (GAAP, street basis) was −$5.83.",
-        "Q1 2027 Diluted EPS (GAAP, street basis) at $MTN was −$5.83."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-0a67cc.a",
-          "fact": "earningsre-0a67cc",
-          "variant": "a",
-          "text": "$MTN Q1 2027 revenue was in line with the consensus: $276M vs $276M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5b24bf.a",
-          "fact": "earningsre-5b24bf",
-          "variant": "a",
-          "text": "$MTN Q1 revenue was in line with the consensus: $276M vs $276M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the −$5.57 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3982e5.a",
-          "fact": "earningsre-3982e5",
-          "variant": "a",
-          "text": "$MTN missed the Q1 2027 EPS consensus: −$5.83 vs −$5.57.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cf8f92.a",
-          "fact": "earningsre-cf8f92",
-          "variant": "a",
-          "text": "$MTN Q1 2027 EPS: −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1ed72e.a",
-          "fact": "earningsre-1ed72e",
-          "variant": "a",
-          "text": "$MTN Q1 2027 EPS −$5.83, missed by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS −$5.83 vs −$5.57 (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-54e1d8.a",
-          "fact": "earningsre-54e1d8",
-          "variant": "a",
-          "text": "$MTN missed Q1 2027 EPS estimates by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6eb967.a",
-          "fact": "earningsre-6eb967",
-          "variant": "a",
-          "text": "Diluted EPS (GAAP, street basis) came in below the −$5.57 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e07081.a",
-          "fact": "earningsre-e07081",
-          "variant": "a",
-          "text": "$MTN missed the Q1 2027 Diluted EPS (GAAP, street basis) consensus: −$5.83 vs −$5.57.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9bd402.a",
-          "fact": "earningsre-9bd402",
-          "variant": "a",
-          "text": "$MTN Q1 2027 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cdde1d.a",
-          "fact": "earningsre-cdde1d",
-          "variant": "a",
-          "text": "$MTN Q1 2027 Diluted EPS (GAAP, street basis) −$5.83, missed by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-193d52.a",
-          "fact": "earningsre-193d52",
-          "variant": "a",
-          "text": "Diluted EPS (GAAP, street basis) −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-03e5ea.a",
-          "fact": "earningsre-03e5ea",
-          "variant": "a",
-          "text": "Diluted EPS (GAAP, street basis) −$5.83 vs −$5.57 (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-24d3f0.a",
-          "fact": "earningsre-24d3f0",
-          "variant": "a",
-          "text": "$MTN missed Q1 2027 Diluted EPS (GAAP, street basis) estimates by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-355c5f.a",
-          "fact": "earningsre-355c5f",
-          "variant": "a",
-          "text": "$MTN missed the Q1 EPS consensus: −$5.83 vs −$5.57.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-83f6a0.a",
-          "fact": "earningsre-83f6a0",
-          "variant": "a",
-          "text": "$MTN Q1 EPS: −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d4f8ff.a",
-          "fact": "earningsre-d4f8ff",
-          "variant": "a",
-          "text": "$MTN Q1 EPS −$5.83, missed by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4ffa7a.a",
-          "fact": "earningsre-4ffa7a",
-          "variant": "a",
-          "text": "$MTN missed Q1 EPS estimates by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8be676.a",
-          "fact": "earningsre-8be676",
-          "variant": "a",
-          "text": "$MTN missed the Q1 Diluted EPS (GAAP, street basis) consensus: −$5.83 vs −$5.57.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d57ced.a",
-          "fact": "earningsre-d57ced",
-          "variant": "a",
-          "text": "$MTN Q1 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus (missed by $0.26).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-239353.a",
-          "fact": "earningsre-239353",
-          "variant": "a",
-          "text": "$MTN Q1 Diluted EPS (GAAP, street basis) −$5.83, missed by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cd2ae1.a",
-          "fact": "earningsre-cd2ae1",
-          "variant": "a",
-          "text": "$MTN missed Q1 Diluted EPS (GAAP, street basis) estimates by $0.26.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Vail Resorts, Inc. ($MTN) published Q1 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$MTN (Vail Resorts, Inc.) reported Q1 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 9, Vail Resorts, Inc. ($MTN) published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$MTN published Q1 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q1 2027 results from $MTN came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 9, $MTN published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$MTN Q1 2027 revenue: $276M vs $276M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$MTN reported Q1 2027 revenue of $276M vs $276M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$MTN Q1 2027 revenue was $276M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q1 2027 revenue at $MTN was $276M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-5e9f86.a",
-          "fact": "earningsre-5e9f86",
-          "variant": "a",
-          "text": "$MTN Q1 2027 Diluted EPS (GAAP, street basis): −$5.83 vs −$5.57 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-5e9f86.h1",
-          "fact": "earningsre-5e9f86",
-          "variant": "h1",
-          "text": "$MTN reported Q1 2027 Diluted EPS (GAAP, street basis) of −$5.83 vs −$5.57 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1011ad.a",
-          "fact": "earningsre-1011ad",
-          "variant": "a",
-          "text": "$MTN Q1 2027 Diluted EPS (GAAP, street basis) was −$5.83.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1011ad.h1",
-          "fact": "earningsre-1011ad",
-          "variant": "h1",
-          "text": "Q1 2027 Diluted EPS (GAAP, street basis) at $MTN was −$5.83.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$5.83": "-",
-          "$5.57": "-"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "MTN": [
-          [
-            "$",
-            276.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            5.83,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            5.57,
-            2,
-            1.0,
-            -1
-          ],
-          [
-            "$",
-            0.26,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-DAKT-e6246a",
-      "type": "earnings_result",
-      "ticker": "DAKT",
-      "tickers": [
-        "DAKT"
-      ],
-      "name": "Daktronics, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/DAKT?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-DAKT-e6246a#earnings-history",
-      "allowed_numbers": [
-        "$217M",
-        "$225M",
-        "$8.11M",
-        "$0.18",
-        "$0.27",
-        "$0.09",
-        "Q2 2027",
-        "Q2",
-        "FY2027",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Daktronics, Inc. (DAKT) published Q2 2027 results on 2026-12-09: Missed estimates. Revenue $217M vs $225M consensus (Missed by $8.11M). Adjusted diluted earnings per share $0.18 vs $0.27 consensus (Missed by $0.09).",
-      "dedupe_key": "report:dakt-2027-q2",
-      "claim_phrases": [
-        "revenue came in below the $225M consensus.",
-        "$DAKT missed the Q2 2027 revenue consensus: $217M vs $225M.",
-        "$DAKT Q2 2027 revenue: $217M vs $225M consensus (missed by $8.11M).",
-        "$DAKT Q2 2027 revenue $217M, missed by $8.11M.",
-        "revenue $217M vs $225M consensus (missed by $8.11M).",
-        "revenue $217M vs $225M (missed by $8.11M).",
-        "$DAKT missed Q2 2027 revenue estimates by $8.11M.",
-        "$DAKT missed the Q2 revenue consensus: $217M vs $225M.",
-        "$DAKT Q2 revenue: $217M vs $225M consensus (missed by $8.11M).",
-        "$DAKT Q2 revenue $217M, missed by $8.11M.",
-        "$DAKT missed Q2 revenue estimates by $8.11M.",
-        "EPS came in below the $0.27 consensus.",
-        "$DAKT missed the Q2 2027 EPS consensus: $0.18 vs $0.27.",
-        "$DAKT Q2 2027 EPS: $0.18 vs $0.27 consensus (missed by $0.09).",
-        "$DAKT Q2 2027 EPS $0.18, missed by $0.09.",
-        "EPS $0.18 vs $0.27 consensus (missed by $0.09).",
-        "EPS $0.18 vs $0.27 (missed by $0.09).",
-        "$DAKT missed Q2 2027 EPS estimates by $0.09.",
-        "Adjusted diluted earnings per share came in below the $0.27 consensus.",
-        "$DAKT missed the Q2 2027 Adjusted diluted earnings per share consensus: $0.18 vs $0.27.",
-        "$DAKT Q2 2027 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus (missed by $0.09).",
-        "$DAKT Q2 2027 Adjusted diluted earnings per share $0.18, missed by $0.09.",
-        "Adjusted diluted earnings per share $0.18 vs $0.27 consensus (missed by $0.09).",
-        "Adjusted diluted earnings per share $0.18 vs $0.27 (missed by $0.09).",
-        "$DAKT missed Q2 2027 Adjusted diluted earnings per share estimates by $0.09.",
-        "$DAKT missed the Q2 EPS consensus: $0.18 vs $0.27.",
-        "$DAKT Q2 EPS: $0.18 vs $0.27 consensus (missed by $0.09).",
-        "$DAKT Q2 EPS $0.18, missed by $0.09.",
-        "$DAKT missed Q2 EPS estimates by $0.09.",
-        "$DAKT missed the Q2 Adjusted diluted earnings per share consensus: $0.18 vs $0.27.",
-        "$DAKT Q2 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus (missed by $0.09).",
-        "$DAKT Q2 Adjusted diluted earnings per share $0.18, missed by $0.09.",
-        "$DAKT missed Q2 Adjusted diluted earnings per share estimates by $0.09.",
-        "$DAKT missed Q2 2027 estimates.",
-        "$DAKT missed Q2 estimates."
-      ],
-      "report_id": "dakt-2027-q2",
-      "fiscal_label": "Q2 2027",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:06:53.167872+00:00",
-      "tile_label": "Missed estimates",
-      "tile_state": "miss",
-      "results": {
-        "revenue": {
-          "reported": "$217M",
-          "consensus": "$225M",
-          "label": "Missed by $8.11M",
-          "verdict": "miss"
-        },
-        "eps": {
-          "basis": "Adjusted diluted earnings per share",
-          "reported": "$0.18",
-          "consensus": "$0.27",
-          "label": "Missed by $0.09",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/DAKT/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for DAKT: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "DAKT"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Daktronics, Inc. ($DAKT) published Q2 2027 results on Dec 9.",
-        "$DAKT (Daktronics, Inc.) reported Q2 2027 results on Dec 9.",
-        "On Dec 9, Daktronics, Inc. ($DAKT) published Q2 2027 results."
-      ],
-      "fact_phrases": [
-        "Daktronics, Inc. ($DAKT) published Q2 2027 results on Dec 9.",
-        "$DAKT (Daktronics, Inc.) reported Q2 2027 results on Dec 9.",
-        "On Dec 9, Daktronics, Inc. ($DAKT) published Q2 2027 results.",
-        "$DAKT published Q2 2027 results on Dec 9.",
-        "Q2 2027 results from $DAKT came out on Dec 9.",
-        "On Dec 9, $DAKT published Q2 2027 results.",
-        "$DAKT Q2 2027 revenue: $217M vs $225M consensus.",
-        "$DAKT reported Q2 2027 revenue of $217M vs $225M consensus.",
-        "$DAKT Q2 2027 revenue was $217M.",
-        "Q2 2027 revenue at $DAKT was $217M.",
-        "$DAKT Q2 2027 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus.",
-        "$DAKT reported Q2 2027 Adjusted diluted earnings per share of $0.18 vs $0.27 consensus.",
-        "$DAKT Q2 2027 Adjusted diluted earnings per share was $0.18.",
-        "Q2 2027 Adjusted diluted earnings per share at $DAKT was $0.18."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-d07e43.a",
-          "fact": "earningsre-d07e43",
-          "variant": "a",
-          "text": "revenue came in below the $225M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-39974b.a",
-          "fact": "earningsre-39974b",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 2027 revenue consensus: $217M vs $225M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-832d86.a",
-          "fact": "earningsre-832d86",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 revenue: $217M vs $225M consensus (missed by $8.11M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1c6ba4.a",
-          "fact": "earningsre-1c6ba4",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 revenue $217M, missed by $8.11M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-96a577.a",
-          "fact": "earningsre-96a577",
-          "variant": "a",
-          "text": "revenue $217M vs $225M consensus (missed by $8.11M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7c4659.a",
-          "fact": "earningsre-7c4659",
-          "variant": "a",
-          "text": "revenue $217M vs $225M (missed by $8.11M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3da506.a",
-          "fact": "earningsre-3da506",
-          "variant": "a",
-          "text": "$DAKT missed Q2 2027 revenue estimates by $8.11M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b5f6a9.a",
-          "fact": "earningsre-b5f6a9",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 revenue consensus: $217M vs $225M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f542e8.a",
-          "fact": "earningsre-f542e8",
-          "variant": "a",
-          "text": "$DAKT Q2 revenue: $217M vs $225M consensus (missed by $8.11M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-90244e.a",
-          "fact": "earningsre-90244e",
-          "variant": "a",
-          "text": "$DAKT Q2 revenue $217M, missed by $8.11M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-01ded6.a",
-          "fact": "earningsre-01ded6",
-          "variant": "a",
-          "text": "$DAKT missed Q2 revenue estimates by $8.11M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the $0.27 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3982e5.a",
-          "fact": "earningsre-3982e5",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 2027 EPS consensus: $0.18 vs $0.27.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-cf8f92.a",
-          "fact": "earningsre-cf8f92",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 EPS: $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1ed72e.a",
-          "fact": "earningsre-1ed72e",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 EPS $0.18, missed by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS $0.18 vs $0.27 (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-54e1d8.a",
-          "fact": "earningsre-54e1d8",
-          "variant": "a",
-          "text": "$DAKT missed Q2 2027 EPS estimates by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e4e681.a",
-          "fact": "earningsre-e4e681",
-          "variant": "a",
-          "text": "Adjusted diluted earnings per share came in below the $0.27 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8700b2.a",
-          "fact": "earningsre-8700b2",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 2027 Adjusted diluted earnings per share consensus: $0.18 vs $0.27.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3cd87d.a",
-          "fact": "earningsre-3cd87d",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-28d084.a",
-          "fact": "earningsre-28d084",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 Adjusted diluted earnings per share $0.18, missed by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fd7d09.a",
-          "fact": "earningsre-fd7d09",
-          "variant": "a",
-          "text": "Adjusted diluted earnings per share $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3048d4.a",
-          "fact": "earningsre-3048d4",
-          "variant": "a",
-          "text": "Adjusted diluted earnings per share $0.18 vs $0.27 (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-63ac69.a",
-          "fact": "earningsre-63ac69",
-          "variant": "a",
-          "text": "$DAKT missed Q2 2027 Adjusted diluted earnings per share estimates by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-355c5f.a",
-          "fact": "earningsre-355c5f",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 EPS consensus: $0.18 vs $0.27.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-83f6a0.a",
-          "fact": "earningsre-83f6a0",
-          "variant": "a",
-          "text": "$DAKT Q2 EPS: $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d4f8ff.a",
-          "fact": "earningsre-d4f8ff",
-          "variant": "a",
-          "text": "$DAKT Q2 EPS $0.18, missed by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4ffa7a.a",
-          "fact": "earningsre-4ffa7a",
-          "variant": "a",
-          "text": "$DAKT missed Q2 EPS estimates by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b5e267.a",
-          "fact": "earningsre-b5e267",
-          "variant": "a",
-          "text": "$DAKT missed the Q2 Adjusted diluted earnings per share consensus: $0.18 vs $0.27.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9a5f90.a",
-          "fact": "earningsre-9a5f90",
-          "variant": "a",
-          "text": "$DAKT Q2 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus (missed by $0.09).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f57938.a",
-          "fact": "earningsre-f57938",
-          "variant": "a",
-          "text": "$DAKT Q2 Adjusted diluted earnings per share $0.18, missed by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-924508.a",
-          "fact": "earningsre-924508",
-          "variant": "a",
-          "text": "$DAKT missed Q2 Adjusted diluted earnings per share estimates by $0.09.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-0bb625.a",
-          "fact": "earningsre-0bb625",
-          "variant": "a",
-          "text": "$DAKT missed Q2 2027 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-49ee3c.a",
-          "fact": "earningsre-49ee3c",
-          "variant": "a",
-          "text": "$DAKT missed Q2 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Daktronics, Inc. ($DAKT) published Q2 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$DAKT (Daktronics, Inc.) reported Q2 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 9, Daktronics, Inc. ($DAKT) published Q2 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$DAKT published Q2 2027 results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q2 2027 results from $DAKT came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 9, $DAKT published Q2 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 revenue: $217M vs $225M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
-          "variant": "h1",
-          "text": "$DAKT reported Q2 2027 revenue of $217M vs $225M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 revenue was $217M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q2 2027 revenue at $DAKT was $217M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c913a3.a",
-          "fact": "earningsre-c913a3",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 Adjusted diluted earnings per share: $0.18 vs $0.27 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c913a3.h1",
-          "fact": "earningsre-c913a3",
-          "variant": "h1",
-          "text": "$DAKT reported Q2 2027 Adjusted diluted earnings per share of $0.18 vs $0.27 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6bdf7c.a",
-          "fact": "earningsre-6bdf7c",
-          "variant": "a",
-          "text": "$DAKT Q2 2027 Adjusted diluted earnings per share was $0.18.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6bdf7c.h1",
-          "fact": "earningsre-6bdf7c",
-          "variant": "h1",
-          "text": "Q2 2027 Adjusted diluted earnings per share at $DAKT was $0.18.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "DAKT": [
-          [
-            "$",
-            217.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            225.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            8.11,
-            2,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            0.18,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.27,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.09,
-            2,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-10-earnings-result-ASYS-f1586b",
-      "type": "earnings_result",
-      "ticker": "ASYS",
-      "tickers": [
-        "ASYS"
-      ],
-      "name": "Amtech Systems, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-09",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000014/asys-ex99_1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ASYS?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-10-earnings-result-ASYS-f1586b#earnings-history",
-      "allowed_numbers": [
-        "$23.9M",
-        "$23.6M",
-        "$284K",
-        "$0.08",
-        "$0.14",
-        "$0.06",
-        "FY2026 (Q4)",
-        "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-09",
-        "Dec 9, 2026",
-        "Dec 9"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Amtech Systems, Inc. (ASYS) published FY2026 (Q4) results on 2026-12-09: Mixed vs estimates. Revenue $23.9M vs $23.6M consensus (Beat by $284K). Non-GAAP net income per diluted share $0.08 vs $0.14 consensus (Missed by $0.06).",
-      "dedupe_key": "report:asys-2026-q4",
-      "claim_phrases": [
-        "revenue came in above the $23.6M consensus.",
-        "$ASYS beat the FY2026 (Q4) revenue consensus: $23.9M vs $23.6M.",
-        "$ASYS FY2026 (Q4) revenue: $23.9M vs $23.6M consensus (beat by $284K).",
-        "$ASYS FY2026 (Q4) revenue $23.9M, beat by $284K.",
-        "revenue $23.9M vs $23.6M consensus (beat by $284K).",
-        "revenue $23.9M vs $23.6M (beat by $284K).",
-        "$ASYS beat FY2026 (Q4) revenue estimates by $284K.",
-        "EPS came in below the $0.14 consensus.",
-        "$ASYS missed the FY2026 (Q4) EPS consensus: $0.08 vs $0.14.",
-        "$ASYS FY2026 (Q4) EPS: $0.08 vs $0.14 consensus (missed by $0.06).",
-        "$ASYS FY2026 (Q4) EPS $0.08, missed by $0.06.",
-        "EPS $0.08 vs $0.14 consensus (missed by $0.06).",
-        "EPS $0.08 vs $0.14 (missed by $0.06).",
-        "$ASYS missed FY2026 (Q4) EPS estimates by $0.06.",
-        "Non-GAAP net income per diluted share came in below the $0.14 consensus.",
-        "$ASYS missed the FY2026 (Q4) Non-GAAP net income per diluted share consensus: $0.08 vs $0.14.",
-        "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share: $0.08 vs $0.14 consensus (missed by $0.06).",
-        "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share $0.08, missed by $0.06.",
-        "Non-GAAP net income per diluted share $0.08 vs $0.14 consensus (missed by $0.06).",
-        "Non-GAAP net income per diluted share $0.08 vs $0.14 (missed by $0.06).",
-        "$ASYS missed FY2026 (Q4) Non-GAAP net income per diluted share estimates by $0.06."
-      ],
-      "report_id": "asys-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-09",
-      "published_at": "2026-12-09T21:06:47.975074+00:00",
-      "tile_label": "Mixed vs estimates",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$23.9M",
-          "consensus": "$23.6M",
-          "label": "Beat by $284K",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "Non-GAAP net income per diluted share",
-          "reported": "$0.08",
-          "consensus": "$0.14",
-          "label": "Missed by $0.06",
-          "verdict": "miss"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/ASYS/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for ASYS: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 6.0,
-      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-09 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "ASYS"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results on Dec 9.",
-        "$ASYS (Amtech Systems, Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results."
-      ],
-      "fact_phrases": [
-        "Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results on Dec 9.",
-        "$ASYS (Amtech Systems, Inc.) reported FY2026 (Q4) results on Dec 9.",
-        "On Dec 9, Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results.",
-        "$ASYS published FY2026 (Q4) results on Dec 9.",
-        "FY2026 (Q4) results from $ASYS came out on Dec 9.",
-        "On Dec 9, $ASYS published FY2026 (Q4) results.",
-        "$ASYS FY2026 (Q4) revenue: $23.9M vs $23.6M consensus.",
-        "$ASYS reported FY2026 (Q4) revenue of $23.9M vs $23.6M consensus.",
-        "$ASYS FY2026 (Q4) revenue was $23.9M.",
-        "FY2026 (Q4) revenue at $ASYS was $23.9M.",
-        "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share: $0.08 vs $0.14 consensus.",
-        "$ASYS reported FY2026 (Q4) Non-GAAP net income per diluted share of $0.08 vs $0.14 consensus.",
-        "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share was $0.08.",
-        "FY2026 (Q4) Non-GAAP net income per diluted share at $ASYS was $0.08."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
-          "variant": "a",
-          "text": "revenue came in above the $23.6M consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fe5e72.a",
-          "fact": "earningsre-fe5e72",
-          "variant": "a",
-          "text": "$ASYS beat the FY2026 (Q4) revenue consensus: $23.9M vs $23.6M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c73b4a.a",
-          "fact": "earningsre-c73b4a",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) revenue: $23.9M vs $23.6M consensus (beat by $284K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c84ebe.a",
-          "fact": "earningsre-c84ebe",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) revenue $23.9M, beat by $284K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $23.9M vs $23.6M consensus (beat by $284K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $23.9M vs $23.6M (beat by $284K).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-292430.a",
-          "fact": "earningsre-292430",
-          "variant": "a",
-          "text": "$ASYS beat FY2026 (Q4) revenue estimates by $284K.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-418b63.a",
-          "fact": "earningsre-418b63",
-          "variant": "a",
-          "text": "EPS came in below the $0.14 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-91527d.a",
-          "fact": "earningsre-91527d",
-          "variant": "a",
-          "text": "$ASYS missed the FY2026 (Q4) EPS consensus: $0.08 vs $0.14.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f04ffc.a",
-          "fact": "earningsre-f04ffc",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) EPS: $0.08 vs $0.14 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fe93e9.a",
-          "fact": "earningsre-fe93e9",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) EPS $0.08, missed by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f18190.a",
-          "fact": "earningsre-f18190",
-          "variant": "a",
-          "text": "EPS $0.08 vs $0.14 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-17abfe.a",
-          "fact": "earningsre-17abfe",
-          "variant": "a",
-          "text": "EPS $0.08 vs $0.14 (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b36953.a",
-          "fact": "earningsre-b36953",
-          "variant": "a",
-          "text": "$ASYS missed FY2026 (Q4) EPS estimates by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-ae72c3.a",
-          "fact": "earningsre-ae72c3",
-          "variant": "a",
-          "text": "Non-GAAP net income per diluted share came in below the $0.14 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-696065.a",
-          "fact": "earningsre-696065",
-          "variant": "a",
-          "text": "$ASYS missed the FY2026 (Q4) Non-GAAP net income per diluted share consensus: $0.08 vs $0.14.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-975dc3.a",
-          "fact": "earningsre-975dc3",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share: $0.08 vs $0.14 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-9470ff.a",
-          "fact": "earningsre-9470ff",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share $0.08, missed by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-5d5a89.a",
-          "fact": "earningsre-5d5a89",
-          "variant": "a",
-          "text": "Non-GAAP net income per diluted share $0.08 vs $0.14 consensus (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3f2c8a.a",
-          "fact": "earningsre-3f2c8a",
-          "variant": "a",
-          "text": "Non-GAAP net income per diluted share $0.08 vs $0.14 (missed by $0.06).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4c2130.a",
-          "fact": "earningsre-4c2130",
-          "variant": "a",
-          "text": "$ASYS missed FY2026 (Q4) Non-GAAP net income per diluted share estimates by $0.06.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-c8f923.a",
-          "fact": "earningsre-c8f923",
-          "variant": "a",
-          "text": "Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.h1",
-          "fact": "earningsre-c8f923",
-          "variant": "h1",
-          "text": "$ASYS (Amtech Systems, Inc.) reported FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.t",
-          "fact": "earningsre-c8f923",
-          "variant": "t",
-          "text": "On Dec 9, Amtech Systems, Inc. ($ASYS) published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
-          "variant": "a",
-          "text": "$ASYS published FY2026 (Q4) results on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
-          "variant": "h1",
-          "text": "FY2026 (Q4) results from $ASYS came out on Dec 9.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
-          "variant": "t",
-          "text": "On Dec 9, $ASYS published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.a",
-          "fact": "earningsre-8c456a",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) revenue: $23.9M vs $23.6M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-8c456a.h1",
-          "fact": "earningsre-8c456a",
-          "variant": "h1",
-          "text": "$ASYS reported FY2026 (Q4) revenue of $23.9M vs $23.6M consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) revenue was $23.9M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
-          "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $ASYS was $23.9M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ddf56d.a",
-          "fact": "earningsre-ddf56d",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share: $0.08 vs $0.14 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-ddf56d.h1",
-          "fact": "earningsre-ddf56d",
-          "variant": "h1",
-          "text": "$ASYS reported FY2026 (Q4) Non-GAAP net income per diluted share of $0.08 vs $0.14 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-64b648.a",
-          "fact": "earningsre-64b648",
-          "variant": "a",
-          "text": "$ASYS FY2026 (Q4) Non-GAAP net income per diluted share was $0.08.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-64b648.h1",
-          "fact": "earningsre-64b648",
-          "variant": "h1",
-          "text": "FY2026 (Q4) Non-GAAP net income per diluted share at $ASYS was $0.08.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "ASYS": [
-          [
-            "$",
-            23.9,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            23.6,
-            1,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            284.0,
-            0,
-            1000.0,
-            0
-          ],
-          [
-            "$",
-            0.08,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.14,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.06,
             2,
             1.0,
             0
