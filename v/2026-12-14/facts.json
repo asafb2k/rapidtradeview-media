@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T15:30:03Z",
-  "as_of": "2026-12-14T15:30:03Z",
+  "generated_at": "2026-12-14T16:00:02Z",
+  "as_of": "2026-12-14T16:00:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -974,7 +974,7 @@
     "market": {
       "market_session": "2026-12-11",
       "priced_cap_share": 0.8788843893934277,
-      "flows_as_of": "2026-12-14T15:30:11.866475+00:00"
+      "flows_as_of": "2026-12-14T16:00:11.642041+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -998,13 +998,13 @@
     "card_unpinned": {
       "dropped": 1,
       "reasons": [
-        "insider_flow ANT: share card not pinned (the card's data changed since the facts read (before the GET))"
+        "insider_flow ANT: share card not pinned (the card's data changed since the facts read (after the GET))"
       ]
     }
   },
   "errors": [
     "post history: FileNotFoundError",
-    "not published: insider_flow ANT: share card not pinned (the card's data changed since the facts read (before the GET))"
+    "not published: insider_flow ANT: share card not pinned (the card's data changed since the facts read (after the GET))"
   ],
   "partial_sources": [],
   "moves_like_checked": {
@@ -2924,86 +2924,85 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-14-chart-pattern-ETR-857101",
+      "item_id": "2026-12-14-chart-pattern-CEG-b162b3",
       "type": "chart_pattern",
-      "ticker": "ETR",
+      "ticker": "CEG",
       "tickers": [
-        "ETR"
+        "CEG"
       ],
-      "name": "Entergy Corporation",
+      "name": "Constellation Energy Corporation",
       "office": null,
       "amount_text": null,
       "traded": [],
       "filed": null,
-      "source_url": "https://www.rapidtradeview.trade/dashboard/ETR",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ETR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-14-chart-pattern-ETR-857101#pattern",
+      "source_url": "https://www.rapidtradeview.trade/dashboard/CEG",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/CEG?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-14-chart-pattern-CEG-b162b3#pattern",
       "allowed_numbers": [
-        "$104.49",
-        "$106.33",
-        "$116.93",
-        "$112.99",
-        "$111.61",
-        "$96.92",
-        "$103.98",
-        "Dec 10",
-        "Jul 7",
-        "Nov 5",
-        "Dec 3",
-        "Sep 28",
-        "Nov 20",
-        "2026-12-11",
-        "Dec 11, 2026",
+        "$225.93",
+        "$229.92",
+        "$309.80",
+        "$284.97",
+        "$269.38",
+        "$231.30",
+        "$230.53",
         "Dec 11",
-        "2026-07-07",
-        "Jul 7, 2026",
+        "Oct 6",
+        "Nov 13",
+        "Dec 3",
+        "Nov 5",
+        "Nov 25",
+        "2026-12-14",
+        "Dec 14, 2026",
+        "Dec 14",
+        "2026-10-06",
+        "Oct 6, 2026",
         "2026-12-03",
         "Dec 3, 2026",
-        "2026-12-10",
-        "Dec 10, 2026",
-        "2026-09-28",
-        "Sep 28, 2026",
+        "2026-12-11",
+        "Dec 11, 2026",
         "2026-11-05",
         "Nov 5, 2026",
-        "2026-11-20",
-        "Nov 20, 2026"
+        "2026-11-13",
+        "Nov 13, 2026",
+        "2026-11-25",
+        "Nov 25, 2026"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Automatic technical analysis flagged a symmetrical triangle on $ETR (Entergy Corporation) (scan 2026-12-11): pattern 2026-07-07 to 2026-12-03. Confirmed Dec 10: closed $104.49, clearly below the lower line at $106.33.",
-      "dedupe_key": "pattern:ETR:symmetrical_triangle:confirmed:2026-12-10",
+      "facts_text": "Automatic technical analysis flagged a descending triangle on $CEG (Constellation Energy Corporation) (scan 2026-12-14): pattern 2026-10-06 to 2026-12-03. Confirmed Dec 11: closed $225.93, clearly below the lower line at $229.92.",
+      "dedupe_key": "pattern:CEG:descending_triangle:confirmed:2026-12-11",
       "claim_phrases": [],
-      "scan_date": "2026-12-11",
+      "scan_date": "2026-12-14",
       "pattern": {
-        "type": "symmetrical_triangle",
-        "name": "Symmetrical triangle",
+        "type": "descending_triangle",
+        "name": "Descending triangle",
         "status": "confirmed",
         "direction": "down",
-        "start": "2026-07-07",
+        "start": "2026-10-06",
         "end": "2026-12-03",
-        "start_text": "Jul 7, 2026",
+        "start_text": "Oct 6, 2026",
         "end_text": "Dec 3, 2026",
-        "confirmed_on": "2026-12-10",
-        "as_of": "2026-12-10"
+        "confirmed_on": "2026-12-11",
+        "as_of": "2026-12-11"
       },
       "levels": {
         "key_level_name": "lower line",
-        "key_level": "$106.33",
-        "breakout_close": "$104.49"
+        "breakout_close": "$225.93"
       },
       "page_text": {
-        "pill": "Symmetrical triangle · Confirmed Dec 10",
-        "chip": "Confirmed Dec 10",
-        "detail": "confirmed by the Dec 10 close of $104.49, clearly below the lower line",
-        "what": "Swings that get narrower between a falling line across the highs and a rising line across the lows.",
+        "pill": "Descending triangle · Confirmed Dec 11",
+        "chip": "Confirmed Dec 11",
+        "detail": "confirmed by the Dec 11 close of $225.93, clearly below the lower line",
+        "what": "Falling highs pressing down on a flat floor.",
         "key": [
-          "Confirmed Dec 10: closed $104.49, clearly below the lower line at $106.33.",
-          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back above $106.33, where the lower line was on Dec 10."
+          "Confirmed Dec 11: closed $225.93, clearly below the lower line at $229.92.",
+          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back above $229.92, where the lower line was on Dec 11."
         ],
         "points": [
-          "Highs $116.93 (Jul 7) → $112.99 (Nov 5) → $111.61 (Dec 3)",
-          "Lows $96.92 (Sep 28) → $103.98 (Nov 20)",
-          "Dec 10 closed $104.49: confirmed · last close $104.49 (Dec 10)"
+          "Highs $309.80 (Oct 6) → $284.97 (Nov 13) → $269.38 (Dec 3)",
+          "Lows $231.30 (Nov 5) → $230.53 (Nov 25)",
+          "Dec 11 closed $225.93: confirmed · last close $225.93 (Dec 11)"
         ]
       },
       "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
@@ -3013,15 +3012,15 @@
       ],
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/dashboard/ETR/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/dashboard/CEG/opengraph-image",
           "kind": "image",
-          "alt": "RapidTradeView research card for ETR: recent price, trend, analyst and filing summary."
+          "alt": "RapidTradeView research card for CEG: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 5.5,
-      "rank_why": "chart_pattern 1; large cap $49.93B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-11 (age 1) +1.5",
+      "rank": 6.0,
+      "rank_why": "chart_pattern 1; large cap $81.98B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-14 (age 0) +2",
       "pillar": "PX",
-      "market_cap_usd": 49928157816.86878,
+      "market_cap_usd": 81981038592.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -3029,11 +3028,11 @@
         "2026-12-11",
         "Dec 11, 2026",
         "Dec 11",
-        "$49.9B",
-        "−3.88%",
-        "3.88%",
-        "−3.9%",
-        "3.9%"
+        "$82.0B",
+        "−3.10%",
+        "3.10%",
+        "−3.1%",
+        "3.1%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3041,150 +3040,134 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "ETR"
+          "CEG"
         ],
         "numbers": []
       },
       "ticker_sectors": {
-        "ETR": "Utilities"
+        "CEG": "Utilities"
       },
       "ticker_names": {
-        "ETR": "Entergy Corporation"
+        "CEG": "Constellation Energy Corporation"
       },
       "context": {
-        "market_cap": "$49.9B",
+        "market_cap": "$82.0B",
         "market_cap_session": "2026-12-11",
         "last_session_move": {
-          "pct": "−3.88%",
+          "pct": "−3.10%",
           "session": "2026-12-11"
         }
       },
       "angles": [
-        "Automatic technical analysis flagged a symmetrical triangle on $ETR (scan Dec 11).",
-        "A symmetrical triangle on $ETR was flagged by automatic technical analysis (scan Dec 11).",
-        "The $ETR symmetrical triangle pattern ran from Jul 7 to Dec 3."
+        "Automatic technical analysis flagged a descending triangle on $CEG (scan Dec 14).",
+        "A descending triangle on $CEG was flagged by automatic technical analysis (scan Dec 14).",
+        "The $CEG descending triangle pattern ran from Oct 6 to Dec 3."
       ],
       "fact_phrases": [
-        "Automatic technical analysis flagged a symmetrical triangle on $ETR (scan Dec 11).",
-        "A symmetrical triangle on $ETR was flagged by automatic technical analysis (scan Dec 11).",
-        "The $ETR symmetrical triangle pattern ran from Jul 7 to Dec 3.",
-        "From Jul 7 to Dec 3, $ETR formed the symmetrical triangle pattern.",
-        "$ETR closed at $104.49 on Dec 10, below the $106.33 lower line.",
-        "On Dec 10, $ETR closed at $104.49, below the $106.33 lower line.",
-        "$ETR had a market value of $49.9B at the Dec 11 close.",
-        "$ETR's market value at the Dec 11 close was $49.9B.",
-        "At the Dec 11 close, $ETR had a market value of $49.9B.",
-        "$ETR moved −3.88% on Friday, Dec 11.",
-        "$ETR's move on Friday, Dec 11: −3.88%.",
-        "On Friday, Dec 11, $ETR moved −3.88%."
+        "Automatic technical analysis flagged a descending triangle on $CEG (scan Dec 14).",
+        "A descending triangle on $CEG was flagged by automatic technical analysis (scan Dec 14).",
+        "The $CEG descending triangle pattern ran from Oct 6 to Dec 3.",
+        "From Oct 6 to Dec 3, $CEG formed the descending triangle pattern.",
+        "$CEG had a market value of $82.0B at the Dec 11 close.",
+        "$CEG's market value at the Dec 11 close was $82.0B.",
+        "At the Dec 11 close, $CEG had a market value of $82.0B.",
+        "$CEG moved −3.10% on Friday, Dec 11.",
+        "$CEG's move on Friday, Dec 11: −3.10%.",
+        "On Friday, Dec 11, $CEG moved −3.10%."
       ],
       "phrasings": [
         {
-          "id": "chartpatte-ffb640.a",
-          "fact": "chartpatte-ffb640",
+          "id": "chartpatte-b593d0.a",
+          "fact": "chartpatte-b593d0",
           "variant": "a",
-          "text": "Automatic technical analysis flagged a symmetrical triangle on $ETR (scan Dec 11).",
+          "text": "Automatic technical analysis flagged a descending triangle on $CEG (scan Dec 14).",
           "claim": false
         },
         {
-          "id": "chartpatte-ffb640.h1",
-          "fact": "chartpatte-ffb640",
+          "id": "chartpatte-b593d0.h1",
+          "fact": "chartpatte-b593d0",
           "variant": "h1",
-          "text": "A symmetrical triangle on $ETR was flagged by automatic technical analysis (scan Dec 11).",
+          "text": "A descending triangle on $CEG was flagged by automatic technical analysis (scan Dec 14).",
           "claim": false
         },
         {
-          "id": "chartpatte-afe847.a",
-          "fact": "chartpatte-afe847",
+          "id": "chartpatte-68221d.a",
+          "fact": "chartpatte-68221d",
           "variant": "a",
-          "text": "The $ETR symmetrical triangle pattern ran from Jul 7 to Dec 3.",
+          "text": "The $CEG descending triangle pattern ran from Oct 6 to Dec 3.",
           "claim": false
         },
         {
-          "id": "chartpatte-afe847.h1",
-          "fact": "chartpatte-afe847",
+          "id": "chartpatte-68221d.h1",
+          "fact": "chartpatte-68221d",
           "variant": "h1",
-          "text": "From Jul 7 to Dec 3, $ETR formed the symmetrical triangle pattern.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-bfdf3b.a",
-          "fact": "chartpatte-bfdf3b",
-          "variant": "a",
-          "text": "$ETR closed at $104.49 on Dec 10, below the $106.33 lower line.",
-          "claim": false
-        },
-        {
-          "id": "chartpatte-bfdf3b.h1",
-          "fact": "chartpatte-bfdf3b",
-          "variant": "h1",
-          "text": "On Dec 10, $ETR closed at $104.49, below the $106.33 lower line.",
+          "text": "From Oct 6 to Dec 3, $CEG formed the descending triangle pattern.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.a",
           "fact": "chartpatte-426192",
           "variant": "a",
-          "text": "$ETR had a market value of $49.9B at the Dec 11 close.",
+          "text": "$CEG had a market value of $82.0B at the Dec 11 close.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.h1",
           "fact": "chartpatte-426192",
           "variant": "h1",
-          "text": "$ETR's market value at the Dec 11 close was $49.9B.",
+          "text": "$CEG's market value at the Dec 11 close was $82.0B.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.t",
           "fact": "chartpatte-426192",
           "variant": "t",
-          "text": "At the Dec 11 close, $ETR had a market value of $49.9B.",
+          "text": "At the Dec 11 close, $CEG had a market value of $82.0B.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.a",
           "fact": "chartpatte-061727",
           "variant": "a",
-          "text": "$ETR moved −3.88% on Friday, Dec 11.",
+          "text": "$CEG moved −3.10% on Friday, Dec 11.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.h1",
           "fact": "chartpatte-061727",
           "variant": "h1",
-          "text": "$ETR's move on Friday, Dec 11: −3.88%.",
+          "text": "$CEG's move on Friday, Dec 11: −3.10%.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.t",
           "fact": "chartpatte-061727",
           "variant": "t",
-          "text": "On Friday, Dec 11, $ETR moved −3.88%.",
+          "text": "On Friday, Dec 11, $CEG moved −3.10%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "3.88%": "-",
-          "3.9%": "-"
+          "3.10%": "-",
+          "3.1%": "-"
         },
         "subjects": {
-          "ETR": "down"
+          "CEG": "down"
         }
       },
       "subject_numbers": {
-        "ETR": [
+        "CEG": [
           [
             "%",
-            3.88,
+            3.1,
             2,
             1.0,
             -1
           ],
           [
             "$",
-            49.9,
+            82.0,
             1,
             1000000000.0,
             0
