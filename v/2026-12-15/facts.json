@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T15:00:01Z",
-  "as_of": "2026-12-15T15:00:01Z",
+  "generated_at": "2026-12-15T18:30:01Z",
+  "as_of": "2026-12-15T18:30:01Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -874,7 +874,7 @@
     "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
   },
   "counts": {
-    "congress_trade": 2,
+    "congress_trade": 3,
     "form4_buy": 0,
     "earnings_result": 3,
     "earnings_upcoming": 5,
@@ -895,7 +895,7 @@
     "basket_week": 0
   },
   "reasons": {
-    "ptr_summary": "1 member summary(ies) lost to a higher-ranked congress_trade of the same filer (left_out.per_filer_cap)",
+    "ptr_summary": "2 member summary(ies) lost to a higher-ranked congress_trade of the same filer (left_out.per_filer_cap)",
     "form4_buy": "no material open-market Form 4 buy ($1M+ or a famous executive) filed in the last 5 weekdays",
     "picks_ready": "the published list (2026-12-14) expires 2026-12-15T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
     "market_move": "priced cap share 0.858 < 0.95 (too many names without a close)",
@@ -911,7 +911,7 @@
   "left_out": {
     "congress_trade": {
       "rows_read": 50,
-      "out_of_window": 45,
+      "out_of_window": 37,
       "not_congress": 0,
       "other_side": 0,
       "late_filing_over_90d": 0,
@@ -922,20 +922,20 @@
       "no_official_source": 0
     },
     "ptr_summary": {
-      "members_filing_dates": 2,
+      "members_filing_dates": 3,
       "single_item": 1
     },
     "ptr_summary_incomplete": {
       "window_start": "2026-12-09",
-      "oldest_row_read": "2026-12-01",
+      "oldest_row_read": "2026-12-03",
       "skipped": 0,
       "reasons": []
     },
     "per_filer_cap": {
-      "dropped": 2,
-      "filers": 2,
-      "dropped_congress_trade": 1,
-      "dropped_ptr_summary": 1
+      "dropped": 9,
+      "filers": 3,
+      "dropped_congress_trade": 7,
+      "dropped_ptr_summary": 2
     },
     "form4_buy": {
       "rows_read": 20,
@@ -963,7 +963,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 7,
+      "tickers_in_items": 8,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -977,7 +977,7 @@
     "market": {
       "market_session": "2026-12-14",
       "priced_cap_share": 0.858113244766513,
-      "flows_as_of": "2026-12-15T15:00:03.622740+00:00"
+      "flows_as_of": "2026-12-15T18:30:14.930536+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -986,7 +986,7 @@
       "reasons": [],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 14
+        "angles_dropped": 17
       },
       "top8": {
         "stale": 0,
@@ -994,7 +994,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 10,
-        "ranked_below": 0,
+        "ranked_below": 1,
         "pillars": 4
       }
     }
@@ -1031,7 +1031,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 13,
+  "api_requests": 14,
   "items": [
     {
       "item_id": "2026-12-15-reddit-buzz-ORCL-dc23e5",
@@ -1410,6 +1410,280 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-15-congress-trade-PANW-e08c74",
+      "type": "congress_trade",
+      "ticker": "PANW",
+      "tickers": [
+        "PANW"
+      ],
+      "name": "Jonathan L. Jackson",
+      "office": "U.S. Representative (D-IL)",
+      "amount_text": "$15K–$50K; $50K–$100K",
+      "traded": [
+        "2026-11-17",
+        "2026-11-19"
+      ],
+      "filed": "2026-12-14",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/jonathan-l-jackson?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-congress-trade-PANW-e08c74#trades",
+      "allowed_numbers": [
+        "$15K–$50K",
+        "$50K–$100K",
+        "$15K",
+        "$50K",
+        "$100K",
+        "$15,001–$50,000",
+        "$50,001–$100,000",
+        "$15,001",
+        "$50,000",
+        "$50,001",
+        "$100,000",
+        "2026-12-14",
+        "Dec 14, 2026",
+        "Dec 14",
+        "2026-11-17",
+        "Nov 17, 2026",
+        "Nov 17",
+        "2026-11-19",
+        "Nov 19, 2026",
+        "Nov 19",
+        "2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Jonathan L. Jackson (D-IL) disclosed 2 purchases of PANW (Palo Alto Networks, Inc.), $15K–$50K; $50K–$100K, traded 2026-11-17, 2026-11-19; filed 2026-12-14 (owner: joint, spouse).",
+      "dedupe_key": "ptr:20037936:PANW:buy",
+      "claim_phrases": [],
+      "company": "Palo Alto Networks, Inc.",
+      "side": "buy",
+      "owner": [
+        "joint",
+        "spouse"
+      ],
+      "figure_slug": "jonathan-l-jackson",
+      "amount_exact_text": "$15,001–$50,000; $50,001–$100,000",
+      "rows": 2,
+      "amount_top_usd": 150000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/jonathan-l-jackson/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Jonathan L. Jackson (D-IL) disclosed 2 purchases of PANW (Palo Alto Networks, Inc.), $15K–$50K; $50K–$100K, traded 2026-11-17, 2026-11-19; filed 2026-12-14 (owner: joint, spouse)."
+        }
+      ],
+      "rank": 9.68,
+      "rank_why": "congress_trade 2; mega cap $361.09B +4; magnitude (top $150K, buy +1) +2.18; filed 2026-12-14 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 361092218880.0,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-14",
+        "Dec 14, 2026",
+        "Dec 14",
+        "$361B",
+        "−2.20%",
+        "2.20%",
+        "−2.2%",
+        "2.2%",
+        "119",
+        "208",
+        "29",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "PANW"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "PANW": "Technology"
+      },
+      "ticker_names": {
+        "PANW": "Palo Alto Networks, Inc."
+      },
+      "context": {
+        "market_cap": "$361B",
+        "market_cap_session": "2026-12-14",
+        "last_session_move": {
+          "pct": "−2.20%",
+          "session": "2026-12-14"
+        },
+        "congress_30d": {
+          "buys": 119,
+          "sells": 208,
+          "members": 29,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative Jonathan L. Jackson (D-IL) disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K (filed Dec 14).",
+        "2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K, were disclosed by U.S. Representative Jonathan L. Jackson (D-IL) (filed Dec 14).",
+        "Jonathan L. Jackson disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Jonathan L. Jackson (D-IL) disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K (filed Dec 14).",
+        "2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K, were disclosed by U.S. Representative Jonathan L. Jackson (D-IL) (filed Dec 14).",
+        "Jonathan L. Jackson disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K.",
+        "2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K, were disclosed by Jonathan L. Jackson.",
+        "Jonathan L. Jackson's $PANW purchases were traded Nov 17 and Nov 19 and disclosed on Dec 14.",
+        "Traded Nov 17 and Nov 19, Jonathan L. Jackson's $PANW purchases were disclosed on Dec 14.",
+        "$PANW had a market value of $361B at the Dec 14 close.",
+        "$PANW's market value at the Dec 14 close was $361B.",
+        "At the Dec 14 close, $PANW had a market value of $361B.",
+        "$PANW moved −2.20% on Monday, Dec 14.",
+        "$PANW's move on Monday, Dec 14: −2.20%.",
+        "On Monday, Dec 14, $PANW moved −2.20%.",
+        "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-101f56.a",
+          "fact": "congresstr-101f56",
+          "variant": "a",
+          "text": "U.S. Representative Jonathan L. Jackson (D-IL) disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K (filed Dec 14).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-101f56.h1",
+          "fact": "congresstr-101f56",
+          "variant": "h1",
+          "text": "2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K, were disclosed by U.S. Representative Jonathan L. Jackson (D-IL) (filed Dec 14).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-d06df5.a",
+          "fact": "congresstr-d06df5",
+          "variant": "a",
+          "text": "Jonathan L. Jackson disclosed 2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-d06df5.h1",
+          "fact": "congresstr-d06df5",
+          "variant": "h1",
+          "text": "2 purchases of $PANW (owner: joint, spouse), $15K–$50K, $50K–$100K, were disclosed by Jonathan L. Jackson.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.a",
+          "fact": "congresstr-8ad8c8",
+          "variant": "a",
+          "text": "Jonathan L. Jackson's $PANW purchases were traded Nov 17 and Nov 19 and disclosed on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-8ad8c8.h1",
+          "fact": "congresstr-8ad8c8",
+          "variant": "h1",
+          "text": "Traded Nov 17 and Nov 19, Jonathan L. Jackson's $PANW purchases were disclosed on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$PANW had a market value of $361B at the Dec 14 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$PANW's market value at the Dec 14 close was $361B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 14 close, $PANW had a market value of $361B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$PANW moved −2.20% on Monday, Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$PANW's move on Monday, Dec 14: −2.20%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 14, $PANW moved −2.20%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "2.20%": "-",
+          "2.2%": "-"
+        },
+        "subjects": {
+          "PANW": "down"
+        }
+      },
+      "subject_numbers": {
+        "PANW": [
+          [
+            "%",
+            2.2,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            361.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-15-congress-trade-JPM-1cff02",
       "type": "congress_trade",
       "ticker": "JPM",
@@ -1479,9 +1753,9 @@
         "2.91%",
         "−2.9%",
         "2.9%",
-        "116",
-        "203",
-        "28",
+        "119",
+        "208",
+        "29",
         "30"
       ],
       "context_tickers": [],
@@ -1508,9 +1782,9 @@
           "session": "2026-12-14"
         },
         "congress_30d": {
-          "buys": 116,
-          "sells": 203,
-          "members": 28,
+          "buys": 119,
+          "sells": 208,
+          "members": 29,
           "days": 30
         }
       },
@@ -1532,9 +1806,9 @@
         "$JPM moved −2.91% on Monday, Dec 14.",
         "$JPM's move on Monday, Dec 14: −2.91%.",
         "On Monday, Dec 14, $JPM moved −2.91%.",
-        "Members of Congress disclosed 116 buys and 203 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 203 sells and 116 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 116 buys and 203 sells."
+        "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells."
       ],
       "phrasings": [
         {
@@ -1625,21 +1899,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 116 buys and 203 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 203 sells and 116 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 116 buys and 203 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells.",
           "claim": false
         }
       ],
@@ -2322,9 +2596,9 @@
         "0.92%",
         "−0.9%",
         "0.9%",
-        "116",
-        "203",
-        "28",
+        "119",
+        "208",
+        "29",
         "30"
       ],
       "context_tickers": [],
@@ -2351,9 +2625,9 @@
           "session": "2026-12-14"
         },
         "congress_30d": {
-          "buys": 116,
-          "sells": 203,
-          "members": 28,
+          "buys": 119,
+          "sells": 208,
+          "members": 29,
           "days": 30
         }
       },
@@ -2375,9 +2649,9 @@
         "$STT moved −0.92% on Monday, Dec 14.",
         "$STT's move on Monday, Dec 14: −0.92%.",
         "On Monday, Dec 14, $STT moved −0.92%.",
-        "Members of Congress disclosed 116 buys and 203 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 203 sells and 116 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 116 buys and 203 sells."
+        "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells."
       ],
       "phrasings": [
         {
@@ -2468,21 +2742,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 116 buys and 203 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 203 sells and 116 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 116 buys and 203 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells.",
           "claim": false
         }
       ],
@@ -2518,209 +2792,6 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-15-earnings-result-ARKR-79f20e",
-      "type": "earnings_result",
-      "ticker": "ARKR",
-      "tickers": [
-        "ARKR"
-      ],
-      "name": "Ark Restaurants Corp.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ARKR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-ARKR-79f20e#earnings-history",
-      "allowed_numbers": [
-        "$37.5M",
-        "−$0.97",
-        "FY2026 (Q4)",
-        "FY2026",
-        "Q4",
-        "Q4 2026",
-        "2026-12-14",
-        "Dec 14, 2026",
-        "Dec 14"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Ark Restaurants Corp. (ARKR) published FY2026 (Q4) results on 2026-12-14: Published. Revenue $37.5M. GAAP EPS −$0.97.",
-      "dedupe_key": "report:arkr-2026-q4",
-      "claim_phrases": [],
-      "report_id": "arkr-2026-q4",
-      "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-14",
-      "published_at": "2026-12-14T21:22:55.286135+00:00",
-      "tile_label": "Published",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$37.5M"
-        },
-        "eps": {
-          "basis": "GAAP EPS",
-          "reported": "−$0.97"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/ARKR/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for ARKR: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 5.5,
-      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-14 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "ARKR"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
-        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
-        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results."
-      ],
-      "fact_phrases": [
-        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
-        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
-        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
-        "$ARKR published FY2026 (Q4) results on Dec 14.",
-        "FY2026 (Q4) results from $ARKR came out on Dec 14.",
-        "On Dec 14, $ARKR published FY2026 (Q4) results.",
-        "$ARKR FY2026 (Q4) revenue: $37.5M.",
-        "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
-        "$ARKR FY2026 (Q4) revenue was $37.5M.",
-        "FY2026 (Q4) revenue at $ARKR was $37.5M.",
-        "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
-        "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
-        "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
-        "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-c8f923.a",
-          "fact": "earningsre-c8f923",
-          "variant": "a",
-          "text": "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.h1",
-          "fact": "earningsre-c8f923",
-          "variant": "h1",
-          "text": "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-c8f923.t",
-          "fact": "earningsre-c8f923",
-          "variant": "t",
-          "text": "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.a",
-          "fact": "earningsre-f7ec44",
-          "variant": "a",
-          "text": "$ARKR published FY2026 (Q4) results on Dec 14.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.h1",
-          "fact": "earningsre-f7ec44",
-          "variant": "h1",
-          "text": "FY2026 (Q4) results from $ARKR came out on Dec 14.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f7ec44.t",
-          "fact": "earningsre-f7ec44",
-          "variant": "t",
-          "text": "On Dec 14, $ARKR published FY2026 (Q4) results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f047e6.a",
-          "fact": "earningsre-f047e6",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) revenue: $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-f047e6.h1",
-          "fact": "earningsre-f047e6",
-          "variant": "h1",
-          "text": "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) revenue was $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
-          "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $ARKR was $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6a3801.a",
-          "fact": "earningsre-6a3801",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6a3801.h1",
-          "fact": "earningsre-6a3801",
-          "variant": "h1",
-          "text": "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.a",
-          "fact": "earningsre-1df3d9",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1df3d9.h1",
-          "fact": "earningsre-1df3d9",
-          "variant": "h1",
-          "text": "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "$0.97": "-"
-        },
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
       "item_id": "2026-12-15-chart-pattern-TRV-d9f1cd",
       "type": "chart_pattern",
       "ticker": "TRV",
@@ -2739,29 +2810,33 @@
         "$385.68",
         "$418.00",
         "$415.29",
+        "$374.94",
         "Dec 11",
         "Nov 5",
         "Nov 19",
         "Dec 7",
-        "2026-12-14",
-        "Dec 14, 2026",
         "Dec 14",
+        "2026-12-15",
+        "Dec 15, 2026",
+        "Dec 15",
         "2026-11-05",
         "Nov 5, 2026",
         "2026-12-07",
         "Dec 7, 2026",
         "2026-12-11",
         "Dec 11, 2026",
+        "2026-12-14",
+        "Dec 14, 2026",
         "2026-11-19",
         "Nov 19, 2026"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Automatic technical analysis flagged a double top on $TRV (The Travelers Companies, Inc.) (scan 2026-12-14): pattern 2026-11-05 to 2026-12-07. Confirmed Dec 11: closed $379.68, clearly below the $385.68 neckline.",
+      "facts_text": "Automatic technical analysis flagged a double top on $TRV (The Travelers Companies, Inc.) (scan 2026-12-15): pattern 2026-11-05 to 2026-12-07. Confirmed Dec 11: closed $379.68, clearly below the $385.68 neckline.",
       "dedupe_key": "pattern:TRV:double_top:confirmed:2026-12-11",
       "claim_phrases": [],
-      "scan_date": "2026-12-14",
+      "scan_date": "2026-12-15",
       "pattern": {
         "type": "double_top",
         "name": "Double top",
@@ -2772,7 +2847,7 @@
         "start_text": "Nov 5, 2026",
         "end_text": "Dec 7, 2026",
         "confirmed_on": "2026-12-11",
-        "as_of": "2026-12-11"
+        "as_of": "2026-12-14"
       },
       "levels": {
         "key_level_name": "neckline",
@@ -2792,7 +2867,7 @@
           "Peak 1 $418.00 on Nov 5",
           "Low between $385.68 on Nov 19",
           "Peak 2 $415.29 on Dec 7",
-          "Dec 11 closed $379.68: confirmed · last close $379.68 (Dec 11)"
+          "Dec 11 closed $379.68: confirmed · last close $374.94 (Dec 14)"
         ]
       },
       "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
@@ -2807,8 +2882,8 @@
           "alt": "RapidTradeView research card for TRV: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 5.5,
-      "rank_why": "chart_pattern 1; large cap $77.81B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-14 (age 1) +1.5",
+      "rank": 6.0,
+      "rank_why": "chart_pattern 1; large cap $77.81B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-15 (age 0) +2",
       "pillar": "PX",
       "market_cap_usd": 77814030336.0,
       "market_cap_source": "market_map",
@@ -2849,13 +2924,13 @@
         }
       },
       "angles": [
-        "Automatic technical analysis flagged a double top on $TRV (scan Dec 14).",
-        "A double top on $TRV was flagged by automatic technical analysis (scan Dec 14).",
+        "Automatic technical analysis flagged a double top on $TRV (scan Dec 15).",
+        "A double top on $TRV was flagged by automatic technical analysis (scan Dec 15).",
         "The $TRV double top pattern ran from Nov 5 to Dec 7."
       ],
       "fact_phrases": [
-        "Automatic technical analysis flagged a double top on $TRV (scan Dec 14).",
-        "A double top on $TRV was flagged by automatic technical analysis (scan Dec 14).",
+        "Automatic technical analysis flagged a double top on $TRV (scan Dec 15).",
+        "A double top on $TRV was flagged by automatic technical analysis (scan Dec 15).",
         "The $TRV double top pattern ran from Nov 5 to Dec 7.",
         "From Nov 5 to Dec 7, $TRV formed the double top pattern.",
         "$TRV closed at $379.68 on Dec 11, below the $385.68 neckline.",
@@ -2872,14 +2947,14 @@
           "id": "chartpatte-35f5b7.a",
           "fact": "chartpatte-35f5b7",
           "variant": "a",
-          "text": "Automatic technical analysis flagged a double top on $TRV (scan Dec 14).",
+          "text": "Automatic technical analysis flagged a double top on $TRV (scan Dec 15).",
           "claim": false
         },
         {
           "id": "chartpatte-35f5b7.h1",
           "fact": "chartpatte-35f5b7",
           "variant": "h1",
-          "text": "A double top on $TRV was flagged by automatic technical analysis (scan Dec 14).",
+          "text": "A double top on $TRV was flagged by automatic technical analysis (scan Dec 15).",
           "claim": false
         },
         {
@@ -4726,6 +4801,210 @@
       "rank_why": "moves_like 0.5; mega cap $302.98B +4; session 2026-12-14 (age 1) +1.5",
       "top8": false,
       "top8_out": "repeat: leads with $ORCL like 2026-12-15-reddit-buzz-ORCL-dc23e5",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-15-earnings-result-ARKR-79f20e",
+      "type": "earnings_result",
+      "ticker": "ARKR",
+      "tickers": [
+        "ARKR"
+      ],
+      "name": "Ark Restaurants Corp.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/ARKR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-ARKR-79f20e#earnings-history",
+      "allowed_numbers": [
+        "$37.5M",
+        "−$0.97",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-14",
+        "Dec 14, 2026",
+        "Dec 14"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Ark Restaurants Corp. (ARKR) published FY2026 (Q4) results on 2026-12-14: Published. Revenue $37.5M. GAAP EPS −$0.97.",
+      "dedupe_key": "report:arkr-2026-q4",
+      "claim_phrases": [],
+      "report_id": "arkr-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-14",
+      "published_at": "2026-12-14T21:22:55.286135+00:00",
+      "tile_label": "Published",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$37.5M"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "−$0.97"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/ARKR/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for ARKR: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 5.5,
+      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-14 (age 1) +1.5",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "ARKR"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
+        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
+        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results."
+      ],
+      "fact_phrases": [
+        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
+        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
+        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
+        "$ARKR published FY2026 (Q4) results on Dec 14.",
+        "FY2026 (Q4) results from $ARKR came out on Dec 14.",
+        "On Dec 14, $ARKR published FY2026 (Q4) results.",
+        "$ARKR FY2026 (Q4) revenue: $37.5M.",
+        "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
+        "$ARKR FY2026 (Q4) revenue was $37.5M.",
+        "FY2026 (Q4) revenue at $ARKR was $37.5M.",
+        "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
+        "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
+        "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
+        "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
+          "variant": "a",
+          "text": "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
+          "variant": "h1",
+          "text": "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
+          "variant": "t",
+          "text": "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
+          "variant": "a",
+          "text": "$ARKR published FY2026 (Q4) results on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
+          "variant": "h1",
+          "text": "FY2026 (Q4) results from $ARKR came out on Dec 14.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
+          "variant": "t",
+          "text": "On Dec 14, $ARKR published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.a",
+          "fact": "earningsre-f047e6",
+          "variant": "a",
+          "text": "$ARKR FY2026 (Q4) revenue: $37.5M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.h1",
+          "fact": "earningsre-f047e6",
+          "variant": "h1",
+          "text": "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$ARKR FY2026 (Q4) revenue was $37.5M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $ARKR was $37.5M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.a",
+          "fact": "earningsre-6a3801",
+          "variant": "a",
+          "text": "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.h1",
+          "fact": "earningsre-6a3801",
+          "variant": "h1",
+          "text": "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.a",
+          "fact": "earningsre-1df3d9",
+          "variant": "a",
+          "text": "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.h1",
+          "fact": "earningsre-1df3d9",
+          "variant": "h1",
+          "text": "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$0.97": "-"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
