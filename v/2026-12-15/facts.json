@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T21:15:01Z",
-  "as_of": "2026-12-15T21:15:01Z",
+  "generated_at": "2026-12-15T21:45:02Z",
+  "as_of": "2026-12-15T21:45:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 3,
     "form4_buy": 0,
-    "earnings_result": 3,
+    "earnings_result": 4,
     "earnings_upcoming": 5,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -944,10 +944,14 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4470,
-      "recent_ready": 18,
-      "outside_24h": 15,
-      "unreadable": 0
+      "archive_reports": 4472,
+      "recent_ready": 21,
+      "outside_24h": 17,
+      "unreadable": 0,
+      "not_compared": 1,
+      "not_compared_metrics": [
+        "GNSS: revenue (basis_mismatch)"
+      ]
     },
     "earnings_upcoming": {
       "listed": 13,
@@ -962,7 +966,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 8,
+      "tickers_in_items": 10,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -976,7 +980,7 @@
     "market": {
       "market_session": "2026-12-14",
       "priced_cap_share": 0.858113244766513,
-      "flows_as_of": "2026-12-15T21:15:04.235978+00:00"
+      "flows_as_of": "2026-12-15T21:45:04.829841+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -985,15 +989,15 @@
       "reasons": [],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 15
+        "angles_dropped": 20
       },
       "top8": {
         "stale": 0,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
-        "repeat": 10,
-        "ranked_below": 2,
+        "repeat": 9,
+        "ranked_below": 4,
         "pillars": 4
       }
     }
@@ -1030,7 +1034,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 13,
+  "api_requests": 14,
   "items": [
     {
       "item_id": "2026-12-15-reddit-buzz-ORCL-dc23e5",
@@ -2248,260 +2252,966 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-15-congress-trade-STT-2c8666",
-      "type": "congress_trade",
-      "ticker": "STT",
+      "item_id": "2026-12-15-earnings-result-NDSN-09d17f",
+      "type": "earnings_result",
+      "ticker": "NDSN",
       "tickers": [
-        "STT"
+        "NDSN"
       ],
-      "name": "Jake Auchincloss",
-      "office": "U.S. Representative (D-MA)",
-      "amount_text": "$50K–$100K",
-      "traded": [
-        "2026-11-17"
-      ],
-      "filed": "2026-12-10",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/jake-auchincloss?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-congress-trade-STT-2c8666#trades",
+      "name": "Nordson Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/NDSN?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-NDSN-09d17f#earnings-history",
       "allowed_numbers": [
-        "$50K–$100K",
-        "$50K",
-        "$100K",
-        "$50,001–$100,000",
-        "$50,001",
-        "$100,000",
-        "2026-12-10",
-        "Dec 10, 2026",
-        "Dec 10",
-        "2026-11-17",
-        "Nov 17, 2026",
-        "Nov 17"
+        "$848M",
+        "$829M",
+        "$19.2M",
+        "$3.52",
+        "$3.46",
+        "$0.06",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-15",
+        "Dec 15, 2026",
+        "Dec 15"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of STT (State Street Corporation), $50K–$100K, traded 2026-11-17; filed 2026-12-10 (owner: spouse).",
-      "dedupe_key": "ptr:20036867:STT:sell",
-      "claim_phrases": [],
-      "company": "State Street Corporation",
-      "side": "sell",
-      "owner": [
-        "spouse"
+      "facts_text": "Nordson Corporation (NDSN) published FY2026 (Q4) results on 2026-12-15: Beat estimates. Revenue $848M vs $829M consensus (Beat by $19.2M). Adjusted earnings per share $3.52 vs $3.46 consensus (Beat by $0.06).",
+      "dedupe_key": "report:ndsn-2026-q4",
+      "claim_phrases": [
+        "revenue came in above the $829M consensus.",
+        "$NDSN beat the FY2026 (Q4) revenue consensus: $848M vs $829M.",
+        "$NDSN FY2026 (Q4) revenue: $848M vs $829M consensus (beat by $19.2M).",
+        "$NDSN FY2026 (Q4) revenue $848M, beat by $19.2M.",
+        "revenue $848M vs $829M consensus (beat by $19.2M).",
+        "revenue $848M vs $829M (beat by $19.2M).",
+        "$NDSN beat FY2026 (Q4) revenue estimates by $19.2M.",
+        "EPS came in above the $3.46 consensus.",
+        "$NDSN beat the FY2026 (Q4) EPS consensus: $3.52 vs $3.46.",
+        "$NDSN FY2026 (Q4) EPS: $3.52 vs $3.46 consensus (beat by $0.06).",
+        "$NDSN FY2026 (Q4) EPS $3.52, beat by $0.06.",
+        "EPS $3.52 vs $3.46 consensus (beat by $0.06).",
+        "EPS $3.52 vs $3.46 (beat by $0.06).",
+        "$NDSN beat FY2026 (Q4) EPS estimates by $0.06.",
+        "Adjusted earnings per share came in above the $3.46 consensus.",
+        "$NDSN beat the FY2026 (Q4) Adjusted earnings per share consensus: $3.52 vs $3.46.",
+        "$NDSN FY2026 (Q4) Adjusted earnings per share: $3.52 vs $3.46 consensus (beat by $0.06).",
+        "$NDSN FY2026 (Q4) Adjusted earnings per share $3.52, beat by $0.06.",
+        "Adjusted earnings per share $3.52 vs $3.46 consensus (beat by $0.06).",
+        "Adjusted earnings per share $3.52 vs $3.46 (beat by $0.06).",
+        "$NDSN beat FY2026 (Q4) Adjusted earnings per share estimates by $0.06.",
+        "$NDSN beat FY2026 (Q4) estimates."
       ],
-      "figure_slug": "jake-auchincloss",
-      "amount_exact_text": "$50,001–$100,000",
-      "rows": 1,
-      "amount_top_usd": 100000.0,
+      "report_id": "ndsn-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-15",
+      "published_at": "2026-12-15T21:38:57.771598+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$848M",
+          "consensus": "$829M",
+          "label": "Beat by $19.2M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Adjusted earnings per share",
+          "reported": "$3.52",
+          "consensus": "$3.46",
+          "label": "Beat by $0.06",
+          "verdict": "beat"
+        }
+      },
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/jake-auchincloss/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/dashboard/NDSN/opengraph-image",
           "kind": "image",
-          "alt": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of STT (State Street Corporation), $50K–$100K, traded 2026-11-17; filed 2026-12-10 (owner: spouse)."
+          "alt": "RapidTradeView research card for NDSN: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 6.0,
-      "rank_why": "congress_trade 2; large cap $42.19B +2.5; magnitude (top $100K) +1; filed 2026-12-10 (age 3) +0.5",
-      "pillar": "P3",
-      "market_cap_usd": 42185703423.99999,
-      "market_cap_source": "market_map",
-      "cap_tier": "large",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-14",
-        "Dec 14, 2026",
-        "Dec 14",
-        "$42.2B",
-        "−0.92%",
-        "0.92%",
-        "−0.9%",
-        "0.9%",
-        "119",
-        "208",
-        "29",
-        "30"
-      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-15 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
       "context_tickers": [],
       "trigger": null,
       "card": null,
       "claims": [],
       "headline": {
         "tickers": [
-          "STT"
+          "NDSN"
         ],
         "numbers": []
       },
-      "ticker_sectors": {
-        "STT": "Financial Services"
-      },
-      "ticker_names": {
-        "STT": "State Street Corporation"
-      },
-      "context": {
-        "market_cap": "$42.2B",
-        "market_cap_session": "2026-12-14",
-        "last_session_move": {
-          "pct": "−0.92%",
-          "session": "2026-12-14"
-        },
-        "congress_30d": {
-          "buys": 119,
-          "sells": 208,
-          "members": 29,
-          "days": 30
-        }
-      },
+      "ticker_sectors": {},
+      "ticker_names": {},
       "angles": [
-        "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
-        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
-        "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K."
+        "Nordson Corporation ($NDSN) published FY2026 (Q4) results on Dec 15.",
+        "$NDSN (Nordson Corporation) reported FY2026 (Q4) results on Dec 15.",
+        "On Dec 15, Nordson Corporation ($NDSN) published FY2026 (Q4) results."
       ],
       "fact_phrases": [
-        "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
-        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
-        "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K.",
-        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by Jake Auchincloss.",
-        "Jake Auchincloss's $STT sale was traded Nov 17 and disclosed on Dec 10.",
-        "Traded Nov 17, Jake Auchincloss's $STT sale was disclosed on Dec 10.",
-        "$STT had a market value of $42.2B at the Dec 14 close.",
-        "$STT's market value at the Dec 14 close was $42.2B.",
-        "At the Dec 14 close, $STT had a market value of $42.2B.",
-        "$STT moved −0.92% on Monday, Dec 14.",
-        "$STT's move on Monday, Dec 14: −0.92%.",
-        "On Monday, Dec 14, $STT moved −0.92%.",
-        "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells."
+        "Nordson Corporation ($NDSN) published FY2026 (Q4) results on Dec 15.",
+        "$NDSN (Nordson Corporation) reported FY2026 (Q4) results on Dec 15.",
+        "On Dec 15, Nordson Corporation ($NDSN) published FY2026 (Q4) results.",
+        "$NDSN published FY2026 (Q4) results on Dec 15.",
+        "FY2026 (Q4) results from $NDSN came out on Dec 15.",
+        "On Dec 15, $NDSN published FY2026 (Q4) results.",
+        "$NDSN FY2026 (Q4) revenue: $848M vs $829M consensus.",
+        "$NDSN reported FY2026 (Q4) revenue of $848M vs $829M consensus.",
+        "$NDSN FY2026 (Q4) revenue was $848M.",
+        "FY2026 (Q4) revenue at $NDSN was $848M.",
+        "$NDSN FY2026 (Q4) Adjusted earnings per share: $3.52 vs $3.46 consensus.",
+        "$NDSN reported FY2026 (Q4) Adjusted earnings per share of $3.52 vs $3.46 consensus.",
+        "$NDSN FY2026 (Q4) Adjusted earnings per share was $3.52.",
+        "FY2026 (Q4) Adjusted earnings per share at $NDSN was $3.52."
       ],
       "phrasings": [
         {
-          "id": "congresstr-163ed7.a",
-          "fact": "congresstr-163ed7",
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
           "variant": "a",
-          "text": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
-          "claim": false
+          "text": "revenue came in above the $829M consensus.",
+          "claim": true
         },
         {
-          "id": "congresstr-163ed7.h1",
-          "fact": "congresstr-163ed7",
-          "variant": "h1",
-          "text": "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-2208d1.a",
-          "fact": "congresstr-2208d1",
+          "id": "earningsre-fe5e72.a",
+          "fact": "earningsre-fe5e72",
           "variant": "a",
-          "text": "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K.",
-          "claim": false
+          "text": "$NDSN beat the FY2026 (Q4) revenue consensus: $848M vs $829M.",
+          "claim": true
         },
         {
-          "id": "congresstr-2208d1.h1",
-          "fact": "congresstr-2208d1",
-          "variant": "h1",
-          "text": "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by Jake Auchincloss.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.a",
-          "fact": "congresstr-190851",
+          "id": "earningsre-c73b4a.a",
+          "fact": "earningsre-c73b4a",
           "variant": "a",
-          "text": "Jake Auchincloss's $STT sale was traded Nov 17 and disclosed on Dec 10.",
-          "claim": false
+          "text": "$NDSN FY2026 (Q4) revenue: $848M vs $829M consensus (beat by $19.2M).",
+          "claim": true
         },
         {
-          "id": "congresstr-190851.h1",
-          "fact": "congresstr-190851",
-          "variant": "h1",
-          "text": "Traded Nov 17, Jake Auchincloss's $STT sale was disclosed on Dec 10.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
+          "id": "earningsre-c84ebe.a",
+          "fact": "earningsre-c84ebe",
           "variant": "a",
-          "text": "$STT had a market value of $42.2B at the Dec 14 close.",
+          "text": "$NDSN FY2026 (Q4) revenue $848M, beat by $19.2M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $848M vs $829M consensus (beat by $19.2M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $848M vs $829M (beat by $19.2M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-292430.a",
+          "fact": "earningsre-292430",
+          "variant": "a",
+          "text": "$NDSN beat FY2026 (Q4) revenue estimates by $19.2M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $3.46 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-81b25b.a",
+          "fact": "earningsre-81b25b",
+          "variant": "a",
+          "text": "$NDSN beat the FY2026 (Q4) EPS consensus: $3.52 vs $3.46.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-de676d.a",
+          "fact": "earningsre-de676d",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) EPS: $3.52 vs $3.46 consensus (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-262e38.a",
+          "fact": "earningsre-262e38",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) EPS $3.52, beat by $0.06.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $3.52 vs $3.46 consensus (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $3.52 vs $3.46 (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14b02f.a",
+          "fact": "earningsre-14b02f",
+          "variant": "a",
+          "text": "$NDSN beat FY2026 (Q4) EPS estimates by $0.06.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-2115fc.a",
+          "fact": "earningsre-2115fc",
+          "variant": "a",
+          "text": "Adjusted earnings per share came in above the $3.46 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f7b85.a",
+          "fact": "earningsre-1f7b85",
+          "variant": "a",
+          "text": "$NDSN beat the FY2026 (Q4) Adjusted earnings per share consensus: $3.52 vs $3.46.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-72b242.a",
+          "fact": "earningsre-72b242",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) Adjusted earnings per share: $3.52 vs $3.46 consensus (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6f9878.a",
+          "fact": "earningsre-6f9878",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) Adjusted earnings per share $3.52, beat by $0.06.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b9b8a2.a",
+          "fact": "earningsre-b9b8a2",
+          "variant": "a",
+          "text": "Adjusted earnings per share $3.52 vs $3.46 consensus (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1621e5.a",
+          "fact": "earningsre-1621e5",
+          "variant": "a",
+          "text": "Adjusted earnings per share $3.52 vs $3.46 (beat by $0.06).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-eb5571.a",
+          "fact": "earningsre-eb5571",
+          "variant": "a",
+          "text": "$NDSN beat FY2026 (Q4) Adjusted earnings per share estimates by $0.06.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-232122.a",
+          "fact": "earningsre-232122",
+          "variant": "a",
+          "text": "$NDSN beat FY2026 (Q4) estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
+          "variant": "a",
+          "text": "Nordson Corporation ($NDSN) published FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
           "variant": "h1",
-          "text": "$STT's market value at the Dec 14 close was $42.2B.",
+          "text": "$NDSN (Nordson Corporation) reported FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
           "variant": "t",
-          "text": "At the Dec 14 close, $STT had a market value of $42.2B.",
+          "text": "On Dec 15, Nordson Corporation ($NDSN) published FY2026 (Q4) results.",
           "claim": false
         },
         {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
           "variant": "a",
-          "text": "$STT moved −0.92% on Monday, Dec 14.",
+          "text": "$NDSN published FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
           "variant": "h1",
-          "text": "$STT's move on Monday, Dec 14: −0.92%.",
+          "text": "FY2026 (Q4) results from $NDSN came out on Dec 15.",
           "claim": false
         },
         {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
           "variant": "t",
-          "text": "On Monday, Dec 14, $STT moved −0.92%.",
+          "text": "On Dec 15, $NDSN published FY2026 (Q4) results.",
           "claim": false
         },
         {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
+          "id": "earningsre-8c456a.a",
+          "fact": "earningsre-8c456a",
           "variant": "a",
-          "text": "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+          "text": "$NDSN FY2026 (Q4) revenue: $848M vs $829M consensus.",
           "claim": false
         },
         {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
+          "id": "earningsre-8c456a.h1",
+          "fact": "earningsre-8c456a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+          "text": "$NDSN reported FY2026 (Q4) revenue of $848M vs $829M consensus.",
           "claim": false
         },
         {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells.",
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) revenue was $848M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $NDSN was $848M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-811901.a",
+          "fact": "earningsre-811901",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) Adjusted earnings per share: $3.52 vs $3.46 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-811901.h1",
+          "fact": "earningsre-811901",
+          "variant": "h1",
+          "text": "$NDSN reported FY2026 (Q4) Adjusted earnings per share of $3.52 vs $3.46 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-4f99ed.a",
+          "fact": "earningsre-4f99ed",
+          "variant": "a",
+          "text": "$NDSN FY2026 (Q4) Adjusted earnings per share was $3.52.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-4f99ed.h1",
+          "fact": "earningsre-4f99ed",
+          "variant": "h1",
+          "text": "FY2026 (Q4) Adjusted earnings per share at $NDSN was $3.52.",
           "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "0.92%": "-",
-          "0.9%": "-"
-        },
-        "subjects": {
-          "STT": "down"
-        }
+        "numbers": {},
+        "subjects": {}
       },
       "subject_numbers": {
-        "STT": [
+        "NDSN": [
           [
-            "%",
-            0.92,
-            2,
-            1.0,
-            -1
+            "$",
+            848.0,
+            0,
+            1000000.0,
+            0
           ],
           [
             "$",
-            42.2,
+            829.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            19.2,
             1,
-            1000000000.0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            3.52,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            3.46,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.06,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-15-earnings-result-WOR-f38b79",
+      "type": "earnings_result",
+      "ticker": "WOR",
+      "tickers": [
+        "WOR"
+      ],
+      "name": "Worthington Enterprises, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/WOR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-WOR-f38b79#earnings-history",
+      "allowed_numbers": [
+        "$381M",
+        "$356M",
+        "$25.1M",
+        "$0.90",
+        "$0.71",
+        "$0.19",
+        "Q2 2027",
+        "Q2",
+        "FY2027",
+        "2026-12-15",
+        "Dec 15, 2026",
+        "Dec 15"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Worthington Enterprises, Inc. (WOR) published Q2 2027 results on 2026-12-15: Beat estimates. Revenue $381M vs $356M consensus (Beat by $25.1M). Adjusted EPS – diluted $0.90 vs $0.71 consensus (Beat by $0.19).",
+      "dedupe_key": "report:wor-2027-q2",
+      "claim_phrases": [
+        "revenue came in above the $356M consensus.",
+        "$WOR beat the Q2 2027 revenue consensus: $381M vs $356M.",
+        "$WOR Q2 2027 revenue: $381M vs $356M consensus (beat by $25.1M).",
+        "$WOR Q2 2027 revenue $381M, beat by $25.1M.",
+        "revenue $381M vs $356M consensus (beat by $25.1M).",
+        "revenue $381M vs $356M (beat by $25.1M).",
+        "$WOR beat Q2 2027 revenue estimates by $25.1M.",
+        "$WOR beat the Q2 revenue consensus: $381M vs $356M.",
+        "$WOR Q2 revenue: $381M vs $356M consensus (beat by $25.1M).",
+        "$WOR Q2 revenue $381M, beat by $25.1M.",
+        "$WOR beat Q2 revenue estimates by $25.1M.",
+        "EPS came in above the $0.71 consensus.",
+        "$WOR beat the Q2 2027 EPS consensus: $0.90 vs $0.71.",
+        "$WOR Q2 2027 EPS: $0.90 vs $0.71 consensus (beat by $0.19).",
+        "$WOR Q2 2027 EPS $0.90, beat by $0.19.",
+        "EPS $0.90 vs $0.71 consensus (beat by $0.19).",
+        "EPS $0.90 vs $0.71 (beat by $0.19).",
+        "$WOR beat Q2 2027 EPS estimates by $0.19.",
+        "Adjusted EPS – diluted came in above the $0.71 consensus.",
+        "$WOR beat the Q2 2027 Adjusted EPS – diluted consensus: $0.90 vs $0.71.",
+        "$WOR Q2 2027 Adjusted EPS – diluted: $0.90 vs $0.71 consensus (beat by $0.19).",
+        "$WOR Q2 2027 Adjusted EPS – diluted $0.90, beat by $0.19.",
+        "Adjusted EPS – diluted $0.90 vs $0.71 consensus (beat by $0.19).",
+        "Adjusted EPS – diluted $0.90 vs $0.71 (beat by $0.19).",
+        "$WOR beat Q2 2027 Adjusted EPS – diluted estimates by $0.19.",
+        "$WOR beat the Q2 EPS consensus: $0.90 vs $0.71.",
+        "$WOR Q2 EPS: $0.90 vs $0.71 consensus (beat by $0.19).",
+        "$WOR Q2 EPS $0.90, beat by $0.19.",
+        "$WOR beat Q2 EPS estimates by $0.19.",
+        "$WOR beat the Q2 Adjusted EPS – diluted consensus: $0.90 vs $0.71.",
+        "$WOR Q2 Adjusted EPS – diluted: $0.90 vs $0.71 consensus (beat by $0.19).",
+        "$WOR Q2 Adjusted EPS – diluted $0.90, beat by $0.19.",
+        "$WOR beat Q2 Adjusted EPS – diluted estimates by $0.19.",
+        "$WOR beat Q2 2027 estimates.",
+        "$WOR beat Q2 estimates."
+      ],
+      "report_id": "wor-2027-q2",
+      "fiscal_label": "Q2 2027",
+      "release_date": "2026-12-15",
+      "published_at": "2026-12-15T21:24:57.535161+00:00",
+      "tile_label": "Beat estimates",
+      "tile_state": "beat",
+      "results": {
+        "revenue": {
+          "reported": "$381M",
+          "consensus": "$356M",
+          "label": "Beat by $25.1M",
+          "verdict": "beat"
+        },
+        "eps": {
+          "basis": "Adjusted EPS – diluted",
+          "reported": "$0.90",
+          "consensus": "$0.71",
+          "label": "Beat by $0.19",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/WOR/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for WOR: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-15 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "WOR"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Worthington Enterprises, Inc. ($WOR) published Q2 2027 results on Dec 15.",
+        "$WOR (Worthington Enterprises, Inc.) reported Q2 2027 results on Dec 15.",
+        "On Dec 15, Worthington Enterprises, Inc. ($WOR) published Q2 2027 results."
+      ],
+      "fact_phrases": [
+        "Worthington Enterprises, Inc. ($WOR) published Q2 2027 results on Dec 15.",
+        "$WOR (Worthington Enterprises, Inc.) reported Q2 2027 results on Dec 15.",
+        "On Dec 15, Worthington Enterprises, Inc. ($WOR) published Q2 2027 results.",
+        "$WOR published Q2 2027 results on Dec 15.",
+        "Q2 2027 results from $WOR came out on Dec 15.",
+        "On Dec 15, $WOR published Q2 2027 results.",
+        "$WOR Q2 2027 revenue: $381M vs $356M consensus.",
+        "$WOR reported Q2 2027 revenue of $381M vs $356M consensus.",
+        "$WOR Q2 2027 revenue was $381M.",
+        "Q2 2027 revenue at $WOR was $381M.",
+        "$WOR Q2 2027 Adjusted EPS – diluted: $0.90 vs $0.71 consensus.",
+        "$WOR reported Q2 2027 Adjusted EPS – diluted of $0.90 vs $0.71 consensus.",
+        "$WOR Q2 2027 Adjusted EPS – diluted was $0.90.",
+        "Q2 2027 Adjusted EPS – diluted at $WOR was $0.90."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-784fb7.a",
+          "fact": "earningsre-784fb7",
+          "variant": "a",
+          "text": "revenue came in above the $356M consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fa792b.a",
+          "fact": "earningsre-fa792b",
+          "variant": "a",
+          "text": "$WOR beat the Q2 2027 revenue consensus: $381M vs $356M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-838a1e.a",
+          "fact": "earningsre-838a1e",
+          "variant": "a",
+          "text": "$WOR Q2 2027 revenue: $381M vs $356M consensus (beat by $25.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14d721.a",
+          "fact": "earningsre-14d721",
+          "variant": "a",
+          "text": "$WOR Q2 2027 revenue $381M, beat by $25.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1f3fc1.a",
+          "fact": "earningsre-1f3fc1",
+          "variant": "a",
+          "text": "revenue $381M vs $356M consensus (beat by $25.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-e3f7f1.a",
+          "fact": "earningsre-e3f7f1",
+          "variant": "a",
+          "text": "revenue $381M vs $356M (beat by $25.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-07b50f.a",
+          "fact": "earningsre-07b50f",
+          "variant": "a",
+          "text": "$WOR beat Q2 2027 revenue estimates by $25.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-69adf4.a",
+          "fact": "earningsre-69adf4",
+          "variant": "a",
+          "text": "$WOR beat the Q2 revenue consensus: $381M vs $356M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-7f9dff.a",
+          "fact": "earningsre-7f9dff",
+          "variant": "a",
+          "text": "$WOR Q2 revenue: $381M vs $356M consensus (beat by $25.1M).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-bf7116.a",
+          "fact": "earningsre-bf7116",
+          "variant": "a",
+          "text": "$WOR Q2 revenue $381M, beat by $25.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6ea266.a",
+          "fact": "earningsre-6ea266",
+          "variant": "a",
+          "text": "$WOR beat Q2 revenue estimates by $25.1M.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $0.71 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$WOR beat the Q2 2027 EPS consensus: $0.90 vs $0.71.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$WOR Q2 2027 EPS: $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$WOR Q2 2027 EPS $0.90, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $0.90 vs $0.71 (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$WOR beat Q2 2027 EPS estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6df75c.a",
+          "fact": "earningsre-6df75c",
+          "variant": "a",
+          "text": "Adjusted EPS – diluted came in above the $0.71 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3afa51.a",
+          "fact": "earningsre-3afa51",
+          "variant": "a",
+          "text": "$WOR beat the Q2 2027 Adjusted EPS – diluted consensus: $0.90 vs $0.71.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-20b777.a",
+          "fact": "earningsre-20b777",
+          "variant": "a",
+          "text": "$WOR Q2 2027 Adjusted EPS – diluted: $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-a582a8.a",
+          "fact": "earningsre-a582a8",
+          "variant": "a",
+          "text": "$WOR Q2 2027 Adjusted EPS – diluted $0.90, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b3b0df.a",
+          "fact": "earningsre-b3b0df",
+          "variant": "a",
+          "text": "Adjusted EPS – diluted $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6fa38d.a",
+          "fact": "earningsre-6fa38d",
+          "variant": "a",
+          "text": "Adjusted EPS – diluted $0.90 vs $0.71 (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-628d6c.a",
+          "fact": "earningsre-628d6c",
+          "variant": "a",
+          "text": "$WOR beat Q2 2027 Adjusted EPS – diluted estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$WOR beat the Q2 EPS consensus: $0.90 vs $0.71.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$WOR Q2 EPS: $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$WOR Q2 EPS $0.90, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$WOR beat Q2 EPS estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-28418a.a",
+          "fact": "earningsre-28418a",
+          "variant": "a",
+          "text": "$WOR beat the Q2 Adjusted EPS – diluted consensus: $0.90 vs $0.71.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6f66bd.a",
+          "fact": "earningsre-6f66bd",
+          "variant": "a",
+          "text": "$WOR Q2 Adjusted EPS – diluted: $0.90 vs $0.71 consensus (beat by $0.19).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-613ee0.a",
+          "fact": "earningsre-613ee0",
+          "variant": "a",
+          "text": "$WOR Q2 Adjusted EPS – diluted $0.90, beat by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-aaf551.a",
+          "fact": "earningsre-aaf551",
+          "variant": "a",
+          "text": "$WOR beat Q2 Adjusted EPS – diluted estimates by $0.19.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$WOR beat Q2 2027 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$WOR beat Q2 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Worthington Enterprises, Inc. ($WOR) published Q2 2027 results on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$WOR (Worthington Enterprises, Inc.) reported Q2 2027 results on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 15, Worthington Enterprises, Inc. ($WOR) published Q2 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$WOR published Q2 2027 results on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q2 2027 results from $WOR came out on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 15, $WOR published Q2 2027 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.a",
+          "fact": "earningsre-db1f3d",
+          "variant": "a",
+          "text": "$WOR Q2 2027 revenue: $381M vs $356M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-db1f3d.h1",
+          "fact": "earningsre-db1f3d",
+          "variant": "h1",
+          "text": "$WOR reported Q2 2027 revenue of $381M vs $356M consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$WOR Q2 2027 revenue was $381M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q2 2027 revenue at $WOR was $381M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-12d109.a",
+          "fact": "earningsre-12d109",
+          "variant": "a",
+          "text": "$WOR Q2 2027 Adjusted EPS – diluted: $0.90 vs $0.71 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-12d109.h1",
+          "fact": "earningsre-12d109",
+          "variant": "h1",
+          "text": "$WOR reported Q2 2027 Adjusted EPS – diluted of $0.90 vs $0.71 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-35b11c.a",
+          "fact": "earningsre-35b11c",
+          "variant": "a",
+          "text": "$WOR Q2 2027 Adjusted EPS – diluted was $0.90.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-35b11c.h1",
+          "fact": "earningsre-35b11c",
+          "variant": "h1",
+          "text": "Q2 2027 Adjusted EPS – diluted at $WOR was $0.90.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "WOR": [
+          [
+            "$",
+            381.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            356.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            25.1,
+            1,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            0.9,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.71,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.19,
+            2,
+            1.0,
             0
           ]
         ]
@@ -2779,60 +3489,76 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-15-earnings-result-ARKR-79f20e",
+      "item_id": "2026-12-15-earnings-result-GNSS-0c8ca5",
       "type": "earnings_result",
-      "ticker": "ARKR",
+      "ticker": "GNSS",
       "tickers": [
-        "ARKR"
+        "GNSS"
       ],
-      "name": "Ark Restaurants Corp.",
+      "name": "Genasys Inc.",
       "office": null,
       "amount_text": null,
       "traded": [],
-      "filed": "2026-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ARKR?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-ARKR-79f20e#earnings-history",
+      "filed": "2026-12-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/GNSS?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-GNSS-0c8ca5#earnings-history",
       "allowed_numbers": [
-        "$37.5M",
-        "−$0.97",
+        "$7846000.00",
+        "$0.01",
         "FY2026 (Q4)",
         "FY2026",
         "Q4",
         "Q4 2026",
-        "2026-12-14",
-        "Dec 14, 2026",
-        "Dec 14"
+        "2026-12-15",
+        "Dec 15, 2026",
+        "Dec 15"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Ark Restaurants Corp. (ARKR) published FY2026 (Q4) results on 2026-12-14: Published. Revenue $37.5M. GAAP EPS −$0.97.",
-      "dedupe_key": "report:arkr-2026-q4",
-      "claim_phrases": [],
-      "report_id": "arkr-2026-q4",
+      "facts_text": "Genasys Inc. (GNSS) published FY2026 (Q4) results on 2026-12-15. Adjusted EBITDA $7846000.00 vs $0.01 consensus (Beat by $7846000.00).",
+      "dedupe_key": "report:gnss-2026-q4",
+      "claim_phrases": [
+        "EPS came in above the $0.01 consensus.",
+        "$GNSS beat the FY2026 (Q4) EPS consensus: $7846000.00 vs $0.01.",
+        "$GNSS FY2026 (Q4) EPS: $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+        "$GNSS FY2026 (Q4) EPS $7846000.00, beat by $7846000.00.",
+        "EPS $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+        "EPS $7846000.00 vs $0.01 (beat by $7846000.00).",
+        "$GNSS beat FY2026 (Q4) EPS estimates by $7846000.00.",
+        "Adjusted EBITDA came in above the $0.01 consensus.",
+        "$GNSS beat the FY2026 (Q4) Adjusted EBITDA consensus: $7846000.00 vs $0.01.",
+        "$GNSS FY2026 (Q4) Adjusted EBITDA: $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+        "$GNSS FY2026 (Q4) Adjusted EBITDA $7846000.00, beat by $7846000.00.",
+        "Adjusted EBITDA $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+        "Adjusted EBITDA $7846000.00 vs $0.01 (beat by $7846000.00).",
+        "$GNSS beat FY2026 (Q4) Adjusted EBITDA estimates by $7846000.00.",
+        "$GNSS beat FY2026 (Q4) estimates."
+      ],
+      "report_id": "gnss-2026-q4",
       "fiscal_label": "FY2026 (Q4)",
-      "release_date": "2026-12-14",
-      "published_at": "2026-12-14T21:22:55.286135+00:00",
-      "tile_label": "Published",
-      "tile_state": "neutral",
+      "release_date": "2026-12-15",
+      "published_at": "2026-12-15T21:21:04.932815+00:00",
+      "tile_label": null,
+      "tile_state": null,
       "results": {
-        "revenue": {
-          "reported": "$37.5M"
-        },
         "eps": {
-          "basis": "GAAP EPS",
-          "reported": "−$0.97"
+          "basis": "Adjusted EBITDA",
+          "reported": "$7846000.00",
+          "consensus": "$0.01",
+          "label": "Beat by $7846000.00",
+          "verdict": "beat"
         }
       },
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/dashboard/ARKR/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/dashboard/GNSS/opengraph-image",
           "kind": "image",
-          "alt": "RapidTradeView research card for ARKR: recent price, trend, analyst and filing summary."
+          "alt": "RapidTradeView research card for GNSS: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 5.5,
-      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-14 (age 1) +1.5",
+      "rank": 6.5,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-15 (age 0) +2",
       "pillar": "P5",
       "cap_tier": "unknown",
       "in_500": false,
@@ -2843,263 +3569,305 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "ARKR"
+          "GNSS"
         ],
         "numbers": []
       },
       "ticker_sectors": {},
       "ticker_names": {},
       "angles": [
-        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
-        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
-        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results."
+        "Genasys Inc. ($GNSS) published FY2026 (Q4) results on Dec 15.",
+        "$GNSS (Genasys Inc.) reported FY2026 (Q4) results on Dec 15.",
+        "On Dec 15, Genasys Inc. ($GNSS) published FY2026 (Q4) results."
       ],
       "fact_phrases": [
-        "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
-        "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
-        "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
-        "$ARKR published FY2026 (Q4) results on Dec 14.",
-        "FY2026 (Q4) results from $ARKR came out on Dec 14.",
-        "On Dec 14, $ARKR published FY2026 (Q4) results.",
-        "$ARKR FY2026 (Q4) revenue: $37.5M.",
-        "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
-        "$ARKR FY2026 (Q4) revenue was $37.5M.",
-        "FY2026 (Q4) revenue at $ARKR was $37.5M.",
-        "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
-        "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
-        "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
-        "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97."
+        "Genasys Inc. ($GNSS) published FY2026 (Q4) results on Dec 15.",
+        "$GNSS (Genasys Inc.) reported FY2026 (Q4) results on Dec 15.",
+        "On Dec 15, Genasys Inc. ($GNSS) published FY2026 (Q4) results.",
+        "$GNSS published FY2026 (Q4) results on Dec 15.",
+        "FY2026 (Q4) results from $GNSS came out on Dec 15.",
+        "On Dec 15, $GNSS published FY2026 (Q4) results.",
+        "$GNSS FY2026 (Q4) Adjusted EBITDA: $7846000.00 vs $0.01 consensus.",
+        "$GNSS reported FY2026 (Q4) Adjusted EBITDA of $7846000.00 vs $0.01 consensus.",
+        "$GNSS FY2026 (Q4) Adjusted EBITDA was $7846000.00.",
+        "FY2026 (Q4) Adjusted EBITDA at $GNSS was $7846000.00."
       ],
       "phrasings": [
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $0.01 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-81b25b.a",
+          "fact": "earningsre-81b25b",
+          "variant": "a",
+          "text": "$GNSS beat the FY2026 (Q4) EPS consensus: $7846000.00 vs $0.01.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-de676d.a",
+          "fact": "earningsre-de676d",
+          "variant": "a",
+          "text": "$GNSS FY2026 (Q4) EPS: $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-262e38.a",
+          "fact": "earningsre-262e38",
+          "variant": "a",
+          "text": "$GNSS FY2026 (Q4) EPS $7846000.00, beat by $7846000.00.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $7846000.00 vs $0.01 (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14b02f.a",
+          "fact": "earningsre-14b02f",
+          "variant": "a",
+          "text": "$GNSS beat FY2026 (Q4) EPS estimates by $7846000.00.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "Adjusted EBITDA came in above the $0.01 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-81b25b.a",
+          "fact": "earningsre-81b25b",
+          "variant": "a",
+          "text": "$GNSS beat the FY2026 (Q4) Adjusted EBITDA consensus: $7846000.00 vs $0.01.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-de676d.a",
+          "fact": "earningsre-de676d",
+          "variant": "a",
+          "text": "$GNSS FY2026 (Q4) Adjusted EBITDA: $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-262e38.a",
+          "fact": "earningsre-262e38",
+          "variant": "a",
+          "text": "$GNSS FY2026 (Q4) Adjusted EBITDA $7846000.00, beat by $7846000.00.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "Adjusted EBITDA $7846000.00 vs $0.01 consensus (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "Adjusted EBITDA $7846000.00 vs $0.01 (beat by $7846000.00).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-14b02f.a",
+          "fact": "earningsre-14b02f",
+          "variant": "a",
+          "text": "$GNSS beat FY2026 (Q4) Adjusted EBITDA estimates by $7846000.00.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-232122.a",
+          "fact": "earningsre-232122",
+          "variant": "a",
+          "text": "$GNSS beat FY2026 (Q4) estimates.",
+          "claim": true
+        },
         {
           "id": "earningsre-c8f923.a",
           "fact": "earningsre-c8f923",
           "variant": "a",
-          "text": "Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results on Dec 14.",
+          "text": "Genasys Inc. ($GNSS) published FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
           "id": "earningsre-c8f923.h1",
           "fact": "earningsre-c8f923",
           "variant": "h1",
-          "text": "$ARKR (Ark Restaurants Corp.) reported FY2026 (Q4) results on Dec 14.",
+          "text": "$GNSS (Genasys Inc.) reported FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
           "id": "earningsre-c8f923.t",
           "fact": "earningsre-c8f923",
           "variant": "t",
-          "text": "On Dec 14, Ark Restaurants Corp. ($ARKR) published FY2026 (Q4) results.",
+          "text": "On Dec 15, Genasys Inc. ($GNSS) published FY2026 (Q4) results.",
           "claim": false
         },
         {
           "id": "earningsre-f7ec44.a",
           "fact": "earningsre-f7ec44",
           "variant": "a",
-          "text": "$ARKR published FY2026 (Q4) results on Dec 14.",
+          "text": "$GNSS published FY2026 (Q4) results on Dec 15.",
           "claim": false
         },
         {
           "id": "earningsre-f7ec44.h1",
           "fact": "earningsre-f7ec44",
           "variant": "h1",
-          "text": "FY2026 (Q4) results from $ARKR came out on Dec 14.",
+          "text": "FY2026 (Q4) results from $GNSS came out on Dec 15.",
           "claim": false
         },
         {
           "id": "earningsre-f7ec44.t",
           "fact": "earningsre-f7ec44",
           "variant": "t",
-          "text": "On Dec 14, $ARKR published FY2026 (Q4) results.",
+          "text": "On Dec 15, $GNSS published FY2026 (Q4) results.",
           "claim": false
         },
         {
-          "id": "earningsre-f047e6.a",
-          "fact": "earningsre-f047e6",
+          "id": "earningsre-b47db5.a",
+          "fact": "earningsre-b47db5",
           "variant": "a",
-          "text": "$ARKR FY2026 (Q4) revenue: $37.5M.",
+          "text": "$GNSS FY2026 (Q4) Adjusted EBITDA: $7846000.00 vs $0.01 consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-f047e6.h1",
-          "fact": "earningsre-f047e6",
+          "id": "earningsre-b47db5.h1",
+          "fact": "earningsre-b47db5",
           "variant": "h1",
-          "text": "$ARKR reported FY2026 (Q4) revenue of $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.a",
-          "fact": "earningsre-3741ca",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) revenue was $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-3741ca.h1",
-          "fact": "earningsre-3741ca",
-          "variant": "h1",
-          "text": "FY2026 (Q4) revenue at $ARKR was $37.5M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6a3801.a",
-          "fact": "earningsre-6a3801",
-          "variant": "a",
-          "text": "$ARKR FY2026 (Q4) GAAP EPS: −$0.97.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-6a3801.h1",
-          "fact": "earningsre-6a3801",
-          "variant": "h1",
-          "text": "$ARKR reported FY2026 (Q4) GAAP EPS of −$0.97.",
+          "text": "$GNSS reported FY2026 (Q4) Adjusted EBITDA of $7846000.00 vs $0.01 consensus.",
           "claim": false
         },
         {
           "id": "earningsre-1df3d9.a",
           "fact": "earningsre-1df3d9",
           "variant": "a",
-          "text": "$ARKR FY2026 (Q4) GAAP EPS was −$0.97.",
+          "text": "$GNSS FY2026 (Q4) Adjusted EBITDA was $7846000.00.",
           "claim": false
         },
         {
           "id": "earningsre-1df3d9.h1",
           "fact": "earningsre-1df3d9",
           "variant": "h1",
-          "text": "FY2026 (Q4) GAAP EPS at $ARKR was −$0.97.",
+          "text": "FY2026 (Q4) Adjusted EBITDA at $GNSS was $7846000.00.",
           "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "$0.97": "-"
-        },
+        "numbers": {},
         "subjects": {}
       },
-      "subject_numbers": {},
+      "subject_numbers": {
+        "GNSS": [
+          [
+            "$",
+            7846000.0,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.01,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
       "cooldown": null,
-      "top8": true,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
-      "item_id": "2026-12-15-earnings-result-ORCL-9bc391",
-      "type": "earnings_result",
-      "ticker": "ORCL",
+      "item_id": "2026-12-15-congress-trade-STT-2c8666",
+      "type": "congress_trade",
+      "ticker": "STT",
       "tickers": [
-        "ORCL"
+        "STT"
       ],
-      "name": "Oracle Corporation",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ORCL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-earnings-result-ORCL-9bc391#earnings-history",
+      "name": "Jake Auchincloss",
+      "office": "U.S. Representative (D-MA)",
+      "amount_text": "$50K–$100K",
+      "traded": [
+        "2026-11-17"
+      ],
+      "filed": "2026-12-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/jake-auchincloss?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-15-congress-trade-STT-2c8666#trades",
       "allowed_numbers": [
-        "$22.09B",
-        "$21.32B",
-        "$774M",
-        "$2.04",
-        "$1.89",
-        "$0.15",
-        "Q2 2027",
-        "Q2",
-        "FY2027",
-        "2026-12-14",
-        "Dec 14, 2026",
-        "Dec 14"
+        "$50K–$100K",
+        "$50K",
+        "$100K",
+        "$50,001–$100,000",
+        "$50,001",
+        "$100,000",
+        "2026-12-10",
+        "Dec 10, 2026",
+        "Dec 10",
+        "2026-11-17",
+        "Nov 17, 2026",
+        "Nov 17"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Oracle Corporation (ORCL) published Q2 2027 results on 2026-12-14: Beat estimates. Revenue $22.09B vs $21.32B consensus (Beat by $774M). Non-GAAP earnings per share $2.04 vs $1.89 consensus (Beat by $0.15).",
-      "dedupe_key": "report:orcl-2027-q2",
-      "claim_phrases": [
-        "revenue came in above the $21.32B consensus.",
-        "$ORCL beat the Q2 2027 revenue consensus: $22.09B vs $21.32B.",
-        "$ORCL Q2 2027 revenue: $22.09B vs $21.32B consensus (beat by $774M).",
-        "$ORCL Q2 2027 revenue $22.09B, beat by $774M.",
-        "revenue $22.09B vs $21.32B consensus (beat by $774M).",
-        "revenue $22.09B vs $21.32B (beat by $774M).",
-        "$ORCL beat Q2 2027 revenue estimates by $774M.",
-        "$ORCL beat the Q2 revenue consensus: $22.09B vs $21.32B.",
-        "$ORCL Q2 revenue: $22.09B vs $21.32B consensus (beat by $774M).",
-        "$ORCL Q2 revenue $22.09B, beat by $774M.",
-        "$ORCL beat Q2 revenue estimates by $774M.",
-        "EPS came in above the $1.89 consensus.",
-        "$ORCL beat the Q2 2027 EPS consensus: $2.04 vs $1.89.",
-        "$ORCL Q2 2027 EPS: $2.04 vs $1.89 consensus (beat by $0.15).",
-        "$ORCL Q2 2027 EPS $2.04, beat by $0.15.",
-        "EPS $2.04 vs $1.89 consensus (beat by $0.15).",
-        "EPS $2.04 vs $1.89 (beat by $0.15).",
-        "$ORCL beat Q2 2027 EPS estimates by $0.15.",
-        "Non-GAAP earnings per share came in above the $1.89 consensus.",
-        "$ORCL beat the Q2 2027 Non-GAAP earnings per share consensus: $2.04 vs $1.89.",
-        "$ORCL Q2 2027 Non-GAAP earnings per share: $2.04 vs $1.89 consensus (beat by $0.15).",
-        "$ORCL Q2 2027 Non-GAAP earnings per share $2.04, beat by $0.15.",
-        "Non-GAAP earnings per share $2.04 vs $1.89 consensus (beat by $0.15).",
-        "Non-GAAP earnings per share $2.04 vs $1.89 (beat by $0.15).",
-        "$ORCL beat Q2 2027 Non-GAAP earnings per share estimates by $0.15.",
-        "$ORCL beat the Q2 EPS consensus: $2.04 vs $1.89.",
-        "$ORCL Q2 EPS: $2.04 vs $1.89 consensus (beat by $0.15).",
-        "$ORCL Q2 EPS $2.04, beat by $0.15.",
-        "$ORCL beat Q2 EPS estimates by $0.15.",
-        "$ORCL beat the Q2 Non-GAAP earnings per share consensus: $2.04 vs $1.89.",
-        "$ORCL Q2 Non-GAAP earnings per share: $2.04 vs $1.89 consensus (beat by $0.15).",
-        "$ORCL Q2 Non-GAAP earnings per share $2.04, beat by $0.15.",
-        "$ORCL beat Q2 Non-GAAP earnings per share estimates by $0.15.",
-        "$ORCL beat Q2 2027 estimates.",
-        "$ORCL beat Q2 estimates."
+      "facts_text": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of STT (State Street Corporation), $50K–$100K, traded 2026-11-17; filed 2026-12-10 (owner: spouse).",
+      "dedupe_key": "ptr:20036867:STT:sell",
+      "claim_phrases": [],
+      "company": "State Street Corporation",
+      "side": "sell",
+      "owner": [
+        "spouse"
       ],
-      "report_id": "orcl-2027-q2",
-      "fiscal_label": "Q2 2027",
-      "release_date": "2026-12-14",
-      "published_at": "2026-12-14T21:16:55.288814+00:00",
-      "tile_label": "Beat estimates",
-      "tile_state": "beat",
-      "results": {
-        "revenue": {
-          "reported": "$22.09B",
-          "consensus": "$21.32B",
-          "label": "Beat by $774M",
-          "verdict": "beat"
-        },
-        "eps": {
-          "basis": "Non-GAAP earnings per share",
-          "reported": "$2.04",
-          "consensus": "$1.89",
-          "label": "Beat by $0.15",
-          "verdict": "beat"
-        }
-      },
+      "figure_slug": "jake-auchincloss",
+      "amount_exact_text": "$50,001–$100,000",
+      "rows": 1,
+      "amount_top_usd": 100000.0,
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/dashboard/ORCL/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/jake-auchincloss/opengraph-image",
           "kind": "image",
-          "alt": "RapidTradeView research card for ORCL: recent price, trend, analyst and filing summary."
-        },
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-15/cards/2026-12-15-earnings-result-ORCL-9bc391/reel_9x16.mp4",
-          "kind": "reel",
-          "alt": "Oracle Corporation (ORCL) published Q2 2027 results on 2026-12-14: Beat estimates. Revenue $22.09B vs $21.32B consensus (Beat by $774M). Non-GAAP earnings per share $2.04 vs $1.89 consensus (Beat by $0.15)."
+          "alt": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of STT (State Street Corporation), $50K–$100K, traded 2026-11-17; filed 2026-12-10 (owner: spouse)."
         }
       ],
-      "rank": 10.0,
-      "rank_why": "earnings_result 3; mega cap $302.98B +4; magnitude (verdict) +1.5; release_date 2026-12-14 (age 1) +1.5",
-      "pillar": "P5",
-      "market_cap_usd": 302978887190.64734,
+      "rank": 6.0,
+      "rank_why": "congress_trade 2; large cap $42.19B +2.5; magnitude (top $100K) +1; filed 2026-12-10 (age 3) +0.5",
+      "pillar": "P3",
+      "market_cap_usd": 42185703423.99999,
       "market_cap_source": "market_map",
-      "cap_tier": "mega",
+      "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
         "2026-12-14",
         "Dec 14, 2026",
         "Dec 14",
-        "$303B",
-        "+1.46%",
-        "1.46%",
-        "+1.5%",
-        "1.5%"
+        "$42.2B",
+        "−0.92%",
+        "0.92%",
+        "−0.9%",
+        "0.9%",
+        "119",
+        "208",
+        "29",
+        "30"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3107,502 +3875,181 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "ORCL"
+          "STT"
         ],
         "numbers": []
       },
       "ticker_sectors": {
-        "ORCL": "Technology"
+        "STT": "Financial Services"
       },
       "ticker_names": {
-        "ORCL": "Oracle Corporation"
+        "STT": "State Street Corporation"
       },
       "context": {
-        "market_cap": "$303B",
+        "market_cap": "$42.2B",
         "market_cap_session": "2026-12-14",
         "last_session_move": {
-          "pct": "+1.46%",
+          "pct": "−0.92%",
           "session": "2026-12-14"
+        },
+        "congress_30d": {
+          "buys": 119,
+          "sells": 208,
+          "members": 29,
+          "days": 30
         }
       },
       "angles": [
-        "Oracle Corporation ($ORCL) published Q2 2027 results on Dec 14.",
-        "$ORCL (Oracle Corporation) reported Q2 2027 results on Dec 14.",
-        "On Dec 14, Oracle Corporation ($ORCL) published Q2 2027 results."
+        "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
+        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
+        "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K."
       ],
       "fact_phrases": [
-        "Oracle Corporation ($ORCL) published Q2 2027 results on Dec 14.",
-        "$ORCL (Oracle Corporation) reported Q2 2027 results on Dec 14.",
-        "On Dec 14, Oracle Corporation ($ORCL) published Q2 2027 results.",
-        "$ORCL published Q2 2027 results on Dec 14.",
-        "Q2 2027 results from $ORCL came out on Dec 14.",
-        "On Dec 14, $ORCL published Q2 2027 results.",
-        "$ORCL Q2 2027 revenue: $22.09B vs $21.32B consensus.",
-        "$ORCL reported Q2 2027 revenue of $22.09B vs $21.32B consensus.",
-        "$ORCL Q2 2027 revenue was $22.09B.",
-        "Q2 2027 revenue at $ORCL was $22.09B.",
-        "$ORCL Q2 2027 Non-GAAP earnings per share: $2.04 vs $1.89 consensus.",
-        "$ORCL reported Q2 2027 Non-GAAP earnings per share of $2.04 vs $1.89 consensus.",
-        "$ORCL Q2 2027 Non-GAAP earnings per share was $2.04.",
-        "Q2 2027 Non-GAAP earnings per share at $ORCL was $2.04.",
-        "$ORCL had a market value of $303B at the Dec 14 close.",
-        "$ORCL's market value at the Dec 14 close was $303B.",
-        "At the Dec 14 close, $ORCL had a market value of $303B.",
-        "$ORCL moved +1.46% on Monday, Dec 14.",
-        "$ORCL's move on Monday, Dec 14: +1.46%.",
-        "On Monday, Dec 14, $ORCL moved +1.46%."
+        "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
+        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
+        "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K.",
+        "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by Jake Auchincloss.",
+        "Jake Auchincloss's $STT sale was traded Nov 17 and disclosed on Dec 10.",
+        "Traded Nov 17, Jake Auchincloss's $STT sale was disclosed on Dec 10.",
+        "$STT had a market value of $42.2B at the Dec 14 close.",
+        "$STT's market value at the Dec 14 close was $42.2B.",
+        "At the Dec 14 close, $STT had a market value of $42.2B.",
+        "$STT moved −0.92% on Monday, Dec 14.",
+        "$STT's move on Monday, Dec 14: −0.92%.",
+        "On Monday, Dec 14, $STT moved −0.92%.",
+        "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells."
       ],
       "phrasings": [
         {
-          "id": "earningsre-784fb7.a",
-          "fact": "earningsre-784fb7",
+          "id": "congresstr-163ed7.a",
+          "fact": "congresstr-163ed7",
           "variant": "a",
-          "text": "revenue came in above the $21.32B consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-fa792b.a",
-          "fact": "earningsre-fa792b",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 2027 revenue consensus: $22.09B vs $21.32B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-838a1e.a",
-          "fact": "earningsre-838a1e",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 revenue: $22.09B vs $21.32B consensus (beat by $774M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-14d721.a",
-          "fact": "earningsre-14d721",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 revenue $22.09B, beat by $774M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1f3fc1.a",
-          "fact": "earningsre-1f3fc1",
-          "variant": "a",
-          "text": "revenue $22.09B vs $21.32B consensus (beat by $774M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-e3f7f1.a",
-          "fact": "earningsre-e3f7f1",
-          "variant": "a",
-          "text": "revenue $22.09B vs $21.32B (beat by $774M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-07b50f.a",
-          "fact": "earningsre-07b50f",
-          "variant": "a",
-          "text": "$ORCL beat Q2 2027 revenue estimates by $774M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-69adf4.a",
-          "fact": "earningsre-69adf4",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 revenue consensus: $22.09B vs $21.32B.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-7f9dff.a",
-          "fact": "earningsre-7f9dff",
-          "variant": "a",
-          "text": "$ORCL Q2 revenue: $22.09B vs $21.32B consensus (beat by $774M).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-bf7116.a",
-          "fact": "earningsre-bf7116",
-          "variant": "a",
-          "text": "$ORCL Q2 revenue $22.09B, beat by $774M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6ea266.a",
-          "fact": "earningsre-6ea266",
-          "variant": "a",
-          "text": "$ORCL beat Q2 revenue estimates by $774M.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ee1d9.a",
-          "fact": "earningsre-3ee1d9",
-          "variant": "a",
-          "text": "EPS came in above the $1.89 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-336f24.a",
-          "fact": "earningsre-336f24",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 2027 EPS consensus: $2.04 vs $1.89.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-986392.a",
-          "fact": "earningsre-986392",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 EPS: $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-129e50.a",
-          "fact": "earningsre-129e50",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 EPS $2.04, beat by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6008a9.a",
-          "fact": "earningsre-6008a9",
-          "variant": "a",
-          "text": "EPS $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-75ca82.a",
-          "fact": "earningsre-75ca82",
-          "variant": "a",
-          "text": "EPS $2.04 vs $1.89 (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-4132c9.a",
-          "fact": "earningsre-4132c9",
-          "variant": "a",
-          "text": "$ORCL beat Q2 2027 EPS estimates by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-2115fc.a",
-          "fact": "earningsre-2115fc",
-          "variant": "a",
-          "text": "Non-GAAP earnings per share came in above the $1.89 consensus.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-524900.a",
-          "fact": "earningsre-524900",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 2027 Non-GAAP earnings per share consensus: $2.04 vs $1.89.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-24b080.a",
-          "fact": "earningsre-24b080",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 Non-GAAP earnings per share: $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-f0fad4.a",
-          "fact": "earningsre-f0fad4",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 Non-GAAP earnings per share $2.04, beat by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-b9b8a2.a",
-          "fact": "earningsre-b9b8a2",
-          "variant": "a",
-          "text": "Non-GAAP earnings per share $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-1621e5.a",
-          "fact": "earningsre-1621e5",
-          "variant": "a",
-          "text": "Non-GAAP earnings per share $2.04 vs $1.89 (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-d99a24.a",
-          "fact": "earningsre-d99a24",
-          "variant": "a",
-          "text": "$ORCL beat Q2 2027 Non-GAAP earnings per share estimates by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-6220e0.a",
-          "fact": "earningsre-6220e0",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 EPS consensus: $2.04 vs $1.89.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8dd4a8.a",
-          "fact": "earningsre-8dd4a8",
-          "variant": "a",
-          "text": "$ORCL Q2 EPS: $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-645f64.a",
-          "fact": "earningsre-645f64",
-          "variant": "a",
-          "text": "$ORCL Q2 EPS $2.04, beat by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-488e2f.a",
-          "fact": "earningsre-488e2f",
-          "variant": "a",
-          "text": "$ORCL beat Q2 EPS estimates by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-3ddc11.a",
-          "fact": "earningsre-3ddc11",
-          "variant": "a",
-          "text": "$ORCL beat the Q2 Non-GAAP earnings per share consensus: $2.04 vs $1.89.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-dbea81.a",
-          "fact": "earningsre-dbea81",
-          "variant": "a",
-          "text": "$ORCL Q2 Non-GAAP earnings per share: $2.04 vs $1.89 consensus (beat by $0.15).",
-          "claim": true
-        },
-        {
-          "id": "earningsre-26a760.a",
-          "fact": "earningsre-26a760",
-          "variant": "a",
-          "text": "$ORCL Q2 Non-GAAP earnings per share $2.04, beat by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-8502b0.a",
-          "fact": "earningsre-8502b0",
-          "variant": "a",
-          "text": "$ORCL beat Q2 Non-GAAP earnings per share estimates by $0.15.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-70113f.a",
-          "fact": "earningsre-70113f",
-          "variant": "a",
-          "text": "$ORCL beat Q2 2027 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-40f2c5.a",
-          "fact": "earningsre-40f2c5",
-          "variant": "a",
-          "text": "$ORCL beat Q2 estimates.",
-          "claim": true
-        },
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Oracle Corporation ($ORCL) published Q2 2027 results on Dec 14.",
+          "text": "U.S. Representative Jake Auchincloss (D-MA) disclosed a sale of $STT (owner: spouse), $50K–$100K (filed Dec 10).",
           "claim": false
         },
         {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
+          "id": "congresstr-163ed7.h1",
+          "fact": "congresstr-163ed7",
           "variant": "h1",
-          "text": "$ORCL (Oracle Corporation) reported Q2 2027 results on Dec 14.",
+          "text": "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by U.S. Representative Jake Auchincloss (D-MA) (filed Dec 10).",
           "claim": false
         },
         {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
+          "id": "congresstr-2208d1.a",
+          "fact": "congresstr-2208d1",
+          "variant": "a",
+          "text": "Jake Auchincloss disclosed a sale of $STT (owner: spouse), $50K–$100K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-2208d1.h1",
+          "fact": "congresstr-2208d1",
+          "variant": "h1",
+          "text": "A sale of $STT (owner: spouse), $50K–$100K, was disclosed by Jake Auchincloss.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Jake Auchincloss's $STT sale was traded Nov 17 and disclosed on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 17, Jake Auchincloss's $STT sale was disclosed on Dec 10.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$STT had a market value of $42.2B at the Dec 14 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$STT's market value at the Dec 14 close was $42.2B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
           "variant": "t",
-          "text": "On Dec 14, Oracle Corporation ($ORCL) published Q2 2027 results.",
+          "text": "At the Dec 14 close, $STT had a market value of $42.2B.",
           "claim": false
         },
         {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$ORCL published Q2 2027 results on Dec 14.",
+          "text": "$STT moved −0.92% on Monday, Dec 14.",
           "claim": false
         },
         {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "Q2 2027 results from $ORCL came out on Dec 14.",
+          "text": "$STT's move on Monday, Dec 14: −0.92%.",
           "claim": false
         },
         {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Dec 14, $ORCL published Q2 2027 results.",
+          "text": "On Monday, Dec 14, $STT moved −0.92%.",
           "claim": false
         },
         {
-          "id": "earningsre-db1f3d.a",
-          "fact": "earningsre-db1f3d",
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "$ORCL Q2 2027 revenue: $22.09B vs $21.32B consensus.",
+          "text": "Members of Congress disclosed 119 buys and 208 sells over 30 days in our feed.",
           "claim": false
         },
         {
-          "id": "earningsre-db1f3d.h1",
-          "fact": "earningsre-db1f3d",
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "$ORCL reported Q2 2027 revenue of $22.09B vs $21.32B consensus.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 sells and 119 buys.",
           "claim": false
         },
         {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 revenue was $22.09B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q2 2027 revenue at $ORCL was $22.09B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-999875.a",
-          "fact": "earningsre-999875",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 Non-GAAP earnings per share: $2.04 vs $1.89 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-999875.h1",
-          "fact": "earningsre-999875",
-          "variant": "h1",
-          "text": "$ORCL reported Q2 2027 Non-GAAP earnings per share of $2.04 vs $1.89 consensus.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-05f933.a",
-          "fact": "earningsre-05f933",
-          "variant": "a",
-          "text": "$ORCL Q2 2027 Non-GAAP earnings per share was $2.04.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-05f933.h1",
-          "fact": "earningsre-05f933",
-          "variant": "h1",
-          "text": "Q2 2027 Non-GAAP earnings per share at $ORCL was $2.04.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.a",
-          "fact": "earningsre-426192",
-          "variant": "a",
-          "text": "$ORCL had a market value of $303B at the Dec 14 close.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.h1",
-          "fact": "earningsre-426192",
-          "variant": "h1",
-          "text": "$ORCL's market value at the Dec 14 close was $303B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-426192.t",
-          "fact": "earningsre-426192",
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "At the Dec 14 close, $ORCL had a market value of $303B.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.a",
-          "fact": "earningsre-061727",
-          "variant": "a",
-          "text": "$ORCL moved +1.46% on Monday, Dec 14.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.h1",
-          "fact": "earningsre-061727",
-          "variant": "h1",
-          "text": "$ORCL's move on Monday, Dec 14: +1.46%.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-061727.t",
-          "fact": "earningsre-061727",
-          "variant": "t",
-          "text": "On Monday, Dec 14, $ORCL moved +1.46%.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 119 buys and 208 sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "1.46%": "+",
-          "1.5%": "+"
+          "0.92%": "-",
+          "0.9%": "-"
         },
         "subjects": {
-          "ORCL": "up"
+          "STT": "down"
         }
       },
       "subject_numbers": {
-        "ORCL": [
-          [
-            "$",
-            22.09,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            21.32,
-            2,
-            1000000000.0,
-            0
-          ],
-          [
-            "$",
-            774.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            2.04,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            1.89,
-            2,
-            1.0,
-            0
-          ],
-          [
-            "$",
-            0.15,
-            2,
-            1.0,
-            0
-          ],
+        "STT": [
           [
             "%",
-            1.46,
+            0.92,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "$",
-            303.0,
-            0,
+            42.2,
+            1,
             1000000000.0,
             0
           ]
@@ -3610,7 +4057,7 @@
       },
       "cooldown": null,
       "top8": false,
-      "top8_out": "repeat: leads with $ORCL like 2026-12-15-reddit-buzz-ORCL-dc23e5",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
