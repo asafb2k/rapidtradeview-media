@@ -1,0 +1,4769 @@
+{
+  "schema": "rtv-facts/1",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:00:02Z",
+  "as_of": "2026-12-20T13:00:02Z",
+  "rules": {
+    "banned_words": [
+      "insider trading",
+      "guaranteed",
+      "moon",
+      "buy now",
+      "will rise",
+      "price target",
+      "to the moon",
+      "breakout coming",
+      "about to",
+      "set to",
+      "should buy",
+      "should sell",
+      "load up",
+      "buy the dip",
+      "time to buy",
+      "time to sell",
+      "don't miss",
+      "dont miss",
+      "easy money",
+      "can't lose",
+      "cant lose",
+      "free money",
+      "sell now",
+      "get in now",
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency",
+      "ethereum",
+      "blockchain"
+    ],
+    "disclaimer": "Not investment advice.",
+    "max_len": {
+      "x": 270,
+      "threads": 500
+    },
+    "platforms": [
+      "x",
+      "instagram",
+      "threads"
+    ],
+    "platform_placeholder": "{platform}",
+    "numbers": "every number, date or amount in a post must be one of the item's allowed_numbers or context_numbers, as written there (- and − alike); never the same number twice in a post",
+    "picks": "never name or hint at the #1 pick; it is locked and not in this file",
+    "no_advice": "no buy / sell calls, predictions or price targets; every post carries the disclaimer",
+    "descriptive": "chart_pattern and moves_like describe what happened only (no forecasts; their items' banned_words apply too); moves_like may cashtag only the peers listed in its item",
+    "cashtags": "at most 4 distinct cashtags, all from the item's tickers + context_tickers; a single-ticker item names its own $TICKER; moves_like may add its peers, picks_ready the public picks",
+    "order": "items are sorted by audience_rank (rank / rank_why: recognisability, magnitude, freshness, novelty); the first 8 (top8 true) are a varied menu: at most 2 session-map items (P1 P2 P6 P7), at most one small cap, no lead ticker or headline number repeated between them, 4+ pillars when the day has them; items below carry top8_out (why). Pick across pillars per variety",
+    "verbatim": {
+      "rule": "VERBATIM FACTS + CLOSED HOOKS (HQ 2026-10-19; round 7 for every item that has phrasings): every sentence of a post, self-reply or comment is EITHER one of the item's phrasings (fact_phrases / claim_phrases; each listed in phrasings with its id) COPIED VERBATIM as its own sentence (only case, spacing, punctuation, $ on cashtags and dash types may differ; a closing '(number)' may be left off; no partial copies, no splicing, no word added, dropped or changed, no 'And' / 'Monday recap:' in front) OR one of the approved hook sentences in hooks, copied WHOLE (its platforms, its item types and its use: post = posts and self-replies, comment = comments on other accounts' posts). There is no free wording at all: no hook made up from words, no comparison outside the phrases, never advice. 'Not investment advice.' stays in every post. A comment without an item_id holds only comment hooks. ROTATION: a phrasing id used in one of the last min(5, k - 1) own posts of the same item type on the same platform is rejected, k = the number of phrasings of its fact (3 phrasings: cycle them); a hook id likewise over the hooks of the item type; drafts already approved count at once, before they are posted; each item's rotation shows the ids used per platform when the file was built, and each phrasing's recent_on the platforms where it is blocked (the validator reads the live post log). Pick a different phrasing of the fact (same numbers, other order) and a different hook every time. Hashtags: only the generic ones listed here (and the item type's topic hashtags); emoji: only hook_emoji. Plain letters only. Use an item of today's facts (usable through the next weekday after its facts date; picks until valid_until); an item from a facts file without fact_phrases is never usable. Links: the item's page_url or source written in full (https://...), never a domain with a path typed bare.",
+      "hooks": [
+        {
+          "id": "H01",
+          "text": "Here is the map.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H02",
+          "text": "Here is how the day looked.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "reddit_buzz",
+            "earnings_reaction"
+          ]
+        },
+        {
+          "id": "H03",
+          "text": "Here is the picture.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H04",
+          "text": "Here are the numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H05",
+          "text": "The numbers are below.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H06",
+          "text": "A quick look at the data.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H07",
+          "text": "Here is the breakdown.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H08",
+          "text": "Here is the chart.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H09",
+          "text": "The data, in plain numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H10",
+          "text": "Here is what the filings show.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H11",
+          "text": "Here is what the filing shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade"
+          ]
+        },
+        {
+          "id": "H12",
+          "text": "Here is the earnings calendar.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H13",
+          "text": "Here is what the report shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_result"
+          ]
+        },
+        {
+          "id": "H14",
+          "text": "Here is what Reddit is talking about.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "reddit_buzz"
+          ]
+        },
+        {
+          "id": "H15",
+          "text": "Here is what the chart shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "chart_pattern",
+            "moves_like"
+          ]
+        },
+        {
+          "id": "H16",
+          "text": "Here is the context.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H20",
+          "text": "What stood out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H21",
+          "text": "What surprised you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H22",
+          "text": "What do you see here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H23",
+          "text": "Which number stands out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H24",
+          "text": "What would you look at here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H25",
+          "text": "What caught your eye?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H26",
+          "text": "What here was new to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H27",
+          "text": "What is your read on this?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H28",
+          "text": "How do you read this chart?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week",
+            "chart_pattern",
+            "moves_like",
+            "reddit_buzz",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H29",
+          "text": "Is this on your radar?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H30",
+          "text": "What else would you look at?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H31",
+          "text": "Which detail matters to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H40",
+          "text": "Full map in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H41",
+          "text": "Source in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H42",
+          "text": "Link in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H43",
+          "text": "Details in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H44",
+          "text": "Link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H45",
+          "text": "Full map at the link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H46",
+          "text": "Swipe for the numbers.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H50",
+          "text": "Full map:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H51",
+          "text": "Source:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H52",
+          "text": "SEC filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "insider_flow"
+          ]
+        },
+        {
+          "id": "H53",
+          "text": "The filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary"
+          ]
+        },
+        {
+          "id": "H54",
+          "text": "Details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H55",
+          "text": "Earnings calendar:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H56",
+          "text": "The details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H70",
+          "text": "Thanks for sharing, what stood out to you?",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H71",
+          "text": "Thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H72",
+          "text": "Interesting chart, thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H73",
+          "text": "Helpful breakdown, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H74",
+          "text": "Useful context, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H75",
+          "text": "Clear chart, thanks for posting.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H76",
+          "text": "Good question, curious what others think.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H77",
+          "text": "Thanks, this is helpful.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H78",
+          "text": "Interesting data.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H79",
+          "text": "Interesting thread.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H80",
+          "text": "Nice breakdown.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H81",
+          "text": "Good context here.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H82",
+          "text": "Helpful thread, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H83",
+          "text": "This is a useful chart.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H84",
+          "text": "Great question.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H85",
+          "text": "Interesting angle.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H86",
+          "text": "Clear and useful, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        }
+      ],
+      "rotation_posts": 5,
+      "hook_emoji": [
+        "👀",
+        "👇",
+        "💬",
+        "📅",
+        "📊",
+        "📌",
+        "🔍",
+        "🔎",
+        "🗺",
+        "🧵"
+      ],
+      "hashtags": [
+        "finance",
+        "investing",
+        "investors",
+        "markets",
+        "stockmarket",
+        "stocks",
+        "stocktrading",
+        "trading",
+        "wallstreet"
+      ],
+      "hashtags_by_type": {
+        "form4_buy": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "insider_flow": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "congress_trade": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "ptr_summary": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "congress_flow": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "earnings_result": [
+          "earnings",
+          "earningsseason"
+        ],
+        "earnings_upcoming": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_tomorrow_roundup": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_week_preview": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_reaction": [
+          "earnings",
+          "earningsseason"
+        ],
+        "reddit_buzz": [
+          "reddit",
+          "wallstreetbets"
+        ],
+        "chart_pattern": [
+          "chartpatterns",
+          "technicalanalysis"
+        ],
+        "picks_ready": [
+          "dailypicks"
+        ]
+      },
+      "example": "Here are the numbers. The 500 largest US-listed stocks lost about $1.0T on Friday. On Friday, Energy went the other way (+2.64%). What stood out to you? Not investment advice."
+    },
+    "claim_phrases": "SUPERSEDED by rules.verbatim for every item with fact_phrases (copy a claim phrase verbatim, as its own sentence). Older items: ALLOWLIST (HQ 2026-10-19): any sentence of a post that compares, ranks or orders anything - best / worst / biggest / largest / most / least / top / led / #N / first / second / next / then / followed by / only / all / every / none / record / ever / since / streak / in a row / again / double / twice / half / N times / more than / less than / any '-er than' / beat / missed / outperformed / lagged / winner / loser / last / bottom, and every other word like them - must be one of the item's claim_phrases, copied verbatim as its own sentence (only 'and' / 'also' / 'so' / 'plus' may stand around it). No claim phrase for what you want to say = say it without comparing (plain numbers from allowed_numbers). The facts_text describes the data; it is not a phrase list. A question to the reader that names no company, sector or number is exempt ('Which move surprised you most?')",
+    "plain_words": "SUPERSEDED by rules.verbatim for every item with fact_phrases (no free-form factual sentence at all). Older items: ROUND 2 (HQ 2026-10-19): every sentence that is not a claim phrase uses only plain words: the item's cashtags, company / person names and sectors, its allowed numbers and dates, its window ('on Friday', 'in the week to Oct 16', 'last week' for a week item), 'the 500 largest US-listed stocks', and a closed list of plain words (reported, filed, bought, sold, moved, rose, fell, gained, lost, dropped, declined, up, down, closed, market value, earnings, revenue, EPS, consensus, open-market, Form 4, picks, link in bio, ...). Any other word - a synonym of best / only ('alone', 'just', 'the one', 'the rest', 'other', 'exception', 'took gold', 'star'), an order or table word, a streak word ('kept', 'continued', 'extended', 'another', 'deepened'), an equality word ('same', 'matched', 'equaled'), an intensity verb ('surged', 'tanked', 'sold off', 'in the green', 'higher', 'lower'), a number word ('three'), a month ('in October'), 'every' / 'all' / 'each', an arrow / medal emoji, or > < = - makes the sentence need to be a claim phrase verbatim. Numbers and moves are tied to their subject: each number goes right after the company / sector it belongs to ('$MSFT −1.13%', never '$MSFT +2.03%' when +2.03% is $AAPL's), and rose / fell / up / down must match the move of every company / sector it is said of (never a move the item does not give, never negated, never with will / could / may).",
+    "claims": "superseded by claim_phrases (kept for the direction / date reading): comparatives and superlatives (led, biggest, largest, worst, best, most, least, only, first, top, #1, record, 'outperformed every other') only as the item's claims state them: name only that claim's companies / sectors in that sentence; each claim has a polarity (best = top gainer, worst = top loser, null = no side) and a rank (1 = its one subject is #1; group = its subjects are the top N in order) and a metric (usd_change, pct_change, market_cap, ...): say the side with the noun ('top loser', 'led the drop', 'biggest gainer'; 'top' / 'led' / '#1' alone or with an entity noun ('top sector', 'led its sector') read as best, whatever number stands beside them; with any other noun ('led the rout', 'top casualty') say best / worst instead), say the metric as the claim does (dollars vs percent vs market cap), the singular ('the biggest drop') only for the rank-1 subject, a list only from #1 in order, 'among the biggest' for other members, 'the two biggest' / 'one of the two biggest' only for the top 2; '#N by <metric>' only as the item's rank_by_usd / rank_by_cap / claims state it; 'of the 500' / 'overall' / 'of all' / 'on the day' only with a claim that has no within, 'of the 10' for the basket; a sector only as a sector claim (kind sector) says, a stock 'within' a sector only with that sector next to the word ('in Tech', 'Tech's', 'its sector'); a company named in words (Microsoft) counts as its cashtag; a sentence that names no company ('It was the biggest...', 'The biggest dollar drop of the 500.') is about the one named before it; 'too' / 'so was X' after a superlative adds X to it; a question is checked like a statement (only one about the reader, naming nothing, is exempt); 'did better than' / 'outperformed' / 'fell more than' compare percent unless dollars are named, and need a claim of that metric; never widen the window ('ever', 'in months', 'of the quarter', 'since September', a week on a one-session item) or call the session 'today' / 'yesterday' / 'this morning' / 'pre-market' / another weekday unless the item's when does; no negated comparisons; never say a stock led its sector unless sector_leaders / claims say so; never put a company in a sector its ticker_sectors entry does not show",
+    "moves": "each item's moves: numbers = the sign of every number it allows with one sign, subjects = the direction of every company / sector it describes; never put a gain word (rose, gained, up) beside a loss or a loss word beside a gain ('Energy fell 2.6%' when Energy rose)",
+    "pillars": {
+      "P0": "picks + scoreboard (max 1 a day per platform)",
+      "P1": "market day (market_move)",
+      "P2": "big-name movers (mega_mover)",
+      "P3": "smart money in names you know (congress_flow, insider_flow, form4_buy, congress_trade, ptr_summary)",
+      "P4": "Reddit buzz vs usual (reddit_buzz)",
+      "P5": "earnings (earnings_result, earnings_upcoming, earnings_tomorrow_roundup, earnings_week_preview, earnings_reaction)",
+      "P6": "sector rotation (sector_rotation)",
+      "P7": "breadth and the typical stock (breadth_day, basket_week)",
+      "PX": "automatic analysis (chart_pattern, moves_like)"
+    },
+    "variety": [
+      "no same pillar twice in a row among a platform's own posts",
+      "at most 2 posts per pillar per platform per day",
+      "the same primary ticker on one platform not within 3 trading days (earnings results exempt)",
+      "a first line sharing >= 60% of its first 8 words with one of the platform's last 10 own posts is rejected",
+      "the same item on 2+ platforms: a different first line and >= 30% different wording",
+      "market-level pillars (P1 P2 P3 flows P4 P6 P7) >= 50% of own posts per platform per week; single filings <= 25%; picks <= 1 a day; <= 1 small-cap post in 4 (defaults; Growth tunes them)",
+      "the item's angles are first-line seeds, not templates: rotate the angle per pillar"
+    ],
+    "wording": "every post of every item type: our universe is 'the 500 largest US-listed stocks' (or 'the 500 largest US-listed companies'), never 'S&P 500', 'S&P', 'SPX' or 'the index' (only a picks post may compare with the benchmark, as 'vs SPY'); 'the 10 largest US-listed companies', not 'US companies'; a 5-session window is worded as the item's when field says ('in the week to Oct 16', 'last week'); the 30-day insider totals are 'open-market buys / sells by officers and directors over 30 days in our feed'; a breadth post never contradicts the day's breadth reading (breadth_reading); market items: no 'crash', 'bloodbath', 'dump'",
+    "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
+  },
+  "counts": {
+    "congress_trade": 0,
+    "form4_buy": 1,
+    "earnings_result": 0,
+    "earnings_upcoming": 0,
+    "picks_ready": 1,
+    "chart_pattern": 1,
+    "moves_like": 1,
+    "earnings_tomorrow_roundup": 0,
+    "ptr_summary": 0,
+    "market_move": 0,
+    "mega_mover": 0,
+    "congress_flow": 0,
+    "insider_flow": 0,
+    "reddit_buzz": 0,
+    "earnings_week_preview": 0,
+    "earnings_reaction": 3,
+    "sector_rotation": 1,
+    "breadth_day": 0,
+    "basket_week": 1
+  },
+  "reasons": {
+    "ptr_summary": "4 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
+    "earnings_result": "no earnings report published between 2026-12-19T13:00Z and 2026-12-20T13:00Z",
+    "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-21 (23 listed that day)",
+    "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-21 (23 listed that day)",
+    "market_move": "priced cap share 0.857 < 0.95 (too many names without a close)",
+    "mega_mover": "priced cap share 0.85748803787861 < 0.95",
+    "breadth_day": "the 500's median or move is missing, or cap coverage < 0.95",
+    "reddit_buzz": "no top-10 Reddit stock is 1.5x+ its usual count (20+ mentions, usual 5+)",
+    "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
+    "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
+    "earnings_week_preview": "0 confirmed reporters worth $10B+ among the 500 largest this week (< 3)"
+  },
+  "left_out": {
+    "congress_trade": {
+      "rows_read": 50,
+      "out_of_window": 0,
+      "not_congress": 0,
+      "other_side": 1,
+      "late_filing_over_90d": 0,
+      "refiles_older_report": 0,
+      "bad_date": 0,
+      "not_listed": 1,
+      "no_amount": 0,
+      "no_official_source": 0
+    },
+    "ptr_summary": {
+      "members_filing_dates": 5,
+      "single_item": 1
+    },
+    "ptr_summary_incomplete": {
+      "window_start": "2026-12-14",
+      "oldest_row_read": "2026-12-15",
+      "skipped": 4,
+      "reasons": [
+        "thomas-h-kean-jr filed 2026-12-17: the feed read (newest rows only) reaches back to 2026-12-15, not before the window start 2026-12-14: rows of the filing may be cut off",
+        "grace-meng filed 2026-12-16: the feed read (newest rows only) reaches back to 2026-12-15, not before the window start 2026-12-14: rows of the filing may be cut off",
+        "gilbert-ray-cisneros-jr filed 2026-12-15: the feed read (newest rows only) reaches back to 2026-12-15, not before the window start 2026-12-14: rows of the filing may be cut off; rows of the filing were left out (other_side 1)",
+        "josh-gottheimer filed 2026-12-15: the feed read (newest rows only) reaches back to 2026-12-15, not before the window start 2026-12-14: rows of the filing may be cut off"
+      ]
+    },
+    "per_filer_cap": {
+      "dropped": 39,
+      "filers": 5,
+      "dropped_congress_trade": 39,
+      "dropped_ptr_summary": 0
+    },
+    "form4_buy": {
+      "rows_read": 20,
+      "filings_passing_filters": 17,
+      "below_minimum": 13,
+      "not_open_market": 0,
+      "no_sec_index": 0
+    },
+    "earnings_result": {
+      "archive_reports": 4579,
+      "recent_ready": 29,
+      "outside_24h": 29,
+      "unreadable": 0
+    },
+    "earnings_upcoming": {
+      "listed": 23,
+      "confirmed_in_universe": 0
+    },
+    "earnings_tomorrow_roundup": {
+      "bmo": 0,
+      "amc": 0,
+      "no_set_session": 0
+    },
+    "chart_pattern": {
+      "tiles": 1
+    },
+    "moves_like": {
+      "tickers_in_items": 10,
+      "carried_over": 0,
+      "requested": 5,
+      "not_covered": 3,
+      "disabled": 0,
+      "no_peer": 0,
+      "below_floor": 1,
+      "stale": 0,
+      "unavailable": 0,
+      "unreadable": 0
+    },
+    "market": {
+      "market_session": "2026-12-18",
+      "priced_cap_share": 0.85748803787861,
+      "flows_as_of": "2026-12-20T13:00:14.737833+00:00"
+    },
+    "gates": {
+      "weekend_replay": 7,
+      "small_cap": 1,
+      "cooldown": 0,
+      "reasons": [
+        "congress_trade MSFT: weekend, filed before the last weekday session",
+        "form4_buy JUSH: weekend, filed before the last weekday session",
+        "form4_buy BPRE: weekend, filed before the last weekday session",
+        "congress_trade TLN: weekend, filed before the last weekday session",
+        "congress_trade GOOGL: weekend, filed before the last weekday session",
+        "congress_trade COO: weekend, filed before the last weekday session",
+        "form4_buy DSM: micro cap",
+        "congress_trade SPCX: weekend, filed before the last weekday session"
+      ],
+      "self_check": {
+        "items_not_built": 0,
+        "angles_dropped": 76
+      },
+      "top8": {
+        "stale": 4,
+        "no_card": 2,
+        "small_cap": 0,
+        "session_map": 0,
+        "repeat": 0,
+        "ranked_below": 0,
+        "pillars": 2
+      }
+    }
+  },
+  "errors": [
+    "post history: FileNotFoundError"
+  ],
+  "partial_sources": [],
+  "moves_like_checked": {
+    "MSFT": "item",
+    "DAL": "not_covered",
+    "LIN": "below_floor",
+    "TLN": "not_covered",
+    "JUSH": "not_covered"
+  },
+  "market_state": {
+    "session_date": "2026-12-18",
+    "congress_top5": [
+      "NVDA",
+      "ACN",
+      "MSFT",
+      "PG",
+      "VZ"
+    ],
+    "insider_sell_top5": [
+      "ANT",
+      "ANET",
+      "AVGO",
+      "MRNA",
+      "PLTR"
+    ]
+  },
+  "post_history": {
+    "read": false,
+    "own_posts": null
+  },
+  "api_requests": 20,
+  "items": [
+    {
+      "item_id": "2026-12-20-form4-buy-DAL-0c20a7",
+      "type": "form4_buy",
+      "ticker": "DAL",
+      "tickers": [
+        "DAL"
+      ],
+      "name": "Berkshire Hathaway Inc",
+      "office": "10% owner at Delta Air Lines, Inc.",
+      "amount_text": "$160.09M",
+      "traded": [
+        "2026-12-18"
+      ],
+      "filed": "2026-12-18",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/berkshire-hathaway-inc-1067983?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-form4-buy-DAL-0c20a7#trades",
+      "allowed_numbers": [
+        "$160.09M",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "10%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of DAL totaling $160.09M on a Form 4 filed 2026-12-18, traded 2026-12-18.",
+      "dedupe_key": "form4:0001193125-26-503585:DAL",
+      "claim_phrases": [],
+      "company": "Delta Air Lines, Inc.",
+      "side": "buy",
+      "accession": "0001193125-26-503585",
+      "rows": 1,
+      "figure_slug": "berkshire-hathaway-inc-1067983",
+      "amount_top_usd": 160086115.98,
+      "market_cap_usd": 53718548480.0,
+      "famous_person": "Berkshire Hathaway",
+      "row_amounts": [
+        "$160.09M"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/berkshire-hathaway-inc-1067983/opengraph-image",
+          "kind": "image",
+          "alt": "Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of DAL totaling $160.09M on a Form 4 filed 2026-12-18, traded 2026-12-18."
+        },
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-20/cards/2026-12-20-form4-buy-DAL-0c20a7/reel_9x16.mp4",
+          "kind": "reel",
+          "alt": "Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of DAL totaling $160.09M on a Form 4 filed 2026-12-18, traded 2026-12-18."
+        }
+      ],
+      "rank": 11.5,
+      "rank_why": "form4_buy 2; large cap $53.72B +2.5; known name Berkshire Hathaway (fame) +2; magnitude (top $160.09M) +3; filed 2026-12-18 (age 0) +2",
+      "pillar": "P3",
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "$53.7B",
+        "$850M",
+        "+$850M",
+        "$850.1M",
+        "+$850.1M",
+        "$7.0B",
+        "+$7.0B",
+        "$7B",
+        "+$7B",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "DAL"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "DAL": "Industrials"
+      },
+      "ticker_names": {
+        "DAL": "Delta Air Lines, Inc."
+      },
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$850M",
+            "+$850M",
+            "$850.1M",
+            "+$850.1M",
+            "$7.0B",
+            "+$7.0B",
+            "$7B",
+            "+$7B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "context": {
+        "market_cap": "$53.7B",
+        "market_cap_session": "2026-12-18",
+        "insiders_30d": {
+          "bought": "$850M",
+          "sold": "$7.0B",
+          "days": 30
+        }
+      },
+      "angles": [
+        "Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+        "Berkshire Hathaway Inc, 10% owner at Delta Air Lines, Inc., bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+        "An open-market purchase of $DAL totaling $160.09M by Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc was reported on a Form 4 filed Dec 18."
+      ],
+      "fact_phrases": [
+        "Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+        "Berkshire Hathaway Inc, 10% owner at Delta Air Lines, Inc., bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+        "An open-market purchase of $DAL totaling $160.09M by Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc was reported on a Form 4 filed Dec 18.",
+        "Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL on the open market.",
+        "Berkshire Hathaway Inc, 10% owner at Delta Air Lines, Inc., bought $160.09M of $DAL on the open market.",
+        "On the open market, Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL.",
+        "Berkshire Hathaway Inc bought $160.09M of $DAL on the open market.",
+        "On the open market, Berkshire Hathaway Inc bought $160.09M of $DAL.",
+        "Berkshire Hathaway Inc made an open-market purchase of $DAL: $160.09M.",
+        "Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of $DAL totaling $160.09M on a Form 4 filed Dec 18.",
+        "On a Form 4 filed Dec 18, Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of $DAL totaling $160.09M.",
+        "Berkshire Hathaway Inc's $DAL purchase was traded Dec 18 and reported on a Form 4 filed Dec 18.",
+        "Traded Dec 18, Berkshire Hathaway Inc's $DAL purchase was reported on a Form 4 filed Dec 18.",
+        "$DAL had a market value of $53.7B at the Dec 18 close.",
+        "$DAL's market value at the Dec 18 close was $53.7B.",
+        "At the Dec 18 close, $DAL had a market value of $53.7B.",
+        "Officers and directors reported $850M of open-market buys and $7.0B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $7.0B of open-market sells and $850M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $850M of open-market buys and $7.0B of open-market sells."
+      ],
+      "phrasings": [
+        {
+          "id": "form4buy-9c4193.a",
+          "fact": "form4buy-9c4193",
+          "variant": "a",
+          "text": "Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-9c4193.h1",
+          "fact": "form4buy-9c4193",
+          "variant": "h1",
+          "text": "Berkshire Hathaway Inc, 10% owner at Delta Air Lines, Inc., bought $160.09M of $DAL on the open market (Form 4, filed Dec 18).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-9c4193.h2",
+          "fact": "form4buy-9c4193",
+          "variant": "h2",
+          "text": "An open-market purchase of $DAL totaling $160.09M by Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc was reported on a Form 4 filed Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.a",
+          "fact": "form4buy-50ec4c",
+          "variant": "a",
+          "text": "Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h1",
+          "fact": "form4buy-50ec4c",
+          "variant": "h1",
+          "text": "Berkshire Hathaway Inc, 10% owner at Delta Air Lines, Inc., bought $160.09M of $DAL on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h2",
+          "fact": "form4buy-50ec4c",
+          "variant": "h2",
+          "text": "On the open market, Delta Air Lines, Inc. 10% owner Berkshire Hathaway Inc bought $160.09M of $DAL.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
+          "variant": "a",
+          "text": "Berkshire Hathaway Inc bought $160.09M of $DAL on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
+          "variant": "h1",
+          "text": "On the open market, Berkshire Hathaway Inc bought $160.09M of $DAL.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "Berkshire Hathaway Inc made an open-market purchase of $DAL: $160.09M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.a",
+          "fact": "form4buy-226ef7",
+          "variant": "a",
+          "text": "Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of $DAL totaling $160.09M on a Form 4 filed Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.h1",
+          "fact": "form4buy-226ef7",
+          "variant": "h1",
+          "text": "On a Form 4 filed Dec 18, Berkshire Hathaway Inc (10% owner at Delta Air Lines, Inc.) reported an open-market purchase of $DAL totaling $160.09M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "Berkshire Hathaway Inc's $DAL purchase was traded Dec 18 and reported on a Form 4 filed Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 18, Berkshire Hathaway Inc's $DAL purchase was reported on a Form 4 filed Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-426192.a",
+          "fact": "form4buy-426192",
+          "variant": "a",
+          "text": "$DAL had a market value of $53.7B at the Dec 18 close.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-426192.h1",
+          "fact": "form4buy-426192",
+          "variant": "h1",
+          "text": "$DAL's market value at the Dec 18 close was $53.7B.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-426192.t",
+          "fact": "form4buy-426192",
+          "variant": "t",
+          "text": "At the Dec 18 close, $DAL had a market value of $53.7B.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $850M of open-market buys and $7.0B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $7.0B of open-market sells and $850M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $850M of open-market buys and $7.0B of open-market sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$850M": "+",
+          "$850.1M": "+",
+          "$7.0B": "+",
+          "$7B": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "BRK.B": [
+          [
+            "%",
+            10.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            160.09,
+            2,
+            1000000.0,
+            0
+          ]
+        ],
+        "DAL": [
+          [
+            "$",
+            53.7,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-chart-pattern-LIN-ab6bcb",
+      "type": "chart_pattern",
+      "ticker": "LIN",
+      "tickers": [
+        "LIN"
+      ],
+      "name": "Linde plc",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/LIN",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/LIN?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-chart-pattern-LIN-ab6bcb#pattern",
+      "allowed_numbers": [
+        "$487.88",
+        "$500.26",
+        "$533.39",
+        "$533.94",
+        "$492.24",
+        "Dec 15",
+        "Nov 5",
+        "Nov 20",
+        "Nov 30",
+        "Dec 17",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "2026-11-05",
+        "Nov 5, 2026",
+        "2026-11-30",
+        "Nov 30, 2026",
+        "2026-12-15",
+        "Dec 15, 2026",
+        "2026-12-17",
+        "Dec 17, 2026",
+        "2026-11-20",
+        "Nov 20, 2026"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Automatic technical analysis flagged a double top on $LIN (Linde plc) (scan 2026-12-18): pattern 2026-11-05 to 2026-11-30. Confirmed Dec 15: closed $487.88, clearly below the $500.26 neckline.",
+      "dedupe_key": "pattern:LIN:double_top:confirmed:2026-12-15",
+      "claim_phrases": [],
+      "scan_date": "2026-12-18",
+      "pattern": {
+        "type": "double_top",
+        "name": "Double top",
+        "status": "confirmed",
+        "direction": "down",
+        "start": "2026-11-05",
+        "end": "2026-11-30",
+        "start_text": "Nov 5, 2026",
+        "end_text": "Nov 30, 2026",
+        "confirmed_on": "2026-12-15",
+        "as_of": "2026-12-17"
+      },
+      "levels": {
+        "key_level_name": "neckline",
+        "key_level": "$500.26",
+        "breakout_close": "$487.88"
+      },
+      "page_text": {
+        "pill": "Double top · Confirmed Dec 15",
+        "chip": "Confirmed Dec 15",
+        "detail": "confirmed by the Dec 15 close of $487.88 · neckline $500.26",
+        "what": "Two peaks at about the same price, with a dip between them.",
+        "key": [
+          "Confirmed Dec 15: closed $487.88, clearly below the $500.26 neckline.",
+          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back above $500.26."
+        ],
+        "points": [
+          "Peak 1 $533.39 on Nov 5",
+          "Low between $500.26 on Nov 20",
+          "Peak 2 $533.94 on Nov 30",
+          "Dec 15 closed $487.88: confirmed · last close $492.24 (Dec 17)"
+        ]
+      },
+      "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/LIN/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for LIN: recent price, trend, analyst and filing summary."
+        },
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-20/cards/2026-12-20-chart-pattern-LIN-ab6bcb/reel_9x16.mp4",
+          "kind": "reel",
+          "alt": "Automatic technical analysis flagged a double top on $LIN (Linde plc) (scan 2026-12-18): pattern 2026-11-05 to 2026-11-30. Confirmed Dec 15: closed $487.88, clearly below the $500.26 neckline."
+        }
+      ],
+      "rank": 7.5,
+      "rank_why": "chart_pattern 1; mega cap $225.98B +4; magnitude (pattern) +0.5; scan_date 2026-12-18 (age 0) +2",
+      "pillar": "PX",
+      "market_cap_usd": 225979394964.27127,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "$226B",
+        "+0.39%",
+        "0.39%",
+        "+0.4%",
+        "0.4%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "LIN"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "LIN": "Basic Materials"
+      },
+      "ticker_names": {
+        "LIN": "Linde plc"
+      },
+      "context": {
+        "market_cap": "$226B",
+        "market_cap_session": "2026-12-18",
+        "last_session_move": {
+          "pct": "+0.39%",
+          "session": "2026-12-18"
+        }
+      },
+      "angles": [
+        "Automatic technical analysis flagged a double top on $LIN (scan Dec 18).",
+        "A double top on $LIN was flagged by automatic technical analysis (scan Dec 18).",
+        "The $LIN double top pattern ran from Nov 5 to Nov 30."
+      ],
+      "fact_phrases": [
+        "Automatic technical analysis flagged a double top on $LIN (scan Dec 18).",
+        "A double top on $LIN was flagged by automatic technical analysis (scan Dec 18).",
+        "The $LIN double top pattern ran from Nov 5 to Nov 30.",
+        "From Nov 5 to Nov 30, $LIN formed the double top pattern.",
+        "$LIN closed at $487.88 on Dec 15, below the $500.26 neckline.",
+        "On Dec 15, $LIN closed at $487.88, below the $500.26 neckline.",
+        "$LIN had a market value of $226B at the Dec 18 close.",
+        "$LIN's market value at the Dec 18 close was $226B.",
+        "At the Dec 18 close, $LIN had a market value of $226B.",
+        "$LIN moved +0.39% on Friday, Dec 18.",
+        "$LIN's move on Friday, Dec 18: +0.39%.",
+        "On Friday, Dec 18, $LIN moved +0.39%."
+      ],
+      "phrasings": [
+        {
+          "id": "chartpatte-35f5b7.a",
+          "fact": "chartpatte-35f5b7",
+          "variant": "a",
+          "text": "Automatic technical analysis flagged a double top on $LIN (scan Dec 18).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-35f5b7.h1",
+          "fact": "chartpatte-35f5b7",
+          "variant": "h1",
+          "text": "A double top on $LIN was flagged by automatic technical analysis (scan Dec 18).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-4b3265.a",
+          "fact": "chartpatte-4b3265",
+          "variant": "a",
+          "text": "The $LIN double top pattern ran from Nov 5 to Nov 30.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-4b3265.h1",
+          "fact": "chartpatte-4b3265",
+          "variant": "h1",
+          "text": "From Nov 5 to Nov 30, $LIN formed the double top pattern.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-c8953c.a",
+          "fact": "chartpatte-c8953c",
+          "variant": "a",
+          "text": "$LIN closed at $487.88 on Dec 15, below the $500.26 neckline.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-c8953c.h1",
+          "fact": "chartpatte-c8953c",
+          "variant": "h1",
+          "text": "On Dec 15, $LIN closed at $487.88, below the $500.26 neckline.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.a",
+          "fact": "chartpatte-426192",
+          "variant": "a",
+          "text": "$LIN had a market value of $226B at the Dec 18 close.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.h1",
+          "fact": "chartpatte-426192",
+          "variant": "h1",
+          "text": "$LIN's market value at the Dec 18 close was $226B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.t",
+          "fact": "chartpatte-426192",
+          "variant": "t",
+          "text": "At the Dec 18 close, $LIN had a market value of $226B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.a",
+          "fact": "chartpatte-061727",
+          "variant": "a",
+          "text": "$LIN moved +0.39% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.h1",
+          "fact": "chartpatte-061727",
+          "variant": "h1",
+          "text": "$LIN's move on Friday, Dec 18: +0.39%.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.t",
+          "fact": "chartpatte-061727",
+          "variant": "t",
+          "text": "On Friday, Dec 18, $LIN moved +0.39%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.39%": "+",
+          "0.4%": "+"
+        },
+        "subjects": {
+          "LIN": "up"
+        }
+      },
+      "subject_numbers": {
+        "LIN": [
+          [
+            "%",
+            0.39,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            226.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-moves-like-MSFT-9a5b3a",
+      "type": "moves_like",
+      "ticker": "MSFT",
+      "tickers": [
+        "MSFT",
+        "BAC"
+      ],
+      "name": "Microsoft Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/MSFT",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/MSFT?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-moves-like-MSFT-9a5b3a#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "66",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "+2.9%",
+        "2.9%",
+        "+1.0%",
+        "1.0%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 18, 2026, $MSFT (Microsoft Corporation) moved most like $BAC (Sync 66, Close). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:MSFT:2026-12-18",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 18, 2026, $MSFT moved most like $BAC (Sync 66).",
+        "$MSFT moved most like $BAC over the 60 sessions before Dec 18, 2026 (Sync 66).",
+        "Over the 60 sessions before Dec 18, 2026, $MSFT's closest peer by Sync was $BAC (66).",
+        "Over 60 sessions, $MSFT moved most like $BAC (Sync 66).",
+        "$MSFT moved most like $BAC over 60 sessions (Sync 66).",
+        "Over 60 sessions, $MSFT's closest peer by Sync was $BAC (66)."
+      ],
+      "session": "2026-12-18",
+      "valid_through": "2026-12-21",
+      "window_sessions": 60,
+      "subject_day_move": "+2.9%",
+      "peers": [
+        {
+          "ticker": "BAC",
+          "name": "Bank of America Corporation",
+          "sync": 66,
+          "band": "Close",
+          "sync_text": "Sync 66 · Close",
+          "day_move": "+1.0%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/MSFT/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for MSFT: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 3261584521475.765,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "$3.26T",
+        "$3.3T",
+        "+2.95%",
+        "2.95%",
+        "+2.9%",
+        "2.9%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "BAC"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "MSFT"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$MSFT moved most like $BAC (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "MSFT"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "MSFT": "Technology",
+        "BAC": "Financial Services"
+      },
+      "ticker_names": {
+        "MSFT": "Microsoft Corporation",
+        "BAC": "Bank of America Corporation"
+      },
+      "context": {
+        "market_cap": "$3.26T",
+        "market_cap_session": "2026-12-18",
+        "last_session_move": {
+          "pct": "+2.95%",
+          "session": "2026-12-18"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 18, 2026, $MSFT and $BAC had a Sync of 66 (Close).",
+        "$MSFT and $BAC had a Sync of 66 (Close) over the 60 sessions before Dec 18, 2026.",
+        "$BAC moved +1.0% on Friday, Dec 18."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 18, 2026, $MSFT and $BAC had a Sync of 66 (Close).",
+        "$MSFT and $BAC had a Sync of 66 (Close) over the 60 sessions before Dec 18, 2026.",
+        "$BAC moved +1.0% on Friday, Dec 18.",
+        "$BAC's move on Friday, Dec 18: +1.0%.",
+        "On Friday, Dec 18, $BAC moved +1.0%.",
+        "$MSFT moved +2.9% on Friday, Dec 18.",
+        "$MSFT's move on Friday, Dec 18: +2.9%.",
+        "On Friday, Dec 18, $MSFT moved +2.9%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$MSFT had a market value of $3.26T at the Dec 18 close.",
+        "$MSFT's market value at the Dec 18 close was $3.26T.",
+        "At the Dec 18 close, $MSFT had a market value of $3.26T.",
+        "$MSFT moved +2.95% on Friday, Dec 18.",
+        "$MSFT's move on Friday, Dec 18: +2.95%.",
+        "On Friday, Dec 18, $MSFT moved +2.95%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 18, 2026, $MSFT moved most like $BAC (Sync 66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$MSFT moved most like $BAC over the 60 sessions before Dec 18, 2026 (Sync 66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 18, 2026, $MSFT's closest peer by Sync was $BAC (66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $MSFT moved most like $BAC (Sync 66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$MSFT moved most like $BAC over 60 sessions (Sync 66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $MSFT's closest peer by Sync was $BAC (66).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 18, 2026, $MSFT and $BAC had a Sync of 66 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$MSFT and $BAC had a Sync of 66 (Close) over the 60 sessions before Dec 18, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$BAC moved +1.0% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$BAC's move on Friday, Dec 18: +1.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Friday, Dec 18, $BAC moved +1.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$MSFT moved +2.9% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$MSFT's move on Friday, Dec 18: +2.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Friday, Dec 18, $MSFT moved +2.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$MSFT had a market value of $3.26T at the Dec 18 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$MSFT's market value at the Dec 18 close was $3.26T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 18 close, $MSFT had a market value of $3.26T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$MSFT moved +2.95% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$MSFT's move on Friday, Dec 18: +2.95%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Friday, Dec 18, $MSFT moved +2.95%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "2.9%": "+",
+          "1.0%": "+",
+          "2.95%": "+"
+        },
+        "subjects": {
+          "BAC": "up",
+          "MSFT": "up"
+        }
+      },
+      "subject_numbers": {
+        "BAC": [
+          [
+            "n",
+            66.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            1.0,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "MSFT": [
+          [
+            "%",
+            2.95,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            3.26,
+            2,
+            1000000000000.0,
+            0
+          ],
+          [
+            "%",
+            2.9,
+            1,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 6.5,
+      "rank_why": "moves_like 0.5; mega cap $3261.58B +4; session 2026-12-18 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-sector-rotation-LIST-3cb585",
+      "type": "sector_rotation",
+      "ticker": null,
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "LIN",
+        "LLY"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-sector-rotation-LIST-3cb585#map",
+      "allowed_numbers": [
+        "+3.46%",
+        "3.46%",
+        "+3.5%",
+        "3.5%",
+        "500",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "8.8",
+        "+6.93%",
+        "6.93%",
+        "+6.9%",
+        "6.9%",
+        "+3.87%",
+        "3.87%",
+        "+3.9%",
+        "3.9%",
+        "−1.86%",
+        "1.86%",
+        "−1.9%",
+        "1.9%",
+        "−1.79%",
+        "1.79%",
+        "−1.8%",
+        "1.8%",
+        "+10.73%",
+        "10.73%",
+        "+10.7%",
+        "10.7%",
+        "+5.07%",
+        "5.07%",
+        "+5.1%",
+        "5.1%",
+        "−2.06%",
+        "2.06%",
+        "−2.1%",
+        "2.1%",
+        "−4.35%",
+        "4.35%",
+        "−4.4%",
+        "4.4%",
+        "+35.33%",
+        "35.33%",
+        "+35.3%",
+        "35.3%",
+        "+25.96%",
+        "25.96%",
+        "+26.0%",
+        "26.0%",
+        "−5.32%",
+        "5.32%",
+        "−5.3%",
+        "5.3%",
+        "−7.30%",
+        "7.30%",
+        "−7.3%",
+        "7.3%",
+        "5",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11",
+        "381"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "In the week to Dec 18: the 500 largest US-listed stocks moved +3.5% (5 sessions to Dec 18). Up: Tech +6.9%, Communication Services +3.9%. Down: Materials −1.9%, Healthcare −1.8%. Best minus worst: 8.8 points. Best stock in each up sector: $CBRS +35.33% (Tech), $NBIS +25.96% (Communication Services). Worst stock in each down sector: $GFI −5.32% (Materials), $PFE −7.30% (Healthcare). By market value, the biggest names moving with their sector: $NVDA +10.73% (Tech), $GOOGL +5.07% (Communication Services), $LIN −2.06% (Materials), $LLY −4.35% (Healthcare).",
+      "dedupe_key": "sector_rotation:2026-12-18:week",
+      "claim_phrases": [
+        "Tech was the best sector in the week to Dec 18 (+6.9%).",
+        "In the week to Dec 18, Tech was the best sector (+6.9%).",
+        "Tech was the best sector in the week to Dec 18, a move of +6.9%.",
+        "Communication Services was the second-best sector in the week to Dec 18 (+3.9%).",
+        "In the week to Dec 18, Communication Services was the second-best sector (+3.9%).",
+        "Communication Services was the second-best sector in the week to Dec 18, a move of +3.9%.",
+        "The best sectors in the week to Dec 18, in order: Tech (+6.9%), Communication Services (+3.9%).",
+        "In the week to Dec 18, the best sectors, in order: Tech (+6.9%), Communication Services (+3.9%).",
+        "Tech (+6.9%) and Communication Services (+3.9%) were the best sectors in the week to Dec 18, in that order.",
+        "Materials was the worst sector in the week to Dec 18 (−1.9%).",
+        "In the week to Dec 18, Materials was the worst sector (−1.9%).",
+        "Materials was the worst sector in the week to Dec 18, a move of −1.9%.",
+        "Healthcare was the second-worst sector in the week to Dec 18 (−1.8%).",
+        "In the week to Dec 18, Healthcare was the second-worst sector (−1.8%).",
+        "Healthcare was the second-worst sector in the week to Dec 18, a move of −1.8%.",
+        "The worst sectors in the week to Dec 18, in order: Materials (−1.9%), Healthcare (−1.8%).",
+        "In the week to Dec 18, the worst sectors, in order: Materials (−1.9%), Healthcare (−1.8%).",
+        "Materials (−1.9%) and Healthcare (−1.8%) were the worst sectors in the week to Dec 18, in that order.",
+        "$CBRS was the best Tech stock among the 500 largest US-listed companies in the week to Dec 18 (+35.33%).",
+        "In the week to Dec 18, $CBRS was the best Tech stock among the 500 largest US-listed companies (+35.33%).",
+        "The best Tech stock among the 500 largest US-listed companies in the week to Dec 18 (+35.33%): $CBRS.",
+        "$CBRS led Tech among the 500 largest US-listed companies in the week to Dec 18 (+35.33%).",
+        "In the week to Dec 18, $CBRS led Tech among the 500 largest US-listed companies (+35.33%).",
+        "$CBRS led Tech among the 500 largest US-listed companies in the week to Dec 18, a move of +35.33%.",
+        "$NBIS was the best Communication Services stock among the 500 largest US-listed companies in the week to Dec 18 (+25.96%).",
+        "In the week to Dec 18, $NBIS was the best Communication Services stock among the 500 largest US-listed companies (+25.96%).",
+        "The best Communication Services stock among the 500 largest US-listed companies in the week to Dec 18 (+25.96%): $NBIS.",
+        "$NBIS led Communication Services among the 500 largest US-listed companies in the week to Dec 18 (+25.96%).",
+        "In the week to Dec 18, $NBIS led Communication Services among the 500 largest US-listed companies (+25.96%).",
+        "$NBIS led Communication Services among the 500 largest US-listed companies in the week to Dec 18, a move of +25.96%.",
+        "$GFI was the worst Materials stock among the 500 largest US-listed companies in the week to Dec 18 (−5.32%).",
+        "In the week to Dec 18, $GFI was the worst Materials stock among the 500 largest US-listed companies (−5.32%).",
+        "The worst Materials stock among the 500 largest US-listed companies in the week to Dec 18 (−5.32%): $GFI.",
+        "$PFE was the worst Healthcare stock among the 500 largest US-listed companies in the week to Dec 18 (−7.30%).",
+        "In the week to Dec 18, $PFE was the worst Healthcare stock among the 500 largest US-listed companies (−7.30%).",
+        "The worst Healthcare stock among the 500 largest US-listed companies in the week to Dec 18 (−7.30%): $PFE.",
+        "By market value, $NVDA was the biggest Tech name moving with its sector in the week to Dec 18 (+10.73%).",
+        "$NVDA was the biggest Tech name by market value moving with its sector in the week to Dec 18 (+10.73%).",
+        "In the week to Dec 18, $NVDA was the biggest Tech name moving with its sector, by market value (+10.73%).",
+        "By market value, $GOOGL was the biggest Communication Services name moving with its sector in the week to Dec 18 (+5.07%).",
+        "$GOOGL was the biggest Communication Services name by market value moving with its sector in the week to Dec 18 (+5.07%).",
+        "In the week to Dec 18, $GOOGL was the biggest Communication Services name moving with its sector, by market value (+5.07%).",
+        "By market value, $LIN was the biggest Materials name moving with its sector in the week to Dec 18 (−2.06%).",
+        "$LIN was the biggest Materials name by market value moving with its sector in the week to Dec 18 (−2.06%).",
+        "In the week to Dec 18, $LIN was the biggest Materials name moving with its sector, by market value (−2.06%).",
+        "By market value, $LLY was the biggest Healthcare name moving with its sector in the week to Dec 18 (−4.35%).",
+        "$LLY was the biggest Healthcare name by market value moving with its sector in the week to Dec 18 (−4.35%).",
+        "In the week to Dec 18, $LLY was the biggest Healthcare name moving with its sector, by market value (−4.35%)."
+      ],
+      "pillar": "P6",
+      "session_date": "2026-12-18",
+      "window": "week",
+      "when": "in the week to Dec 18",
+      "context_tickers": [
+        "CBRS",
+        "NBIS",
+        "GFI",
+        "PFE"
+      ],
+      "all_500": 3.4597238013363976,
+      "best": [
+        {
+          "sector": "Technology",
+          "pct": 6.927316313742366
+        },
+        {
+          "sector": "Communication Services",
+          "pct": 3.874431813942335
+        }
+      ],
+      "worst": [
+        {
+          "sector": "Basic Materials",
+          "pct": -1.8555222126165647
+        },
+        {
+          "sector": "Healthcare",
+          "pct": -1.7946044109266979
+        }
+      ],
+      "spread_pp": 8.78,
+      "sector_movers": {
+        "Technology": {
+          "ticker": "NVDA",
+          "pct": 10.734729083352935,
+          "pct_text": "+10.73%"
+        },
+        "Communication Services": {
+          "ticker": "GOOGL",
+          "pct": 5.073461037753391,
+          "pct_text": "+5.07%"
+        },
+        "Basic Materials": {
+          "ticker": "LIN",
+          "pct": -2.0631837640716744,
+          "pct_text": "−2.06%"
+        },
+        "Healthcare": {
+          "ticker": "LLY",
+          "pct": -4.353897851417587,
+          "pct_text": "−4.35%"
+        }
+      },
+      "sector_leaders": {
+        "Technology": {
+          "ticker": "CBRS",
+          "name": "Cerebras Systems Inc.",
+          "pct": 35.33377646947109,
+          "pct_text": "+35.33%"
+        },
+        "Communication Services": {
+          "ticker": "NBIS",
+          "name": "Nebius Group N.V.",
+          "pct": 25.958002135484627,
+          "pct_text": "+25.96%"
+        },
+        "Basic Materials": {
+          "ticker": "GFI",
+          "name": "Gold Fields Limited",
+          "pct": -5.316919853326352,
+          "pct_text": "−5.32%"
+        },
+        "Healthcare": {
+          "ticker": "PFE",
+          "name": "Pfizer Inc.",
+          "pct": -7.29690869877786,
+          "pct_text": "−7.30%"
+        }
+      },
+      "angles": [
+        "Materials −1.9%, Tech +6.9% in the week to Dec 18.",
+        "The 500 largest US-listed stocks moved +3.5% in the week to Dec 18.",
+        "In the week to Dec 18, the 500 largest US-listed stocks moved +3.5%."
+      ],
+      "claims": [
+        {
+          "words": [
+            "best",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Technology"
+          ],
+          "kind": "sector",
+          "polarity": "best",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "Tech was the best sector in the week to Dec 18"
+        },
+        {
+          "words": [
+            "worst",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Basic Materials"
+          ],
+          "kind": "sector",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "Materials was the worst sector in the week to Dec 18"
+        },
+        {
+          "words": [
+            "best",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Technology",
+            "Communication Services"
+          ],
+          "kind": "sector",
+          "polarity": "best",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "best 2 sectors in the week to Dec 18, in order: Tech, Communication Services"
+        },
+        {
+          "words": [
+            "worst",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Basic Materials",
+            "Healthcare"
+          ],
+          "kind": "sector",
+          "polarity": "worst",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "worst 2 sectors in the week to Dec 18, in order: Materials, Healthcare"
+        },
+        {
+          "words": [
+            "best",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "CBRS"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": 1,
+          "within": [
+            "Technology"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "$CBRS was the best stock by % in Tech"
+        },
+        {
+          "words": [
+            "best",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "NBIS"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": 1,
+          "within": [
+            "Communication Services"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "$NBIS was the best stock by % in Communication Services"
+        },
+        {
+          "words": [
+            "worst",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "GFI"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [
+            "Basic Materials"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "$GFI was the worst stock by % in Materials"
+        },
+        {
+          "words": [
+            "worst",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "PFE"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [
+            "Healthcare"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "$PFE was the worst stock by % in Healthcare"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "NVDA"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Technology"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $NVDA was the biggest Tech name moving with its sector (+10.73%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "GOOGL"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Communication Services"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $GOOGL was the biggest Communication Services name moving with its sector (+5.07%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "LIN"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Basic Materials"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $LIN was the biggest Materials name moving with its sector (−2.06%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "LLY"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Healthcare"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $LLY was the biggest Healthcare name moving with its sector (−4.35%)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "NVDA",
+          "LIN"
+        ],
+        "numbers": [
+          "3.5%",
+          "6.9%",
+          "1.9%"
+        ]
+      },
+      "magnitude": 3.0,
+      "trigger": "week: best minus worst 8.8 pp >= 4.0 pp",
+      "context_numbers": [],
+      "banned_words": [
+        "crash",
+        "crashed",
+        "crashing",
+        "bloodbath",
+        "dump",
+        "dumps",
+        "dumped",
+        "dumping",
+        "s&p 500",
+        "s&p",
+        "the index",
+        "plunge",
+        "plunged",
+        "plunging"
+      ],
+      "priced": 381,
+      "total": 500,
+      "card": null,
+      "media": [],
+      "cap_tier": "market",
+      "in_500": null,
+      "ticker_sectors": {
+        "NVDA": "Technology",
+        "GOOGL": "Communication Services",
+        "LIN": "Basic Materials",
+        "LLY": "Healthcare",
+        "CBRS": "Technology",
+        "NBIS": "Communication Services",
+        "GFI": "Basic Materials",
+        "PFE": "Healthcare"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation",
+        "GOOGL": "Alphabet Inc.",
+        "LIN": "Linde plc",
+        "LLY": "Eli Lilly and Company",
+        "CBRS": "Cerebras Systems Inc.",
+        "NBIS": "Nebius Group N.V.",
+        "GFI": "Gold Fields Limited",
+        "PFE": "Pfizer Inc."
+      },
+      "fact_phrases": [
+        "The 500 largest US-listed stocks moved +3.5% in the week to Dec 18.",
+        "In the week to Dec 18, the 500 largest US-listed stocks moved +3.5%.",
+        "Tech moved +6.9% in the week to Dec 18.",
+        "In the week to Dec 18, Tech moved +6.9%.",
+        "Tech rose 6.9% in the week to Dec 18.",
+        "Tech stocks rose 6.9% in the week to Dec 18.",
+        "In the week to Dec 18, Tech rose 6.9%.",
+        "Communication Services moved +3.9% in the week to Dec 18.",
+        "In the week to Dec 18, Communication Services moved +3.9%.",
+        "Communication Services rose 3.9% in the week to Dec 18.",
+        "Communication Services stocks rose 3.9% in the week to Dec 18.",
+        "In the week to Dec 18, Communication Services rose 3.9%.",
+        "Materials moved −1.9% in the week to Dec 18.",
+        "In the week to Dec 18, Materials moved −1.9%.",
+        "Materials fell 1.9% in the week to Dec 18.",
+        "Materials stocks fell 1.9% in the week to Dec 18.",
+        "In the week to Dec 18, Materials fell 1.9%.",
+        "Healthcare moved −1.8% in the week to Dec 18.",
+        "In the week to Dec 18, Healthcare moved −1.8%.",
+        "Healthcare fell 1.8% in the week to Dec 18.",
+        "Healthcare stocks fell 1.8% in the week to Dec 18.",
+        "In the week to Dec 18, Healthcare fell 1.8%.",
+        "Materials −1.9%, Tech +6.9% in the week to Dec 18.",
+        "Tech +6.9%, Materials −1.9% in the week to Dec 18.",
+        "In the week to Dec 18, Materials −1.9%, Tech +6.9%.",
+        "Tech and Materials were 8.8 points apart in the week to Dec 18.",
+        "In the week to Dec 18, Tech and Materials finished 8.8 points apart.",
+        "In the week to Dec 18, Tech and Materials were 8.8 points apart.",
+        "$NVDA moved +10.73% in the week to Dec 18.",
+        "In the week to Dec 18, $NVDA moved +10.73%.",
+        "$NVDA (Tech) moved +10.73% in the week to Dec 18.",
+        "In the week to Dec 18, $NVDA (Tech) moved +10.73%.",
+        "$GOOGL moved +5.07% in the week to Dec 18.",
+        "In the week to Dec 18, $GOOGL moved +5.07%.",
+        "$GOOGL (Communication Services) moved +5.07% in the week to Dec 18.",
+        "In the week to Dec 18, $GOOGL (Communication Services) moved +5.07%.",
+        "$LIN moved −2.06% in the week to Dec 18.",
+        "In the week to Dec 18, $LIN moved −2.06%.",
+        "$LIN (Materials) moved −2.06% in the week to Dec 18.",
+        "In the week to Dec 18, $LIN (Materials) moved −2.06%.",
+        "$LLY moved −4.35% in the week to Dec 18.",
+        "In the week to Dec 18, $LLY moved −4.35%.",
+        "$LLY (Healthcare) moved −4.35% in the week to Dec 18.",
+        "In the week to Dec 18, $LLY (Healthcare) moved −4.35%.",
+        "$CBRS moved +35.33% in the week to Dec 18.",
+        "In the week to Dec 18, $CBRS moved +35.33%.",
+        "$CBRS (Tech) moved +35.33% in the week to Dec 18.",
+        "In the week to Dec 18, $CBRS (Tech) moved +35.33%.",
+        "$NBIS moved +25.96% in the week to Dec 18.",
+        "In the week to Dec 18, $NBIS moved +25.96%.",
+        "$NBIS (Communication Services) moved +25.96% in the week to Dec 18.",
+        "In the week to Dec 18, $NBIS (Communication Services) moved +25.96%.",
+        "$GFI moved −5.32% in the week to Dec 18.",
+        "In the week to Dec 18, $GFI moved −5.32%.",
+        "$GFI (Materials) moved −5.32% in the week to Dec 18.",
+        "In the week to Dec 18, $GFI (Materials) moved −5.32%.",
+        "$PFE moved −7.30% in the week to Dec 18.",
+        "In the week to Dec 18, $PFE moved −7.30%.",
+        "$PFE (Healthcare) moved −7.30% in the week to Dec 18.",
+        "In the week to Dec 18, $PFE (Healthcare) moved −7.30%.",
+        "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
+        "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
+        "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close."
+      ],
+      "phrasings": [
+        {
+          "id": "sectorrota-2bcd1b.a",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "a",
+          "text": "Tech was the best sector in the week to Dec 18 (+6.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.t",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "t",
+          "text": "In the week to Dec 18, Tech was the best sector (+6.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.m",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "m",
+          "text": "Tech was the best sector in the week to Dec 18, a move of +6.9%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.a",
+          "fact": "sectorrota-82459c",
+          "variant": "a",
+          "text": "Communication Services was the second-best sector in the week to Dec 18 (+3.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.t",
+          "fact": "sectorrota-82459c",
+          "variant": "t",
+          "text": "In the week to Dec 18, Communication Services was the second-best sector (+3.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.m",
+          "fact": "sectorrota-82459c",
+          "variant": "m",
+          "text": "Communication Services was the second-best sector in the week to Dec 18, a move of +3.9%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.a",
+          "fact": "sectorrota-c5caf0",
+          "variant": "a",
+          "text": "The best sectors in the week to Dec 18, in order: Tech (+6.9%), Communication Services (+3.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.t",
+          "fact": "sectorrota-c5caf0",
+          "variant": "t",
+          "text": "In the week to Dec 18, the best sectors, in order: Tech (+6.9%), Communication Services (+3.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.l",
+          "fact": "sectorrota-c5caf0",
+          "variant": "l",
+          "text": "Tech (+6.9%) and Communication Services (+3.9%) were the best sectors in the week to Dec 18, in that order.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.a",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "a",
+          "text": "Materials was the worst sector in the week to Dec 18 (−1.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.t",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "t",
+          "text": "In the week to Dec 18, Materials was the worst sector (−1.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.m",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "m",
+          "text": "Materials was the worst sector in the week to Dec 18, a move of −1.9%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.a",
+          "fact": "sectorrota-82459c",
+          "variant": "a",
+          "text": "Healthcare was the second-worst sector in the week to Dec 18 (−1.8%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.t",
+          "fact": "sectorrota-82459c",
+          "variant": "t",
+          "text": "In the week to Dec 18, Healthcare was the second-worst sector (−1.8%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.m",
+          "fact": "sectorrota-82459c",
+          "variant": "m",
+          "text": "Healthcare was the second-worst sector in the week to Dec 18, a move of −1.8%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.a",
+          "fact": "sectorrota-c5caf0",
+          "variant": "a",
+          "text": "The worst sectors in the week to Dec 18, in order: Materials (−1.9%), Healthcare (−1.8%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.t",
+          "fact": "sectorrota-c5caf0",
+          "variant": "t",
+          "text": "In the week to Dec 18, the worst sectors, in order: Materials (−1.9%), Healthcare (−1.8%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.l",
+          "fact": "sectorrota-c5caf0",
+          "variant": "l",
+          "text": "Materials (−1.9%) and Healthcare (−1.8%) were the worst sectors in the week to Dec 18, in that order.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$CBRS was the best Tech stock among the 500 largest US-listed companies in the week to Dec 18 (+35.33%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "In the week to Dec 18, $CBRS was the best Tech stock among the 500 largest US-listed companies (+35.33%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The best Tech stock among the 500 largest US-listed companies in the week to Dec 18 (+35.33%): $CBRS.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.a",
+          "fact": "sectorrota-8bd560",
+          "variant": "a",
+          "text": "$CBRS led Tech among the 500 largest US-listed companies in the week to Dec 18 (+35.33%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.t",
+          "fact": "sectorrota-8bd560",
+          "variant": "t",
+          "text": "In the week to Dec 18, $CBRS led Tech among the 500 largest US-listed companies (+35.33%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.m",
+          "fact": "sectorrota-8bd560",
+          "variant": "m",
+          "text": "$CBRS led Tech among the 500 largest US-listed companies in the week to Dec 18, a move of +35.33%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$NBIS was the best Communication Services stock among the 500 largest US-listed companies in the week to Dec 18 (+25.96%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NBIS was the best Communication Services stock among the 500 largest US-listed companies (+25.96%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The best Communication Services stock among the 500 largest US-listed companies in the week to Dec 18 (+25.96%): $NBIS.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.a",
+          "fact": "sectorrota-8bd560",
+          "variant": "a",
+          "text": "$NBIS led Communication Services among the 500 largest US-listed companies in the week to Dec 18 (+25.96%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.t",
+          "fact": "sectorrota-8bd560",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NBIS led Communication Services among the 500 largest US-listed companies (+25.96%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.m",
+          "fact": "sectorrota-8bd560",
+          "variant": "m",
+          "text": "$NBIS led Communication Services among the 500 largest US-listed companies in the week to Dec 18, a move of +25.96%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$GFI was the worst Materials stock among the 500 largest US-listed companies in the week to Dec 18 (−5.32%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "In the week to Dec 18, $GFI was the worst Materials stock among the 500 largest US-listed companies (−5.32%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The worst Materials stock among the 500 largest US-listed companies in the week to Dec 18 (−5.32%): $GFI.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$PFE was the worst Healthcare stock among the 500 largest US-listed companies in the week to Dec 18 (−7.30%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "In the week to Dec 18, $PFE was the worst Healthcare stock among the 500 largest US-listed companies (−7.30%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The worst Healthcare stock among the 500 largest US-listed companies in the week to Dec 18 (−7.30%): $PFE.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $NVDA was the biggest Tech name moving with its sector in the week to Dec 18 (+10.73%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$NVDA was the biggest Tech name by market value moving with its sector in the week to Dec 18 (+10.73%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "In the week to Dec 18, $NVDA was the biggest Tech name moving with its sector, by market value (+10.73%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $GOOGL was the biggest Communication Services name moving with its sector in the week to Dec 18 (+5.07%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$GOOGL was the biggest Communication Services name by market value moving with its sector in the week to Dec 18 (+5.07%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "In the week to Dec 18, $GOOGL was the biggest Communication Services name moving with its sector, by market value (+5.07%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $LIN was the biggest Materials name moving with its sector in the week to Dec 18 (−2.06%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$LIN was the biggest Materials name by market value moving with its sector in the week to Dec 18 (−2.06%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "In the week to Dec 18, $LIN was the biggest Materials name moving with its sector, by market value (−2.06%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $LLY was the biggest Healthcare name moving with its sector in the week to Dec 18 (−4.35%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$LLY was the biggest Healthcare name by market value moving with its sector in the week to Dec 18 (−4.35%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "In the week to Dec 18, $LLY was the biggest Healthcare name moving with its sector, by market value (−4.35%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-41ae24.a",
+          "fact": "sectorrota-41ae24",
+          "variant": "a",
+          "text": "The 500 largest US-listed stocks moved +3.5% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-41ae24.t",
+          "fact": "sectorrota-41ae24",
+          "variant": "t",
+          "text": "In the week to Dec 18, the 500 largest US-listed stocks moved +3.5%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Tech moved +6.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "In the week to Dec 18, Tech moved +6.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Tech rose 6.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Tech stocks rose 6.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "In the week to Dec 18, Tech rose 6.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Communication Services moved +3.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "In the week to Dec 18, Communication Services moved +3.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Communication Services rose 3.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Communication Services stocks rose 3.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "In the week to Dec 18, Communication Services rose 3.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Materials moved −1.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "In the week to Dec 18, Materials moved −1.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Materials fell 1.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Materials stocks fell 1.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "In the week to Dec 18, Materials fell 1.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Healthcare moved −1.8% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "In the week to Dec 18, Healthcare moved −1.8%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Healthcare fell 1.8% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Healthcare stocks fell 1.8% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "In the week to Dec 18, Healthcare fell 1.8%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.a",
+          "fact": "sectorrota-53e9c4",
+          "variant": "a",
+          "text": "Materials −1.9%, Tech +6.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.h1",
+          "fact": "sectorrota-53e9c4",
+          "variant": "h1",
+          "text": "Tech +6.9%, Materials −1.9% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.t",
+          "fact": "sectorrota-53e9c4",
+          "variant": "t",
+          "text": "In the week to Dec 18, Materials −1.9%, Tech +6.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.a",
+          "fact": "sectorrota-d9b556",
+          "variant": "a",
+          "text": "Tech and Materials were 8.8 points apart in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.h1",
+          "fact": "sectorrota-d9b556",
+          "variant": "h1",
+          "text": "In the week to Dec 18, Tech and Materials finished 8.8 points apart.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.t",
+          "fact": "sectorrota-d9b556",
+          "variant": "t",
+          "text": "In the week to Dec 18, Tech and Materials were 8.8 points apart.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$NVDA moved +10.73% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NVDA moved +10.73%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$NVDA (Tech) moved +10.73% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NVDA (Tech) moved +10.73%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$GOOGL moved +5.07% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $GOOGL moved +5.07%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$GOOGL (Communication Services) moved +5.07% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $GOOGL (Communication Services) moved +5.07%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$LIN moved −2.06% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $LIN moved −2.06%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$LIN (Materials) moved −2.06% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $LIN (Materials) moved −2.06%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$LLY moved −4.35% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $LLY moved −4.35%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$LLY (Healthcare) moved −4.35% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $LLY (Healthcare) moved −4.35%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$CBRS moved +35.33% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $CBRS moved +35.33%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$CBRS (Tech) moved +35.33% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $CBRS (Tech) moved +35.33%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$NBIS moved +25.96% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NBIS moved +25.96%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$NBIS (Communication Services) moved +25.96% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NBIS (Communication Services) moved +25.96%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$GFI moved −5.32% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $GFI moved −5.32%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$GFI (Materials) moved −5.32% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $GFI (Materials) moved −5.32%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$PFE moved −7.30% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $PFE moved −7.30%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$PFE (Healthcare) moved −7.30% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "In the week to Dec 18, $PFE (Healthcare) moved −7.30%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.a",
+          "fact": "sectorrota-fc3644",
+          "variant": "a",
+          "text": "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.h1",
+          "fact": "sectorrota-fc3644",
+          "variant": "h1",
+          "text": "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.f",
+          "fact": "sectorrota-fc3644",
+          "variant": "f",
+          "text": "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "3.46%": "+",
+          "3.5%": "+",
+          "6.93%": "+",
+          "6.9%": "+",
+          "3.87%": "+",
+          "3.9%": "+",
+          "1.86%": "-",
+          "1.9%": "-",
+          "1.79%": "-",
+          "1.8%": "-",
+          "10.73%": "+",
+          "10.7%": "+",
+          "5.07%": "+",
+          "5.1%": "+",
+          "2.06%": "-",
+          "2.1%": "-",
+          "4.35%": "-",
+          "4.4%": "-",
+          "35.33%": "+",
+          "35.3%": "+",
+          "25.96%": "+",
+          "26.0%": "+",
+          "5.32%": "-",
+          "5.3%": "-",
+          "7.30%": "-",
+          "7.3%": "-"
+        },
+        "subjects": {
+          "Technology": "up",
+          "Communication Services": "up",
+          "Basic Materials": "down",
+          "Healthcare": "down",
+          "CBRS": "up",
+          "NBIS": "up",
+          "GFI": "down",
+          "PFE": "down",
+          "NVDA": "up",
+          "GOOGL": "up",
+          "LIN": "down",
+          "LLY": "down"
+        }
+      },
+      "subject_numbers": {
+        "#U500": [
+          [
+            "%",
+            3.5,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "Technology": [
+          [
+            "%",
+            6.9,
+            1,
+            1.0,
+            1
+          ],
+          [
+            "%",
+            35.33,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "Communication Services": [
+          [
+            "%",
+            3.9,
+            1,
+            1.0,
+            1
+          ],
+          [
+            "%",
+            25.96,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "Basic Materials": [
+          [
+            "%",
+            1.9,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "Healthcare": [
+          [
+            "%",
+            1.8,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "CBRS": [
+          [
+            "%",
+            35.33,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "NBIS": [
+          [
+            "%",
+            25.96,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "GFI": [
+          [
+            "%",
+            5.32,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "PFE": [
+          [
+            "%",
+            7.3,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "NVDA": [
+          [
+            "%",
+            10.73,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "GOOGL": [
+          [
+            "%",
+            5.07,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "LIN": [
+          [
+            "%",
+            2.06,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "LLY": [
+          [
+            "%",
+            4.35,
+            2,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 13.0,
+      "rank_why": "sector_rotation 4; market-level +4; magnitude (market) +3; session_date 2026-12-18 (age 0) +2",
+      "top8": false,
+      "top8_out": "no_card: no share card shows this item's claim (its type has no card of its own)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-basket-week-LIST-05c30d",
+      "type": "basket_week",
+      "ticker": null,
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "META",
+        "AVGO"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-basket-week-LIST-05c30d#map",
+      "allowed_numbers": [
+        "+5.76%",
+        "5.76%",
+        "+5.8%",
+        "5.8%",
+        "9",
+        "8",
+        "5",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11",
+        "−0.26%",
+        "0.26%",
+        "−0.3%",
+        "0.3%",
+        "+2.78%",
+        "2.78%",
+        "+2.8%",
+        "2.8%",
+        "+3.65%",
+        "3.65%",
+        "+3.7%",
+        "3.7%",
+        "+4.75%",
+        "4.75%",
+        "+4.8%",
+        "4.8%",
+        "+5.07%",
+        "5.07%",
+        "+5.1%",
+        "5.1%",
+        "+6.38%",
+        "6.38%",
+        "+6.4%",
+        "6.4%",
+        "+7.28%",
+        "7.28%",
+        "+7.3%",
+        "7.3%",
+        "+10.73%",
+        "10.73%",
+        "+10.7%",
+        "10.7%",
+        "+11.47%",
+        "11.47%",
+        "+11.5%",
+        "11.5%",
+        "381",
+        "500"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "The 9 largest US-listed companies by market value, held in equal amounts, moved +5.76% over the 5 sessions to Dec 18. 8 of 9 rose. Best: $AVGO +11.47%, $NVDA +10.73%, $TSM +7.28%. Worst: $AAPL −0.26%, $MSFT +2.78%, $META +3.65%. Left out (no 5-session move): ANT.",
+      "dedupe_key": "basket_week:2026-12-18",
+      "claim_phrases": [],
+      "pillar": "P7",
+      "session_date": "2026-12-18",
+      "when": "in the week to Dec 18",
+      "context_tickers": [
+        "NVDA",
+        "TSM"
+      ],
+      "basket": [
+        {
+          "ticker": "AAPL",
+          "pct_5d": -0.2628082090654016
+        },
+        {
+          "ticker": "MSFT",
+          "pct_5d": 2.7823873064944937
+        },
+        {
+          "ticker": "META",
+          "pct_5d": 3.6546687229027874
+        },
+        {
+          "ticker": "AMZN",
+          "pct_5d": 4.750584413011616
+        },
+        {
+          "ticker": "GOOGL",
+          "pct_5d": 5.073461037753391
+        },
+        {
+          "ticker": "SPCX",
+          "pct_5d": 6.382978723404253
+        },
+        {
+          "ticker": "TSM",
+          "pct_5d": 7.278605311659669
+        },
+        {
+          "ticker": "NVDA",
+          "pct_5d": 10.734729083352935
+        },
+        {
+          "ticker": "AVGO",
+          "pct_5d": 11.473774230330669
+        }
+      ],
+      "excluded": [
+        "ANT"
+      ],
+      "mean_5d": 5.7632,
+      "risers": 8,
+      "angles": [
+        "$AAPL moved −0.26% in the week to Dec 18.",
+        "In the week to Dec 18, $AAPL moved −0.26%.",
+        "$MSFT moved +2.78% in the week to Dec 18."
+      ],
+      "claims": [
+        {
+          "words": [
+            "best",
+            "top",
+            "most"
+          ],
+          "subjects": [
+            "AVGO",
+            "NVDA",
+            "TSM"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": "10",
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": null,
+          "says": "best 3 of the 10 by 5-session move, in order: $AVGO, $NVDA, $TSM"
+        },
+        {
+          "words": [
+            "worst",
+            "top",
+            "most"
+          ],
+          "subjects": [
+            "AAPL",
+            "MSFT",
+            "META"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": "10",
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": null,
+          "says": "worst 3 of the 10 by 5-session move, in order: $AAPL, $MSFT, $META"
+        },
+        {
+          "words": [
+            "best",
+            "led",
+            "top",
+            "most"
+          ],
+          "subjects": [
+            "AVGO"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": "10",
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "$AVGO was the best of the 10"
+        },
+        {
+          "words": [
+            "worst",
+            "biggest",
+            "most"
+          ],
+          "subjects": [
+            "AAPL"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": "10",
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "$AAPL was the worst of the 10"
+        },
+        {
+          "words": [
+            "only"
+          ],
+          "subjects": [
+            "AAPL"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": null,
+          "universe": "10",
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "only $AAPL of the 9 fell"
+        },
+        {
+          "words": [
+            "only"
+          ],
+          "subjects": [],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": null,
+          "universe": "10",
+          "date": null,
+          "bare": true,
+          "direction": "down",
+          "needs": null,
+          "says": "only one of the 9 fell"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "AVGO",
+          "AAPL",
+          "MSFT"
+        ],
+        "numbers": [
+          "5.76%",
+          "5.8%"
+        ]
+      },
+      "magnitude": 3.0,
+      "trigger": "|equal-weight 5d| 5.76% >= 2.0%",
+      "context_numbers": [],
+      "banned_words": [
+        "crash",
+        "crashed",
+        "crashing",
+        "bloodbath",
+        "dump",
+        "dumps",
+        "dumped",
+        "dumping",
+        "s&p 500",
+        "s&p",
+        "the index",
+        "plunge",
+        "plunged",
+        "plunging"
+      ],
+      "priced": 381,
+      "total": 500,
+      "card": null,
+      "media": [],
+      "cap_tier": "market",
+      "in_500": null,
+      "ticker_sectors": {
+        "AAPL": "Technology",
+        "MSFT": "Technology",
+        "META": "Communication Services",
+        "AVGO": "Technology",
+        "NVDA": "Technology",
+        "TSM": "Technology"
+      },
+      "ticker_names": {
+        "AAPL": "Apple Inc.",
+        "MSFT": "Microsoft Corporation",
+        "META": "Meta Platforms, Inc.",
+        "AVGO": "Broadcom Inc.",
+        "NVDA": "NVIDIA Corporation",
+        "TSM": "Taiwan Semiconductor Manufacturing Company Limited"
+      },
+      "fact_phrases": [
+        "$AAPL moved −0.26% in the week to Dec 18.",
+        "In the week to Dec 18, $AAPL moved −0.26%.",
+        "$MSFT moved +2.78% in the week to Dec 18.",
+        "In the week to Dec 18, $MSFT moved +2.78%.",
+        "$META moved +3.65% in the week to Dec 18.",
+        "In the week to Dec 18, $META moved +3.65%.",
+        "$TSM moved +7.28% in the week to Dec 18.",
+        "In the week to Dec 18, $TSM moved +7.28%.",
+        "$NVDA moved +10.73% in the week to Dec 18.",
+        "In the week to Dec 18, $NVDA moved +10.73%.",
+        "$AVGO moved +11.47% in the week to Dec 18.",
+        "In the week to Dec 18, $AVGO moved +11.47%.",
+        "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
+        "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
+        "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close."
+      ],
+      "phrasings": [
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$AAPL moved −0.26% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $AAPL moved −0.26%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$MSFT moved +2.78% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $MSFT moved +2.78%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$META moved +3.65% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $META moved +3.65%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$TSM moved +7.28% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $TSM moved +7.28%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$NVDA moved +10.73% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $NVDA moved +10.73%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.a",
+          "fact": "basketweek-061727",
+          "variant": "a",
+          "text": "$AVGO moved +11.47% in the week to Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-061727.t",
+          "fact": "basketweek-061727",
+          "variant": "t",
+          "text": "In the week to Dec 18, $AVGO moved +11.47%.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-fc3644.a",
+          "fact": "basketweek-fc3644",
+          "variant": "a",
+          "text": "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-fc3644.h1",
+          "fact": "basketweek-fc3644",
+          "variant": "h1",
+          "text": "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
+          "claim": false
+        },
+        {
+          "id": "basketweek-fc3644.f",
+          "fact": "basketweek-fc3644",
+          "variant": "f",
+          "text": "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "5.76%": "+",
+          "5.8%": "+",
+          "0.26%": "-",
+          "0.3%": "-",
+          "2.78%": "+",
+          "2.8%": "+",
+          "3.65%": "+",
+          "3.7%": "+",
+          "4.75%": "+",
+          "4.8%": "+",
+          "5.07%": "+",
+          "5.1%": "+",
+          "6.38%": "+",
+          "6.4%": "+",
+          "7.28%": "+",
+          "7.3%": "+",
+          "10.73%": "+",
+          "10.7%": "+",
+          "11.47%": "+",
+          "11.5%": "+"
+        },
+        "subjects": {
+          "AAPL": "down",
+          "MSFT": "up",
+          "META": "up",
+          "AMZN": "up",
+          "GOOGL": "up",
+          "SPCX": "up",
+          "TSM": "up",
+          "NVDA": "up",
+          "AVGO": "up"
+        }
+      },
+      "subject_numbers": {
+        "AVGO": [
+          [
+            "%",
+            11.47,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "NVDA": [
+          [
+            "%",
+            10.73,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "TSM": [
+          [
+            "%",
+            7.28,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "AAPL": [
+          [
+            "%",
+            0.26,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "MSFT": [
+          [
+            "%",
+            2.78,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "META": [
+          [
+            "%",
+            3.65,
+            2,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 13.0,
+      "rank_why": "basket_week 4; market-level +4; magnitude (market) +3; session_date 2026-12-18 (age 0) +2",
+      "top8": false,
+      "top8_out": "no_card: no share card shows this item's claim (its type has no card of its own)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-earnings-reaction-MU-ecd50b",
+      "type": "earnings_reaction",
+      "ticker": "MU",
+      "tickers": [
+        "MU"
+      ],
+      "name": "Micron Technology, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/MU?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-earnings-reaction-MU-ecd50b",
+      "allowed_numbers": [
+        "−6.22%",
+        "6.22%",
+        "−6.2%",
+        "6.2%",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "2026-12-17",
+        "Dec 17, 2026",
+        "Dec 17",
+        "Q1 2027",
+        "Q1"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$MU (Micron Technology, Inc.) moved −6.22% on Friday, Dec 18, the first session after its Q1 2027 report (Dec 17, after the close).",
+      "dedupe_key": "earnings_reaction:MU:2026-12-17",
+      "claim_phrases": [],
+      "pillar": "P5",
+      "session_date": "2026-12-18",
+      "report_date": "2026-12-17",
+      "hour": "amc",
+      "fiscal_label": "Q1 2027",
+      "move": -6.215326641932517,
+      "angles": [
+        "$MU moved −6.22% on Friday, Dec 18, the first session after its Q1 2027 report.",
+        "In the first session after its Q1 2027 report (on Friday, Dec 18), $MU moved −6.22%.",
+        "$MU reported Q1 2027 results after the close on Dec 17."
+      ],
+      "market_cap_usd": 975827864694.8474,
+      "headline": {
+        "tickers": [
+          "MU"
+        ],
+        "numbers": [
+          "6.22%",
+          "6.2%"
+        ]
+      },
+      "magnitude": 3.0,
+      "trigger": "|next-session move| 6.22% >= 3.0%",
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/MU/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for MU: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "card": null,
+      "claims": [],
+      "ticker_sectors": {
+        "MU": "Technology"
+      },
+      "ticker_names": {
+        "MU": "Micron Technology, Inc."
+      },
+      "fact_phrases": [
+        "$MU moved −6.22% on Friday, Dec 18, the first session after its Q1 2027 report.",
+        "In the first session after its Q1 2027 report (on Friday, Dec 18), $MU moved −6.22%.",
+        "$MU reported Q1 2027 results after the close on Dec 17.",
+        "On Dec 17, $MU reported Q1 2027 results after the close.",
+        "Micron Technology, Inc. ($MU) moved −6.22% on Friday, Dec 18.",
+        "$MU (Micron Technology, Inc.) moved −6.22% on Friday, Dec 18.",
+        "On Friday, Dec 18, Micron Technology, Inc. ($MU) moved −6.22%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-aea9f1.a",
+          "fact": "earningsre-aea9f1",
+          "variant": "a",
+          "text": "$MU moved −6.22% on Friday, Dec 18, the first session after its Q1 2027 report.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-aea9f1.h1",
+          "fact": "earningsre-aea9f1",
+          "variant": "h1",
+          "text": "In the first session after its Q1 2027 report (on Friday, Dec 18), $MU moved −6.22%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-89e5b0.a",
+          "fact": "earningsre-89e5b0",
+          "variant": "a",
+          "text": "$MU reported Q1 2027 results after the close on Dec 17.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-89e5b0.t",
+          "fact": "earningsre-89e5b0",
+          "variant": "t",
+          "text": "On Dec 17, $MU reported Q1 2027 results after the close.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.a",
+          "fact": "earningsre-92f028",
+          "variant": "a",
+          "text": "Micron Technology, Inc. ($MU) moved −6.22% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.h1",
+          "fact": "earningsre-92f028",
+          "variant": "h1",
+          "text": "$MU (Micron Technology, Inc.) moved −6.22% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.t",
+          "fact": "earningsre-92f028",
+          "variant": "t",
+          "text": "On Friday, Dec 18, Micron Technology, Inc. ($MU) moved −6.22%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "6.22%": "-",
+          "6.2%": "-"
+        },
+        "subjects": {
+          "MU": "down"
+        }
+      },
+      "subject_numbers": {
+        "MU": [
+          [
+            "%",
+            6.22,
+            2,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 11.0,
+      "rank_why": "earnings_reaction 2; mega cap $975.83B +4; magnitude (market) +3; session_date 2026-12-18 (age 0) +2",
+      "top8": false,
+      "top8_out": "stale: a price move of the 2026-12-18 session posted on 2026-12-20: same session day only, after the close (owner 10-22) (#652)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-earnings-reaction-CCL-6c71df",
+      "type": "earnings_reaction",
+      "ticker": "CCL",
+      "tickers": [
+        "CCL"
+      ],
+      "name": "Carnival Corporation Ltd.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/CCL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-earnings-reaction-CCL-6c71df",
+      "allowed_numbers": [
+        "+6.51%",
+        "6.51%",
+        "+6.5%",
+        "6.5%",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "FY2026 (Q4)",
+        "Q4"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$CCL (Carnival Corporation Ltd.) moved +6.51% on Friday, Dec 18, the first session after its FY2026 (Q4) report (Dec 18, before the open).",
+      "dedupe_key": "earnings_reaction:CCL:2026-12-18",
+      "claim_phrases": [],
+      "pillar": "P5",
+      "session_date": "2026-12-18",
+      "report_date": "2026-12-18",
+      "hour": "bmo",
+      "fiscal_label": "FY2026 (Q4)",
+      "move": 6.50988411724609,
+      "angles": [
+        "$CCL moved +6.51% on Friday, Dec 18, the first session after its FY2026 (Q4) report.",
+        "In the first session after its FY2026 (Q4) report (on Friday, Dec 18), $CCL moved +6.51%.",
+        "$CCL reported FY2026 (Q4) results before the open on Dec 18."
+      ],
+      "market_cap_usd": 39450861613.02645,
+      "headline": {
+        "tickers": [
+          "CCL"
+        ],
+        "numbers": [
+          "6.51%",
+          "6.5%"
+        ]
+      },
+      "magnitude": 3.0,
+      "trigger": "|next-session move| 6.51% >= 3.0%",
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/CCL/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for CCL: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "card": null,
+      "claims": [],
+      "ticker_sectors": {
+        "CCL": "Consumer Cyclical"
+      },
+      "ticker_names": {
+        "CCL": "Carnival Corporation Ltd."
+      },
+      "fact_phrases": [
+        "$CCL moved +6.51% on Friday, Dec 18, the first session after its FY2026 (Q4) report.",
+        "In the first session after its FY2026 (Q4) report (on Friday, Dec 18), $CCL moved +6.51%.",
+        "$CCL reported FY2026 (Q4) results before the open on Dec 18.",
+        "On Dec 18, $CCL reported FY2026 (Q4) results before the open.",
+        "Carnival Corporation Ltd. ($CCL) moved +6.51% on Friday, Dec 18.",
+        "$CCL (Carnival Corporation Ltd.) moved +6.51% on Friday, Dec 18.",
+        "On Friday, Dec 18, Carnival Corporation Ltd. ($CCL) moved +6.51%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-87c10e.a",
+          "fact": "earningsre-87c10e",
+          "variant": "a",
+          "text": "$CCL moved +6.51% on Friday, Dec 18, the first session after its FY2026 (Q4) report.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-87c10e.h1",
+          "fact": "earningsre-87c10e",
+          "variant": "h1",
+          "text": "In the first session after its FY2026 (Q4) report (on Friday, Dec 18), $CCL moved +6.51%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-58ad1b.a",
+          "fact": "earningsre-58ad1b",
+          "variant": "a",
+          "text": "$CCL reported FY2026 (Q4) results before the open on Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-58ad1b.t",
+          "fact": "earningsre-58ad1b",
+          "variant": "t",
+          "text": "On Dec 18, $CCL reported FY2026 (Q4) results before the open.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.a",
+          "fact": "earningsre-92f028",
+          "variant": "a",
+          "text": "Carnival Corporation Ltd. ($CCL) moved +6.51% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.h1",
+          "fact": "earningsre-92f028",
+          "variant": "h1",
+          "text": "$CCL (Carnival Corporation Ltd.) moved +6.51% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.t",
+          "fact": "earningsre-92f028",
+          "variant": "t",
+          "text": "On Friday, Dec 18, Carnival Corporation Ltd. ($CCL) moved +6.51%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "6.51%": "+",
+          "6.5%": "+"
+        },
+        "subjects": {
+          "CCL": "up"
+        }
+      },
+      "subject_numbers": {
+        "CCL": [
+          [
+            "%",
+            6.51,
+            2,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 9.5,
+      "rank_why": "earnings_reaction 2; large cap $39.45B +2.5; magnitude (market) +3; session_date 2026-12-18 (age 0) +2",
+      "top8": false,
+      "top8_out": "stale: a price move of the 2026-12-18 session posted on 2026-12-20: same session day only, after the close (owner 10-22) (#652)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-earnings-reaction-DRI-89bd04",
+      "type": "earnings_reaction",
+      "ticker": "DRI",
+      "tickers": [
+        "DRI"
+      ],
+      "name": "Darden Restaurants, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/DRI?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-earnings-reaction-DRI-89bd04",
+      "allowed_numbers": [
+        "+5.99%",
+        "5.99%",
+        "+6.0%",
+        "6.0%",
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "Q2 2027",
+        "Q2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$DRI (Darden Restaurants, Inc.) moved +5.99% on Friday, Dec 18, the first session after its Q2 2027 report (Dec 18, before the open).",
+      "dedupe_key": "earnings_reaction:DRI:2026-12-18",
+      "claim_phrases": [],
+      "pillar": "P5",
+      "session_date": "2026-12-18",
+      "report_date": "2026-12-18",
+      "hour": "bmo",
+      "fiscal_label": "Q2 2027",
+      "move": 5.986782428404824,
+      "angles": [
+        "$DRI moved +5.99% on Friday, Dec 18, the first session after its Q2 2027 report.",
+        "In the first session after its Q2 2027 report (on Friday, Dec 18), $DRI moved +5.99%.",
+        "$DRI reported Q2 2027 results before the open on Dec 18."
+      ],
+      "market_cap_usd": 26193786801.850643,
+      "headline": {
+        "tickers": [
+          "DRI"
+        ],
+        "numbers": [
+          "5.99%",
+          "6.0%"
+        ]
+      },
+      "magnitude": 2.993391214202412,
+      "trigger": "|next-session move| 5.99% >= 3.0%",
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/DRI/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for DRI: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "card": null,
+      "claims": [],
+      "ticker_sectors": {
+        "DRI": "Consumer Cyclical"
+      },
+      "ticker_names": {
+        "DRI": "Darden Restaurants, Inc."
+      },
+      "fact_phrases": [
+        "$DRI moved +5.99% on Friday, Dec 18, the first session after its Q2 2027 report.",
+        "In the first session after its Q2 2027 report (on Friday, Dec 18), $DRI moved +5.99%.",
+        "$DRI reported Q2 2027 results before the open on Dec 18.",
+        "On Dec 18, $DRI reported Q2 2027 results before the open.",
+        "Darden Restaurants, Inc. ($DRI) moved +5.99% on Friday, Dec 18.",
+        "$DRI (Darden Restaurants, Inc.) moved +5.99% on Friday, Dec 18.",
+        "On Friday, Dec 18, Darden Restaurants, Inc. ($DRI) moved +5.99%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-aea9f1.a",
+          "fact": "earningsre-aea9f1",
+          "variant": "a",
+          "text": "$DRI moved +5.99% on Friday, Dec 18, the first session after its Q2 2027 report.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-aea9f1.h1",
+          "fact": "earningsre-aea9f1",
+          "variant": "h1",
+          "text": "In the first session after its Q2 2027 report (on Friday, Dec 18), $DRI moved +5.99%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0c8d9b.a",
+          "fact": "earningsre-0c8d9b",
+          "variant": "a",
+          "text": "$DRI reported Q2 2027 results before the open on Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-0c8d9b.t",
+          "fact": "earningsre-0c8d9b",
+          "variant": "t",
+          "text": "On Dec 18, $DRI reported Q2 2027 results before the open.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.a",
+          "fact": "earningsre-92f028",
+          "variant": "a",
+          "text": "Darden Restaurants, Inc. ($DRI) moved +5.99% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.h1",
+          "fact": "earningsre-92f028",
+          "variant": "h1",
+          "text": "$DRI (Darden Restaurants, Inc.) moved +5.99% on Friday, Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-92f028.t",
+          "fact": "earningsre-92f028",
+          "variant": "t",
+          "text": "On Friday, Dec 18, Darden Restaurants, Inc. ($DRI) moved +5.99%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "5.99%": "+",
+          "6.0%": "+"
+        },
+        "subjects": {
+          "DRI": "up"
+        }
+      },
+      "subject_numbers": {
+        "DRI": [
+          [
+            "%",
+            5.99,
+            2,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 9.49,
+      "rank_why": "earnings_reaction 2; large cap $26.19B +2.5; magnitude (market) +2.99; session_date 2026-12-18 (age 0) +2",
+      "top8": false,
+      "top8_out": "stale: a price move of the 2026-12-18 session posted on 2026-12-20: same session day only, after the close (owner 10-22) (#652)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-20-picks-ready-LIST-ed0eb8",
+      "type": "picks_ready",
+      "ticker": null,
+      "tickers": [
+        "MATX",
+        "DAN"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/picks/2026-12-18",
+      "page_url": "https://www.rapidtradeview.trade/picks/2026-12-18?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-20-picks-ready-LIST-ed0eb8",
+      "allowed_numbers": [
+        "2026-12-18",
+        "Dec 18, 2026",
+        "Dec 18",
+        "2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "The RapidTradeView daily picks list for 2026-12-18 is published; the public picks are MATX, DAN. (The 15:00 ET slot comes before today's list (2:00 PM ET); this is the 2026-12-18 list, valid until 2026-12-21T19:00:00+00:00.)",
+      "dedupe_key": "picks:2026-12-18",
+      "claim_phrases": [],
+      "trade_date": "2026-12-18",
+      "valid_until": "2026-12-21T19:00:00+00:00",
+      "picks": [
+        {
+          "ticker": "MATX",
+          "direction": "bullish"
+        },
+        {
+          "ticker": "DAN",
+          "direction": "bullish"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/picks/2026-12-18/opengraph-image",
+          "kind": "image",
+          "alt": "The RapidTradeView daily picks list for 2026-12-18 is published; the public picks are MATX, DAN. (The 15:00 ET slot comes before today's list (2:00 PM ET); this is the 2026-12-18 list, valid until 2026-12-21T19:00:00+00:00.)"
+        }
+      ],
+      "rank": 5.0,
+      "rank_why": "picks_ready 2; magnitude (picks) +1; today 2026-12-20 (age 0) +2",
+      "pillar": "P0",
+      "cap_tier": "unknown",
+      "in_500": null,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "MATX",
+          "DAN"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "The RapidTradeView daily picks list for Dec 18 is published.",
+        "The Dec 18 RapidTradeView daily picks list is out.",
+        "The public picks on the RapidTradeView list for Dec 18 are $MATX and $DAN."
+      ],
+      "fact_phrases": [
+        "The RapidTradeView daily picks list for Dec 18 is published.",
+        "The Dec 18 RapidTradeView daily picks list is out.",
+        "The public picks on the RapidTradeView list for Dec 18 are $MATX and $DAN.",
+        "$MATX and $DAN are the public picks on the RapidTradeView list for Dec 18.",
+        "Every pick is graded in public on the RapidTradeView scoreboard.",
+        "The RapidTradeView scoreboard grades every pick in public."
+      ],
+      "phrasings": [
+        {
+          "id": "picksready-5b66f8.a",
+          "fact": "picksready-5b66f8",
+          "variant": "a",
+          "text": "The RapidTradeView daily picks list for Dec 18 is published.",
+          "claim": false
+        },
+        {
+          "id": "picksready-5b66f8.h1",
+          "fact": "picksready-5b66f8",
+          "variant": "h1",
+          "text": "The Dec 18 RapidTradeView daily picks list is out.",
+          "claim": false
+        },
+        {
+          "id": "picksready-1a93d0.a",
+          "fact": "picksready-1a93d0",
+          "variant": "a",
+          "text": "The public picks on the RapidTradeView list for Dec 18 are $MATX and $DAN.",
+          "claim": false
+        },
+        {
+          "id": "picksready-1a93d0.h1",
+          "fact": "picksready-1a93d0",
+          "variant": "h1",
+          "text": "$MATX and $DAN are the public picks on the RapidTradeView list for Dec 18.",
+          "claim": false
+        },
+        {
+          "id": "picksready-72bc90.a",
+          "fact": "picksready-72bc90",
+          "variant": "a",
+          "text": "Every pick is graded in public on the RapidTradeView scoreboard.",
+          "claim": false
+        },
+        {
+          "id": "picksready-72bc90.h1",
+          "fact": "picksready-72bc90",
+          "variant": "h1",
+          "text": "The RapidTradeView scoreboard grades every pick in public.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "stale: an item of 2026-12-18 posted on 2026-12-20: same day only (#652)",
+      "rotation": null
+    }
+  ]
+}
