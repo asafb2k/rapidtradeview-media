@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:45:04Z",
-  "as_of": "2026-12-21T21:45:04Z",
+  "generated_at": "2026-12-21T22:15:03Z",
+  "as_of": "2026-12-21T22:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -875,7 +875,7 @@
   },
   "counts": {
     "congress_trade": 5,
-    "form4_buy": 1,
+    "form4_buy": 2,
     "earnings_result": 0,
     "earnings_upcoming": 0,
     "picks_ready": 1,
@@ -890,21 +890,23 @@
     "reddit_buzz": 0,
     "earnings_week_preview": 0,
     "earnings_reaction": 0,
-    "sector_rotation": 1,
+    "sector_rotation": 0,
     "breadth_day": 0,
-    "basket_week": 1
+    "basket_week": 0
   },
   "reasons": {
     "ptr_summary": "4 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
-    "earnings_result": "no earnings report published between 2026-12-20T21:45Z and 2026-12-21T21:45Z",
+    "earnings_result": "no earnings report published between 2026-12-20T22:15Z and 2026-12-21T22:15Z",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-22 (14 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-22 (14 listed that day)",
-    "market_move": "priced cap share 0.858 < 0.95 (too many names without a close)",
-    "mega_mover": "priced cap share 0.8575797698792149 < 0.95",
+    "market_move": "priced cap share 0.864 < 0.95 (too many names without a close)",
+    "mega_mover": "priced cap share 0.8640658587495776 < 0.95",
+    "sector_rotation": "day: best minus worst sector 2.7 pp < 3.0 pp; week: the session is not a Friday",
     "breadth_day": "the 500's median or move is missing, or cap coverage < 0.95",
+    "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
     "reddit_buzz": "the most unusual, $GOOG, is 2.5x usual (< 3.0x; 2.0x for a top-20 name)",
     "earnings_week_preview": "0 confirmed reporters worth $10B+ among the 500 largest this week (< 3)",
-    "earnings_reaction": "the current week's earnings calendar did not load (the API serves no past week)"
+    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-21"
   },
   "left_out": {
     "congress_trade": {
@@ -966,7 +968,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 7,
+      "tickers_in_items": 8,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -978,30 +980,29 @@
       "unreadable": 0
     },
     "market": {
-      "market_session": "2026-12-18",
-      "priced_cap_share": 0.8575797698792149,
-      "flows_as_of": "2026-12-21T21:45:13.642300+00:00"
+      "market_session": "2026-12-21",
+      "priced_cap_share": 0.8640658587495776,
+      "flows_as_of": "2026-12-21T22:15:12.336477+00:00"
     },
     "gates": {
       "weekend_replay": 0,
-      "small_cap": 3,
+      "small_cap": 2,
       "cooldown": 0,
       "reasons": [
-        "form4_buy JUSH: micro cap",
         "form4_buy BPRE: small cap under $2B and a buy under $10M",
         "form4_buy DSM: micro cap"
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 78
+        "angles_dropped": 38
       },
       "top8": {
-        "stale": 2,
+        "stale": 0,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
         "repeat": 1,
-        "ranked_below": 3,
+        "ranked_below": 4,
         "pillars": 3
       }
     }
@@ -1018,7 +1019,7 @@
     "JUSH": "not_covered"
   },
   "market_state": {
-    "session_date": "2026-12-18",
+    "session_date": "2026-12-21",
     "congress_top5": [
       "NVDA",
       "ACN",
@@ -1038,7 +1039,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 15,
+  "api_requests": 14,
   "items": [
     {
       "item_id": "2026-12-21-congress-flow-NVDA-d85a46",
@@ -1167,7 +1168,7 @@
         ],
         "numbers": []
       },
-      "market_cap_usd": 3306479962038.6196,
+      "market_cap_usd": 3389279961088.0,
       "magnitude": 3.0,
       "trigger": "weekly (Monday facts)",
       "top5": [
@@ -1345,7 +1346,7 @@
       "subject_numbers": {},
       "cooldown": null,
       "rank": 13.0,
-      "rank_why": "congress_flow 4; mega cap $3306.48B +4; magnitude (market) +3; today 2026-12-21 (age 0) +2",
+      "rank_why": "congress_flow 4; mega cap $3389.28B +4; magnitude (market) +3; today 2026-12-21 (age 0) +2",
       "top8": true,
       "rotation": null
     },
@@ -1367,17 +1368,17 @@
       "source_url": null,
       "page_url": "https://www.rapidtradeview.trade/dashboard/ANT?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-insider-flow-ANT-2e6180",
       "allowed_numbers": [
-        "$803M",
-        "+$803M",
-        "$802.7M",
-        "+$802.7M",
+        "$858M",
+        "+$858M",
+        "$857.7M",
+        "+$857.7M",
         "$6.8B",
         "+$6.8B",
         "$7B",
         "+$7B",
         "30",
-        "594",
-        "814",
+        "596",
+        "816",
         "500",
         "2026-11-21",
         "Nov 21, 2026",
@@ -1408,13 +1409,13 @@
         "2",
         "7",
         "1",
-        "8.4",
+        "7.9",
         "$1"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 21 to Dec 21; 594 companies with buys, 814 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $340M (7 insiders), $AVGO $250M (1 insiders). Largest buyers among them: $PLTR $122M, $COHR $52.1M.",
+      "facts_text": "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 21 to Dec 21; 596 companies with buys, 816 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $340M (7 insiders), $AVGO $250M (1 insiders). Largest buyers among them: $PLTR $122M, $COHR $52.1M.",
       "dedupe_key": "insider_flow:2026-12-21:ANT",
       "claim_phrases": [
         "$ANT had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($356M).",
@@ -1435,9 +1436,9 @@
         "$PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M).",
         "Over 30 days in our feed, $PLTR had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($122M).",
         "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($122M): $PLTR.",
-        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $8.4.",
-        "Officers and directors sold $8.4 for every $1 they bought on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors sold $8.4 on the open market for every $1 they bought."
+        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $7.9.",
+        "Officers and directors sold $7.9 for every $1 they bought on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $7.9 on the open market for every $1 they bought."
       ],
       "pillar": "P3",
       "claims": [
@@ -1494,10 +1495,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$803M",
-            "+$803M",
-            "$802.7M",
-            "+$802.7M",
+            "$858M",
+            "+$858M",
+            "$857.7M",
+            "+$857.7M",
             "$6.8B",
             "+$6.8B",
             "$7B",
@@ -1507,7 +1508,7 @@
             "officers?\\s+and\\s+directors?",
             "open[-\\s]market"
           ],
-          "say": "the 30-day totals ($803M bought, $6.8B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+          "say": "the 30-day totals ($858M bought, $6.8B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
         }
       ],
       "headline": {
@@ -1518,7 +1519,7 @@
         ],
         "numbers": [
           "$6.8B",
-          "$803M"
+          "$858M"
         ]
       },
       "window": {
@@ -1526,10 +1527,10 @@
         "to": "2026-12-21",
         "days": 30
       },
-      "bought_usd": 802655702.89,
-      "sold_usd": 6763880437.67,
-      "buy_companies": 594,
-      "sell_companies": 814,
+      "bought_usd": 857693532.14,
+      "sold_usd": 6776143499.78,
+      "buy_companies": 596,
+      "sell_companies": 816,
       "top_sellers_500": [
         {
           "ticker": "ANT",
@@ -1605,12 +1606,12 @@
         }
       ],
       "angles": [
-        "Officers and directors sold $6.8B and bought $803M of their own companies' stock on the open market over 30 days in our feed.",
-        "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $803M of open-market buys."
+        "Officers and directors sold $6.8B and bought $858M of their own companies' stock on the open market over 30 days in our feed.",
+        "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys."
       ],
       "market_cap_usd": 2072765399040.0,
-      "magnitude": 2.7452938832231752,
+      "magnitude": 2.746473891844965,
       "trigger": "weekly (Monday facts)",
       "top5": [
         "ANT",
@@ -1624,18 +1625,18 @@
       "banned_words": [],
       "card": {
         "panel": "insiders",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-21/cards/market-insiders-2026-12-21-ad91dc0e-b79f8357.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-21/cards/market-insiders-2026-12-21-23a68aba-b79f8357.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
         "date": "2026-12-21",
-        "fingerprint": "ad91dc0e",
-        "file": "market-insiders-2026-12-21-ad91dc0e.png",
-        "sha256": "4d0c5461c64f08ca9feb6050ba21b5b6a7eaaa67baf58cf187e8dc1150e3bb81"
+        "fingerprint": "23a68aba",
+        "file": "market-insiders-2026-12-21-23a68aba.png",
+        "sha256": "ff1de9e52de9bf117e90b5b252402fc725e417766b8e7cd63c8d6ccfa70e5a94"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-21/cards/market-insiders-2026-12-21-ad91dc0e-b79f8357.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-21/cards/market-insiders-2026-12-21-23a68aba-b79f8357.png",
           "kind": "image",
-          "alt": "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 21 to Dec 21; 594 companies with buys, 814 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $340M (7 insiders), $AVGO $250M (1 insiders). Largest buyers among them: $PLTR $122M, $COHR $52.1M."
+          "alt": "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 21 to Dec 21; 596 companies with buys, 816 with sells). Largest sellers among the 500 largest US-listed companies: $ANT $356M (2 insiders), $ANET $340M (7 insiders), $AVGO $250M (1 insiders). Largest buyers among them: $PLTR $122M, $COHR $52.1M."
         }
       ],
       "market_cap_source": "market_map",
@@ -1654,13 +1655,13 @@
         "PLTR": "Palantir Technologies Inc."
       },
       "fact_phrases": [
-        "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $803M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $803M of open-market buys and $6.8B of open-market sells.",
-        "Officers and directors sold $6.8B and bought $803M of their own companies' stock on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors sold $6.8B and bought $803M of their own companies' stock on the open market.",
-        "Over 30 days in our feed, 594 companies had open-market buys by officers and directors and 814 had open-market sells.",
-        "814 companies had open-market sells by officers and directors and 594 had open-market buys over 30 days in our feed.",
+        "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells.",
+        "Officers and directors sold $6.8B and bought $858M of their own companies' stock on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $6.8B and bought $858M of their own companies' stock on the open market.",
+        "Over 30 days in our feed, 596 companies had open-market buys by officers and directors and 816 had open-market sells.",
+        "816 companies had open-market sells by officers and directors and 596 had open-market buys over 30 days in our feed.",
         "Officers and directors of $ANT sold $356M on the open market over 30 days in our feed (2 insiders).",
         "2 insiders at $ANT sold $356M on the open market over 30 days in our feed (officers and directors).",
         "Over 30 days in our feed, officers and directors of $ANT sold $356M on the open market (2 insiders).",
@@ -1804,70 +1805,70 @@
           "id": "insiderflo-eeeffc.a",
           "fact": "insiderflo-eeeffc",
           "variant": "a",
-          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $8.4.",
+          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $7.9.",
           "claim": true
         },
         {
           "id": "insiderflo-eeeffc.h1",
           "fact": "insiderflo-eeeffc",
           "variant": "h1",
-          "text": "Officers and directors sold $8.4 for every $1 they bought on the open market over 30 days in our feed.",
+          "text": "Officers and directors sold $7.9 for every $1 they bought on the open market over 30 days in our feed.",
           "claim": true
         },
         {
           "id": "insiderflo-eeeffc.h2",
           "fact": "insiderflo-eeeffc",
           "variant": "h2",
-          "text": "Over 30 days in our feed, officers and directors sold $8.4 on the open market for every $1 they bought.",
+          "text": "Over 30 days in our feed, officers and directors sold $7.9 on the open market for every $1 they bought.",
           "claim": true
         },
         {
           "id": "insiderflo-de8c5a.a",
           "fact": "insiderflo-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "insiderflo-de8c5a.h1",
           "fact": "insiderflo-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $803M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
           "claim": false
         },
         {
           "id": "insiderflo-de8c5a.t",
           "fact": "insiderflo-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $803M of open-market buys and $6.8B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells.",
           "claim": false
         },
         {
           "id": "insiderflo-cc7b17.a",
           "fact": "insiderflo-cc7b17",
           "variant": "a",
-          "text": "Officers and directors sold $6.8B and bought $803M of their own companies' stock on the open market over 30 days in our feed.",
+          "text": "Officers and directors sold $6.8B and bought $858M of their own companies' stock on the open market over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "insiderflo-cc7b17.t",
           "fact": "insiderflo-cc7b17",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors sold $6.8B and bought $803M of their own companies' stock on the open market.",
+          "text": "Over 30 days in our feed, officers and directors sold $6.8B and bought $858M of their own companies' stock on the open market.",
           "claim": false
         },
         {
           "id": "insiderflo-ca45c6.a",
           "fact": "insiderflo-ca45c6",
           "variant": "a",
-          "text": "Over 30 days in our feed, 594 companies had open-market buys by officers and directors and 814 had open-market sells.",
+          "text": "Over 30 days in our feed, 596 companies had open-market buys by officers and directors and 816 had open-market sells.",
           "claim": false
         },
         {
           "id": "insiderflo-ca45c6.h1",
           "fact": "insiderflo-ca45c6",
           "variant": "h1",
-          "text": "814 companies had open-market sells by officers and directors and 594 had open-market buys over 30 days in our feed.",
+          "text": "816 companies had open-market sells by officers and directors and 596 had open-market buys over 30 days in our feed.",
           "claim": false
         },
         {
@@ -1950,8 +1951,8 @@
       ],
       "moves": {
         "numbers": {
-          "$803M": "+",
-          "$802.7M": "+",
+          "$858M": "+",
+          "$857.7M": "+",
           "$6.8B": "+",
           "$7B": "+",
           "$356M": "+",
@@ -1978,7 +1979,7 @@
           ],
           [
             "$",
-            8.4,
+            7.9,
             1,
             1.0,
             0
@@ -2085,22 +2086,22 @@
         }
       ],
       "rank": 10.0,
-      "rank_why": "congress_trade 2; mega cap $3261.58B +4; known name Josh Gottheimer (fame) +2; magnitude (top $100K, buy +1) +2; filed 2026-12-15 (age 4) +0",
+      "rank_why": "congress_trade 2; mega cap $3357.75B +4; known name Josh Gottheimer (fame) +2; magnitude (top $100K, buy +1) +2; filed 2026-12-15 (age 4) +0",
       "pillar": "P3",
-      "market_cap_usd": 3261584521475.765,
+      "market_cap_usd": 3357753737216.0,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
       "context_numbers": [
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "$3.26T",
-        "$3.3T",
-        "+2.95%",
-        "2.95%",
-        "+2.9%",
-        "2.9%",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$3.36T",
+        "$3.4T",
+        "+1.46%",
+        "1.46%",
+        "+1.5%",
+        "1.5%",
         "163",
         "232",
         "28",
@@ -2126,11 +2127,11 @@
         "MSFT": "Microsoft Corporation"
       },
       "context": {
-        "market_cap": "$3.26T",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$3.36T",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "+2.95%",
-          "session": "2026-12-18"
+          "pct": "+1.46%",
+          "session": "2026-12-21"
         },
         "congress_30d": {
           "buys": 163,
@@ -2157,12 +2158,12 @@
         "A purchase of $MSFT (owner: joint), $50K–$100K, was disclosed by Josh Gottheimer.",
         "Josh Gottheimer's $MSFT purchase was traded Nov 11 and disclosed on Dec 15.",
         "Traded Nov 11, Josh Gottheimer's $MSFT purchase was disclosed on Dec 15.",
-        "$MSFT had a market value of $3.26T at the Dec 18 close.",
-        "$MSFT's market value at the Dec 18 close was $3.26T.",
-        "At the Dec 18 close, $MSFT had a market value of $3.26T.",
-        "$MSFT moved +2.95% on Friday, Dec 18.",
-        "$MSFT's move on Friday, Dec 18: +2.95%.",
-        "On Friday, Dec 18, $MSFT moved +2.95%.",
+        "$MSFT had a market value of $3.36T at the Dec 21 close.",
+        "$MSFT's market value at the Dec 21 close was $3.36T.",
+        "At the Dec 21 close, $MSFT had a market value of $3.36T.",
+        "$MSFT moved +1.46% on Monday, Dec 21.",
+        "$MSFT's move on Monday, Dec 21: +1.46%.",
+        "On Monday, Dec 21, $MSFT moved +1.46%.",
         "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
         "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
         "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells.",
@@ -2216,42 +2217,42 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$MSFT had a market value of $3.26T at the Dec 18 close.",
+          "text": "$MSFT had a market value of $3.36T at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$MSFT's market value at the Dec 18 close was $3.26T.",
+          "text": "$MSFT's market value at the Dec 21 close was $3.36T.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $MSFT had a market value of $3.26T.",
+          "text": "At the Dec 21 close, $MSFT had a market value of $3.36T.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$MSFT moved +2.95% on Friday, Dec 18.",
+          "text": "$MSFT moved +1.46% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$MSFT's move on Friday, Dec 18: +2.95%.",
+          "text": "$MSFT's move on Monday, Dec 21: +1.46%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $MSFT moved +2.95%.",
+          "text": "On Monday, Dec 21, $MSFT moved +1.46%.",
           "claim": false
         },
         {
@@ -2292,8 +2293,8 @@
       ],
       "moves": {
         "numbers": {
-          "2.95%": "+",
-          "2.9%": "+"
+          "1.46%": "+",
+          "1.5%": "+"
         },
         "subjects": {
           "MSFT": "up"
@@ -2303,14 +2304,14 @@
         "MSFT": [
           [
             "%",
-            2.95,
+            1.46,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.26,
+            3.36,
             2,
             1000000000000.0,
             0
@@ -2358,7 +2359,7 @@
       "rows": 1,
       "figure_slug": "buckley-peter-j-2040319",
       "amount_top_usd": 5338542.99,
-      "market_cap_usd": 56717570806.33905,
+      "market_cap_usd": 57096752314.192825,
       "famous_person": null,
       "row_amounts": [
         "$5.34M"
@@ -2371,25 +2372,25 @@
         }
       ],
       "rank": 9.23,
-      "rank_why": "form4_buy 2; large cap $56.72B +2.5; magnitude (top $5.34M) +2.73; filed 2026-12-21 (age 0) +2",
+      "rank_why": "form4_buy 2; large cap $57.1B +2.5; magnitude (top $5.34M) +2.73; filed 2026-12-21 (age 0) +2",
       "pillar": "P3",
       "market_cap_feed_usd": 56231952384.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "$56.7B",
-        "+0.67%",
-        "0.67%",
-        "+0.7%",
-        "0.7%",
-        "$803M",
-        "+$803M",
-        "$802.7M",
-        "+$802.7M",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$57.1B",
+        "+1.50%",
+        "1.50%",
+        "+1.5%",
+        "1.5%",
+        "$858M",
+        "+$858M",
+        "$857.7M",
+        "+$857.7M",
         "$6.8B",
         "+$6.8B",
         "$7B",
@@ -2415,10 +2416,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$803M",
-            "+$803M",
-            "$802.7M",
-            "+$802.7M",
+            "$858M",
+            "+$858M",
+            "$857.7M",
+            "+$857.7M",
             "$6.8B",
             "+$6.8B",
             "$7B",
@@ -2432,14 +2433,14 @@
         }
       ],
       "context": {
-        "market_cap": "$56.7B",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$57.1B",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "+0.67%",
-          "session": "2026-12-18"
+          "pct": "+1.50%",
+          "session": "2026-12-21"
         },
         "insiders_30d": {
-          "bought": "$803M",
+          "bought": "$858M",
           "sold": "$6.8B",
           "days": 30
         }
@@ -2463,15 +2464,15 @@
         "On a Form 4 filed Dec 21, Peter J. Buckley (See Remarks at CRH plc) reported an open-market purchase of $CRH totaling $5.34M.",
         "Peter J. Buckley's $CRH purchase was traded Dec 17 and reported on a Form 4 filed Dec 21.",
         "Traded Dec 17, Peter J. Buckley's $CRH purchase was reported on a Form 4 filed Dec 21.",
-        "$CRH had a market value of $56.7B at the Dec 18 close.",
-        "$CRH's market value at the Dec 18 close was $56.7B.",
-        "At the Dec 18 close, $CRH had a market value of $56.7B.",
-        "$CRH moved +0.67% on Friday, Dec 18.",
-        "$CRH's move on Friday, Dec 18: +0.67%.",
-        "On Friday, Dec 18, $CRH moved +0.67%.",
-        "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $803M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $803M of open-market buys and $6.8B of open-market sells."
+        "$CRH had a market value of $57.1B at the Dec 21 close.",
+        "$CRH's market value at the Dec 21 close was $57.1B.",
+        "At the Dec 21 close, $CRH had a market value of $57.1B.",
+        "$CRH moved +1.50% on Monday, Dec 21.",
+        "$CRH's move on Monday, Dec 21: +1.50%.",
+        "On Monday, Dec 21, $CRH moved +1.50%.",
+        "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells."
       ],
       "phrasings": [
         {
@@ -2569,72 +2570,72 @@
           "id": "form4buy-426192.a",
           "fact": "form4buy-426192",
           "variant": "a",
-          "text": "$CRH had a market value of $56.7B at the Dec 18 close.",
+          "text": "$CRH had a market value of $57.1B at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "form4buy-426192.h1",
           "fact": "form4buy-426192",
           "variant": "h1",
-          "text": "$CRH's market value at the Dec 18 close was $56.7B.",
+          "text": "$CRH's market value at the Dec 21 close was $57.1B.",
           "claim": false
         },
         {
           "id": "form4buy-426192.t",
           "fact": "form4buy-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $CRH had a market value of $56.7B.",
+          "text": "At the Dec 21 close, $CRH had a market value of $57.1B.",
           "claim": false
         },
         {
           "id": "form4buy-061727.a",
           "fact": "form4buy-061727",
           "variant": "a",
-          "text": "$CRH moved +0.67% on Friday, Dec 18.",
+          "text": "$CRH moved +1.50% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "form4buy-061727.h1",
           "fact": "form4buy-061727",
           "variant": "h1",
-          "text": "$CRH's move on Friday, Dec 18: +0.67%.",
+          "text": "$CRH's move on Monday, Dec 21: +1.50%.",
           "claim": false
         },
         {
           "id": "form4buy-061727.t",
           "fact": "form4buy-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $CRH moved +0.67%.",
+          "text": "On Monday, Dec 21, $CRH moved +1.50%.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $803M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $803M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $803M of open-market buys and $6.8B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "0.67%": "+",
-          "0.7%": "+",
-          "$803M": "+",
-          "$802.7M": "+",
+          "1.50%": "+",
+          "1.5%": "+",
+          "$858M": "+",
+          "$857.7M": "+",
           "$6.8B": "+",
           "$7B": "+"
         },
@@ -2653,14 +2654,14 @@
           ],
           [
             "%",
-            0.67,
+            1.5,
             2,
             1.0,
             1
           ],
           [
             "$",
-            56.7,
+            57.1,
             1,
             1000000000.0,
             0
@@ -2731,22 +2732,22 @@
         }
       ],
       "rank": 7.98,
-      "rank_why": "congress_trade 2; mega cap $3441.34B +4; magnitude (top $30K, buy +1) +1.48; filed 2026-12-16 (age 3) +0.5",
+      "rank_why": "congress_trade 2; mega cap $3472.93B +4; magnitude (top $30K, buy +1) +1.48; filed 2026-12-16 (age 3) +0.5",
       "pillar": "P3",
-      "market_cap_usd": 3441336367528.6216,
+      "market_cap_usd": 3472931946496.0,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
       "context_numbers": [
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "$3.44T",
-        "$3.4T",
-        "+0.92%",
-        "0.92%",
-        "+0.9%",
-        "0.9%",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$3.47T",
+        "$3.5T",
+        "+2.72%",
+        "2.72%",
+        "+2.7%",
+        "2.7%",
         "163",
         "232",
         "28",
@@ -2769,11 +2770,11 @@
         "GOOGL": "Alphabet Inc."
       },
       "context": {
-        "market_cap": "$3.44T",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$3.47T",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "+0.92%",
-          "session": "2026-12-18"
+          "pct": "+2.72%",
+          "session": "2026-12-21"
         },
         "congress_30d": {
           "buys": 163,
@@ -2794,12 +2795,12 @@
         "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by Grace Meng.",
         "Grace Meng's $GOOGL purchases were traded Nov 20 and disclosed on Dec 16.",
         "Traded Nov 20, Grace Meng's $GOOGL purchases were disclosed on Dec 16.",
-        "$GOOGL had a market value of $3.44T at the Dec 18 close.",
-        "$GOOGL's market value at the Dec 18 close was $3.44T.",
-        "At the Dec 18 close, $GOOGL had a market value of $3.44T.",
-        "$GOOGL moved +0.92% on Friday, Dec 18.",
-        "$GOOGL's move on Friday, Dec 18: +0.92%.",
-        "On Friday, Dec 18, $GOOGL moved +0.92%.",
+        "$GOOGL had a market value of $3.47T at the Dec 21 close.",
+        "$GOOGL's market value at the Dec 21 close was $3.47T.",
+        "At the Dec 21 close, $GOOGL had a market value of $3.47T.",
+        "$GOOGL moved +2.72% on Monday, Dec 21.",
+        "$GOOGL's move on Monday, Dec 21: +2.72%.",
+        "On Monday, Dec 21, $GOOGL moved +2.72%.",
         "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
         "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
         "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells."
@@ -2851,42 +2852,42 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$GOOGL had a market value of $3.44T at the Dec 18 close.",
+          "text": "$GOOGL had a market value of $3.47T at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$GOOGL's market value at the Dec 18 close was $3.44T.",
+          "text": "$GOOGL's market value at the Dec 21 close was $3.47T.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $GOOGL had a market value of $3.44T.",
+          "text": "At the Dec 21 close, $GOOGL had a market value of $3.47T.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$GOOGL moved +0.92% on Friday, Dec 18.",
+          "text": "$GOOGL moved +2.72% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$GOOGL's move on Friday, Dec 18: +0.92%.",
+          "text": "$GOOGL's move on Monday, Dec 21: +2.72%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $GOOGL moved +0.92%.",
+          "text": "On Monday, Dec 21, $GOOGL moved +2.72%.",
           "claim": false
         },
         {
@@ -2913,8 +2914,8 @@
       ],
       "moves": {
         "numbers": {
-          "0.92%": "+",
-          "0.9%": "+"
+          "2.72%": "+",
+          "2.7%": "+"
         },
         "subjects": {
           "GOOGL": "up"
@@ -2924,14 +2925,14 @@
         "GOOGL": [
           [
             "%",
-            0.92,
+            2.72,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.44,
+            3.47,
             2,
             1000000000000.0,
             0
@@ -2943,261 +2944,262 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-21-congress-trade-SPCX-bf9860",
-      "type": "congress_trade",
-      "ticker": "SPCX",
+      "item_id": "2026-12-21-form4-buy-KNOP-0252d3",
+      "type": "form4_buy",
+      "ticker": "KNOP",
       "tickers": [
-        "SPCX"
+        "KNOP"
       ],
-      "name": "William R. Timmons IV",
-      "office": "U.S. Representative (R-SC)",
-      "amount_text": "$50K–$100K",
+      "name": "Trygve Seglem",
+      "office": "Director at KNOT Offshore Partners LP",
+      "amount_text": "$50.46M",
       "traded": [
-        "2026-11-17"
+        "2026-12-21"
       ],
-      "filed": "2026-12-15",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/william-r-timmons-iv?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-congress-trade-SPCX-bf9860#trades",
+      "filed": "2026-12-21",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/seglem-trygve-1681573?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-form4-buy-KNOP-0252d3#trades",
       "allowed_numbers": [
-        "$50K–$100K",
-        "$50K",
-        "$100K",
-        "$50,001–$100,000",
-        "$50,001",
-        "$100,000",
-        "2026-12-15",
-        "Dec 15, 2026",
-        "Dec 15",
-        "2026-11-17",
-        "Nov 17, 2026",
-        "Nov 17"
+        "$50.46M",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of SPCX (Space Exploration Technologies Corp.), $50K–$100K, traded 2026-11-17; filed 2026-12-15.",
-      "dedupe_key": "ptr:20038054:SPCX:sell",
+      "facts_text": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of KNOP totaling $50.46M on a Form 4 filed 2026-12-21, traded 2026-12-21.",
+      "dedupe_key": "form4:0001104659-26-139650:KNOP",
       "claim_phrases": [],
-      "company": "Space Exploration Technologies Corp.",
-      "side": "sell",
-      "owner": [
-        "self"
-      ],
-      "figure_slug": "william-r-timmons-iv",
-      "amount_exact_text": "$50,001–$100,000",
+      "company": "KNOT Offshore Partners LP",
+      "side": "buy",
+      "accession": "0001104659-26-139650",
       "rows": 1,
-      "amount_top_usd": 100000.0,
+      "figure_slug": "seglem-trygve-1681573",
+      "amount_top_usd": 50455300.0,
+      "market_cap_usd": 345530240.0,
+      "famous_person": null,
+      "row_amounts": [
+        "$50.46M"
+      ],
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/william-r-timmons-iv/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/seglem-trygve-1681573/opengraph-image",
           "kind": "image",
-          "alt": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of SPCX (Space Exploration Technologies Corp.), $50K–$100K, traded 2026-11-17; filed 2026-12-15."
+          "alt": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of KNOP totaling $50.46M on a Form 4 filed 2026-12-21, traded 2026-12-21."
         }
       ],
       "rank": 7.0,
-      "rank_why": "congress_trade 2; mega cap $2069.89B +4; magnitude (top $100K) +1; filed 2026-12-15 (age 4) +0",
+      "rank_why": "form4_buy 2; small cap $345.53M +0; magnitude (top $50.46M) +3; filed 2026-12-21 (age 0) +2",
       "pillar": "P3",
-      "market_cap_usd": 2069890029986.111,
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
+      "cap_tier": "small",
+      "in_500": false,
       "context_numbers": [
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "$2.07T",
-        "$2.1T",
-        "+1.04%",
-        "1.04%",
-        "+1.0%",
-        "1.0%",
-        "163",
-        "232",
-        "28",
+        "$346M",
+        "$858M",
+        "+$858M",
+        "$857.7M",
+        "+$857.7M",
+        "$6.8B",
+        "+$6.8B",
+        "$7B",
+        "+$7B",
         "30"
       ],
-      "context_tickers": [],
+      "context_tickers": [
+        "CRH"
+      ],
       "trigger": null,
       "card": null,
       "claims": [],
       "headline": {
         "tickers": [
-          "SPCX"
+          "KNOP"
         ],
         "numbers": []
       },
-      "ticker_sectors": {
-        "SPCX": "Industrials"
-      },
-      "ticker_names": {
-        "SPCX": "Space Exploration Technologies Corp."
-      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$858M",
+            "+$858M",
+            "$857.7M",
+            "+$857.7M",
+            "$6.8B",
+            "+$6.8B",
+            "$7B",
+            "+$7B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
       "context": {
-        "market_cap": "$2.07T",
-        "market_cap_session": "2026-12-18",
-        "last_session_move": {
-          "pct": "+1.04%",
-          "session": "2026-12-18"
-        },
-        "congress_30d": {
-          "buys": 163,
-          "sells": 232,
-          "members": 28,
+        "market_cap": "$346M",
+        "insiders_30d": {
+          "bought": "$858M",
+          "sold": "$6.8B",
           "days": 30
         }
       },
       "angles": [
-        "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
-        "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
-        "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K."
+        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+        "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21."
       ],
       "fact_phrases": [
-        "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
-        "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
-        "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K.",
-        "A sale of $SPCX, $50K–$100K, was disclosed by William R. Timmons IV.",
-        "William R. Timmons IV's $SPCX sale was traded Nov 17 and disclosed on Dec 15.",
-        "Traded Nov 17, William R. Timmons IV's $SPCX sale was disclosed on Dec 15.",
-        "$SPCX had a market value of $2.07T at the Dec 18 close.",
-        "$SPCX's market value at the Dec 18 close was $2.07T.",
-        "At the Dec 18 close, $SPCX had a market value of $2.07T.",
-        "$SPCX moved +1.04% on Friday, Dec 18.",
-        "$SPCX's move on Friday, Dec 18: +1.04%.",
-        "On Friday, Dec 18, $SPCX moved +1.04%.",
-        "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells."
+        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+        "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21.",
+        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market.",
+        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market.",
+        "On the open market, KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP.",
+        "Trygve Seglem bought $50.46M of $KNOP on the open market.",
+        "On the open market, Trygve Seglem bought $50.46M of $KNOP.",
+        "Trygve Seglem made an open-market purchase of $KNOP: $50.46M.",
+        "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M on a Form 4 filed Dec 21.",
+        "On a Form 4 filed Dec 21, Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M.",
+        "Trygve Seglem's $KNOP purchase was traded Dec 21 and reported on a Form 4 filed Dec 21.",
+        "Traded Dec 21, Trygve Seglem's $KNOP purchase was reported on a Form 4 filed Dec 21.",
+        "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells."
       ],
       "phrasings": [
         {
-          "id": "congresstr-fca6ef.a",
-          "fact": "congresstr-fca6ef",
+          "id": "form4buy-3a6ae8.a",
+          "fact": "form4buy-3a6ae8",
           "variant": "a",
-          "text": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
+          "text": "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
           "claim": false
         },
         {
-          "id": "congresstr-fca6ef.h1",
-          "fact": "congresstr-fca6ef",
+          "id": "form4buy-3a6ae8.h1",
+          "fact": "form4buy-3a6ae8",
           "variant": "h1",
-          "text": "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
+          "text": "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
           "claim": false
         },
         {
-          "id": "congresstr-0486e5.a",
-          "fact": "congresstr-0486e5",
+          "id": "form4buy-3a6ae8.h2",
+          "fact": "form4buy-3a6ae8",
+          "variant": "h2",
+          "text": "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.a",
+          "fact": "form4buy-736a9f",
           "variant": "a",
-          "text": "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K.",
+          "text": "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market.",
           "claim": false
         },
         {
-          "id": "congresstr-0486e5.h1",
-          "fact": "congresstr-0486e5",
+          "id": "form4buy-736a9f.h1",
+          "fact": "form4buy-736a9f",
           "variant": "h1",
-          "text": "A sale of $SPCX, $50K–$100K, was disclosed by William R. Timmons IV.",
+          "text": "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market.",
           "claim": false
         },
         {
-          "id": "congresstr-190851.a",
-          "fact": "congresstr-190851",
+          "id": "form4buy-736a9f.h2",
+          "fact": "form4buy-736a9f",
+          "variant": "h2",
+          "text": "On the open market, KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
           "variant": "a",
-          "text": "William R. Timmons IV's $SPCX sale was traded Nov 17 and disclosed on Dec 15.",
+          "text": "Trygve Seglem bought $50.46M of $KNOP on the open market.",
           "claim": false
         },
         {
-          "id": "congresstr-190851.h1",
-          "fact": "congresstr-190851",
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
           "variant": "h1",
-          "text": "Traded Nov 17, William R. Timmons IV's $SPCX sale was disclosed on Dec 15.",
+          "text": "On the open market, Trygve Seglem bought $50.46M of $KNOP.",
           "claim": false
         },
         {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "Trygve Seglem made an open-market purchase of $KNOP: $50.46M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-39fdef.a",
+          "fact": "form4buy-39fdef",
           "variant": "a",
-          "text": "$SPCX had a market value of $2.07T at the Dec 18 close.",
+          "text": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M on a Form 4 filed Dec 21.",
           "claim": false
         },
         {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
+          "id": "form4buy-39fdef.h1",
+          "fact": "form4buy-39fdef",
           "variant": "h1",
-          "text": "$SPCX's market value at the Dec 18 close was $2.07T.",
+          "text": "On a Form 4 filed Dec 21, Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M.",
           "claim": false
         },
         {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "Trygve Seglem's $KNOP purchase was traded Dec 21 and reported on a Form 4 filed Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 21, Trygve Seglem's $KNOP purchase was reported on a Form 4 filed Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $858M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $858M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "At the Dec 18 close, $SPCX had a market value of $2.07T.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.a",
-          "fact": "congresstr-061727",
-          "variant": "a",
-          "text": "$SPCX moved +1.04% on Friday, Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.h1",
-          "fact": "congresstr-061727",
-          "variant": "h1",
-          "text": "$SPCX's move on Friday, Dec 18: +1.04%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-061727.t",
-          "fact": "congresstr-061727",
-          "variant": "t",
-          "text": "On Friday, Dec 18, $SPCX moved +1.04%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $858M of open-market buys and $6.8B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "1.04%": "+",
-          "1.0%": "+"
+          "$858M": "+",
+          "$857.7M": "+",
+          "$6.8B": "+",
+          "$7B": "+"
         },
-        "subjects": {
-          "SPCX": "up"
-        }
+        "subjects": {}
       },
       "subject_numbers": {
-        "SPCX": [
-          [
-            "%",
-            1.04,
-            2,
-            1.0,
-            1
-          ],
+        "KNOP": [
           [
             "$",
-            2.07,
-            2,
-            1000000000000.0,
+            346.0,
+            0,
+            1000000.0,
             0
           ]
         ]
@@ -3309,21 +3311,21 @@
         }
       ],
       "rank": 6.0,
-      "rank_why": "chart_pattern 1; large cap $148.25B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-21 (age 0) +2",
+      "rank_why": "chart_pattern 1; large cap $147B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-21 (age 0) +2",
       "pillar": "PX",
-      "market_cap_usd": 148253198308.2063,
+      "market_cap_usd": 146999230464.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "$148.3B",
-        "−0.85%",
-        "0.85%",
-        "−0.8%",
-        "0.8%"
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$147.0B",
+        "+1.24%",
+        "1.24%",
+        "+1.2%",
+        "1.2%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3342,11 +3344,11 @@
         "PFE": "Pfizer Inc."
       },
       "context": {
-        "market_cap": "$148.3B",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$147.0B",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "−0.85%",
-          "session": "2026-12-18"
+          "pct": "+1.24%",
+          "session": "2026-12-21"
         }
       },
       "angles": [
@@ -3361,12 +3363,12 @@
         "From Sep 3 to Dec 8, $PFE formed the head and shoulders pattern.",
         "$PFE closed at $26.59 on Dec 15, below the $27.39 neckline.",
         "On Dec 15, $PFE closed at $26.59, below the $27.39 neckline.",
-        "$PFE had a market value of $148.3B at the Dec 18 close.",
-        "$PFE's market value at the Dec 18 close was $148.3B.",
-        "At the Dec 18 close, $PFE had a market value of $148.3B.",
-        "$PFE moved −0.85% on Friday, Dec 18.",
-        "$PFE's move on Friday, Dec 18: −0.85%.",
-        "On Friday, Dec 18, $PFE moved −0.85%."
+        "$PFE had a market value of $147.0B at the Dec 21 close.",
+        "$PFE's market value at the Dec 21 close was $147.0B.",
+        "At the Dec 21 close, $PFE had a market value of $147.0B.",
+        "$PFE moved +1.24% on Monday, Dec 21.",
+        "$PFE's move on Monday, Dec 21: +1.24%.",
+        "On Monday, Dec 21, $PFE moved +1.24%."
       ],
       "phrasings": [
         {
@@ -3415,66 +3417,66 @@
           "id": "chartpatte-426192.a",
           "fact": "chartpatte-426192",
           "variant": "a",
-          "text": "$PFE had a market value of $148.3B at the Dec 18 close.",
+          "text": "$PFE had a market value of $147.0B at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.h1",
           "fact": "chartpatte-426192",
           "variant": "h1",
-          "text": "$PFE's market value at the Dec 18 close was $148.3B.",
+          "text": "$PFE's market value at the Dec 21 close was $147.0B.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.t",
           "fact": "chartpatte-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $PFE had a market value of $148.3B.",
+          "text": "At the Dec 21 close, $PFE had a market value of $147.0B.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.a",
           "fact": "chartpatte-061727",
           "variant": "a",
-          "text": "$PFE moved −0.85% on Friday, Dec 18.",
+          "text": "$PFE moved +1.24% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.h1",
           "fact": "chartpatte-061727",
           "variant": "h1",
-          "text": "$PFE's move on Friday, Dec 18: −0.85%.",
+          "text": "$PFE's move on Monday, Dec 21: +1.24%.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.t",
           "fact": "chartpatte-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $PFE moved −0.85%.",
+          "text": "On Monday, Dec 21, $PFE moved +1.24%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "0.85%": "-",
-          "0.8%": "-"
+          "1.24%": "+",
+          "1.2%": "+"
         },
         "subjects": {
-          "PFE": "down"
+          "PFE": "up"
         }
       },
       "subject_numbers": {
         "PFE": [
           [
             "%",
-            0.85,
+            1.24,
             2,
             1.0,
-            -1
+            1
           ],
           [
             "$",
-            148.3,
+            147.0,
             1,
             1000000000.0,
             0
@@ -3617,2258 +3619,268 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-21-sector-rotation-LIST-3cb585",
-      "type": "sector_rotation",
-      "ticker": null,
+      "item_id": "2026-12-21-congress-trade-SPCX-bf9860",
+      "type": "congress_trade",
+      "ticker": "SPCX",
       "tickers": [
-        "NVDA",
-        "GOOGL",
-        "LIN",
-        "LLY"
+        "SPCX"
       ],
-      "name": null,
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": null,
-      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-sector-rotation-LIST-3cb585#map",
+      "name": "William R. Timmons IV",
+      "office": "U.S. Representative (R-SC)",
+      "amount_text": "$50K–$100K",
+      "traded": [
+        "2026-11-17"
+      ],
+      "filed": "2026-12-15",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/william-r-timmons-iv?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-congress-trade-SPCX-bf9860#trades",
       "allowed_numbers": [
-        "+3.46%",
-        "3.46%",
-        "+3.5%",
-        "3.5%",
-        "500",
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "8.8",
-        "+6.93%",
-        "6.93%",
-        "+6.9%",
-        "6.9%",
-        "+3.87%",
-        "3.87%",
-        "+3.9%",
-        "3.9%",
-        "−1.86%",
-        "1.86%",
-        "−1.9%",
-        "1.9%",
-        "−1.79%",
-        "1.79%",
-        "−1.8%",
-        "1.8%",
-        "+10.73%",
-        "10.73%",
-        "+10.7%",
-        "10.7%",
-        "+5.07%",
-        "5.07%",
-        "+5.1%",
-        "5.1%",
-        "−2.06%",
-        "2.06%",
-        "−2.1%",
-        "2.1%",
-        "−4.35%",
-        "4.35%",
-        "−4.4%",
-        "4.4%",
-        "+35.33%",
-        "35.33%",
-        "+35.3%",
-        "35.3%",
-        "+25.96%",
-        "25.96%",
-        "+26.0%",
-        "26.0%",
-        "−5.32%",
-        "5.32%",
-        "−5.3%",
-        "5.3%",
-        "−7.30%",
-        "7.30%",
-        "−7.3%",
-        "7.3%",
-        "5",
-        "2026-12-11",
-        "Dec 11, 2026",
-        "Dec 11",
-        "381"
+        "$50K–$100K",
+        "$50K",
+        "$100K",
+        "$50,001–$100,000",
+        "$50,001",
+        "$100,000",
+        "2026-12-15",
+        "Dec 15, 2026",
+        "Dec 15",
+        "2026-11-17",
+        "Nov 17, 2026",
+        "Nov 17"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Last week: the 500 largest US-listed stocks moved +3.5% (5 sessions to Dec 18). Up: Tech +6.9%, Communication Services +3.9%. Down: Materials −1.9%, Healthcare −1.8%. Best minus worst: 8.8 points. Best stock in each up sector: $CBRS +35.33% (Tech), $NBIS +25.96% (Communication Services). Worst stock in each down sector: $GFI −5.32% (Materials), $PFE −7.30% (Healthcare). By market value, the biggest names moving with their sector: $NVDA +10.73% (Tech), $GOOGL +5.07% (Communication Services), $LIN −2.06% (Materials), $LLY −4.35% (Healthcare).",
-      "dedupe_key": "sector_rotation:2026-12-18:week",
-      "claim_phrases": [
-        "Tech was the best sector last week (+6.9%).",
-        "Last week, Tech was the best sector (+6.9%).",
-        "Tech was the best sector last week, a move of +6.9%.",
-        "Communication Services was the second-best sector last week (+3.9%).",
-        "Last week, Communication Services was the second-best sector (+3.9%).",
-        "Communication Services was the second-best sector last week, a move of +3.9%.",
-        "The best sectors last week, in order: Tech (+6.9%), Communication Services (+3.9%).",
-        "Last week, the best sectors, in order: Tech (+6.9%), Communication Services (+3.9%).",
-        "Tech (+6.9%) and Communication Services (+3.9%) were the best sectors last week, in that order.",
-        "Materials was the worst sector last week (−1.9%).",
-        "Last week, Materials was the worst sector (−1.9%).",
-        "Materials was the worst sector last week, a move of −1.9%.",
-        "Healthcare was the second-worst sector last week (−1.8%).",
-        "Last week, Healthcare was the second-worst sector (−1.8%).",
-        "Healthcare was the second-worst sector last week, a move of −1.8%.",
-        "The worst sectors last week, in order: Materials (−1.9%), Healthcare (−1.8%).",
-        "Last week, the worst sectors, in order: Materials (−1.9%), Healthcare (−1.8%).",
-        "Materials (−1.9%) and Healthcare (−1.8%) were the worst sectors last week, in that order.",
-        "$CBRS was the best Tech stock among the 500 largest US-listed companies last week (+35.33%).",
-        "Last week, $CBRS was the best Tech stock among the 500 largest US-listed companies (+35.33%).",
-        "The best Tech stock among the 500 largest US-listed companies last week (+35.33%): $CBRS.",
-        "$CBRS led Tech among the 500 largest US-listed companies last week (+35.33%).",
-        "Last week, $CBRS led Tech among the 500 largest US-listed companies (+35.33%).",
-        "$CBRS led Tech among the 500 largest US-listed companies last week, a move of +35.33%.",
-        "$NBIS was the best Communication Services stock among the 500 largest US-listed companies last week (+25.96%).",
-        "Last week, $NBIS was the best Communication Services stock among the 500 largest US-listed companies (+25.96%).",
-        "The best Communication Services stock among the 500 largest US-listed companies last week (+25.96%): $NBIS.",
-        "$NBIS led Communication Services among the 500 largest US-listed companies last week (+25.96%).",
-        "Last week, $NBIS led Communication Services among the 500 largest US-listed companies (+25.96%).",
-        "$NBIS led Communication Services among the 500 largest US-listed companies last week, a move of +25.96%.",
-        "$GFI was the worst Materials stock among the 500 largest US-listed companies last week (−5.32%).",
-        "Last week, $GFI was the worst Materials stock among the 500 largest US-listed companies (−5.32%).",
-        "The worst Materials stock among the 500 largest US-listed companies last week (−5.32%): $GFI.",
-        "$PFE was the worst Healthcare stock among the 500 largest US-listed companies last week (−7.30%).",
-        "Last week, $PFE was the worst Healthcare stock among the 500 largest US-listed companies (−7.30%).",
-        "The worst Healthcare stock among the 500 largest US-listed companies last week (−7.30%): $PFE.",
-        "By market value, $NVDA was the biggest Tech name moving with its sector last week (+10.73%).",
-        "$NVDA was the biggest Tech name by market value moving with its sector last week (+10.73%).",
-        "Last week, $NVDA was the biggest Tech name moving with its sector, by market value (+10.73%).",
-        "By market value, $GOOGL was the biggest Communication Services name moving with its sector last week (+5.07%).",
-        "$GOOGL was the biggest Communication Services name by market value moving with its sector last week (+5.07%).",
-        "Last week, $GOOGL was the biggest Communication Services name moving with its sector, by market value (+5.07%).",
-        "By market value, $LIN was the biggest Materials name moving with its sector last week (−2.06%).",
-        "$LIN was the biggest Materials name by market value moving with its sector last week (−2.06%).",
-        "Last week, $LIN was the biggest Materials name moving with its sector, by market value (−2.06%).",
-        "By market value, $LLY was the biggest Healthcare name moving with its sector last week (−4.35%).",
-        "$LLY was the biggest Healthcare name by market value moving with its sector last week (−4.35%).",
-        "Last week, $LLY was the biggest Healthcare name moving with its sector, by market value (−4.35%)."
-      ],
-      "pillar": "P6",
-      "session_date": "2026-12-18",
-      "window": "week",
-      "when": "last week",
-      "context_tickers": [
-        "CBRS",
-        "NBIS",
-        "GFI",
-        "PFE"
-      ],
-      "all_500": 3.4596098988475954,
-      "best": [
-        {
-          "sector": "Technology",
-          "pct": 6.927320142791257
-        },
-        {
-          "sector": "Communication Services",
-          "pct": 3.87443182760761
-        }
-      ],
-      "worst": [
-        {
-          "sector": "Basic Materials",
-          "pct": -1.8555222329419283
-        },
-        {
-          "sector": "Healthcare",
-          "pct": -1.7945780917259715
-        }
-      ],
-      "spread_pp": 8.78,
-      "sector_movers": {
-        "Technology": {
-          "ticker": "NVDA",
-          "pct": 10.734729083352935,
-          "pct_text": "+10.73%"
-        },
-        "Communication Services": {
-          "ticker": "GOOGL",
-          "pct": 5.073461037753391,
-          "pct_text": "+5.07%"
-        },
-        "Basic Materials": {
-          "ticker": "LIN",
-          "pct": -2.0631837640716744,
-          "pct_text": "−2.06%"
-        },
-        "Healthcare": {
-          "ticker": "LLY",
-          "pct": -4.353897851417587,
-          "pct_text": "−4.35%"
-        }
-      },
-      "sector_leaders": {
-        "Technology": {
-          "ticker": "CBRS",
-          "name": "Cerebras Systems Inc.",
-          "pct": 35.33377646947109,
-          "pct_text": "+35.33%"
-        },
-        "Communication Services": {
-          "ticker": "NBIS",
-          "name": "Nebius Group N.V.",
-          "pct": 25.958002135484627,
-          "pct_text": "+25.96%"
-        },
-        "Basic Materials": {
-          "ticker": "GFI",
-          "name": "Gold Fields Limited",
-          "pct": -5.316919853326352,
-          "pct_text": "−5.32%"
-        },
-        "Healthcare": {
-          "ticker": "PFE",
-          "name": "Pfizer Inc.",
-          "pct": -7.29690869877786,
-          "pct_text": "−7.30%"
-        }
-      },
-      "angles": [
-        "Materials −1.9%, Tech +6.9% last week.",
-        "The 500 largest US-listed stocks moved +3.5% last week.",
-        "The 500 largest US-listed stocks' move last week: +3.5%."
-      ],
-      "claims": [
-        {
-          "words": [
-            "best",
-            "top",
-            "led",
-            "most",
-            "biggest"
-          ],
-          "subjects": [
-            "Technology"
-          ],
-          "kind": "sector",
-          "polarity": "best",
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": null,
-          "says": "Tech was the best sector last week"
-        },
-        {
-          "words": [
-            "worst",
-            "top",
-            "led",
-            "most",
-            "biggest"
-          ],
-          "subjects": [
-            "Basic Materials"
-          ],
-          "kind": "sector",
-          "polarity": "worst",
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "Materials was the worst sector last week"
-        },
-        {
-          "words": [
-            "best",
-            "top",
-            "led",
-            "most",
-            "biggest"
-          ],
-          "subjects": [
-            "Technology",
-            "Communication Services"
-          ],
-          "kind": "sector",
-          "polarity": "best",
-          "rank": "group",
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": null,
-          "says": "best 2 sectors last week, in order: Tech, Communication Services"
-        },
-        {
-          "words": [
-            "worst",
-            "top",
-            "led",
-            "most",
-            "biggest"
-          ],
-          "subjects": [
-            "Basic Materials",
-            "Healthcare"
-          ],
-          "kind": "sector",
-          "polarity": "worst",
-          "rank": "group",
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "worst 2 sectors last week, in order: Materials, Healthcare"
-        },
-        {
-          "words": [
-            "best",
-            "led",
-            "top",
-            "biggest"
-          ],
-          "subjects": [
-            "CBRS"
-          ],
-          "kind": "stock",
-          "polarity": "best",
-          "rank": 1,
-          "within": [
-            "Technology"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": null,
-          "says": "$CBRS was the best stock by % in Tech"
-        },
-        {
-          "words": [
-            "best",
-            "led",
-            "top",
-            "biggest"
-          ],
-          "subjects": [
-            "NBIS"
-          ],
-          "kind": "stock",
-          "polarity": "best",
-          "rank": 1,
-          "within": [
-            "Communication Services"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": null,
-          "says": "$NBIS was the best stock by % in Communication Services"
-        },
-        {
-          "words": [
-            "worst",
-            "led",
-            "top",
-            "biggest"
-          ],
-          "subjects": [
-            "GFI"
-          ],
-          "kind": "stock",
-          "polarity": "worst",
-          "rank": 1,
-          "within": [
-            "Basic Materials"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "$GFI was the worst stock by % in Materials"
-        },
-        {
-          "words": [
-            "worst",
-            "led",
-            "top",
-            "biggest"
-          ],
-          "subjects": [
-            "PFE"
-          ],
-          "kind": "stock",
-          "polarity": "worst",
-          "rank": 1,
-          "within": [
-            "Healthcare"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "pct_change",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "$PFE was the worst stock by % in Healthcare"
-        },
-        {
-          "words": [
-            "biggest",
-            "top"
-          ],
-          "subjects": [
-            "NVDA"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [
-            "Technology"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "market_cap",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": "market (?:value|cap)",
-          "says": "by market value, $NVDA was the biggest Tech name moving with its sector (+10.73%)"
-        },
-        {
-          "words": [
-            "biggest",
-            "top"
-          ],
-          "subjects": [
-            "GOOGL"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [
-            "Communication Services"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "market_cap",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": "market (?:value|cap)",
-          "says": "by market value, $GOOGL was the biggest Communication Services name moving with its sector (+5.07%)"
-        },
-        {
-          "words": [
-            "biggest",
-            "top"
-          ],
-          "subjects": [
-            "LIN"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [
-            "Basic Materials"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "market_cap",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": "market (?:value|cap)",
-          "says": "by market value, $LIN was the biggest Materials name moving with its sector (−2.06%)"
-        },
-        {
-          "words": [
-            "biggest",
-            "top"
-          ],
-          "subjects": [
-            "LLY"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [
-            "Healthcare"
-          ],
-          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
-          "metric": "market_cap",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": "market (?:value|cap)",
-          "says": "by market value, $LLY was the biggest Healthcare name moving with its sector (−4.35%)"
-        }
-      ],
-      "headline": {
-        "tickers": [
-          "NVDA",
-          "LIN"
-        ],
-        "numbers": [
-          "3.5%",
-          "6.9%",
-          "1.9%"
-        ]
-      },
-      "magnitude": 3.0,
-      "trigger": "week: best minus worst 8.8 pp >= 4.0 pp",
-      "context_numbers": [],
-      "banned_words": [
-        "crash",
-        "crashed",
-        "crashing",
-        "bloodbath",
-        "dump",
-        "dumps",
-        "dumped",
-        "dumping",
-        "s&p 500",
-        "s&p",
-        "the index",
-        "plunge",
-        "plunged",
-        "plunging"
-      ],
-      "priced": 381,
-      "total": 500,
-      "card": null,
-      "media": [],
-      "cap_tier": "market",
-      "in_500": null,
-      "ticker_sectors": {
-        "NVDA": "Technology",
-        "GOOGL": "Communication Services",
-        "LIN": "Basic Materials",
-        "LLY": "Healthcare",
-        "CBRS": "Technology",
-        "NBIS": "Communication Services",
-        "GFI": "Basic Materials",
-        "PFE": "Healthcare"
-      },
-      "ticker_names": {
-        "NVDA": "NVIDIA Corporation",
-        "GOOGL": "Alphabet Inc.",
-        "LIN": "Linde plc",
-        "LLY": "Eli Lilly and Company",
-        "CBRS": "Cerebras Systems Inc.",
-        "NBIS": "Nebius Group N.V.",
-        "GFI": "Gold Fields Limited",
-        "PFE": "Pfizer Inc."
-      },
-      "fact_phrases": [
-        "The 500 largest US-listed stocks moved +3.5% last week.",
-        "The 500 largest US-listed stocks' move last week: +3.5%.",
-        "Last week, the 500 largest US-listed stocks moved +3.5%.",
-        "Tech moved +6.9% last week.",
-        "Last week, Tech moved +6.9%.",
-        "Tech rose 6.9% last week.",
-        "Tech stocks rose 6.9% last week.",
-        "Last week, Tech rose 6.9%.",
-        "Communication Services moved +3.9% last week.",
-        "Last week, Communication Services moved +3.9%.",
-        "Communication Services rose 3.9% last week.",
-        "Communication Services stocks rose 3.9% last week.",
-        "Last week, Communication Services rose 3.9%.",
-        "Materials moved −1.9% last week.",
-        "Last week, Materials moved −1.9%.",
-        "Materials fell 1.9% last week.",
-        "Materials stocks fell 1.9% last week.",
-        "Last week, Materials fell 1.9%.",
-        "Healthcare moved −1.8% last week.",
-        "Last week, Healthcare moved −1.8%.",
-        "Healthcare fell 1.8% last week.",
-        "Healthcare stocks fell 1.8% last week.",
-        "Last week, Healthcare fell 1.8%.",
-        "Materials −1.9%, Tech +6.9% last week.",
-        "Tech +6.9%, Materials −1.9% last week.",
-        "Last week, Materials −1.9%, Tech +6.9%.",
-        "Tech and Materials were 8.8 points apart last week.",
-        "Last week, Tech and Materials finished 8.8 points apart.",
-        "Last week, Tech and Materials were 8.8 points apart.",
-        "$NVDA moved +10.73% last week.",
-        "$NVDA's move last week: +10.73%.",
-        "Last week, $NVDA moved +10.73%.",
-        "$NVDA (Tech) moved +10.73% last week.",
-        "Last week, $NVDA (Tech) moved +10.73%.",
-        "$GOOGL moved +5.07% last week.",
-        "$GOOGL's move last week: +5.07%.",
-        "Last week, $GOOGL moved +5.07%.",
-        "$GOOGL (Communication Services) moved +5.07% last week.",
-        "Last week, $GOOGL (Communication Services) moved +5.07%.",
-        "$LIN moved −2.06% last week.",
-        "$LIN's move last week: −2.06%.",
-        "Last week, $LIN moved −2.06%.",
-        "$LIN (Materials) moved −2.06% last week.",
-        "Last week, $LIN (Materials) moved −2.06%.",
-        "$LLY moved −4.35% last week.",
-        "$LLY's move last week: −4.35%.",
-        "Last week, $LLY moved −4.35%.",
-        "$LLY (Healthcare) moved −4.35% last week.",
-        "Last week, $LLY (Healthcare) moved −4.35%.",
-        "$CBRS moved +35.33% last week.",
-        "$CBRS's move last week: +35.33%.",
-        "Last week, $CBRS moved +35.33%.",
-        "$CBRS (Tech) moved +35.33% last week.",
-        "Last week, $CBRS (Tech) moved +35.33%.",
-        "$NBIS moved +25.96% last week.",
-        "$NBIS's move last week: +25.96%.",
-        "Last week, $NBIS moved +25.96%.",
-        "$NBIS (Communication Services) moved +25.96% last week.",
-        "Last week, $NBIS (Communication Services) moved +25.96%.",
-        "$GFI moved −5.32% last week.",
-        "$GFI's move last week: −5.32%.",
-        "Last week, $GFI moved −5.32%.",
-        "$GFI (Materials) moved −5.32% last week.",
-        "Last week, $GFI (Materials) moved −5.32%.",
-        "$PFE moved −7.30% last week.",
-        "$PFE's move last week: −7.30%.",
-        "Last week, $PFE moved −7.30%.",
-        "$PFE (Healthcare) moved −7.30% last week.",
-        "Last week, $PFE (Healthcare) moved −7.30%.",
-        "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
-        "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
-        "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close."
-      ],
-      "phrasings": [
-        {
-          "id": "sectorrota-2bcd1b.a",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "a",
-          "text": "Tech was the best sector last week (+6.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-2bcd1b.t",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "t",
-          "text": "Last week, Tech was the best sector (+6.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-2bcd1b.m",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "m",
-          "text": "Tech was the best sector last week, a move of +6.9%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.a",
-          "fact": "sectorrota-82459c",
-          "variant": "a",
-          "text": "Communication Services was the second-best sector last week (+3.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.t",
-          "fact": "sectorrota-82459c",
-          "variant": "t",
-          "text": "Last week, Communication Services was the second-best sector (+3.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.m",
-          "fact": "sectorrota-82459c",
-          "variant": "m",
-          "text": "Communication Services was the second-best sector last week, a move of +3.9%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.a",
-          "fact": "sectorrota-c5caf0",
-          "variant": "a",
-          "text": "The best sectors last week, in order: Tech (+6.9%), Communication Services (+3.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.t",
-          "fact": "sectorrota-c5caf0",
-          "variant": "t",
-          "text": "Last week, the best sectors, in order: Tech (+6.9%), Communication Services (+3.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.l",
-          "fact": "sectorrota-c5caf0",
-          "variant": "l",
-          "text": "Tech (+6.9%) and Communication Services (+3.9%) were the best sectors last week, in that order.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-2bcd1b.a",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "a",
-          "text": "Materials was the worst sector last week (−1.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-2bcd1b.t",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "t",
-          "text": "Last week, Materials was the worst sector (−1.9%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-2bcd1b.m",
-          "fact": "sectorrota-2bcd1b",
-          "variant": "m",
-          "text": "Materials was the worst sector last week, a move of −1.9%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.a",
-          "fact": "sectorrota-82459c",
-          "variant": "a",
-          "text": "Healthcare was the second-worst sector last week (−1.8%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.t",
-          "fact": "sectorrota-82459c",
-          "variant": "t",
-          "text": "Last week, Healthcare was the second-worst sector (−1.8%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-82459c.m",
-          "fact": "sectorrota-82459c",
-          "variant": "m",
-          "text": "Healthcare was the second-worst sector last week, a move of −1.8%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.a",
-          "fact": "sectorrota-c5caf0",
-          "variant": "a",
-          "text": "The worst sectors last week, in order: Materials (−1.9%), Healthcare (−1.8%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.t",
-          "fact": "sectorrota-c5caf0",
-          "variant": "t",
-          "text": "Last week, the worst sectors, in order: Materials (−1.9%), Healthcare (−1.8%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-c5caf0.l",
-          "fact": "sectorrota-c5caf0",
-          "variant": "l",
-          "text": "Materials (−1.9%) and Healthcare (−1.8%) were the worst sectors last week, in that order.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.a",
-          "fact": "sectorrota-d485ca",
-          "variant": "a",
-          "text": "$CBRS was the best Tech stock among the 500 largest US-listed companies last week (+35.33%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.t",
-          "fact": "sectorrota-d485ca",
-          "variant": "t",
-          "text": "Last week, $CBRS was the best Tech stock among the 500 largest US-listed companies (+35.33%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.o",
-          "fact": "sectorrota-d485ca",
-          "variant": "o",
-          "text": "The best Tech stock among the 500 largest US-listed companies last week (+35.33%): $CBRS.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.a",
-          "fact": "sectorrota-8bd560",
-          "variant": "a",
-          "text": "$CBRS led Tech among the 500 largest US-listed companies last week (+35.33%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.t",
-          "fact": "sectorrota-8bd560",
-          "variant": "t",
-          "text": "Last week, $CBRS led Tech among the 500 largest US-listed companies (+35.33%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.m",
-          "fact": "sectorrota-8bd560",
-          "variant": "m",
-          "text": "$CBRS led Tech among the 500 largest US-listed companies last week, a move of +35.33%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.a",
-          "fact": "sectorrota-d485ca",
-          "variant": "a",
-          "text": "$NBIS was the best Communication Services stock among the 500 largest US-listed companies last week (+25.96%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.t",
-          "fact": "sectorrota-d485ca",
-          "variant": "t",
-          "text": "Last week, $NBIS was the best Communication Services stock among the 500 largest US-listed companies (+25.96%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.o",
-          "fact": "sectorrota-d485ca",
-          "variant": "o",
-          "text": "The best Communication Services stock among the 500 largest US-listed companies last week (+25.96%): $NBIS.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.a",
-          "fact": "sectorrota-8bd560",
-          "variant": "a",
-          "text": "$NBIS led Communication Services among the 500 largest US-listed companies last week (+25.96%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.t",
-          "fact": "sectorrota-8bd560",
-          "variant": "t",
-          "text": "Last week, $NBIS led Communication Services among the 500 largest US-listed companies (+25.96%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-8bd560.m",
-          "fact": "sectorrota-8bd560",
-          "variant": "m",
-          "text": "$NBIS led Communication Services among the 500 largest US-listed companies last week, a move of +25.96%.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.a",
-          "fact": "sectorrota-d485ca",
-          "variant": "a",
-          "text": "$GFI was the worst Materials stock among the 500 largest US-listed companies last week (−5.32%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.t",
-          "fact": "sectorrota-d485ca",
-          "variant": "t",
-          "text": "Last week, $GFI was the worst Materials stock among the 500 largest US-listed companies (−5.32%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.o",
-          "fact": "sectorrota-d485ca",
-          "variant": "o",
-          "text": "The worst Materials stock among the 500 largest US-listed companies last week (−5.32%): $GFI.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.a",
-          "fact": "sectorrota-d485ca",
-          "variant": "a",
-          "text": "$PFE was the worst Healthcare stock among the 500 largest US-listed companies last week (−7.30%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.t",
-          "fact": "sectorrota-d485ca",
-          "variant": "t",
-          "text": "Last week, $PFE was the worst Healthcare stock among the 500 largest US-listed companies (−7.30%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-d485ca.o",
-          "fact": "sectorrota-d485ca",
-          "variant": "o",
-          "text": "The worst Healthcare stock among the 500 largest US-listed companies last week (−7.30%): $PFE.",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.a",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "a",
-          "text": "By market value, $NVDA was the biggest Tech name moving with its sector last week (+10.73%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h1",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h1",
-          "text": "$NVDA was the biggest Tech name by market value moving with its sector last week (+10.73%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h2",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h2",
-          "text": "Last week, $NVDA was the biggest Tech name moving with its sector, by market value (+10.73%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.a",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "a",
-          "text": "By market value, $GOOGL was the biggest Communication Services name moving with its sector last week (+5.07%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h1",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h1",
-          "text": "$GOOGL was the biggest Communication Services name by market value moving with its sector last week (+5.07%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h2",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h2",
-          "text": "Last week, $GOOGL was the biggest Communication Services name moving with its sector, by market value (+5.07%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.a",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "a",
-          "text": "By market value, $LIN was the biggest Materials name moving with its sector last week (−2.06%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h1",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h1",
-          "text": "$LIN was the biggest Materials name by market value moving with its sector last week (−2.06%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h2",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h2",
-          "text": "Last week, $LIN was the biggest Materials name moving with its sector, by market value (−2.06%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.a",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "a",
-          "text": "By market value, $LLY was the biggest Healthcare name moving with its sector last week (−4.35%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h1",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h1",
-          "text": "$LLY was the biggest Healthcare name by market value moving with its sector last week (−4.35%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-0c6b6f.h2",
-          "fact": "sectorrota-0c6b6f",
-          "variant": "h2",
-          "text": "Last week, $LLY was the biggest Healthcare name moving with its sector, by market value (−4.35%).",
-          "claim": true
-        },
-        {
-          "id": "sectorrota-41ae24.a",
-          "fact": "sectorrota-41ae24",
-          "variant": "a",
-          "text": "The 500 largest US-listed stocks moved +3.5% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-41ae24.h1",
-          "fact": "sectorrota-41ae24",
-          "variant": "h1",
-          "text": "The 500 largest US-listed stocks' move last week: +3.5%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-41ae24.t",
-          "fact": "sectorrota-41ae24",
-          "variant": "t",
-          "text": "Last week, the 500 largest US-listed stocks moved +3.5%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.a",
-          "fact": "sectorrota-66368f",
-          "variant": "a",
-          "text": "Tech moved +6.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.t",
-          "fact": "sectorrota-66368f",
-          "variant": "t",
-          "text": "Last week, Tech moved +6.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.a",
-          "fact": "sectorrota-f3f36a",
-          "variant": "a",
-          "text": "Tech rose 6.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.h1",
-          "fact": "sectorrota-f3f36a",
-          "variant": "h1",
-          "text": "Tech stocks rose 6.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.t",
-          "fact": "sectorrota-f3f36a",
-          "variant": "t",
-          "text": "Last week, Tech rose 6.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.a",
-          "fact": "sectorrota-66368f",
-          "variant": "a",
-          "text": "Communication Services moved +3.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.t",
-          "fact": "sectorrota-66368f",
-          "variant": "t",
-          "text": "Last week, Communication Services moved +3.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.a",
-          "fact": "sectorrota-f3f36a",
-          "variant": "a",
-          "text": "Communication Services rose 3.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.h1",
-          "fact": "sectorrota-f3f36a",
-          "variant": "h1",
-          "text": "Communication Services stocks rose 3.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.t",
-          "fact": "sectorrota-f3f36a",
-          "variant": "t",
-          "text": "Last week, Communication Services rose 3.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.a",
-          "fact": "sectorrota-66368f",
-          "variant": "a",
-          "text": "Materials moved −1.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.t",
-          "fact": "sectorrota-66368f",
-          "variant": "t",
-          "text": "Last week, Materials moved −1.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.a",
-          "fact": "sectorrota-f3f36a",
-          "variant": "a",
-          "text": "Materials fell 1.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.h1",
-          "fact": "sectorrota-f3f36a",
-          "variant": "h1",
-          "text": "Materials stocks fell 1.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.t",
-          "fact": "sectorrota-f3f36a",
-          "variant": "t",
-          "text": "Last week, Materials fell 1.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.a",
-          "fact": "sectorrota-66368f",
-          "variant": "a",
-          "text": "Healthcare moved −1.8% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-66368f.t",
-          "fact": "sectorrota-66368f",
-          "variant": "t",
-          "text": "Last week, Healthcare moved −1.8%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.a",
-          "fact": "sectorrota-f3f36a",
-          "variant": "a",
-          "text": "Healthcare fell 1.8% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.h1",
-          "fact": "sectorrota-f3f36a",
-          "variant": "h1",
-          "text": "Healthcare stocks fell 1.8% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-f3f36a.t",
-          "fact": "sectorrota-f3f36a",
-          "variant": "t",
-          "text": "Last week, Healthcare fell 1.8%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-53e9c4.a",
-          "fact": "sectorrota-53e9c4",
-          "variant": "a",
-          "text": "Materials −1.9%, Tech +6.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-53e9c4.h1",
-          "fact": "sectorrota-53e9c4",
-          "variant": "h1",
-          "text": "Tech +6.9%, Materials −1.9% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-53e9c4.t",
-          "fact": "sectorrota-53e9c4",
-          "variant": "t",
-          "text": "Last week, Materials −1.9%, Tech +6.9%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-d9b556.a",
-          "fact": "sectorrota-d9b556",
-          "variant": "a",
-          "text": "Tech and Materials were 8.8 points apart last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-d9b556.h1",
-          "fact": "sectorrota-d9b556",
-          "variant": "h1",
-          "text": "Last week, Tech and Materials finished 8.8 points apart.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-d9b556.t",
-          "fact": "sectorrota-d9b556",
-          "variant": "t",
-          "text": "Last week, Tech and Materials were 8.8 points apart.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$NVDA moved +10.73% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$NVDA's move last week: +10.73%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $NVDA moved +10.73%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$NVDA (Tech) moved +10.73% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $NVDA (Tech) moved +10.73%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$GOOGL moved +5.07% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$GOOGL's move last week: +5.07%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $GOOGL moved +5.07%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$GOOGL (Communication Services) moved +5.07% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $GOOGL (Communication Services) moved +5.07%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$LIN moved −2.06% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$LIN's move last week: −2.06%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $LIN moved −2.06%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$LIN (Materials) moved −2.06% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $LIN (Materials) moved −2.06%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$LLY moved −4.35% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$LLY's move last week: −4.35%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $LLY moved −4.35%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$LLY (Healthcare) moved −4.35% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $LLY (Healthcare) moved −4.35%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$CBRS moved +35.33% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$CBRS's move last week: +35.33%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $CBRS moved +35.33%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$CBRS (Tech) moved +35.33% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $CBRS (Tech) moved +35.33%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$NBIS moved +25.96% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$NBIS's move last week: +25.96%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $NBIS moved +25.96%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$NBIS (Communication Services) moved +25.96% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $NBIS (Communication Services) moved +25.96%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$GFI moved −5.32% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$GFI's move last week: −5.32%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $GFI moved −5.32%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$GFI (Materials) moved −5.32% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $GFI (Materials) moved −5.32%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.a",
-          "fact": "sectorrota-061727",
-          "variant": "a",
-          "text": "$PFE moved −7.30% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.h1",
-          "fact": "sectorrota-061727",
-          "variant": "h1",
-          "text": "$PFE's move last week: −7.30%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-061727.t",
-          "fact": "sectorrota-061727",
-          "variant": "t",
-          "text": "Last week, $PFE moved −7.30%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.a",
-          "fact": "sectorrota-582ce4",
-          "variant": "a",
-          "text": "$PFE (Healthcare) moved −7.30% last week.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-582ce4.t",
-          "fact": "sectorrota-582ce4",
-          "variant": "t",
-          "text": "Last week, $PFE (Healthcare) moved −7.30%.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-fc3644.a",
-          "fact": "sectorrota-fc3644",
-          "variant": "a",
-          "text": "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-fc3644.h1",
-          "fact": "sectorrota-fc3644",
-          "variant": "h1",
-          "text": "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
-          "claim": false
-        },
-        {
-          "id": "sectorrota-fc3644.f",
-          "fact": "sectorrota-fc3644",
-          "variant": "f",
-          "text": "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "3.46%": "+",
-          "3.5%": "+",
-          "6.93%": "+",
-          "6.9%": "+",
-          "3.87%": "+",
-          "3.9%": "+",
-          "1.86%": "-",
-          "1.9%": "-",
-          "1.79%": "-",
-          "1.8%": "-",
-          "10.73%": "+",
-          "10.7%": "+",
-          "5.07%": "+",
-          "5.1%": "+",
-          "2.06%": "-",
-          "2.1%": "-",
-          "4.35%": "-",
-          "4.4%": "-",
-          "35.33%": "+",
-          "35.3%": "+",
-          "25.96%": "+",
-          "26.0%": "+",
-          "5.32%": "-",
-          "5.3%": "-",
-          "7.30%": "-",
-          "7.3%": "-"
-        },
-        "subjects": {
-          "Technology": "up",
-          "Communication Services": "up",
-          "Basic Materials": "down",
-          "Healthcare": "down",
-          "CBRS": "up",
-          "NBIS": "up",
-          "GFI": "down",
-          "PFE": "down",
-          "NVDA": "up",
-          "GOOGL": "up",
-          "LIN": "down",
-          "LLY": "down"
-        }
-      },
-      "subject_numbers": {
-        "#U500": [
-          [
-            "%",
-            3.5,
-            1,
-            1.0,
-            1
-          ]
-        ],
-        "Technology": [
-          [
-            "%",
-            6.9,
-            1,
-            1.0,
-            1
-          ],
-          [
-            "%",
-            35.33,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "Communication Services": [
-          [
-            "%",
-            3.9,
-            1,
-            1.0,
-            1
-          ],
-          [
-            "%",
-            25.96,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "Basic Materials": [
-          [
-            "%",
-            1.9,
-            1,
-            1.0,
-            -1
-          ]
-        ],
-        "Healthcare": [
-          [
-            "%",
-            1.8,
-            1,
-            1.0,
-            -1
-          ]
-        ],
-        "CBRS": [
-          [
-            "%",
-            35.33,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "NBIS": [
-          [
-            "%",
-            25.96,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "GFI": [
-          [
-            "%",
-            5.32,
-            2,
-            1.0,
-            -1
-          ]
-        ],
-        "PFE": [
-          [
-            "%",
-            7.3,
-            2,
-            1.0,
-            -1
-          ]
-        ],
-        "NVDA": [
-          [
-            "%",
-            10.73,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "GOOGL": [
-          [
-            "%",
-            5.07,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "LIN": [
-          [
-            "%",
-            2.06,
-            2,
-            1.0,
-            -1
-          ]
-        ],
-        "LLY": [
-          [
-            "%",
-            4.35,
-            2,
-            1.0,
-            -1
-          ]
-        ]
-      },
-      "cooldown": null,
-      "rank": 12.5,
-      "rank_why": "sector_rotation 4; market-level +4; magnitude (market) +3; session_date 2026-12-18 (age 1) +1.5",
-      "top8": false,
-      "top8_out": "stale: a price move of the 2026-12-18 session posted on 2026-12-21: same session day only, after the close (owner 10-22) (#652)",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-21-basket-week-LIST-05c30d",
-      "type": "basket_week",
-      "ticker": null,
-      "tickers": [
-        "AAPL",
-        "MSFT",
-        "META",
-        "AVGO"
-      ],
-      "name": null,
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": null,
-      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-21-basket-week-LIST-05c30d#map",
-      "allowed_numbers": [
-        "+5.76%",
-        "5.76%",
-        "+5.8%",
-        "5.8%",
-        "9",
-        "8",
-        "5",
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18",
-        "2026-12-11",
-        "Dec 11, 2026",
-        "Dec 11",
-        "−0.26%",
-        "0.26%",
-        "−0.3%",
-        "0.3%",
-        "+2.78%",
-        "2.78%",
-        "+2.8%",
-        "2.8%",
-        "+3.65%",
-        "3.65%",
-        "+3.7%",
-        "3.7%",
-        "+4.75%",
-        "4.75%",
-        "+4.8%",
-        "4.8%",
-        "+5.07%",
-        "5.07%",
-        "+5.1%",
-        "5.1%",
-        "+6.38%",
-        "6.38%",
-        "+6.4%",
-        "6.4%",
-        "+7.28%",
-        "7.28%",
-        "+7.3%",
-        "7.3%",
-        "+10.73%",
-        "10.73%",
-        "+10.7%",
-        "10.7%",
-        "+11.47%",
-        "11.47%",
-        "+11.5%",
-        "11.5%",
-        "381",
-        "500"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "The 9 largest US-listed companies by market value, held in equal amounts, moved +5.76% over the 5 sessions to Dec 18. 8 of 9 rose. Best: $AVGO +11.47%, $NVDA +10.73%, $TSM +7.28%. Worst: $AAPL −0.26%, $MSFT +2.78%, $META +3.65%. Left out (no 5-session move): ANT.",
-      "dedupe_key": "basket_week:2026-12-18",
+      "facts_text": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of SPCX (Space Exploration Technologies Corp.), $50K–$100K, traded 2026-11-17; filed 2026-12-15.",
+      "dedupe_key": "ptr:20038054:SPCX:sell",
       "claim_phrases": [],
-      "pillar": "P7",
-      "session_date": "2026-12-18",
-      "when": "last week",
-      "context_tickers": [
-        "NVDA",
-        "TSM"
+      "company": "Space Exploration Technologies Corp.",
+      "side": "sell",
+      "owner": [
+        "self"
       ],
-      "basket": [
+      "figure_slug": "william-r-timmons-iv",
+      "amount_exact_text": "$50,001–$100,000",
+      "rows": 1,
+      "amount_top_usd": 100000.0,
+      "media": [
         {
-          "ticker": "AAPL",
-          "pct_5d": -0.2628082090654016
-        },
-        {
-          "ticker": "MSFT",
-          "pct_5d": 2.7823873064944937
-        },
-        {
-          "ticker": "META",
-          "pct_5d": 3.6546687229027874
-        },
-        {
-          "ticker": "AMZN",
-          "pct_5d": 4.750584413011616
-        },
-        {
-          "ticker": "GOOGL",
-          "pct_5d": 5.073461037753391
-        },
-        {
-          "ticker": "SPCX",
-          "pct_5d": 6.382978723404253
-        },
-        {
-          "ticker": "TSM",
-          "pct_5d": 7.278605311659669
-        },
-        {
-          "ticker": "NVDA",
-          "pct_5d": 10.734729083352935
-        },
-        {
-          "ticker": "AVGO",
-          "pct_5d": 11.473774230330669
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/william-r-timmons-iv/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of SPCX (Space Exploration Technologies Corp.), $50K–$100K, traded 2026-11-17; filed 2026-12-15."
         }
       ],
-      "excluded": [
-        "ANT"
+      "rank": 7.0,
+      "rank_why": "congress_trade 2; mega cap $2091.48B +4; magnitude (top $100K) +1; filed 2026-12-15 (age 4) +0",
+      "pillar": "P3",
+      "market_cap_usd": 2091483922432.0,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$2.09T",
+        "$2.1T",
+        "−1.45%",
+        "1.45%",
+        "−1.4%",
+        "1.4%",
+        "163",
+        "232",
+        "28",
+        "30"
       ],
-      "mean_5d": 5.7632,
-      "risers": 8,
-      "angles": [
-        "$AAPL moved −0.26% last week.",
-        "$AAPL's move last week: −0.26%.",
-        "Last week, $AAPL moved −0.26%."
-      ],
-      "claims": [
-        {
-          "words": [
-            "best",
-            "top",
-            "most"
-          ],
-          "subjects": [
-            "AVGO",
-            "NVDA",
-            "TSM"
-          ],
-          "kind": "stock",
-          "polarity": "best",
-          "rank": "group",
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": "10",
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": null,
-          "says": "best 3 of the 10 by 5-session move, in order: $AVGO, $NVDA, $TSM"
-        },
-        {
-          "words": [
-            "worst",
-            "top",
-            "most"
-          ],
-          "subjects": [
-            "AAPL",
-            "MSFT",
-            "META"
-          ],
-          "kind": "stock",
-          "polarity": "worst",
-          "rank": "group",
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": "10",
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": null,
-          "says": "worst 3 of the 10 by 5-session move, in order: $AAPL, $MSFT, $META"
-        },
-        {
-          "words": [
-            "best",
-            "led",
-            "top",
-            "most"
-          ],
-          "subjects": [
-            "AVGO"
-          ],
-          "kind": "stock",
-          "polarity": "best",
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": "10",
-          "date": null,
-          "bare": false,
-          "direction": "up",
-          "needs": null,
-          "says": "$AVGO was the best of the 10"
-        },
-        {
-          "words": [
-            "worst",
-            "biggest",
-            "most"
-          ],
-          "subjects": [
-            "AAPL"
-          ],
-          "kind": "stock",
-          "polarity": "worst",
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "pct_change",
-          "universe": "10",
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "$AAPL was the worst of the 10"
-        },
-        {
-          "words": [
-            "only"
-          ],
-          "subjects": [
-            "AAPL"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": null,
-          "universe": "10",
-          "date": null,
-          "bare": false,
-          "direction": "down",
-          "needs": null,
-          "says": "only $AAPL of the 9 fell"
-        },
-        {
-          "words": [
-            "only"
-          ],
-          "subjects": [],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": null,
-          "universe": "10",
-          "date": null,
-          "bare": true,
-          "direction": "down",
-          "needs": null,
-          "says": "only one of the 9 fell"
-        }
-      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
       "headline": {
         "tickers": [
-          "AVGO",
-          "AAPL",
-          "MSFT"
+          "SPCX"
         ],
-        "numbers": [
-          "5.76%",
-          "5.8%"
-        ]
+        "numbers": []
       },
-      "magnitude": 3.0,
-      "trigger": "|equal-weight 5d| 5.76% >= 2.0%",
-      "context_numbers": [],
-      "banned_words": [
-        "crash",
-        "crashed",
-        "crashing",
-        "bloodbath",
-        "dump",
-        "dumps",
-        "dumped",
-        "dumping",
-        "s&p 500",
-        "s&p",
-        "the index",
-        "plunge",
-        "plunged",
-        "plunging"
-      ],
-      "priced": 381,
-      "total": 500,
-      "card": null,
-      "media": [],
-      "cap_tier": "market",
-      "in_500": null,
       "ticker_sectors": {
-        "AAPL": "Technology",
-        "MSFT": "Technology",
-        "META": "Communication Services",
-        "AVGO": "Technology",
-        "NVDA": "Technology",
-        "TSM": "Technology"
+        "SPCX": "Industrials"
       },
       "ticker_names": {
-        "AAPL": "Apple Inc.",
-        "MSFT": "Microsoft Corporation",
-        "META": "Meta Platforms, Inc.",
-        "AVGO": "Broadcom Inc.",
-        "NVDA": "NVIDIA Corporation",
-        "TSM": "Taiwan Semiconductor Manufacturing Company Limited"
+        "SPCX": "Space Exploration Technologies Corp."
       },
+      "context": {
+        "market_cap": "$2.09T",
+        "market_cap_session": "2026-12-21",
+        "last_session_move": {
+          "pct": "−1.45%",
+          "session": "2026-12-21"
+        },
+        "congress_30d": {
+          "buys": 163,
+          "sells": 232,
+          "members": 28,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
+        "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
+        "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K."
+      ],
       "fact_phrases": [
-        "$AAPL moved −0.26% last week.",
-        "$AAPL's move last week: −0.26%.",
-        "Last week, $AAPL moved −0.26%.",
-        "$MSFT moved +2.78% last week.",
-        "$MSFT's move last week: +2.78%.",
-        "Last week, $MSFT moved +2.78%.",
-        "$META moved +3.65% last week.",
-        "$META's move last week: +3.65%.",
-        "Last week, $META moved +3.65%.",
-        "$TSM moved +7.28% last week.",
-        "$TSM's move last week: +7.28%.",
-        "Last week, $TSM moved +7.28%.",
-        "$NVDA moved +10.73% last week.",
-        "$NVDA's move last week: +10.73%.",
-        "Last week, $NVDA moved +10.73%.",
-        "$AVGO moved +11.47% last week.",
-        "$AVGO's move last week: +11.47%.",
-        "Last week, $AVGO moved +11.47%.",
-        "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
-        "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
-        "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close."
+        "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
+        "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
+        "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K.",
+        "A sale of $SPCX, $50K–$100K, was disclosed by William R. Timmons IV.",
+        "William R. Timmons IV's $SPCX sale was traded Nov 17 and disclosed on Dec 15.",
+        "Traded Nov 17, William R. Timmons IV's $SPCX sale was disclosed on Dec 15.",
+        "$SPCX had a market value of $2.09T at the Dec 21 close.",
+        "$SPCX's market value at the Dec 21 close was $2.09T.",
+        "At the Dec 21 close, $SPCX had a market value of $2.09T.",
+        "$SPCX moved −1.45% on Monday, Dec 21.",
+        "$SPCX's move on Monday, Dec 21: −1.45%.",
+        "On Monday, Dec 21, $SPCX moved −1.45%.",
+        "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells."
       ],
       "phrasings": [
         {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
           "variant": "a",
-          "text": "$AAPL moved −0.26% last week.",
+          "text": "U.S. Representative William R. Timmons IV (R-SC) disclosed a sale of $SPCX, $50K–$100K (filed Dec 15).",
           "claim": false
         },
         {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
           "variant": "h1",
-          "text": "$AAPL's move last week: −0.26%.",
+          "text": "A sale of $SPCX, $50K–$100K, was disclosed by U.S. Representative William R. Timmons IV (R-SC) (filed Dec 15).",
           "claim": false
         },
         {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "William R. Timmons IV disclosed a sale of $SPCX, $50K–$100K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A sale of $SPCX, $50K–$100K, was disclosed by William R. Timmons IV.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "William R. Timmons IV's $SPCX sale was traded Nov 17 and disclosed on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Nov 17, William R. Timmons IV's $SPCX sale was disclosed on Dec 15.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$SPCX had a market value of $2.09T at the Dec 21 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$SPCX's market value at the Dec 21 close was $2.09T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
           "variant": "t",
-          "text": "Last week, $AAPL moved −0.26%.",
+          "text": "At the Dec 21 close, $SPCX had a market value of $2.09T.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$MSFT moved +2.78% last week.",
+          "text": "$SPCX moved −1.45% on Monday, Dec 21.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$MSFT's move last week: +2.78%.",
+          "text": "$SPCX's move on Monday, Dec 21: −1.45%.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
           "variant": "t",
-          "text": "Last week, $MSFT moved +2.78%.",
+          "text": "On Monday, Dec 21, $SPCX moved −1.45%.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "$META moved +3.65% last week.",
+          "text": "Members of Congress disclosed 163 buys and 232 sells over 30 days in our feed.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "$META's move last week: +3.65%.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 232 sells and 163 buys.",
           "claim": false
         },
         {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Last week, $META moved +3.65%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
-          "variant": "a",
-          "text": "$TSM moved +7.28% last week.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
-          "variant": "h1",
-          "text": "$TSM's move last week: +7.28%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
-          "variant": "t",
-          "text": "Last week, $TSM moved +7.28%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
-          "variant": "a",
-          "text": "$NVDA moved +10.73% last week.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
-          "variant": "h1",
-          "text": "$NVDA's move last week: +10.73%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
-          "variant": "t",
-          "text": "Last week, $NVDA moved +10.73%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.a",
-          "fact": "basketweek-061727",
-          "variant": "a",
-          "text": "$AVGO moved +11.47% last week.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.h1",
-          "fact": "basketweek-061727",
-          "variant": "h1",
-          "text": "$AVGO's move last week: +11.47%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-061727.t",
-          "fact": "basketweek-061727",
-          "variant": "t",
-          "text": "Last week, $AVGO moved +11.47%.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-fc3644.a",
-          "fact": "basketweek-fc3644",
-          "variant": "a",
-          "text": "381 of the 500 largest US-listed stocks had a price at the Dec 18 close.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-fc3644.h1",
-          "fact": "basketweek-fc3644",
-          "variant": "h1",
-          "text": "At the Dec 18 close, 381 of the 500 largest US-listed stocks had a price.",
-          "claim": false
-        },
-        {
-          "id": "basketweek-fc3644.f",
-          "fact": "basketweek-fc3644",
-          "variant": "f",
-          "text": "Of the 500 largest US-listed stocks, 381 had a price at the Dec 18 close.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 163 buys and 232 sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "5.76%": "+",
-          "5.8%": "+",
-          "0.26%": "-",
-          "0.3%": "-",
-          "2.78%": "+",
-          "2.8%": "+",
-          "3.65%": "+",
-          "3.7%": "+",
-          "4.75%": "+",
-          "4.8%": "+",
-          "5.07%": "+",
-          "5.1%": "+",
-          "6.38%": "+",
-          "6.4%": "+",
-          "7.28%": "+",
-          "7.3%": "+",
-          "10.73%": "+",
-          "10.7%": "+",
-          "11.47%": "+",
-          "11.5%": "+"
+          "1.45%": "-",
+          "1.4%": "-"
         },
         "subjects": {
-          "AAPL": "down",
-          "MSFT": "up",
-          "META": "up",
-          "AMZN": "up",
-          "GOOGL": "up",
-          "SPCX": "up",
-          "TSM": "up",
-          "NVDA": "up",
-          "AVGO": "up"
+          "SPCX": "down"
         }
       },
       "subject_numbers": {
-        "AVGO": [
+        "SPCX": [
           [
             "%",
-            11.47,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "NVDA": [
-          [
-            "%",
-            10.73,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "TSM": [
-          [
-            "%",
-            7.28,
-            2,
-            1.0,
-            1
-          ]
-        ],
-        "AAPL": [
-          [
-            "%",
-            0.26,
+            1.45,
             2,
             1.0,
             -1
-          ]
-        ],
-        "MSFT": [
+          ],
           [
-            "%",
-            2.78,
+            "$",
+            2.09,
             2,
-            1.0,
-            1
-          ]
-        ],
-        "META": [
-          [
-            "%",
-            3.65,
-            2,
-            1.0,
-            1
+            1000000000000.0,
+            0
           ]
         ]
       },
       "cooldown": null,
-      "rank": 12.5,
-      "rank_why": "basket_week 4; market-level +4; magnitude (market) +3; session_date 2026-12-18 (age 1) +1.5",
       "top8": false,
-      "top8_out": "stale: a price move of the 2026-12-18 session posted on 2026-12-21: same session day only, after the close (owner 10-22) (#652)",
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -5972,7 +3984,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 329401016222.34705,
+      "market_cap_usd": 331486527488.0,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
@@ -5984,7 +3996,15 @@
         "+0.63%",
         "0.63%",
         "+0.6%",
-        "0.6%"
+        "0.6%",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$331B",
+        "−1.40%",
+        "1.40%",
+        "−1.4%",
+        "1.4%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -6035,11 +4055,11 @@
         "SHW": "The Sherwin-Williams Company"
       },
       "context": {
-        "market_cap": "$329B",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$331B",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "+0.63%",
-          "session": "2026-12-18"
+          "pct": "−1.40%",
+          "session": "2026-12-21"
         }
       },
       "angles": [
@@ -6068,12 +4088,12 @@
         "On Friday, Dec 18, $HD moved +0.6%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$HD had a market value of $329B at the Dec 18 close.",
-        "$HD's market value at the Dec 18 close was $329B.",
-        "At the Dec 18 close, $HD had a market value of $329B.",
-        "$HD moved +0.63% on Friday, Dec 18.",
-        "$HD's move on Friday, Dec 18: +0.63%.",
-        "On Friday, Dec 18, $HD moved +0.63%."
+        "$HD had a market value of $331B at the Dec 21 close.",
+        "$HD's market value at the Dec 21 close was $331B.",
+        "At the Dec 21 close, $HD had a market value of $331B.",
+        "$HD moved −1.40% on Monday, Dec 21.",
+        "$HD's move on Monday, Dec 21: −1.40%.",
+        "On Monday, Dec 21, $HD moved −1.40%."
       ],
       "phrasings": [
         {
@@ -6325,42 +4345,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$HD had a market value of $329B at the Dec 18 close.",
+          "text": "$HD had a market value of $331B at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$HD's market value at the Dec 18 close was $329B.",
+          "text": "$HD's market value at the Dec 21 close was $331B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $HD had a market value of $329B.",
+          "text": "At the Dec 21 close, $HD had a market value of $331B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$HD moved +0.63% on Friday, Dec 18.",
+          "text": "$HD moved −1.40% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$HD's move on Friday, Dec 18: +0.63%.",
+          "text": "$HD's move on Monday, Dec 21: −1.40%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $HD moved +0.63%.",
+          "text": "On Monday, Dec 21, $HD moved −1.40%.",
           "claim": false
         }
       ],
@@ -6370,13 +4390,15 @@
           "1.2%": "+",
           "0.5%": "+",
           "1.3%": "+",
-          "0.63%": "+"
+          "0.63%": "+",
+          "1.40%": "-",
+          "1.4%": "-"
         },
         "subjects": {
           "LOW": "up",
           "MAS": "up",
           "SHW": "up",
-          "HD": "up"
+          "HD": "down"
         }
       },
       "subject_numbers": {
@@ -6431,14 +4453,14 @@
         "HD": [
           [
             "%",
-            0.63,
+            1.4,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "$",
-            329.0,
+            331.0,
             0,
             1000000000.0,
             0
@@ -6454,7 +4476,7 @@
       },
       "cooldown": null,
       "rank": 6.0,
-      "rank_why": "moves_like 0.5; mega cap $329.4B +4; session 2026-12-18 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; mega cap $331.49B +4; session 2026-12-18 (age 1) +1.5",
       "top8": false,
       "rotation": null,
       "top8_out": "ranked below the top 8"
@@ -6527,7 +4549,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 3261584521475.765,
+      "market_cap_usd": 3357753737216.0,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
@@ -6540,7 +4562,16 @@
         "+2.95%",
         "2.95%",
         "+2.9%",
-        "2.9%"
+        "2.9%",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$3.36T",
+        "$3.4T",
+        "+1.46%",
+        "1.46%",
+        "+1.5%",
+        "1.5%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -6587,11 +4618,11 @@
         "BAC": "Bank of America Corporation"
       },
       "context": {
-        "market_cap": "$3.26T",
-        "market_cap_session": "2026-12-18",
+        "market_cap": "$3.36T",
+        "market_cap_session": "2026-12-21",
         "last_session_move": {
-          "pct": "+2.95%",
-          "session": "2026-12-18"
+          "pct": "+1.46%",
+          "session": "2026-12-21"
         }
       },
       "angles": [
@@ -6610,12 +4641,12 @@
         "On Friday, Dec 18, $MSFT moved +2.9%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$MSFT had a market value of $3.26T at the Dec 18 close.",
-        "$MSFT's market value at the Dec 18 close was $3.26T.",
-        "At the Dec 18 close, $MSFT had a market value of $3.26T.",
-        "$MSFT moved +2.95% on Friday, Dec 18.",
-        "$MSFT's move on Friday, Dec 18: +2.95%.",
-        "On Friday, Dec 18, $MSFT moved +2.95%."
+        "$MSFT had a market value of $3.36T at the Dec 21 close.",
+        "$MSFT's market value at the Dec 21 close was $3.36T.",
+        "At the Dec 21 close, $MSFT had a market value of $3.36T.",
+        "$MSFT moved +1.46% on Monday, Dec 21.",
+        "$MSFT's move on Monday, Dec 21: +1.46%.",
+        "On Monday, Dec 21, $MSFT moved +1.46%."
       ],
       "phrasings": [
         {
@@ -6734,42 +4765,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$MSFT had a market value of $3.26T at the Dec 18 close.",
+          "text": "$MSFT had a market value of $3.36T at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$MSFT's market value at the Dec 18 close was $3.26T.",
+          "text": "$MSFT's market value at the Dec 21 close was $3.36T.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 18 close, $MSFT had a market value of $3.26T.",
+          "text": "At the Dec 21 close, $MSFT had a market value of $3.36T.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$MSFT moved +2.95% on Friday, Dec 18.",
+          "text": "$MSFT moved +1.46% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$MSFT's move on Friday, Dec 18: +2.95%.",
+          "text": "$MSFT's move on Monday, Dec 21: +1.46%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Friday, Dec 18, $MSFT moved +2.95%.",
+          "text": "On Monday, Dec 21, $MSFT moved +1.46%.",
           "claim": false
         }
       ],
@@ -6777,7 +4808,9 @@
         "numbers": {
           "2.9%": "+",
           "1.0%": "+",
-          "2.95%": "+"
+          "2.95%": "+",
+          "1.46%": "+",
+          "1.5%": "+"
         },
         "subjects": {
           "BAC": "up",
@@ -6804,14 +4837,14 @@
         "MSFT": [
           [
             "%",
-            2.95,
+            1.46,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.26,
+            3.36,
             2,
             1000000000000.0,
             0
@@ -6827,7 +4860,7 @@
       },
       "cooldown": null,
       "rank": 6.0,
-      "rank_why": "moves_like 0.5; mega cap $3261.58B +4; session 2026-12-18 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; mega cap $3357.75B +4; session 2026-12-18 (age 1) +1.5",
       "top8": false,
       "top8_out": "repeat: leads with $MSFT like 2026-12-21-congress-trade-MSFT-172cfb",
       "rotation": null
