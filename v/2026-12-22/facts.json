@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T19:15:03Z",
-  "as_of": "2026-12-22T19:15:03Z",
+  "generated_at": "2026-12-22T21:45:03Z",
+  "as_of": "2026-12-22T21:45:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -875,8 +875,8 @@
   },
   "counts": {
     "congress_trade": 2,
-    "form4_buy": 1,
-    "earnings_result": 3,
+    "form4_buy": 0,
+    "earnings_result": 4,
     "earnings_upcoming": 0,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -942,14 +942,14 @@
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 18,
-      "below_minimum": 13,
+      "filings_passing_filters": 14,
+      "below_minimum": 10,
       "not_open_market": 0,
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4619,
-      "recent_ready": 21,
+      "archive_reports": 4634,
+      "recent_ready": 22,
       "outside_24h": 18,
       "unreadable": 0
     },
@@ -980,7 +980,7 @@
     "market": {
       "market_session": "2026-12-21",
       "priced_cap_share": 0.8640658588366352,
-      "flows_as_of": "2026-12-22T19:15:13.854650+00:00"
+      "flows_as_of": "2026-12-22T21:45:14.485948+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -994,7 +994,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 29
+        "angles_dropped": 27
       },
       "top8": {
         "stale": 0,
@@ -2482,264 +2482,202 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-22-form4-buy-KNOP-0252d3",
-      "type": "form4_buy",
-      "ticker": "KNOP",
+      "item_id": "2026-12-22-earnings-result-KBH-9d90a4",
+      "type": "earnings_result",
+      "ticker": "KBH",
       "tickers": [
-        "KNOP"
+        "KBH"
       ],
-      "name": "Trygve Seglem",
-      "office": "Director at KNOT Offshore Partners LP",
-      "amount_text": "$50.46M",
-      "traded": [
-        "2026-12-21"
-      ],
-      "filed": "2026-12-21",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/seglem-trygve-1681573?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-form4-buy-KNOP-0252d3#trades",
+      "name": "KB Home",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/KBH?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-earnings-result-KBH-9d90a4#earnings-history",
       "allowed_numbers": [
-        "$50.46M",
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21"
+        "$1.54B",
+        "$1.07",
+        "FY2026 (Q4)",
+        "FY2026",
+        "Q4",
+        "Q4 2026",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of KNOP totaling $50.46M on a Form 4 filed 2026-12-21, traded 2026-12-21.",
-      "dedupe_key": "form4:0001104659-26-139650:KNOP",
+      "facts_text": "KB Home (KBH) published FY2026 (Q4) results on 2026-12-22: Published. Revenue $1.54B. GAAP EPS $1.07.",
+      "dedupe_key": "report:kbh-2026-q4",
       "claim_phrases": [],
-      "company": "KNOT Offshore Partners LP",
-      "side": "buy",
-      "accession": "0001104659-26-139650",
-      "rows": 1,
-      "figure_slug": "seglem-trygve-1681573",
-      "amount_top_usd": 50455300.0,
-      "market_cap_usd": 345530240.0,
-      "famous_person": null,
-      "row_amounts": [
-        "$50.46M"
-      ],
+      "report_id": "kbh-2026-q4",
+      "fiscal_label": "FY2026 (Q4)",
+      "release_date": "2026-12-22",
+      "published_at": "2026-12-22T21:17:05.618206+00:00",
+      "tile_label": "Published",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$1.54B"
+        },
+        "eps": {
+          "basis": "GAAP EPS",
+          "reported": "$1.07"
+        }
+      },
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/seglem-trygve-1681573/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/dashboard/KBH/opengraph-image",
           "kind": "image",
-          "alt": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of KNOP totaling $50.46M on a Form 4 filed 2026-12-21, traded 2026-12-21."
+          "alt": "RapidTradeView research card for KBH: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 6.5,
-      "rank_why": "form4_buy 2; small cap $345.53M +0; magnitude (top $50.46M) +3; filed 2026-12-21 (age 1) +1.5",
-      "pillar": "P3",
-      "cap_tier": "small",
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-22 (age 0) +2",
+      "pillar": "P5",
+      "cap_tier": "unknown",
       "in_500": false,
-      "context_numbers": [
-        "$346M",
-        "$865M",
-        "+$865M",
-        "$865.2M",
-        "+$865.2M",
-        "$6.8B",
-        "+$6.8B",
-        "$7B",
-        "+$7B",
-        "30"
-      ],
+      "context_numbers": [],
       "context_tickers": [],
       "trigger": null,
       "card": null,
       "claims": [],
       "headline": {
         "tickers": [
-          "KNOP"
+          "KBH"
         ],
         "numbers": []
       },
       "ticker_sectors": {},
       "ticker_names": {},
-      "scoped_numbers": [
-        {
-          "numbers": [
-            "$865M",
-            "+$865M",
-            "$865.2M",
-            "+$865.2M",
-            "$6.8B",
-            "+$6.8B",
-            "$7B",
-            "+$7B"
-          ],
-          "require": [
-            "officers?\\s+and\\s+directors?",
-            "open[-\\s]market"
-          ],
-          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
-        }
-      ],
-      "context": {
-        "market_cap": "$346M",
-        "insiders_30d": {
-          "bought": "$865M",
-          "sold": "$6.8B",
-          "days": 30
-        }
-      },
       "angles": [
-        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
-        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
-        "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21."
+        "KB Home ($KBH) published FY2026 (Q4) results on Dec 22.",
+        "$KBH (KB Home) reported FY2026 (Q4) results on Dec 22.",
+        "On Dec 22, KB Home ($KBH) published FY2026 (Q4) results."
       ],
       "fact_phrases": [
-        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
-        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
-        "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21.",
-        "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market.",
-        "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market.",
-        "On the open market, KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP.",
-        "Trygve Seglem bought $50.46M of $KNOP on the open market.",
-        "On the open market, Trygve Seglem bought $50.46M of $KNOP.",
-        "Trygve Seglem made an open-market purchase of $KNOP: $50.46M.",
-        "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M on a Form 4 filed Dec 21.",
-        "On a Form 4 filed Dec 21, Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M.",
-        "Trygve Seglem's $KNOP purchase was traded Dec 21 and reported on a Form 4 filed Dec 21.",
-        "Traded Dec 21, Trygve Seglem's $KNOP purchase was reported on a Form 4 filed Dec 21.",
-        "Officers and directors reported $865M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $865M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $865M of open-market buys and $6.8B of open-market sells."
+        "KB Home ($KBH) published FY2026 (Q4) results on Dec 22.",
+        "$KBH (KB Home) reported FY2026 (Q4) results on Dec 22.",
+        "On Dec 22, KB Home ($KBH) published FY2026 (Q4) results.",
+        "$KBH published FY2026 (Q4) results on Dec 22.",
+        "FY2026 (Q4) results from $KBH came out on Dec 22.",
+        "On Dec 22, $KBH published FY2026 (Q4) results.",
+        "$KBH FY2026 (Q4) revenue: $1.54B.",
+        "$KBH reported FY2026 (Q4) revenue of $1.54B.",
+        "$KBH FY2026 (Q4) revenue was $1.54B.",
+        "FY2026 (Q4) revenue at $KBH was $1.54B.",
+        "$KBH FY2026 (Q4) GAAP EPS: $1.07.",
+        "$KBH reported FY2026 (Q4) GAAP EPS of $1.07.",
+        "$KBH FY2026 (Q4) GAAP EPS was $1.07.",
+        "FY2026 (Q4) GAAP EPS at $KBH was $1.07."
       ],
       "phrasings": [
         {
-          "id": "form4buy-3a6ae8.a",
-          "fact": "form4buy-3a6ae8",
+          "id": "earningsre-c8f923.a",
+          "fact": "earningsre-c8f923",
           "variant": "a",
-          "text": "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+          "text": "KB Home ($KBH) published FY2026 (Q4) results on Dec 22.",
           "claim": false
         },
         {
-          "id": "form4buy-3a6ae8.h1",
-          "fact": "form4buy-3a6ae8",
+          "id": "earningsre-c8f923.h1",
+          "fact": "earningsre-c8f923",
           "variant": "h1",
-          "text": "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market (Form 4, filed Dec 21).",
+          "text": "$KBH (KB Home) reported FY2026 (Q4) results on Dec 22.",
           "claim": false
         },
         {
-          "id": "form4buy-3a6ae8.h2",
-          "fact": "form4buy-3a6ae8",
-          "variant": "h2",
-          "text": "An open-market purchase of $KNOP totaling $50.46M by KNOT Offshore Partners LP director Trygve Seglem was reported on a Form 4 filed Dec 21.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.a",
-          "fact": "form4buy-736a9f",
-          "variant": "a",
-          "text": "KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.h1",
-          "fact": "form4buy-736a9f",
-          "variant": "h1",
-          "text": "Trygve Seglem, director at KNOT Offshore Partners LP, bought $50.46M of $KNOP on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-736a9f.h2",
-          "fact": "form4buy-736a9f",
-          "variant": "h2",
-          "text": "On the open market, KNOT Offshore Partners LP director Trygve Seglem bought $50.46M of $KNOP.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.a",
-          "fact": "form4buy-1bee24",
-          "variant": "a",
-          "text": "Trygve Seglem bought $50.46M of $KNOP on the open market.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.h1",
-          "fact": "form4buy-1bee24",
-          "variant": "h1",
-          "text": "On the open market, Trygve Seglem bought $50.46M of $KNOP.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-1bee24.h2",
-          "fact": "form4buy-1bee24",
-          "variant": "h2",
-          "text": "Trygve Seglem made an open-market purchase of $KNOP: $50.46M.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-39fdef.a",
-          "fact": "form4buy-39fdef",
-          "variant": "a",
-          "text": "Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M on a Form 4 filed Dec 21.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-39fdef.h1",
-          "fact": "form4buy-39fdef",
-          "variant": "h1",
-          "text": "On a Form 4 filed Dec 21, Trygve Seglem (Director at KNOT Offshore Partners LP) reported an open-market purchase of $KNOP totaling $50.46M.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-bfe464.a",
-          "fact": "form4buy-bfe464",
-          "variant": "a",
-          "text": "Trygve Seglem's $KNOP purchase was traded Dec 21 and reported on a Form 4 filed Dec 21.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-bfe464.h1",
-          "fact": "form4buy-bfe464",
-          "variant": "h1",
-          "text": "Traded Dec 21, Trygve Seglem's $KNOP purchase was reported on a Form 4 filed Dec 21.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.a",
-          "fact": "form4buy-de8c5a",
-          "variant": "a",
-          "text": "Officers and directors reported $865M of open-market buys and $6.8B of open-market sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.h1",
-          "fact": "form4buy-de8c5a",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $6.8B of open-market sells and $865M of open-market buys.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.t",
-          "fact": "form4buy-de8c5a",
+          "id": "earningsre-c8f923.t",
+          "fact": "earningsre-c8f923",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $865M of open-market buys and $6.8B of open-market sells.",
+          "text": "On Dec 22, KB Home ($KBH) published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.a",
+          "fact": "earningsre-f7ec44",
+          "variant": "a",
+          "text": "$KBH published FY2026 (Q4) results on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.h1",
+          "fact": "earningsre-f7ec44",
+          "variant": "h1",
+          "text": "FY2026 (Q4) results from $KBH came out on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f7ec44.t",
+          "fact": "earningsre-f7ec44",
+          "variant": "t",
+          "text": "On Dec 22, $KBH published FY2026 (Q4) results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.a",
+          "fact": "earningsre-f047e6",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) revenue: $1.54B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-f047e6.h1",
+          "fact": "earningsre-f047e6",
+          "variant": "h1",
+          "text": "$KBH reported FY2026 (Q4) revenue of $1.54B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.a",
+          "fact": "earningsre-3741ca",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) revenue was $1.54B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-3741ca.h1",
+          "fact": "earningsre-3741ca",
+          "variant": "h1",
+          "text": "FY2026 (Q4) revenue at $KBH was $1.54B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.a",
+          "fact": "earningsre-6a3801",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) GAAP EPS: $1.07.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-6a3801.h1",
+          "fact": "earningsre-6a3801",
+          "variant": "h1",
+          "text": "$KBH reported FY2026 (Q4) GAAP EPS of $1.07.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.a",
+          "fact": "earningsre-1df3d9",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) GAAP EPS was $1.07.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1df3d9.h1",
+          "fact": "earningsre-1df3d9",
+          "variant": "h1",
+          "text": "FY2026 (Q4) GAAP EPS at $KBH was $1.07.",
           "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "$865M": "+",
-          "$865.2M": "+",
-          "$6.8B": "+",
-          "$7B": "+"
-        },
+        "numbers": {},
         "subjects": {}
       },
-      "subject_numbers": {
-        "KNOP": [
-          [
-            "$",
-            346.0,
-            0,
-            1000000.0,
-            0
-          ]
-        ]
-      },
+      "subject_numbers": {},
       "cooldown": null,
       "top8": true,
       "rotation": null
