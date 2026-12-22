@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T21:45:03Z",
-  "as_of": "2026-12-22T21:45:03Z",
+  "generated_at": "2026-12-22T22:15:03Z",
+  "as_of": "2026-12-22T22:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -875,7 +875,7 @@
   },
   "counts": {
     "congress_trade": 2,
-    "form4_buy": 0,
+    "form4_buy": 1,
     "earnings_result": 4,
     "earnings_upcoming": 0,
     "picks_ready": 1,
@@ -890,7 +890,7 @@
     "reddit_buzz": 1,
     "earnings_week_preview": 0,
     "earnings_reaction": 0,
-    "sector_rotation": 0,
+    "sector_rotation": 1,
     "breadth_day": 0,
     "basket_week": 0
   },
@@ -898,15 +898,14 @@
     "ptr_summary": "2 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-23 (3 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-23 (3 listed that day)",
-    "market_move": "priced cap share 0.864 < 0.95 (too many names without a close)",
-    "mega_mover": "priced cap share 0.8640658588366352 < 0.95",
-    "sector_rotation": "day: best minus worst sector 2.7 pp < 3.0 pp; week: the session is not a Friday",
+    "market_move": "priced cap share 0.858 < 0.95 (too many names without a close)",
+    "mega_mover": "priced cap share 0.8580410379556476 < 0.95",
     "breadth_day": "the 500's median or move is missing, or cap coverage < 0.95",
     "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
     "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "earnings_week_preview": "built on Sunday and Monday facts only",
-    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-21"
+    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-22"
   },
   "left_out": {
     "congress_trade": {
@@ -917,7 +916,7 @@
       "late_filing_over_90d": 0,
       "refiles_older_report": 0,
       "bad_date": 0,
-      "not_listed": 0,
+      "not_listed": 2,
       "no_amount": 0,
       "no_official_source": 0
     },
@@ -927,23 +926,23 @@
     },
     "ptr_summary_incomplete": {
       "window_start": "2026-12-16",
-      "oldest_row_read": "2026-12-18",
+      "oldest_row_read": "2026-12-21",
       "skipped": 2,
       "reasons": [
-        "jared-moskowitz filed 2026-12-21: the feed read (newest rows only) reaches back to 2026-12-18, not before the window start 2026-12-16: rows of the filing may be cut off",
-        "dan-newhouse filed 2026-12-18: the feed read (newest rows only) reaches back to 2026-12-18, not before the window start 2026-12-16: rows of the filing may be cut off"
+        "john-boozman filed 2026-12-22: the feed read (newest rows only) reaches back to 2026-12-21, not before the window start 2026-12-16: rows of the filing may be cut off; rows of the filing were left out (not_listed 2)",
+        "jared-moskowitz filed 2026-12-21: the feed read (newest rows only) reaches back to 2026-12-21, not before the window start 2026-12-16: rows of the filing may be cut off"
       ]
     },
     "per_filer_cap": {
-      "dropped": 31,
+      "dropped": 37,
       "filers": 2,
-      "dropped_congress_trade": 31,
+      "dropped_congress_trade": 37,
       "dropped_ptr_summary": 0
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 14,
-      "below_minimum": 10,
+      "filings_passing_filters": 16,
+      "below_minimum": 11,
       "not_open_market": 0,
       "no_sec_index": 0
     },
@@ -966,7 +965,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 11,
+      "tickers_in_items": 12,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -978,9 +977,9 @@
       "unreadable": 0
     },
     "market": {
-      "market_session": "2026-12-21",
-      "priced_cap_share": 0.8640658588366352,
-      "flows_as_of": "2026-12-22T21:45:14.485948+00:00"
+      "market_session": "2026-12-22",
+      "priced_cap_share": 0.8580410379556476,
+      "flows_as_of": "2026-12-22T22:15:14.700336+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -994,15 +993,15 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 27
+        "angles_dropped": 42
       },
       "top8": {
         "stale": 0,
-        "no_card": 0,
+        "no_card": 1,
         "small_cap": 0,
         "session_map": 0,
         "repeat": 0,
-        "ranked_below": 5,
+        "ranked_below": 6,
         "pillars": 4
       }
     }
@@ -1019,12 +1018,12 @@
     "CRH": "item"
   },
   "market_state": {
-    "session_date": "2026-12-21",
+    "session_date": "2026-12-22",
     "congress_top5": [
       "NVDA",
       "ACN",
-      "AMZN",
       "MSFT",
+      "AMZN",
       "PG"
     ],
     "insider_sell_top5": [
@@ -1039,7 +1038,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 17,
+  "api_requests": 19,
   "items": [
     {
       "item_id": "2026-12-22-congress-trade-TRV-af06e6",
@@ -1103,23 +1102,24 @@
         }
       ],
       "rank": 9.78,
-      "rank_why": "congress_trade 2; large cap $77.93B +2.5; known name Jared Moskowitz (fame) +2; magnitude (top $60K, buy +1) +1.78; filed 2026-12-21 (age 1) +1.5",
+      "rank_why": "congress_trade 2; large cap $77.69B +2.5; known name Jared Moskowitz (fame) +2; magnitude (top $60K, buy +1) +1.78; filed 2026-12-21 (age 1) +1.5",
       "pillar": "P3",
-      "market_cap_usd": 77934944256.0,
+      "market_cap_usd": 77691058112.82635,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21",
-        "$77.9B",
-        "−0.31%",
-        "0.31%",
-        "−0.3%",
-        "0.3%",
-        "208",
-        "251",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$77.7B",
+        "+1.23%",
+        "1.23%",
+        "+1.2%",
+        "1.2%",
+        "223",
+        "269",
+        "31",
         "30"
       ],
       "context_tickers": [],
@@ -1139,16 +1139,16 @@
         "TRV": "The Travelers Companies, Inc."
       },
       "context": {
-        "market_cap": "$77.9B",
-        "market_cap_session": "2026-12-21",
+        "market_cap": "$77.7B",
+        "market_cap_session": "2026-12-22",
         "last_session_move": {
-          "pct": "−0.31%",
-          "session": "2026-12-21"
+          "pct": "+1.23%",
+          "session": "2026-12-22"
         },
         "congress_30d": {
-          "buys": 208,
-          "sells": 251,
-          "members": 30,
+          "buys": 223,
+          "sells": 269,
+          "members": 31,
           "days": 30
         }
       },
@@ -1164,15 +1164,15 @@
         "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Jared Moskowitz.",
         "Jared Moskowitz's $TRV purchases were traded Nov 20, Nov 25 and Nov 27 and disclosed on Dec 21.",
         "Traded Nov 20, Nov 25 and Nov 27, Jared Moskowitz's $TRV purchases were disclosed on Dec 21.",
-        "$TRV had a market value of $77.9B at the Dec 21 close.",
-        "$TRV's market value at the Dec 21 close was $77.9B.",
-        "At the Dec 21 close, $TRV had a market value of $77.9B.",
-        "$TRV moved −0.31% on Monday, Dec 21.",
-        "$TRV's move on Monday, Dec 21: −0.31%.",
-        "On Monday, Dec 21, $TRV moved −0.31%.",
-        "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells."
+        "$TRV had a market value of $77.7B at the Dec 22 close.",
+        "$TRV's market value at the Dec 22 close was $77.7B.",
+        "At the Dec 22 close, $TRV had a market value of $77.7B.",
+        "$TRV moved +1.23% on Tuesday, Dec 22.",
+        "$TRV's move on Tuesday, Dec 22: +1.23%.",
+        "On Tuesday, Dec 22, $TRV moved +1.23%.",
+        "Members of Congress disclosed 223 buys and 269 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 269 sells and 223 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 223 buys and 269 sells."
       ],
       "phrasings": [
         {
@@ -1221,87 +1221,87 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$TRV had a market value of $77.9B at the Dec 21 close.",
+          "text": "$TRV had a market value of $77.7B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$TRV's market value at the Dec 21 close was $77.9B.",
+          "text": "$TRV's market value at the Dec 22 close was $77.7B.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $TRV had a market value of $77.9B.",
+          "text": "At the Dec 22 close, $TRV had a market value of $77.7B.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$TRV moved −0.31% on Monday, Dec 21.",
+          "text": "$TRV moved +1.23% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$TRV's move on Monday, Dec 21: −0.31%.",
+          "text": "$TRV's move on Tuesday, Dec 22: +1.23%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $TRV moved −0.31%.",
+          "text": "On Tuesday, Dec 22, $TRV moved +1.23%.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 223 buys and 269 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 269 sells and 223 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 223 buys and 269 sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "0.31%": "-",
-          "0.3%": "-"
+          "1.23%": "+",
+          "1.2%": "+"
         },
         "subjects": {
-          "TRV": "down"
+          "TRV": "up"
         }
       },
       "subject_numbers": {
         "TRV": [
           [
             "%",
-            0.31,
+            1.23,
             2,
             1.0,
-            -1
+            1
           ],
           [
             "$",
-            77.9,
+            77.7,
             1,
             1000000000.0,
             0
@@ -1405,21 +1405,21 @@
         }
       ],
       "rank": 9.0,
-      "rank_why": "earnings_result 3; large cap $39.09B +2.5; magnitude (verdict) +1.5; release_date 2026-12-22 (age 0) +2",
+      "rank_why": "earnings_result 3; large cap $38.25B +2.5; magnitude (verdict) +1.5; release_date 2026-12-22 (age 0) +2",
       "pillar": "P5",
-      "market_cap_usd": 39090216960.0,
+      "market_cap_usd": 38253662822.34405,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21",
-        "$39.1B",
-        "−2.14%",
-        "2.14%",
-        "−2.1%",
-        "2.1%"
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$38.3B",
+        "+1.90%",
+        "1.90%",
+        "+1.9%",
+        "1.9%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -1438,11 +1438,11 @@
         "PAYX": "Paychex, Inc."
       },
       "context": {
-        "market_cap": "$39.1B",
-        "market_cap_session": "2026-12-21",
+        "market_cap": "$38.3B",
+        "market_cap_session": "2026-12-22",
         "last_session_move": {
-          "pct": "−2.14%",
-          "session": "2026-12-21"
+          "pct": "+1.90%",
+          "session": "2026-12-22"
         }
       },
       "angles": [
@@ -1465,12 +1465,12 @@
         "$PAYX reported Q2 2027 Adjusted diluted earnings per share of $1.30 vs $1.28 consensus.",
         "$PAYX Q2 2027 Adjusted diluted earnings per share was $1.30.",
         "Q2 2027 Adjusted diluted earnings per share at $PAYX was $1.30.",
-        "$PAYX had a market value of $39.1B at the Dec 21 close.",
-        "$PAYX's market value at the Dec 21 close was $39.1B.",
-        "At the Dec 21 close, $PAYX had a market value of $39.1B.",
-        "$PAYX moved −2.14% on Monday, Dec 21.",
-        "$PAYX's move on Monday, Dec 21: −2.14%.",
-        "On Monday, Dec 21, $PAYX moved −2.14%."
+        "$PAYX had a market value of $38.3B at the Dec 22 close.",
+        "$PAYX's market value at the Dec 22 close was $38.3B.",
+        "At the Dec 22 close, $PAYX had a market value of $38.3B.",
+        "$PAYX moved +1.90% on Tuesday, Dec 22.",
+        "$PAYX's move on Tuesday, Dec 22: +1.90%.",
+        "On Tuesday, Dec 22, $PAYX moved +1.90%."
       ],
       "phrasings": [
         {
@@ -1743,52 +1743,52 @@
           "id": "earningsre-426192.a",
           "fact": "earningsre-426192",
           "variant": "a",
-          "text": "$PAYX had a market value of $39.1B at the Dec 21 close.",
+          "text": "$PAYX had a market value of $38.3B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "earningsre-426192.h1",
           "fact": "earningsre-426192",
           "variant": "h1",
-          "text": "$PAYX's market value at the Dec 21 close was $39.1B.",
+          "text": "$PAYX's market value at the Dec 22 close was $38.3B.",
           "claim": false
         },
         {
           "id": "earningsre-426192.t",
           "fact": "earningsre-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $PAYX had a market value of $39.1B.",
+          "text": "At the Dec 22 close, $PAYX had a market value of $38.3B.",
           "claim": false
         },
         {
           "id": "earningsre-061727.a",
           "fact": "earningsre-061727",
           "variant": "a",
-          "text": "$PAYX moved −2.14% on Monday, Dec 21.",
+          "text": "$PAYX moved +1.90% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "earningsre-061727.h1",
           "fact": "earningsre-061727",
           "variant": "h1",
-          "text": "$PAYX's move on Monday, Dec 21: −2.14%.",
+          "text": "$PAYX's move on Tuesday, Dec 22: +1.90%.",
           "claim": false
         },
         {
           "id": "earningsre-061727.t",
           "fact": "earningsre-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $PAYX moved −2.14%.",
+          "text": "On Tuesday, Dec 22, $PAYX moved +1.90%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "2.14%": "-",
-          "2.1%": "-"
+          "1.90%": "+",
+          "1.9%": "+"
         },
         "subjects": {
-          "PAYX": "down"
+          "PAYX": "up"
         }
       },
       "subject_numbers": {
@@ -1830,14 +1830,14 @@
           ],
           [
             "%",
-            2.14,
+            1.9,
             2,
             1.0,
-            -1
+            1
           ],
           [
             "$",
-            39.1,
+            38.3,
             1,
             1000000000.0,
             0
@@ -1871,25 +1871,22 @@
         "9.3",
         "10",
         "9",
-        "5",
-        "4",
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21",
-        "20+",
-        "5+",
+        "7",
+        "2",
         "2026-12-22",
         "Dec 22, 2026",
         "Dec 22",
-        "+16.75%",
-        "16.75%",
-        "+16.8%",
-        "16.8%"
+        "20+",
+        "5+",
+        "−8.25%",
+        "8.25%",
+        "−8.3%",
+        "8.3%"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Reddit mentions of $ASTS (AST SpaceMobile, Inc.): 135 vs a usual day average of 15 (9.3× usual; capture Dec 22). The stock moved +16.75% on Monday, Dec 21. 5 of the 9 most-mentioned stocks with a close for Dec 21 fell that day.",
+      "facts_text": "Reddit mentions of $ASTS (AST SpaceMobile, Inc.): 135 vs a usual day average of 15 (9.3× usual; capture Dec 22). The stock moved −8.25% on Tuesday, Dec 22. 7 of the 9 most-mentioned stocks with a close for Dec 22 fell that day.",
       "dedupe_key": "reddit_buzz:2026-12-22:ASTS",
       "claim_phrases": [
         "Reddit mentions of $ASTS hit 9.3× its usual count: 135 vs 15.",
@@ -1898,13 +1895,13 @@
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $ASTS had the highest mentions-vs-usual ratio (9.3× its usual count).",
         "$ASTS had the highest mentions-vs-usual ratio (9.3× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $ASTS (9.3× its usual count).",
-        "5 of the 9 most-mentioned stocks with a close for Dec 21 fell that day.",
-        "On Dec 21, 5 of the 9 most-mentioned stocks with a close that day fell.",
-        "Of the 9 most-mentioned stocks with a close for Dec 21, 5 fell that day."
+        "7 of the 9 most-mentioned stocks with a close for Dec 22 fell that day.",
+        "On Dec 22, 7 of the 9 most-mentioned stocks with a close that day fell.",
+        "Of the 9 most-mentioned stocks with a close for Dec 22, 7 fell that day."
       ],
       "pillar": "P4",
       "capture_date": "2026-12-22",
-      "price_session": "2026-12-21",
+      "price_session": "2026-12-22",
       "usual": {
         "day_type": "weekday",
         "captures": 7,
@@ -1927,16 +1924,16 @@
         "mentions": 135,
         "usual": 14.57,
         "ratio": 9.266,
-        "move": 16.75
+        "move": -8.25
       },
       "others": [],
       "top_rows": 10,
-      "fell": 5,
+      "fell": 7,
       "with_close": 9,
       "angles": [
         "Reddit mentions of $ASTS hit 9.3× its usual count: 135 vs 15.",
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $ASTS had the highest mentions-vs-usual ratio (9.3× its usual count).",
-        "$ASTS moved +16.75% on Monday, Dec 21."
+        "$ASTS moved −8.25% on Tuesday, Dec 22."
       ],
       "market_cap_usd": null,
       "magnitude": 3.0,
@@ -2020,19 +2017,18 @@
       "banned_words": [],
       "card": {
         "panel": "buzz",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-22/cards/market-buzz-2026-12-21-10908250-b79f8357-live.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-22/cards/market-buzz-2026-12-22-26544205-b79f8357.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/buzz",
-        "date": "2026-12-21",
-        "fingerprint": "10908250",
-        "file": "market-buzz-2026-12-21-10908250.png",
-        "sha256": "fd7852fbbb7367ebd9e60625b7564925c6e2457037a5fbf2b4f4d9dc7c5db105",
-        "live": true
+        "date": "2026-12-22",
+        "fingerprint": "26544205",
+        "file": "market-buzz-2026-12-22-26544205.png",
+        "sha256": "f3a28f719f0e4cd2dc9e4d3aceeb0df6ad8cbd261588dad014c8ba1d9fb5e47f"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-22/cards/market-buzz-2026-12-21-10908250-b79f8357-live.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-22/cards/market-buzz-2026-12-22-26544205-b79f8357.png",
           "kind": "image",
-          "alt": "Reddit mentions of $ASTS (AST SpaceMobile, Inc.): 135 vs a usual day average of 15 (9.3× usual; capture Dec 22). The stock moved +16.75% on Monday, Dec 21. 5 of the 9 most-mentioned stocks with a close for Dec 21 fell that day."
+          "alt": "Reddit mentions of $ASTS (AST SpaceMobile, Inc.): 135 vs a usual day average of 15 (9.3× usual; capture Dec 22). The stock moved −8.25% on Tuesday, Dec 22. 7 of the 9 most-mentioned stocks with a close for Dec 22 fell that day."
         }
       ],
       "cap_tier": "unknown",
@@ -2045,9 +2041,9 @@
         "135 Reddit mentions of $ASTS, against a usual day average of 15.",
         "Reddit mentions of $ASTS ran at 9.3× the usual day average of 15.",
         "$ASTS drew 9.3× its usual day average of 15 Reddit mentions.",
-        "$ASTS moved +16.75% on Monday, Dec 21.",
-        "$ASTS's move on Monday, Dec 21: +16.75%.",
-        "On Monday, Dec 21, $ASTS moved +16.75%."
+        "$ASTS moved −8.25% on Tuesday, Dec 22.",
+        "$ASTS's move on Tuesday, Dec 22: −8.25%.",
+        "On Tuesday, Dec 22, $ASTS moved −8.25%."
       ],
       "phrasings": [
         {
@@ -2096,21 +2092,21 @@
           "id": "redditbuzz-a9866f.a",
           "fact": "redditbuzz-a9866f",
           "variant": "a",
-          "text": "5 of the 9 most-mentioned stocks with a close for Dec 21 fell that day.",
+          "text": "7 of the 9 most-mentioned stocks with a close for Dec 22 fell that day.",
           "claim": true
         },
         {
           "id": "redditbuzz-a9866f.h1",
           "fact": "redditbuzz-a9866f",
           "variant": "h1",
-          "text": "On Dec 21, 5 of the 9 most-mentioned stocks with a close that day fell.",
+          "text": "On Dec 22, 7 of the 9 most-mentioned stocks with a close that day fell.",
           "claim": true
         },
         {
           "id": "redditbuzz-a9866f.f",
           "fact": "redditbuzz-a9866f",
           "variant": "f",
-          "text": "Of the 9 most-mentioned stocks with a close for Dec 21, 5 fell that day.",
+          "text": "Of the 9 most-mentioned stocks with a close for Dec 22, 7 fell that day.",
           "claim": true
         },
         {
@@ -2152,43 +2148,43 @@
           "id": "redditbuzz-061727.a",
           "fact": "redditbuzz-061727",
           "variant": "a",
-          "text": "$ASTS moved +16.75% on Monday, Dec 21.",
+          "text": "$ASTS moved −8.25% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "redditbuzz-061727.h1",
           "fact": "redditbuzz-061727",
           "variant": "h1",
-          "text": "$ASTS's move on Monday, Dec 21: +16.75%.",
+          "text": "$ASTS's move on Tuesday, Dec 22: −8.25%.",
           "claim": false
         },
         {
           "id": "redditbuzz-061727.t",
           "fact": "redditbuzz-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $ASTS moved +16.75%.",
+          "text": "On Tuesday, Dec 22, $ASTS moved −8.25%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "16.75%": "+",
-          "16.8%": "+",
-          "5": "-",
-          "4": "+"
+          "8.25%": "-",
+          "8.3%": "-",
+          "7": "-",
+          "2": "+"
         },
         "subjects": {
-          "ASTS": "up"
+          "ASTS": "down"
         }
       },
       "subject_numbers": {
         "ASTS": [
           [
             "%",
-            16.75,
+            8.25,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "n",
@@ -2220,75 +2216,69 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-22-congress-trade-VRT-6e2e71",
-      "type": "congress_trade",
-      "ticker": "VRT",
+      "item_id": "2026-12-22-form4-buy-DMRA-efc24e",
+      "type": "form4_buy",
+      "ticker": "DMRA",
       "tickers": [
-        "VRT"
+        "DMRA"
       ],
-      "name": "Dan Newhouse",
-      "office": "U.S. Representative (R-WA)",
-      "amount_text": "$1K–$15K",
+      "name": "Fairmount Funds Management LLC",
+      "office": "Director at Damora Therapeutics, Inc.",
+      "amount_text": "$10M",
       "traded": [
-        "2026-12-11"
+        "2026-12-18"
       ],
-      "filed": "2026-12-18",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-VRT-6e2e71#trades",
+      "filed": "2026-12-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1800315/000110465926140122/0001104659-26-140122-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/fairmount-funds-management-llc-1802528?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-form4-buy-DMRA-efc24e#trades",
       "allowed_numbers": [
-        "$1K–$15K",
-        "$1K",
-        "$15K",
-        "$1,001–$15,000",
-        "$1,001",
-        "$15,000",
+        "$10M",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
         "2026-12-18",
         "Dec 18, 2026",
-        "Dec 18",
-        "2026-12-11",
-        "Dec 11, 2026",
-        "Dec 11"
+        "Dec 18"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of VRT (Vertiv Holdings Co), $1K–$15K, traded 2026-12-11; filed 2026-12-18 (owner: spouse).",
-      "dedupe_key": "ptr:20038037:VRT:buy",
+      "facts_text": "Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of DMRA totaling $10M on a Form 4 filed 2026-12-22, traded 2026-12-18.",
+      "dedupe_key": "form4:0001104659-26-140122:DMRA",
       "claim_phrases": [],
-      "company": "Vertiv Holdings Co",
+      "company": "Damora Therapeutics, Inc.",
       "side": "buy",
-      "owner": [
-        "spouse"
-      ],
-      "figure_slug": "dan-newhouse",
-      "amount_exact_text": "$1,001–$15,000",
+      "accession": "0001104659-26-140122",
       "rows": 1,
-      "amount_top_usd": 15000.0,
+      "figure_slug": "fairmount-funds-management-llc-1802528",
+      "amount_top_usd": 9999990.0,
+      "market_cap_usd": 2102285056.0,
+      "famous_person": null,
+      "row_amounts": [
+        "$10M"
+      ],
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/fairmount-funds-management-llc-1802528/opengraph-image",
           "kind": "image",
-          "alt": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of VRT (Vertiv Holdings Co), $1K–$15K, traded 2026-12-11; filed 2026-12-18 (owner: spouse)."
+          "alt": "Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of DMRA totaling $10M on a Form 4 filed 2026-12-22, traded 2026-12-18."
         }
       ],
-      "rank": 6.68,
-      "rank_why": "congress_trade 2; large cap $73.86B +2.5; magnitude (top $15K, buy +1) +1.18; filed 2026-12-18 (age 2) +1",
+      "rank": 8.0,
+      "rank_why": "form4_buy 2; mid cap $2.1B +1; magnitude (top $10M) +3; filed 2026-12-22 (age 0) +2",
       "pillar": "P3",
-      "market_cap_usd": 73858438005.15741,
-      "market_cap_source": "market_map",
-      "cap_tier": "large",
-      "in_500": true,
+      "cap_tier": "mid",
+      "in_500": false,
       "context_numbers": [
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21",
-        "$73.9B",
-        "+1.70%",
-        "1.70%",
-        "+1.7%",
-        "1.7%",
-        "208",
-        "251",
+        "$2.1B",
+        "$876M",
+        "+$876M",
+        "$876.4M",
+        "+$876.4M",
+        "$6.9B",
+        "+$6.9B",
+        "$7B",
+        "+$7B",
         "30"
       ],
       "context_tickers": [],
@@ -2297,180 +2287,453 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "VRT"
+          "DMRA"
         ],
         "numbers": []
       },
-      "ticker_sectors": {
-        "VRT": "Industrials"
-      },
-      "ticker_names": {
-        "VRT": "Vertiv Holdings Co"
-      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$876M",
+            "+$876M",
+            "$876.4M",
+            "+$876.4M",
+            "$6.9B",
+            "+$6.9B",
+            "$7B",
+            "+$7B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
       "context": {
-        "market_cap": "$73.9B",
-        "market_cap_session": "2026-12-21",
-        "last_session_move": {
-          "pct": "+1.70%",
-          "session": "2026-12-21"
-        },
-        "congress_30d": {
-          "buys": 208,
-          "sells": 251,
-          "members": 30,
+        "market_cap": "$2.1B",
+        "insiders_30d": {
+          "bought": "$876M",
+          "sold": "$6.9B",
           "days": 30
         }
       },
       "angles": [
-        "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
-        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
-        "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K."
+        "Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
+        "Fairmount Funds Management LLC, director at Damora Therapeutics, Inc., bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
+        "An open-market purchase of $DMRA totaling $10M by Damora Therapeutics, Inc. director Fairmount Funds Management LLC was reported on a Form 4 filed Dec 22."
       ],
       "fact_phrases": [
-        "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
-        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
-        "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K.",
-        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by Dan Newhouse.",
-        "Dan Newhouse's $VRT purchase was traded Dec 11 and disclosed on Dec 18.",
-        "Traded Dec 11, Dan Newhouse's $VRT purchase was disclosed on Dec 18.",
-        "$VRT had a market value of $73.9B at the Dec 21 close.",
-        "$VRT's market value at the Dec 21 close was $73.9B.",
-        "At the Dec 21 close, $VRT had a market value of $73.9B.",
-        "$VRT moved +1.70% on Monday, Dec 21.",
-        "$VRT's move on Monday, Dec 21: +1.70%.",
-        "On Monday, Dec 21, $VRT moved +1.70%.",
-        "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells."
+        "Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
+        "Fairmount Funds Management LLC, director at Damora Therapeutics, Inc., bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
+        "An open-market purchase of $DMRA totaling $10M by Damora Therapeutics, Inc. director Fairmount Funds Management LLC was reported on a Form 4 filed Dec 22.",
+        "Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA on the open market.",
+        "Fairmount Funds Management LLC, director at Damora Therapeutics, Inc., bought $10M of $DMRA on the open market.",
+        "On the open market, Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA.",
+        "Fairmount Funds Management LLC bought $10M of $DMRA on the open market.",
+        "On the open market, Fairmount Funds Management LLC bought $10M of $DMRA.",
+        "Fairmount Funds Management LLC made an open-market purchase of $DMRA: $10M.",
+        "Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of $DMRA totaling $10M on a Form 4 filed Dec 22.",
+        "On a Form 4 filed Dec 22, Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of $DMRA totaling $10M.",
+        "Fairmount Funds Management LLC's $DMRA purchase was traded Dec 18 and reported on a Form 4 filed Dec 22.",
+        "Traded Dec 18, Fairmount Funds Management LLC's $DMRA purchase was reported on a Form 4 filed Dec 22.",
+        "Officers and directors reported $876M of open-market buys and $6.9B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.9B of open-market sells and $876M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $876M of open-market buys and $6.9B of open-market sells."
       ],
       "phrasings": [
         {
-          "id": "congresstr-163ed7.a",
-          "fact": "congresstr-163ed7",
+          "id": "form4buy-3a6ae8.a",
+          "fact": "form4buy-3a6ae8",
           "variant": "a",
-          "text": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
+          "text": "Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
           "claim": false
         },
         {
-          "id": "congresstr-163ed7.h1",
-          "fact": "congresstr-163ed7",
+          "id": "form4buy-3a6ae8.h1",
+          "fact": "form4buy-3a6ae8",
           "variant": "h1",
-          "text": "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
+          "text": "Fairmount Funds Management LLC, director at Damora Therapeutics, Inc., bought $10M of $DMRA on the open market (Form 4, filed Dec 22).",
           "claim": false
         },
         {
-          "id": "congresstr-2208d1.a",
-          "fact": "congresstr-2208d1",
+          "id": "form4buy-3a6ae8.h2",
+          "fact": "form4buy-3a6ae8",
+          "variant": "h2",
+          "text": "An open-market purchase of $DMRA totaling $10M by Damora Therapeutics, Inc. director Fairmount Funds Management LLC was reported on a Form 4 filed Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.a",
+          "fact": "form4buy-736a9f",
           "variant": "a",
-          "text": "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K.",
+          "text": "Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA on the open market.",
           "claim": false
         },
         {
-          "id": "congresstr-2208d1.h1",
-          "fact": "congresstr-2208d1",
+          "id": "form4buy-736a9f.h1",
+          "fact": "form4buy-736a9f",
           "variant": "h1",
-          "text": "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by Dan Newhouse.",
+          "text": "Fairmount Funds Management LLC, director at Damora Therapeutics, Inc., bought $10M of $DMRA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.h2",
+          "fact": "form4buy-736a9f",
+          "variant": "h2",
+          "text": "On the open market, Damora Therapeutics, Inc. director Fairmount Funds Management LLC bought $10M of $DMRA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
+          "variant": "a",
+          "text": "Fairmount Funds Management LLC bought $10M of $DMRA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
+          "variant": "h1",
+          "text": "On the open market, Fairmount Funds Management LLC bought $10M of $DMRA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "Fairmount Funds Management LLC made an open-market purchase of $DMRA: $10M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-39fdef.a",
+          "fact": "form4buy-39fdef",
+          "variant": "a",
+          "text": "Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of $DMRA totaling $10M on a Form 4 filed Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-39fdef.h1",
+          "fact": "form4buy-39fdef",
+          "variant": "h1",
+          "text": "On a Form 4 filed Dec 22, Fairmount Funds Management LLC (Director at Damora Therapeutics, Inc.) reported an open-market purchase of $DMRA totaling $10M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "Fairmount Funds Management LLC's $DMRA purchase was traded Dec 18 and reported on a Form 4 filed Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 18, Fairmount Funds Management LLC's $DMRA purchase was reported on a Form 4 filed Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $876M of open-market buys and $6.9B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $6.9B of open-market sells and $876M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $876M of open-market buys and $6.9B of open-market sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$876M": "+",
+          "$876.4M": "+",
+          "$6.9B": "+",
+          "$7B": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "DMRA": [
+          [
+            "$",
+            2.1,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-22-congress-trade-SYY-35fd74",
+      "type": "congress_trade",
+      "ticker": "SYY",
+      "tickers": [
+        "SYY"
+      ],
+      "name": "John Boozman",
+      "office": "U.S. Senator (R-AR)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-11-06"
+      ],
+      "filed": "2026-12-22",
+      "source_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/john-boozman?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-SYY-35fd74#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "2026-11-06",
+        "Nov 6, 2026",
+        "Nov 6"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Senator John Boozman (R-AR) disclosed a purchase of SYY (Sysco Corporation), $1K–$15K, traded 2026-11-06; filed 2026-12-22 (owner: joint).",
+      "dedupe_key": "ptr:faa857d3-c22a-44c7-ad42-79020a0f256c:SYY:buy",
+      "claim_phrases": [],
+      "company": "Sysco Corporation",
+      "side": "buy",
+      "owner": [
+        "joint"
+      ],
+      "figure_slug": "john-boozman",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/john-boozman/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Senator John Boozman (R-AR) disclosed a purchase of SYY (Sysco Corporation), $1K–$15K, traded 2026-11-06; filed 2026-12-22 (owner: joint)."
+        }
+      ],
+      "rank": 7.68,
+      "rank_why": "congress_trade 2; large cap $37.94B +2.5; magnitude (top $15K, buy +1) +1.18; filed 2026-12-22 (age 0) +2",
+      "pillar": "P3",
+      "market_cap_usd": 37939308792.38444,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$37.9B",
+        "+0.22%",
+        "0.22%",
+        "+0.2%",
+        "0.2%",
+        "223",
+        "269",
+        "31",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "SYY"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "SYY": "Consumer Defensive"
+      },
+      "ticker_names": {
+        "SYY": "Sysco Corporation"
+      },
+      "context": {
+        "market_cap": "$37.9B",
+        "market_cap_session": "2026-12-22",
+        "last_session_move": {
+          "pct": "+0.22%",
+          "session": "2026-12-22"
+        },
+        "congress_30d": {
+          "buys": 223,
+          "sells": 269,
+          "members": 31,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Senator John Boozman (R-AR) disclosed a purchase of $SYY (owner: joint), $1K–$15K (filed Dec 22).",
+        "A purchase of $SYY (owner: joint), $1K–$15K, was disclosed by U.S. Senator John Boozman (R-AR) (filed Dec 22).",
+        "John Boozman disclosed a purchase of $SYY (owner: joint), $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Senator John Boozman (R-AR) disclosed a purchase of $SYY (owner: joint), $1K–$15K (filed Dec 22).",
+        "A purchase of $SYY (owner: joint), $1K–$15K, was disclosed by U.S. Senator John Boozman (R-AR) (filed Dec 22).",
+        "John Boozman disclosed a purchase of $SYY (owner: joint), $1K–$15K.",
+        "A purchase of $SYY (owner: joint), $1K–$15K, was disclosed by John Boozman.",
+        "John Boozman's $SYY purchase was traded Nov 6 and disclosed on Dec 22.",
+        "Traded Nov 6, John Boozman's $SYY purchase was disclosed on Dec 22.",
+        "$SYY had a market value of $37.9B at the Dec 22 close.",
+        "$SYY's market value at the Dec 22 close was $37.9B.",
+        "At the Dec 22 close, $SYY had a market value of $37.9B.",
+        "$SYY moved +0.22% on Tuesday, Dec 22.",
+        "$SYY's move on Tuesday, Dec 22: +0.22%.",
+        "On Tuesday, Dec 22, $SYY moved +0.22%.",
+        "Members of Congress disclosed 223 buys and 269 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 269 sells and 223 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 223 buys and 269 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-382cff.a",
+          "fact": "congresstr-382cff",
+          "variant": "a",
+          "text": "U.S. Senator John Boozman (R-AR) disclosed a purchase of $SYY (owner: joint), $1K–$15K (filed Dec 22).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-382cff.h1",
+          "fact": "congresstr-382cff",
+          "variant": "h1",
+          "text": "A purchase of $SYY (owner: joint), $1K–$15K, was disclosed by U.S. Senator John Boozman (R-AR) (filed Dec 22).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-6884cf.a",
+          "fact": "congresstr-6884cf",
+          "variant": "a",
+          "text": "John Boozman disclosed a purchase of $SYY (owner: joint), $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-6884cf.h1",
+          "fact": "congresstr-6884cf",
+          "variant": "h1",
+          "text": "A purchase of $SYY (owner: joint), $1K–$15K, was disclosed by John Boozman.",
           "claim": false
         },
         {
           "id": "congresstr-190851.a",
           "fact": "congresstr-190851",
           "variant": "a",
-          "text": "Dan Newhouse's $VRT purchase was traded Dec 11 and disclosed on Dec 18.",
+          "text": "John Boozman's $SYY purchase was traded Nov 6 and disclosed on Dec 22.",
           "claim": false
         },
         {
           "id": "congresstr-190851.h1",
           "fact": "congresstr-190851",
           "variant": "h1",
-          "text": "Traded Dec 11, Dan Newhouse's $VRT purchase was disclosed on Dec 18.",
+          "text": "Traded Nov 6, John Boozman's $SYY purchase was disclosed on Dec 22.",
           "claim": false
         },
         {
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$VRT had a market value of $73.9B at the Dec 21 close.",
+          "text": "$SYY had a market value of $37.9B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$VRT's market value at the Dec 21 close was $73.9B.",
+          "text": "$SYY's market value at the Dec 22 close was $37.9B.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $VRT had a market value of $73.9B.",
+          "text": "At the Dec 22 close, $SYY had a market value of $37.9B.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$VRT moved +1.70% on Monday, Dec 21.",
+          "text": "$SYY moved +0.22% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$VRT's move on Monday, Dec 21: +1.70%.",
+          "text": "$SYY's move on Tuesday, Dec 22: +0.22%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $VRT moved +1.70%.",
+          "text": "On Tuesday, Dec 22, $SYY moved +0.22%.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 223 buys and 269 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 269 sells and 223 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 223 buys and 269 sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "1.70%": "+",
-          "1.7%": "+"
+          "0.22%": "+",
+          "0.2%": "+"
         },
         "subjects": {
-          "VRT": "up"
+          "SYY": "up"
         }
       },
       "subject_numbers": {
-        "VRT": [
+        "SYY": [
           [
             "%",
-            1.7,
+            0.22,
             2,
             1.0,
             1
           ],
           [
             "$",
-            73.9,
+            37.9,
             1,
             1000000000.0,
             0
@@ -2914,6 +3177,1705 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-22-picks-ready-LIST-e7fdd3",
+      "type": "picks_ready",
+      "ticker": null,
+      "tickers": [
+        "CCB",
+        "EMBJ"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/picks/2026-12-22",
+      "page_url": "https://www.rapidtradeview.trade/picks/2026-12-22?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-picks-ready-LIST-e7fdd3",
+      "allowed_numbers": [
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "2"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "The RapidTradeView daily picks list for 2026-12-22 is published; the public picks are CCB, EMBJ.",
+      "dedupe_key": "picks:2026-12-22",
+      "claim_phrases": [],
+      "trade_date": "2026-12-22",
+      "valid_until": "2026-12-23T19:00:00+00:00",
+      "picks": [
+        {
+          "ticker": "CCB",
+          "direction": "bullish"
+        },
+        {
+          "ticker": "EMBJ",
+          "direction": "bullish"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/picks/2026-12-22/opengraph-image",
+          "kind": "image",
+          "alt": "The RapidTradeView daily picks list for 2026-12-22 is published; the public picks are CCB, EMBJ."
+        }
+      ],
+      "rank": 5.0,
+      "rank_why": "picks_ready 2; magnitude (picks) +1; today 2026-12-22 (age 0) +2",
+      "pillar": "P0",
+      "cap_tier": "unknown",
+      "in_500": null,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "CCB",
+          "EMBJ"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "The RapidTradeView daily picks list for Dec 22 is published.",
+        "The Dec 22 RapidTradeView daily picks list is out.",
+        "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ."
+      ],
+      "fact_phrases": [
+        "The RapidTradeView daily picks list for Dec 22 is published.",
+        "The Dec 22 RapidTradeView daily picks list is out.",
+        "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ.",
+        "$CCB and $EMBJ are the public picks on the RapidTradeView list for Dec 22.",
+        "Every pick is graded in public on the RapidTradeView scoreboard.",
+        "The RapidTradeView scoreboard grades every pick in public."
+      ],
+      "phrasings": [
+        {
+          "id": "picksready-5b66f8.a",
+          "fact": "picksready-5b66f8",
+          "variant": "a",
+          "text": "The RapidTradeView daily picks list for Dec 22 is published.",
+          "claim": false
+        },
+        {
+          "id": "picksready-5b66f8.h1",
+          "fact": "picksready-5b66f8",
+          "variant": "h1",
+          "text": "The Dec 22 RapidTradeView daily picks list is out.",
+          "claim": false
+        },
+        {
+          "id": "picksready-1a93d0.a",
+          "fact": "picksready-1a93d0",
+          "variant": "a",
+          "text": "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ.",
+          "claim": false
+        },
+        {
+          "id": "picksready-1a93d0.h1",
+          "fact": "picksready-1a93d0",
+          "variant": "h1",
+          "text": "$CCB and $EMBJ are the public picks on the RapidTradeView list for Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "picksready-72bc90.a",
+          "fact": "picksready-72bc90",
+          "variant": "a",
+          "text": "Every pick is graded in public on the RapidTradeView scoreboard.",
+          "claim": false
+        },
+        {
+          "id": "picksready-72bc90.h1",
+          "fact": "picksready-72bc90",
+          "variant": "h1",
+          "text": "The RapidTradeView scoreboard grades every pick in public.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-22-sector-rotation-LIST-e9f176",
+      "type": "sector_rotation",
+      "ticker": null,
+      "tickers": [
+        "XOM",
+        "WMT",
+        "AAPL",
+        "SPCX"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-sector-rotation-LIST-e9f176#map",
+      "allowed_numbers": [
+        "−0.50%",
+        "0.50%",
+        "−0.5%",
+        "0.5%",
+        "500",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "3.7",
+        "+1.56%",
+        "1.56%",
+        "+1.6%",
+        "1.6%",
+        "+0.89%",
+        "0.89%",
+        "+0.9%",
+        "0.9%",
+        "−2.15%",
+        "2.15%",
+        "−2.2%",
+        "2.2%",
+        "−0.51%",
+        "0.51%",
+        "+1.78%",
+        "1.78%",
+        "+1.8%",
+        "1.8%",
+        "+1.05%",
+        "1.05%",
+        "+1.1%",
+        "1.1%",
+        "−0.14%",
+        "0.14%",
+        "−0.1%",
+        "0.1%",
+        "−0.94%",
+        "0.94%",
+        "−0.9%",
+        "+2.34%",
+        "2.34%",
+        "+2.3%",
+        "2.3%",
+        "+2.18%",
+        "2.18%",
+        "+2.2%",
+        "−12.62%",
+        "12.62%",
+        "−12.6%",
+        "12.6%",
+        "−6.85%",
+        "6.85%",
+        "−6.9%",
+        "6.9%",
+        "380"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Today: the 500 largest US-listed stocks moved −0.5% (close of Dec 22). Up: Energy +1.6%, Consumer Defensive +0.9%. Down: Tech −2.2%, Industrials −0.5%. Best minus worst: 3.7 points. Best stock in each up sector: $SHEL +2.34% (Energy), $JBS +2.18% (Consumer Defensive). Worst stock in each down sector: $COHR −12.62% (Tech), $VRT −6.85% (Industrials). By market value, the biggest names moving with their sector: $XOM +1.78% (Energy), $WMT +1.05% (Consumer Defensive), $AAPL −0.14% (Tech), $SPCX −0.94% (Industrials).",
+      "dedupe_key": "sector_rotation:2026-12-22:day",
+      "claim_phrases": [
+        "Energy was the best sector today (+1.6%).",
+        "Today, Energy was the best sector (+1.6%).",
+        "Energy was the best sector today, a move of +1.6%.",
+        "Consumer Defensive was the second-best sector today (+0.9%).",
+        "Today, Consumer Defensive was the second-best sector (+0.9%).",
+        "Consumer Defensive was the second-best sector today, a move of +0.9%.",
+        "The best sectors today, in order: Energy (+1.6%), Consumer Defensive (+0.9%).",
+        "Today, the best sectors, in order: Energy (+1.6%), Consumer Defensive (+0.9%).",
+        "Energy (+1.6%) and Consumer Defensive (+0.9%) were the best sectors today, in that order.",
+        "Tech was the worst sector today (−2.2%).",
+        "Today, Tech was the worst sector (−2.2%).",
+        "Tech was the worst sector today, a move of −2.2%.",
+        "$SHEL was the best Energy stock among the 500 largest US-listed companies today (+2.34%).",
+        "Today, $SHEL was the best Energy stock among the 500 largest US-listed companies (+2.34%).",
+        "The best Energy stock among the 500 largest US-listed companies today (+2.34%): $SHEL.",
+        "$SHEL led Energy among the 500 largest US-listed companies today (+2.34%).",
+        "Today, $SHEL led Energy among the 500 largest US-listed companies (+2.34%).",
+        "$SHEL led Energy among the 500 largest US-listed companies today, a move of +2.34%.",
+        "$JBS was the best Consumer Defensive stock among the 500 largest US-listed companies today (+2.18%).",
+        "Today, $JBS was the best Consumer Defensive stock among the 500 largest US-listed companies (+2.18%).",
+        "The best Consumer Defensive stock among the 500 largest US-listed companies today (+2.18%): $JBS.",
+        "$JBS led Consumer Defensive among the 500 largest US-listed companies today (+2.18%).",
+        "Today, $JBS led Consumer Defensive among the 500 largest US-listed companies (+2.18%).",
+        "$JBS led Consumer Defensive among the 500 largest US-listed companies today, a move of +2.18%.",
+        "$COHR was the worst Tech stock among the 500 largest US-listed companies today (−12.62%).",
+        "Today, $COHR was the worst Tech stock among the 500 largest US-listed companies (−12.62%).",
+        "The worst Tech stock among the 500 largest US-listed companies today (−12.62%): $COHR.",
+        "$VRT was the worst Industrials stock among the 500 largest US-listed companies today (−6.85%).",
+        "Today, $VRT was the worst Industrials stock among the 500 largest US-listed companies (−6.85%).",
+        "The worst Industrials stock among the 500 largest US-listed companies today (−6.85%): $VRT.",
+        "By market value, $XOM was the biggest Energy name moving with its sector today (+1.78%).",
+        "$XOM was the biggest Energy name by market value moving with its sector today (+1.78%).",
+        "Today, $XOM was the biggest Energy name moving with its sector, by market value (+1.78%).",
+        "By market value, $WMT was the biggest Consumer Defensive name moving with its sector today (+1.05%).",
+        "$WMT was the biggest Consumer Defensive name by market value moving with its sector today (+1.05%).",
+        "Today, $WMT was the biggest Consumer Defensive name moving with its sector, by market value (+1.05%).",
+        "By market value, $AAPL was the biggest Tech name moving with its sector today (−0.14%).",
+        "$AAPL was the biggest Tech name by market value moving with its sector today (−0.14%).",
+        "Today, $AAPL was the biggest Tech name moving with its sector, by market value (−0.14%).",
+        "By market value, $SPCX was the biggest Industrials name moving with its sector today (−0.94%).",
+        "$SPCX was the biggest Industrials name by market value moving with its sector today (−0.94%).",
+        "Today, $SPCX was the biggest Industrials name moving with its sector, by market value (−0.94%)."
+      ],
+      "pillar": "P6",
+      "session_date": "2026-12-22",
+      "window": "day",
+      "when": "today",
+      "context_tickers": [
+        "SHEL",
+        "JBS",
+        "COHR",
+        "VRT"
+      ],
+      "all_500": -0.4953625002772126,
+      "best": [
+        {
+          "sector": "Energy",
+          "pct": 1.5604674397373035
+        },
+        {
+          "sector": "Consumer Defensive",
+          "pct": 0.885994668261322
+        }
+      ],
+      "worst": [
+        {
+          "sector": "Technology",
+          "pct": -2.1502794381979826
+        },
+        {
+          "sector": "Industrials",
+          "pct": -0.5098787406144923
+        }
+      ],
+      "spread_pp": 3.71,
+      "sector_movers": {
+        "Energy": {
+          "ticker": "XOM",
+          "pct": 1.7767799871712509,
+          "pct_text": "+1.78%"
+        },
+        "Consumer Defensive": {
+          "ticker": "WMT",
+          "pct": 1.0521124445175056,
+          "pct_text": "+1.05%"
+        },
+        "Technology": {
+          "ticker": "AAPL",
+          "pct": -0.13742288237185152,
+          "pct_text": "−0.14%"
+        },
+        "Industrials": {
+          "ticker": "SPCX",
+          "pct": -0.9356262766027634,
+          "pct_text": "−0.94%"
+        }
+      },
+      "sector_leaders": {
+        "Energy": {
+          "ticker": "SHEL",
+          "name": "Shell plc",
+          "pct": 2.3404701931150296,
+          "pct_text": "+2.34%"
+        },
+        "Consumer Defensive": {
+          "ticker": "JBS",
+          "name": "JBS N.V.",
+          "pct": 2.1804511278195493,
+          "pct_text": "+2.18%"
+        },
+        "Technology": {
+          "ticker": "COHR",
+          "name": "Coherent Corp.",
+          "pct": -12.620369719547353,
+          "pct_text": "−12.62%"
+        },
+        "Industrials": {
+          "ticker": "VRT",
+          "name": "Vertiv Holdings Co",
+          "pct": -6.853598523682591,
+          "pct_text": "−6.85%"
+        }
+      },
+      "angles": [
+        "Tech −2.2%, Energy +1.6% today.",
+        "The 500 largest US-listed stocks moved −0.5% today.",
+        "The 500 largest US-listed stocks' move today: −0.5%."
+      ],
+      "claims": [
+        {
+          "words": [
+            "best",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Energy"
+          ],
+          "kind": "sector",
+          "polarity": "best",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "Energy was the best sector today"
+        },
+        {
+          "words": [
+            "worst",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Technology"
+          ],
+          "kind": "sector",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "Tech was the worst sector today"
+        },
+        {
+          "words": [
+            "best",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Energy",
+            "Consumer Defensive"
+          ],
+          "kind": "sector",
+          "polarity": "best",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "best 2 sectors today, in order: Energy, Consumer Defensive"
+        },
+        {
+          "words": [
+            "worst",
+            "top",
+            "led",
+            "most",
+            "biggest"
+          ],
+          "subjects": [
+            "Technology",
+            "Industrials"
+          ],
+          "kind": "sector",
+          "polarity": "worst",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "worst 2 sectors today, in order: Tech, Industrials"
+        },
+        {
+          "words": [
+            "best",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "SHEL"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": 1,
+          "within": [
+            "Energy"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "$SHEL was the best stock by % in Energy"
+        },
+        {
+          "words": [
+            "best",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "JBS"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": 1,
+          "within": [
+            "Consumer Defensive"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": null,
+          "says": "$JBS was the best stock by % in Consumer Defensive"
+        },
+        {
+          "words": [
+            "worst",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "COHR"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [
+            "Technology"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "$COHR was the worst stock by % in Tech"
+        },
+        {
+          "words": [
+            "worst",
+            "led",
+            "top",
+            "biggest"
+          ],
+          "subjects": [
+            "VRT"
+          ],
+          "kind": "stock",
+          "polarity": "worst",
+          "rank": 1,
+          "within": [
+            "Industrials"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "pct_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": null,
+          "says": "$VRT was the worst stock by % in Industrials"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "XOM"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Energy"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $XOM was the biggest Energy name moving with its sector (+1.78%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "WMT"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Consumer Defensive"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $WMT was the biggest Consumer Defensive name moving with its sector (+1.05%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "AAPL"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Technology"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $AAPL was the biggest Tech name moving with its sector (−0.14%)"
+        },
+        {
+          "words": [
+            "biggest",
+            "top"
+          ],
+          "subjects": [
+            "SPCX"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [
+            "Industrials"
+          ],
+          "scope": "\\b(?:its|their|each)\\s+(?:[a-z]+\\s+)?sectors?\\b",
+          "metric": "market_cap",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "down",
+          "needs": "market (?:value|cap)",
+          "says": "by market value, $SPCX was the biggest Industrials name moving with its sector (−0.94%)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "XOM",
+          "AAPL"
+        ],
+        "numbers": [
+          "0.5%",
+          "1.6%",
+          "2.2%"
+        ]
+      },
+      "magnitude": 1.8553734389676428,
+      "trigger": "day: best minus worst 3.7 pp >= 3.0 pp",
+      "context_numbers": [],
+      "banned_words": [
+        "crash",
+        "crashed",
+        "crashing",
+        "bloodbath",
+        "dump",
+        "dumps",
+        "dumped",
+        "dumping",
+        "s&p 500",
+        "s&p",
+        "the index",
+        "plunge",
+        "plunged",
+        "plunging"
+      ],
+      "priced": 380,
+      "total": 500,
+      "card": null,
+      "media": [],
+      "cap_tier": "market",
+      "in_500": null,
+      "ticker_sectors": {
+        "XOM": "Energy",
+        "WMT": "Consumer Defensive",
+        "AAPL": "Technology",
+        "SPCX": "Industrials",
+        "SHEL": "Energy",
+        "JBS": "Consumer Defensive",
+        "COHR": "Technology",
+        "VRT": "Industrials"
+      },
+      "ticker_names": {
+        "XOM": "ExxonMobil Holdings Corporation",
+        "WMT": "Walmart Inc.",
+        "AAPL": "Apple Inc.",
+        "SPCX": "Space Exploration Technologies Corp.",
+        "SHEL": "Shell plc",
+        "JBS": "JBS N.V.",
+        "COHR": "Coherent Corp.",
+        "VRT": "Vertiv Holdings Co"
+      },
+      "fact_phrases": [
+        "The 500 largest US-listed stocks moved −0.5% today.",
+        "The 500 largest US-listed stocks' move today: −0.5%.",
+        "Today, the 500 largest US-listed stocks moved −0.5%.",
+        "Energy moved +1.6% today.",
+        "Today, Energy moved +1.6%.",
+        "Energy rose 1.6% today.",
+        "Energy stocks rose 1.6% today.",
+        "Today, Energy rose 1.6%.",
+        "Consumer Defensive moved +0.9% today.",
+        "Today, Consumer Defensive moved +0.9%.",
+        "Consumer Defensive rose 0.9% today.",
+        "Consumer Defensive stocks rose 0.9% today.",
+        "Today, Consumer Defensive rose 0.9%.",
+        "Tech moved −2.2% today.",
+        "Today, Tech moved −2.2%.",
+        "Tech fell 2.2% today.",
+        "Tech stocks fell 2.2% today.",
+        "Today, Tech fell 2.2%.",
+        "Tech −2.2%, Energy +1.6% today.",
+        "Energy +1.6%, Tech −2.2% today.",
+        "Today, Tech −2.2%, Energy +1.6%.",
+        "Energy and Tech were 3.7 points apart today.",
+        "Today, Energy and Tech finished 3.7 points apart.",
+        "Today, Energy and Tech were 3.7 points apart.",
+        "$XOM moved +1.78% today.",
+        "$XOM's move today: +1.78%.",
+        "Today, $XOM moved +1.78%.",
+        "$XOM (Energy) moved +1.78% today.",
+        "Today, $XOM (Energy) moved +1.78%.",
+        "$WMT moved +1.05% today.",
+        "$WMT's move today: +1.05%.",
+        "Today, $WMT moved +1.05%.",
+        "$WMT (Consumer Defensive) moved +1.05% today.",
+        "Today, $WMT (Consumer Defensive) moved +1.05%.",
+        "$AAPL moved −0.14% today.",
+        "$AAPL's move today: −0.14%.",
+        "Today, $AAPL moved −0.14%.",
+        "$AAPL (Tech) moved −0.14% today.",
+        "Today, $AAPL (Tech) moved −0.14%.",
+        "$SPCX moved −0.94% today.",
+        "$SPCX's move today: −0.94%.",
+        "Today, $SPCX moved −0.94%.",
+        "$SPCX (Industrials) moved −0.94% today.",
+        "Today, $SPCX (Industrials) moved −0.94%.",
+        "$SHEL moved +2.34% today.",
+        "$SHEL's move today: +2.34%.",
+        "Today, $SHEL moved +2.34%.",
+        "$SHEL (Energy) moved +2.34% today.",
+        "Today, $SHEL (Energy) moved +2.34%.",
+        "$JBS moved +2.18% today.",
+        "$JBS's move today: +2.18%.",
+        "Today, $JBS moved +2.18%.",
+        "$JBS (Consumer Defensive) moved +2.18% today.",
+        "Today, $JBS (Consumer Defensive) moved +2.18%.",
+        "$COHR moved −12.62% today.",
+        "$COHR's move today: −12.62%.",
+        "Today, $COHR moved −12.62%.",
+        "$COHR (Tech) moved −12.62% today.",
+        "Today, $COHR (Tech) moved −12.62%.",
+        "$VRT moved −6.85% today.",
+        "$VRT's move today: −6.85%.",
+        "Today, $VRT moved −6.85%.",
+        "$VRT (Industrials) moved −6.85% today.",
+        "Today, $VRT (Industrials) moved −6.85%.",
+        "380 of the 500 largest US-listed stocks had a price on Tuesday, Dec 22.",
+        "On Tuesday, Dec 22, 380 of the 500 largest US-listed stocks had a price.",
+        "Of the 500 largest US-listed stocks, 380 had a price on Tuesday, Dec 22."
+      ],
+      "phrasings": [
+        {
+          "id": "sectorrota-2bcd1b.a",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "a",
+          "text": "Energy was the best sector today (+1.6%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.t",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "t",
+          "text": "Today, Energy was the best sector (+1.6%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.m",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "m",
+          "text": "Energy was the best sector today, a move of +1.6%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.a",
+          "fact": "sectorrota-82459c",
+          "variant": "a",
+          "text": "Consumer Defensive was the second-best sector today (+0.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.t",
+          "fact": "sectorrota-82459c",
+          "variant": "t",
+          "text": "Today, Consumer Defensive was the second-best sector (+0.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-82459c.m",
+          "fact": "sectorrota-82459c",
+          "variant": "m",
+          "text": "Consumer Defensive was the second-best sector today, a move of +0.9%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.a",
+          "fact": "sectorrota-c5caf0",
+          "variant": "a",
+          "text": "The best sectors today, in order: Energy (+1.6%), Consumer Defensive (+0.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.t",
+          "fact": "sectorrota-c5caf0",
+          "variant": "t",
+          "text": "Today, the best sectors, in order: Energy (+1.6%), Consumer Defensive (+0.9%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-c5caf0.l",
+          "fact": "sectorrota-c5caf0",
+          "variant": "l",
+          "text": "Energy (+1.6%) and Consumer Defensive (+0.9%) were the best sectors today, in that order.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.a",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "a",
+          "text": "Tech was the worst sector today (−2.2%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.t",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "t",
+          "text": "Today, Tech was the worst sector (−2.2%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-2bcd1b.m",
+          "fact": "sectorrota-2bcd1b",
+          "variant": "m",
+          "text": "Tech was the worst sector today, a move of −2.2%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$SHEL was the best Energy stock among the 500 largest US-listed companies today (+2.34%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "Today, $SHEL was the best Energy stock among the 500 largest US-listed companies (+2.34%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The best Energy stock among the 500 largest US-listed companies today (+2.34%): $SHEL.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.a",
+          "fact": "sectorrota-8bd560",
+          "variant": "a",
+          "text": "$SHEL led Energy among the 500 largest US-listed companies today (+2.34%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.t",
+          "fact": "sectorrota-8bd560",
+          "variant": "t",
+          "text": "Today, $SHEL led Energy among the 500 largest US-listed companies (+2.34%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.m",
+          "fact": "sectorrota-8bd560",
+          "variant": "m",
+          "text": "$SHEL led Energy among the 500 largest US-listed companies today, a move of +2.34%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$JBS was the best Consumer Defensive stock among the 500 largest US-listed companies today (+2.18%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "Today, $JBS was the best Consumer Defensive stock among the 500 largest US-listed companies (+2.18%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The best Consumer Defensive stock among the 500 largest US-listed companies today (+2.18%): $JBS.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.a",
+          "fact": "sectorrota-8bd560",
+          "variant": "a",
+          "text": "$JBS led Consumer Defensive among the 500 largest US-listed companies today (+2.18%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.t",
+          "fact": "sectorrota-8bd560",
+          "variant": "t",
+          "text": "Today, $JBS led Consumer Defensive among the 500 largest US-listed companies (+2.18%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-8bd560.m",
+          "fact": "sectorrota-8bd560",
+          "variant": "m",
+          "text": "$JBS led Consumer Defensive among the 500 largest US-listed companies today, a move of +2.18%.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$COHR was the worst Tech stock among the 500 largest US-listed companies today (−12.62%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "Today, $COHR was the worst Tech stock among the 500 largest US-listed companies (−12.62%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The worst Tech stock among the 500 largest US-listed companies today (−12.62%): $COHR.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.a",
+          "fact": "sectorrota-d485ca",
+          "variant": "a",
+          "text": "$VRT was the worst Industrials stock among the 500 largest US-listed companies today (−6.85%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.t",
+          "fact": "sectorrota-d485ca",
+          "variant": "t",
+          "text": "Today, $VRT was the worst Industrials stock among the 500 largest US-listed companies (−6.85%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-d485ca.o",
+          "fact": "sectorrota-d485ca",
+          "variant": "o",
+          "text": "The worst Industrials stock among the 500 largest US-listed companies today (−6.85%): $VRT.",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $XOM was the biggest Energy name moving with its sector today (+1.78%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$XOM was the biggest Energy name by market value moving with its sector today (+1.78%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "Today, $XOM was the biggest Energy name moving with its sector, by market value (+1.78%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $WMT was the biggest Consumer Defensive name moving with its sector today (+1.05%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$WMT was the biggest Consumer Defensive name by market value moving with its sector today (+1.05%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "Today, $WMT was the biggest Consumer Defensive name moving with its sector, by market value (+1.05%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $AAPL was the biggest Tech name moving with its sector today (−0.14%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$AAPL was the biggest Tech name by market value moving with its sector today (−0.14%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "Today, $AAPL was the biggest Tech name moving with its sector, by market value (−0.14%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.a",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "a",
+          "text": "By market value, $SPCX was the biggest Industrials name moving with its sector today (−0.94%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h1",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h1",
+          "text": "$SPCX was the biggest Industrials name by market value moving with its sector today (−0.94%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-0c6b6f.h2",
+          "fact": "sectorrota-0c6b6f",
+          "variant": "h2",
+          "text": "Today, $SPCX was the biggest Industrials name moving with its sector, by market value (−0.94%).",
+          "claim": true
+        },
+        {
+          "id": "sectorrota-41ae24.a",
+          "fact": "sectorrota-41ae24",
+          "variant": "a",
+          "text": "The 500 largest US-listed stocks moved −0.5% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-41ae24.h1",
+          "fact": "sectorrota-41ae24",
+          "variant": "h1",
+          "text": "The 500 largest US-listed stocks' move today: −0.5%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-41ae24.t",
+          "fact": "sectorrota-41ae24",
+          "variant": "t",
+          "text": "Today, the 500 largest US-listed stocks moved −0.5%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Energy moved +1.6% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "Today, Energy moved +1.6%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Energy rose 1.6% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Energy stocks rose 1.6% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "Today, Energy rose 1.6%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Consumer Defensive moved +0.9% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "Today, Consumer Defensive moved +0.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Consumer Defensive rose 0.9% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Consumer Defensive stocks rose 0.9% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "Today, Consumer Defensive rose 0.9%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.a",
+          "fact": "sectorrota-66368f",
+          "variant": "a",
+          "text": "Tech moved −2.2% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-66368f.t",
+          "fact": "sectorrota-66368f",
+          "variant": "t",
+          "text": "Today, Tech moved −2.2%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.a",
+          "fact": "sectorrota-f3f36a",
+          "variant": "a",
+          "text": "Tech fell 2.2% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.h1",
+          "fact": "sectorrota-f3f36a",
+          "variant": "h1",
+          "text": "Tech stocks fell 2.2% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-f3f36a.t",
+          "fact": "sectorrota-f3f36a",
+          "variant": "t",
+          "text": "Today, Tech fell 2.2%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.a",
+          "fact": "sectorrota-53e9c4",
+          "variant": "a",
+          "text": "Tech −2.2%, Energy +1.6% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.h1",
+          "fact": "sectorrota-53e9c4",
+          "variant": "h1",
+          "text": "Energy +1.6%, Tech −2.2% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-53e9c4.t",
+          "fact": "sectorrota-53e9c4",
+          "variant": "t",
+          "text": "Today, Tech −2.2%, Energy +1.6%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.a",
+          "fact": "sectorrota-d9b556",
+          "variant": "a",
+          "text": "Energy and Tech were 3.7 points apart today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.h1",
+          "fact": "sectorrota-d9b556",
+          "variant": "h1",
+          "text": "Today, Energy and Tech finished 3.7 points apart.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-d9b556.t",
+          "fact": "sectorrota-d9b556",
+          "variant": "t",
+          "text": "Today, Energy and Tech were 3.7 points apart.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$XOM moved +1.78% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$XOM's move today: +1.78%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $XOM moved +1.78%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$XOM (Energy) moved +1.78% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $XOM (Energy) moved +1.78%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$WMT moved +1.05% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$WMT's move today: +1.05%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $WMT moved +1.05%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$WMT (Consumer Defensive) moved +1.05% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $WMT (Consumer Defensive) moved +1.05%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$AAPL moved −0.14% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$AAPL's move today: −0.14%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $AAPL moved −0.14%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$AAPL (Tech) moved −0.14% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $AAPL (Tech) moved −0.14%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$SPCX moved −0.94% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$SPCX's move today: −0.94%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $SPCX moved −0.94%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$SPCX (Industrials) moved −0.94% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $SPCX (Industrials) moved −0.94%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$SHEL moved +2.34% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$SHEL's move today: +2.34%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $SHEL moved +2.34%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$SHEL (Energy) moved +2.34% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $SHEL (Energy) moved +2.34%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$JBS moved +2.18% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$JBS's move today: +2.18%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $JBS moved +2.18%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$JBS (Consumer Defensive) moved +2.18% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $JBS (Consumer Defensive) moved +2.18%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$COHR moved −12.62% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$COHR's move today: −12.62%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $COHR moved −12.62%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$COHR (Tech) moved −12.62% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $COHR (Tech) moved −12.62%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.a",
+          "fact": "sectorrota-061727",
+          "variant": "a",
+          "text": "$VRT moved −6.85% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.h1",
+          "fact": "sectorrota-061727",
+          "variant": "h1",
+          "text": "$VRT's move today: −6.85%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-061727.t",
+          "fact": "sectorrota-061727",
+          "variant": "t",
+          "text": "Today, $VRT moved −6.85%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.a",
+          "fact": "sectorrota-582ce4",
+          "variant": "a",
+          "text": "$VRT (Industrials) moved −6.85% today.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-582ce4.t",
+          "fact": "sectorrota-582ce4",
+          "variant": "t",
+          "text": "Today, $VRT (Industrials) moved −6.85%.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.a",
+          "fact": "sectorrota-fc3644",
+          "variant": "a",
+          "text": "380 of the 500 largest US-listed stocks had a price on Tuesday, Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.h1",
+          "fact": "sectorrota-fc3644",
+          "variant": "h1",
+          "text": "On Tuesday, Dec 22, 380 of the 500 largest US-listed stocks had a price.",
+          "claim": false
+        },
+        {
+          "id": "sectorrota-fc3644.f",
+          "fact": "sectorrota-fc3644",
+          "variant": "f",
+          "text": "Of the 500 largest US-listed stocks, 380 had a price on Tuesday, Dec 22.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.50%": "-",
+          "0.5%": "-",
+          "1.56%": "+",
+          "1.6%": "+",
+          "0.89%": "+",
+          "2.15%": "-",
+          "0.51%": "-",
+          "1.78%": "+",
+          "1.8%": "+",
+          "1.05%": "+",
+          "1.1%": "+",
+          "0.14%": "-",
+          "0.1%": "-",
+          "0.94%": "-",
+          "2.34%": "+",
+          "2.3%": "+",
+          "2.18%": "+",
+          "12.62%": "-",
+          "12.6%": "-",
+          "6.85%": "-",
+          "6.9%": "-"
+        },
+        "subjects": {
+          "Energy": "up",
+          "Consumer Defensive": "up",
+          "Technology": "down",
+          "Industrials": "down",
+          "SHEL": "up",
+          "JBS": "up",
+          "COHR": "down",
+          "VRT": "down",
+          "XOM": "up",
+          "WMT": "up",
+          "AAPL": "down",
+          "SPCX": "down"
+        }
+      },
+      "subject_numbers": {
+        "#U500": [
+          [
+            "%",
+            0.5,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "Energy": [
+          [
+            "%",
+            1.6,
+            1,
+            1.0,
+            1
+          ],
+          [
+            "%",
+            2.34,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "Consumer Defensive": [
+          [
+            "%",
+            0.9,
+            1,
+            1.0,
+            1
+          ],
+          [
+            "%",
+            2.18,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "Technology": [
+          [
+            "%",
+            2.2,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "Industrials": [
+          [
+            "%",
+            0.5,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "SHEL": [
+          [
+            "%",
+            2.34,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "JBS": [
+          [
+            "%",
+            2.18,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "COHR": [
+          [
+            "%",
+            12.62,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "VRT": [
+          [
+            "%",
+            6.85,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "XOM": [
+          [
+            "%",
+            1.78,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "WMT": [
+          [
+            "%",
+            1.05,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "AAPL": [
+          [
+            "%",
+            0.14,
+            2,
+            1.0,
+            -1
+          ]
+        ],
+        "SPCX": [
+          [
+            "%",
+            0.94,
+            2,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 11.86,
+      "rank_why": "sector_rotation 4; market-level +4; magnitude (market) +1.86; session_date 2026-12-22 (age 0) +2",
+      "top8": false,
+      "top8_out": "no_card: no share card shows this item's claim (its type has no card of its own)",
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-22-earnings-result-HERE-277df8",
       "type": "earnings_result",
       "ticker": "HERE",
@@ -3078,138 +5040,8 @@
       },
       "subject_numbers": {},
       "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-22-picks-ready-LIST-e7fdd3",
-      "type": "picks_ready",
-      "ticker": null,
-      "tickers": [
-        "CCB",
-        "EMBJ"
-      ],
-      "name": null,
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": "https://www.rapidtradeview.trade/picks/2026-12-22",
-      "page_url": "https://www.rapidtradeview.trade/picks/2026-12-22?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-picks-ready-LIST-e7fdd3",
-      "allowed_numbers": [
-        "2026-12-22",
-        "Dec 22, 2026",
-        "Dec 22",
-        "2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "The RapidTradeView daily picks list for 2026-12-22 is published; the public picks are CCB, EMBJ.",
-      "dedupe_key": "picks:2026-12-22",
-      "claim_phrases": [],
-      "trade_date": "2026-12-22",
-      "valid_until": "2026-12-23T19:00:00+00:00",
-      "picks": [
-        {
-          "ticker": "CCB",
-          "direction": "bullish"
-        },
-        {
-          "ticker": "EMBJ",
-          "direction": "bullish"
-        }
-      ],
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/picks/2026-12-22/opengraph-image",
-          "kind": "image",
-          "alt": "The RapidTradeView daily picks list for 2026-12-22 is published; the public picks are CCB, EMBJ."
-        }
-      ],
-      "rank": 5.0,
-      "rank_why": "picks_ready 2; magnitude (picks) +1; today 2026-12-22 (age 0) +2",
-      "pillar": "P0",
-      "cap_tier": "unknown",
-      "in_500": null,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "CCB",
-          "EMBJ"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "The RapidTradeView daily picks list for Dec 22 is published.",
-        "The Dec 22 RapidTradeView daily picks list is out.",
-        "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ."
-      ],
-      "fact_phrases": [
-        "The RapidTradeView daily picks list for Dec 22 is published.",
-        "The Dec 22 RapidTradeView daily picks list is out.",
-        "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ.",
-        "$CCB and $EMBJ are the public picks on the RapidTradeView list for Dec 22.",
-        "Every pick is graded in public on the RapidTradeView scoreboard.",
-        "The RapidTradeView scoreboard grades every pick in public."
-      ],
-      "phrasings": [
-        {
-          "id": "picksready-5b66f8.a",
-          "fact": "picksready-5b66f8",
-          "variant": "a",
-          "text": "The RapidTradeView daily picks list for Dec 22 is published.",
-          "claim": false
-        },
-        {
-          "id": "picksready-5b66f8.h1",
-          "fact": "picksready-5b66f8",
-          "variant": "h1",
-          "text": "The Dec 22 RapidTradeView daily picks list is out.",
-          "claim": false
-        },
-        {
-          "id": "picksready-1a93d0.a",
-          "fact": "picksready-1a93d0",
-          "variant": "a",
-          "text": "The public picks on the RapidTradeView list for Dec 22 are $CCB and $EMBJ.",
-          "claim": false
-        },
-        {
-          "id": "picksready-1a93d0.h1",
-          "fact": "picksready-1a93d0",
-          "variant": "h1",
-          "text": "$CCB and $EMBJ are the public picks on the RapidTradeView list for Dec 22.",
-          "claim": false
-        },
-        {
-          "id": "picksready-72bc90.a",
-          "fact": "picksready-72bc90",
-          "variant": "a",
-          "text": "Every pick is graded in public on the RapidTradeView scoreboard.",
-          "claim": false
-        },
-        {
-          "id": "picksready-72bc90.h1",
-          "fact": "picksready-72bc90",
-          "variant": "h1",
-          "text": "The RapidTradeView scoreboard grades every pick in public.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": true,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
@@ -3300,7 +5132,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 35107868672.0,
+      "market_cap_usd": 35336442611.57898,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -3312,7 +5144,15 @@
         "+0.65%",
         "0.65%",
         "+0.7%",
-        "0.7%"
+        "0.7%",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$35.3B",
+        "+1.86%",
+        "1.86%",
+        "+1.9%",
+        "1.9%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3365,11 +5205,11 @@
         "ADI": "Analog Devices, Inc."
       },
       "context": {
-        "market_cap": "$35.1B",
-        "market_cap_session": "2026-12-21",
+        "market_cap": "$35.3B",
+        "market_cap_session": "2026-12-22",
         "last_session_move": {
-          "pct": "+0.65%",
-          "session": "2026-12-21"
+          "pct": "+1.86%",
+          "session": "2026-12-22"
         }
       },
       "angles": [
@@ -3398,12 +5238,12 @@
         "On Monday, Dec 21, $MCHP moved +0.7%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$MCHP had a market value of $35.1B at the Dec 21 close.",
-        "$MCHP's market value at the Dec 21 close was $35.1B.",
-        "At the Dec 21 close, $MCHP had a market value of $35.1B.",
-        "$MCHP moved +0.65% on Monday, Dec 21.",
-        "$MCHP's move on Monday, Dec 21: +0.65%.",
-        "On Monday, Dec 21, $MCHP moved +0.65%."
+        "$MCHP had a market value of $35.3B at the Dec 22 close.",
+        "$MCHP's market value at the Dec 22 close was $35.3B.",
+        "At the Dec 22 close, $MCHP had a market value of $35.3B.",
+        "$MCHP moved +1.86% on Tuesday, Dec 22.",
+        "$MCHP's move on Tuesday, Dec 22: +1.86%.",
+        "On Tuesday, Dec 22, $MCHP moved +1.86%."
       ],
       "phrasings": [
         {
@@ -3578,42 +5418,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$MCHP had a market value of $35.1B at the Dec 21 close.",
+          "text": "$MCHP had a market value of $35.3B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$MCHP's market value at the Dec 21 close was $35.1B.",
+          "text": "$MCHP's market value at the Dec 22 close was $35.3B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $MCHP had a market value of $35.1B.",
+          "text": "At the Dec 22 close, $MCHP had a market value of $35.3B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$MCHP moved +0.65% on Monday, Dec 21.",
+          "text": "$MCHP moved +1.86% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$MCHP's move on Monday, Dec 21: +0.65%.",
+          "text": "$MCHP's move on Tuesday, Dec 22: +1.86%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $MCHP moved +0.65%.",
+          "text": "On Tuesday, Dec 22, $MCHP moved +1.86%.",
           "claim": false
         }
       ],
@@ -3621,7 +5461,9 @@
         "numbers": {
           "0.7%": "+",
           "0.5%": "-",
-          "0.65%": "+"
+          "0.65%": "+",
+          "1.86%": "+",
+          "1.9%": "+"
         },
         "subjects": {
           "TXN": "down",
@@ -3682,14 +5524,14 @@
         "MCHP": [
           [
             "%",
-            0.65,
+            1.86,
             2,
             1.0,
             1
           ],
           [
             "$",
-            35.1,
+            35.3,
             1,
             1000000000.0,
             0
@@ -3705,7 +5547,7 @@
       },
       "cooldown": null,
       "rank": 4.5,
-      "rank_why": "moves_like 0.5; large cap $35.11B +2.5; session 2026-12-21 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; large cap $35.34B +2.5; session 2026-12-21 (age 1) +1.5",
       "top8": false,
       "rotation": null,
       "top8_out": "ranked below the top 8"
@@ -3810,7 +5652,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 146999230464.0,
+      "market_cap_usd": 148823183691.93643,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -3822,7 +5664,15 @@
         "+1.24%",
         "1.24%",
         "+1.2%",
-        "1.2%"
+        "1.2%",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$148.8B",
+        "+0.61%",
+        "0.61%",
+        "+0.6%",
+        "0.6%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3875,11 +5725,11 @@
         "MRK": "Merck & Co., Inc."
       },
       "context": {
-        "market_cap": "$147.0B",
-        "market_cap_session": "2026-12-21",
+        "market_cap": "$148.8B",
+        "market_cap_session": "2026-12-22",
         "last_session_move": {
-          "pct": "+1.24%",
-          "session": "2026-12-21"
+          "pct": "+0.61%",
+          "session": "2026-12-22"
         }
       },
       "angles": [
@@ -3907,12 +5757,12 @@
         "On Monday, Dec 21, $PFE moved +1.2%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$PFE had a market value of $147.0B at the Dec 21 close.",
-        "$PFE's market value at the Dec 21 close was $147.0B.",
-        "At the Dec 21 close, $PFE had a market value of $147.0B.",
-        "$PFE moved +1.24% on Monday, Dec 21.",
-        "$PFE's move on Monday, Dec 21: +1.24%.",
-        "On Monday, Dec 21, $PFE moved +1.24%."
+        "$PFE had a market value of $148.8B at the Dec 22 close.",
+        "$PFE's market value at the Dec 22 close was $148.8B.",
+        "At the Dec 22 close, $PFE had a market value of $148.8B.",
+        "$PFE moved +0.61% on Tuesday, Dec 22.",
+        "$PFE's move on Tuesday, Dec 22: +0.61%.",
+        "On Tuesday, Dec 22, $PFE moved +0.61%."
       ],
       "phrasings": [
         {
@@ -4157,42 +6007,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$PFE had a market value of $147.0B at the Dec 21 close.",
+          "text": "$PFE had a market value of $148.8B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$PFE's market value at the Dec 21 close was $147.0B.",
+          "text": "$PFE's market value at the Dec 22 close was $148.8B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $PFE had a market value of $147.0B.",
+          "text": "At the Dec 22 close, $PFE had a market value of $148.8B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$PFE moved +1.24% on Monday, Dec 21.",
+          "text": "$PFE moved +0.61% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$PFE's move on Monday, Dec 21: +1.24%.",
+          "text": "$PFE's move on Tuesday, Dec 22: +0.61%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $PFE moved +1.24%.",
+          "text": "On Tuesday, Dec 22, $PFE moved +0.61%.",
           "claim": false
         }
       ],
@@ -4201,7 +6051,9 @@
           "1.2%": "+",
           "1.1%": "-",
           "0.3%": "+",
-          "1.24%": "+"
+          "1.24%": "+",
+          "0.61%": "+",
+          "0.6%": "+"
         },
         "subjects": {
           "AMGN": "down",
@@ -4261,14 +6113,14 @@
         "PFE": [
           [
             "%",
-            1.24,
+            0.61,
             2,
             1.0,
             1
           ],
           [
             "$",
-            147.0,
+            148.8,
             1,
             1000000000.0,
             0
@@ -4284,7 +6136,7 @@
       },
       "cooldown": null,
       "rank": 4.5,
-      "rank_why": "moves_like 0.5; large cap $147B +2.5; session 2026-12-21 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; large cap $148.82B +2.5; session 2026-12-21 (age 1) +1.5",
       "top8": false,
       "top8_out": "ranked below the top 8",
       "rotation": null
@@ -4379,7 +6231,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 57096752314.192825,
+      "market_cap_usd": 57954899937.23033,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -4391,7 +6243,15 @@
         "+1.50%",
         "1.50%",
         "+1.5%",
-        "1.5%"
+        "1.5%",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$58.0B",
+        "−0.87%",
+        "0.87%",
+        "−0.9%",
+        "0.9%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -4440,11 +6300,11 @@
         "SHW": "The Sherwin-Williams Company"
       },
       "context": {
-        "market_cap": "$57.1B",
-        "market_cap_session": "2026-12-21",
+        "market_cap": "$58.0B",
+        "market_cap_session": "2026-12-22",
         "last_session_move": {
-          "pct": "+1.50%",
-          "session": "2026-12-21"
+          "pct": "−0.87%",
+          "session": "2026-12-22"
         }
       },
       "angles": [
@@ -4473,12 +6333,12 @@
         "On Monday, Dec 21, $CRH moved +1.5%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$CRH had a market value of $57.1B at the Dec 21 close.",
-        "$CRH's market value at the Dec 21 close was $57.1B.",
-        "At the Dec 21 close, $CRH had a market value of $57.1B.",
-        "$CRH moved +1.50% on Monday, Dec 21.",
-        "$CRH's move on Monday, Dec 21: +1.50%.",
-        "On Monday, Dec 21, $CRH moved +1.50%."
+        "$CRH had a market value of $58.0B at the Dec 22 close.",
+        "$CRH's market value at the Dec 22 close was $58.0B.",
+        "At the Dec 22 close, $CRH had a market value of $58.0B.",
+        "$CRH moved −0.87% on Tuesday, Dec 22.",
+        "$CRH's move on Tuesday, Dec 22: −0.87%.",
+        "On Tuesday, Dec 22, $CRH moved −0.87%."
       ],
       "phrasings": [
         {
@@ -4674,42 +6534,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$CRH had a market value of $57.1B at the Dec 21 close.",
+          "text": "$CRH had a market value of $58.0B at the Dec 22 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$CRH's market value at the Dec 21 close was $57.1B.",
+          "text": "$CRH's market value at the Dec 22 close was $58.0B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $CRH had a market value of $57.1B.",
+          "text": "At the Dec 22 close, $CRH had a market value of $58.0B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$CRH moved +1.50% on Monday, Dec 21.",
+          "text": "$CRH moved −0.87% on Tuesday, Dec 22.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$CRH's move on Monday, Dec 21: +1.50%.",
+          "text": "$CRH's move on Tuesday, Dec 22: −0.87%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $CRH moved +1.50%.",
+          "text": "On Tuesday, Dec 22, $CRH moved −0.87%.",
           "claim": false
         }
       ],
@@ -4718,13 +6578,15 @@
           "1.5%": "+",
           "0.3%": "-",
           "0.6%": "-",
-          "1.50%": "+"
+          "1.50%": "+",
+          "0.87%": "-",
+          "0.9%": "-"
         },
         "subjects": {
           "EXP": "down",
           "SHW": "down",
           "PPG": "down",
-          "CRH": "up"
+          "CRH": "down"
         }
       },
       "subject_numbers": {
@@ -4779,14 +6641,14 @@
         "CRH": [
           [
             "%",
-            1.5,
+            0.87,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "$",
-            57.1,
+            58.0,
             1,
             1000000000.0,
             0
@@ -4802,7 +6664,7 @@
       },
       "cooldown": null,
       "rank": 4.5,
-      "rank_why": "moves_like 0.5; large cap $57.1B +2.5; session 2026-12-21 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; large cap $57.95B +2.5; session 2026-12-21 (age 1) +1.5",
       "top8": false,
       "top8_out": "ranked below the top 8",
       "rotation": null
