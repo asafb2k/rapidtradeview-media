@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T15:00:03Z",
-  "as_of": "2026-12-22T15:00:03Z",
+  "generated_at": "2026-12-22T16:30:03Z",
+  "as_of": "2026-12-22T16:30:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -874,7 +874,7 @@
     "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
   },
   "counts": {
-    "congress_trade": 3,
+    "congress_trade": 2,
     "form4_buy": 2,
     "earnings_result": 3,
     "earnings_upcoming": 0,
@@ -882,7 +882,7 @@
     "chart_pattern": 1,
     "moves_like": 4,
     "earnings_tomorrow_roundup": 0,
-    "ptr_summary": 1,
+    "ptr_summary": 0,
     "market_move": 0,
     "mega_mover": 0,
     "congress_flow": 0,
@@ -895,6 +895,7 @@
     "basket_week": 0
   },
   "reasons": {
+    "ptr_summary": "2 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-23 (3 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-23 (3 listed that day)",
     "picks_ready": "the published list (2026-12-21) expires 2026-12-22T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
@@ -911,35 +912,38 @@
   "left_out": {
     "congress_trade": {
       "rows_read": 50,
-      "out_of_window": 11,
+      "out_of_window": 0,
       "not_congress": 0,
       "other_side": 0,
       "late_filing_over_90d": 0,
       "refiles_older_report": 0,
       "bad_date": 0,
-      "not_listed": 1,
+      "not_listed": 0,
       "no_amount": 0,
       "no_official_source": 0
     },
     "ptr_summary": {
-      "members_filing_dates": 4,
-      "single_item": 1
+      "members_filing_dates": 2,
+      "single_item": 0
     },
     "ptr_summary_incomplete": {
       "window_start": "2026-12-16",
-      "oldest_row_read": "2026-12-15",
-      "skipped": 0,
-      "reasons": []
+      "oldest_row_read": "2026-12-18",
+      "skipped": 2,
+      "reasons": [
+        "jared-moskowitz filed 2026-12-21: the feed read (newest rows only) reaches back to 2026-12-18, not before the window start 2026-12-16: rows of the filing may be cut off",
+        "dan-newhouse filed 2026-12-18: the feed read (newest rows only) reaches back to 2026-12-18, not before the window start 2026-12-16: rows of the filing may be cut off"
+      ]
     },
     "per_filer_cap": {
-      "dropped": 36,
-      "filers": 4,
-      "dropped_congress_trade": 34,
-      "dropped_ptr_summary": 2
+      "dropped": 31,
+      "filers": 2,
+      "dropped_congress_trade": 31,
+      "dropped_ptr_summary": 0
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 19,
+      "filings_passing_filters": 18,
       "below_minimum": 12,
       "not_open_market": 0,
       "no_sec_index": 0
@@ -977,22 +981,21 @@
     "market": {
       "market_session": "2026-12-21",
       "priced_cap_share": 0.8640658588366352,
-      "flows_as_of": "2026-12-22T15:00:14.982925+00:00"
+      "flows_as_of": "2026-12-22T16:30:13.641323+00:00"
     },
     "gates": {
       "weekend_replay": 0,
-      "small_cap": 5,
+      "small_cap": 4,
       "cooldown": 0,
       "reasons": [
         "form4_buy BORR: small cap under $2B and a buy under $10M",
         "form4_buy BPRE: small cap under $2B and a buy under $10M",
-        "form4_buy OPTU: micro cap",
         "form4_buy DSM: micro cap",
         "form4_buy XBP: micro cap"
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 38
+        "angles_dropped": 32
       },
       "top8": {
         "stale": 0,
@@ -1000,7 +1003,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 2,
-        "ranked_below": 5,
+        "ranked_below": 3,
         "pillars": 4
       }
     }
@@ -1021,9 +1024,9 @@
     "congress_top5": [
       "NVDA",
       "ACN",
+      "AMZN",
       "MSFT",
-      "PG",
-      "AMZN"
+      "PG"
     ],
     "insider_sell_top5": [
       "ANT",
@@ -1037,8 +1040,279 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 19,
+  "api_requests": 18,
   "items": [
+    {
+      "item_id": "2026-12-22-congress-trade-TRV-af06e6",
+      "type": "congress_trade",
+      "ticker": "TRV",
+      "tickers": [
+        "TRV"
+      ],
+      "name": "Jared Moskowitz",
+      "office": "U.S. Representative (D-FL)",
+      "amount_text": "$1K–$15K; $1K–$15K; $1K–$15K; $1K–$15K",
+      "traded": [
+        "2026-11-20",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "filed": "2026-12-21",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/jared-moskowitz?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-TRV-af06e6#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "2026-11-20",
+        "Nov 20, 2026",
+        "Nov 20",
+        "2026-11-25",
+        "Nov 25, 2026",
+        "Nov 25",
+        "2026-11-27",
+        "Nov 27, 2026",
+        "Nov 27",
+        "4"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Jared Moskowitz (D-FL) disclosed 4 purchases of TRV (The Travelers Companies, Inc.), $1K–$15K; $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-11-20, 2026-11-25, 2026-11-27; filed 2026-12-21 (owner: dependent).",
+      "dedupe_key": "ptr:20037985:TRV:buy",
+      "claim_phrases": [],
+      "company": "The Travelers Companies, Inc.",
+      "side": "buy",
+      "owner": [
+        "dependent"
+      ],
+      "figure_slug": "jared-moskowitz",
+      "amount_exact_text": "$1,001–$15,000; $1,001–$15,000; $1,001–$15,000; $1,001–$15,000",
+      "rows": 4,
+      "amount_top_usd": 60000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/jared-moskowitz/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Jared Moskowitz (D-FL) disclosed 4 purchases of TRV (The Travelers Companies, Inc.), $1K–$15K; $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-11-20, 2026-11-25, 2026-11-27; filed 2026-12-21 (owner: dependent)."
+        }
+      ],
+      "rank": 9.78,
+      "rank_why": "congress_trade 2; large cap $77.93B +2.5; known name Jared Moskowitz (fame) +2; magnitude (top $60K, buy +1) +1.78; filed 2026-12-21 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 77934944256.0,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-21",
+        "Dec 21, 2026",
+        "Dec 21",
+        "$77.9B",
+        "−0.31%",
+        "0.31%",
+        "−0.3%",
+        "0.3%",
+        "208",
+        "251",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "TRV"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "TRV": "Financial Services"
+      },
+      "ticker_names": {
+        "TRV": "The Travelers Companies, Inc."
+      },
+      "context": {
+        "market_cap": "$77.9B",
+        "market_cap_session": "2026-12-21",
+        "last_session_move": {
+          "pct": "−0.31%",
+          "session": "2026-12-21"
+        },
+        "congress_30d": {
+          "buys": 208,
+          "sells": 251,
+          "members": 30,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative Jared Moskowitz (D-FL) disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 21).",
+        "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Jared Moskowitz (D-FL) (filed Dec 21).",
+        "Jared Moskowitz disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Jared Moskowitz (D-FL) disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 21).",
+        "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Jared Moskowitz (D-FL) (filed Dec 21).",
+        "Jared Moskowitz disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K.",
+        "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Jared Moskowitz.",
+        "Jared Moskowitz's $TRV purchases were traded Nov 20, Nov 25 and Nov 27 and disclosed on Dec 21.",
+        "Traded Nov 20, Nov 25 and Nov 27, Jared Moskowitz's $TRV purchases were disclosed on Dec 21.",
+        "$TRV had a market value of $77.9B at the Dec 21 close.",
+        "$TRV's market value at the Dec 21 close was $77.9B.",
+        "At the Dec 21 close, $TRV had a market value of $77.9B.",
+        "$TRV moved −0.31% on Monday, Dec 21.",
+        "$TRV's move on Monday, Dec 21: −0.31%.",
+        "On Monday, Dec 21, $TRV moved −0.31%.",
+        "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-1fd230.a",
+          "fact": "congresstr-1fd230",
+          "variant": "a",
+          "text": "U.S. Representative Jared Moskowitz (D-FL) disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 21).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-1fd230.h1",
+          "fact": "congresstr-1fd230",
+          "variant": "h1",
+          "text": "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Jared Moskowitz (D-FL) (filed Dec 21).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-3fc993.a",
+          "fact": "congresstr-3fc993",
+          "variant": "a",
+          "text": "Jared Moskowitz disclosed 4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-3fc993.h1",
+          "fact": "congresstr-3fc993",
+          "variant": "h1",
+          "text": "4 purchases of $TRV (owner: dependent), $1K–$15K, $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Jared Moskowitz.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-5218de.a",
+          "fact": "congresstr-5218de",
+          "variant": "a",
+          "text": "Jared Moskowitz's $TRV purchases were traded Nov 20, Nov 25 and Nov 27 and disclosed on Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-5218de.h1",
+          "fact": "congresstr-5218de",
+          "variant": "h1",
+          "text": "Traded Nov 20, Nov 25 and Nov 27, Jared Moskowitz's $TRV purchases were disclosed on Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$TRV had a market value of $77.9B at the Dec 21 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$TRV's market value at the Dec 21 close was $77.9B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 21 close, $TRV had a market value of $77.9B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$TRV moved −0.31% on Monday, Dec 21.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$TRV's move on Monday, Dec 21: −0.31%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 21, $TRV moved −0.31%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.31%": "-",
+          "0.3%": "-"
+        },
+        "subjects": {
+          "TRV": "down"
+        }
+      },
+      "subject_numbers": {
+        "TRV": [
+          [
+            "%",
+            0.31,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            77.9,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
     {
       "item_id": "2026-12-22-earnings-result-PAYX-cb8d43",
       "type": "earnings_result",
@@ -2013,8 +2287,8 @@
         "1.5%",
         "$865M",
         "+$865M",
-        "$865.1M",
-        "+$865.1M",
+        "$865.2M",
+        "+$865.2M",
         "$6.9B",
         "+$6.9B",
         "$7B",
@@ -2042,8 +2316,8 @@
           "numbers": [
             "$865M",
             "+$865M",
-            "$865.1M",
-            "+$865.1M",
+            "$865.2M",
+            "+$865.2M",
             "$6.9B",
             "+$6.9B",
             "$7B",
@@ -2259,7 +2533,7 @@
           "1.50%": "+",
           "1.5%": "+",
           "$865M": "+",
-          "$865.1M": "+",
+          "$865.2M": "+",
           "$6.9B": "+",
           "$7B": "+"
         },
@@ -2297,21 +2571,21 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-22-congress-trade-ANT-c43c53",
+      "item_id": "2026-12-22-congress-trade-VRT-6e2e71",
       "type": "congress_trade",
-      "ticker": "ANT",
+      "ticker": "VRT",
       "tickers": [
-        "ANT"
+        "VRT"
       ],
-      "name": "John James",
-      "office": "U.S. Representative (R-MI)",
+      "name": "Dan Newhouse",
+      "office": "U.S. Representative (R-WA)",
       "amount_text": "$1K–$15K",
       "traded": [
-        "2026-11-19"
+        "2026-12-11"
       ],
       "filed": "2026-12-18",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/john-james?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-ANT-c43c53#trades",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-VRT-6e2e71#trades",
       "allowed_numbers": [
         "$1K–$15K",
         "$1K",
@@ -2322,48 +2596,50 @@
         "2026-12-18",
         "Dec 18, 2026",
         "Dec 18",
-        "2026-11-19",
-        "Nov 19, 2026",
-        "Nov 19"
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "U.S. Representative John James (R-MI) disclosed a purchase of ANT (Anthropic, PBC Class A Common Stock), $1K–$15K, traded 2026-11-19; filed 2026-12-18 (owner: spouse).",
-      "dedupe_key": "ptr:20036884:ANT:buy",
+      "facts_text": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of VRT (Vertiv Holdings Co), $1K–$15K, traded 2026-12-11; filed 2026-12-18 (owner: spouse).",
+      "dedupe_key": "ptr:20038037:VRT:buy",
       "claim_phrases": [],
-      "company": "Anthropic, PBC Class A Common Stock",
+      "company": "Vertiv Holdings Co",
       "side": "buy",
       "owner": [
         "spouse"
       ],
-      "figure_slug": "john-james",
+      "figure_slug": "dan-newhouse",
       "amount_exact_text": "$1,001–$15,000",
       "rows": 1,
       "amount_top_usd": 15000.0,
       "media": [
         {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/john-james/opengraph-image",
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse/opengraph-image",
           "kind": "image",
-          "alt": "U.S. Representative John James (R-MI) disclosed a purchase of ANT (Anthropic, PBC Class A Common Stock), $1K–$15K, traded 2026-11-19; filed 2026-12-18 (owner: spouse)."
+          "alt": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of VRT (Vertiv Holdings Co), $1K–$15K, traded 2026-12-11; filed 2026-12-18 (owner: spouse)."
         }
       ],
-      "rank": 8.18,
-      "rank_why": "congress_trade 2; mega cap $2072.77B +4; magnitude (top $15K, buy +1) +1.18; filed 2026-12-18 (age 2) +1",
+      "rank": 6.68,
+      "rank_why": "congress_trade 2; large cap $73.86B +2.5; magnitude (top $15K, buy +1) +1.18; filed 2026-12-18 (age 2) +1",
       "pillar": "P3",
-      "market_cap_usd": 2072765399040.0,
+      "market_cap_usd": 73858438005.15741,
       "market_cap_source": "market_map",
-      "cap_tier": "mega",
+      "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
         "2026-12-21",
         "Dec 21, 2026",
         "Dec 21",
-        "$2.07T",
-        "$2.1T",
-        "182",
-        "240",
-        "29",
+        "$73.9B",
+        "+1.70%",
+        "1.70%",
+        "+1.7%",
+        "1.7%",
+        "208",
+        "251",
         "30"
       ],
       "context_tickers": [],
@@ -2372,408 +2648,182 @@
       "claims": [],
       "headline": {
         "tickers": [
-          "ANT"
+          "VRT"
         ],
         "numbers": []
       },
       "ticker_sectors": {
-        "ANT": "Technology"
+        "VRT": "Industrials"
       },
       "ticker_names": {
-        "ANT": "Anthropic, PBC Class A Common Stock"
+        "VRT": "Vertiv Holdings Co"
       },
       "context": {
-        "market_cap": "$2.07T",
+        "market_cap": "$73.9B",
         "market_cap_session": "2026-12-21",
+        "last_session_move": {
+          "pct": "+1.70%",
+          "session": "2026-12-21"
+        },
         "congress_30d": {
-          "buys": 182,
-          "sells": 240,
-          "members": 29,
+          "buys": 208,
+          "sells": 251,
+          "members": 30,
           "days": 30
         }
       },
       "angles": [
-        "U.S. Representative John James (R-MI) disclosed a purchase of $ANT (owner: spouse), $1K–$15K (filed Dec 18).",
-        "A purchase of $ANT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John James (R-MI) (filed Dec 18).",
-        "John James disclosed a purchase of $ANT (owner: spouse), $1K–$15K."
+        "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
+        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
+        "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K."
       ],
       "fact_phrases": [
-        "U.S. Representative John James (R-MI) disclosed a purchase of $ANT (owner: spouse), $1K–$15K (filed Dec 18).",
-        "A purchase of $ANT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John James (R-MI) (filed Dec 18).",
-        "John James disclosed a purchase of $ANT (owner: spouse), $1K–$15K.",
-        "A purchase of $ANT (owner: spouse), $1K–$15K, was disclosed by John James.",
-        "John James's $ANT purchase was traded Nov 19 and disclosed on Dec 18.",
-        "Traded Nov 19, John James's $ANT purchase was disclosed on Dec 18.",
-        "$ANT had a market value of $2.07T at the Dec 21 close.",
-        "$ANT's market value at the Dec 21 close was $2.07T.",
-        "At the Dec 21 close, $ANT had a market value of $2.07T.",
-        "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells."
+        "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
+        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
+        "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K.",
+        "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by Dan Newhouse.",
+        "Dan Newhouse's $VRT purchase was traded Dec 11 and disclosed on Dec 18.",
+        "Traded Dec 11, Dan Newhouse's $VRT purchase was disclosed on Dec 18.",
+        "$VRT had a market value of $73.9B at the Dec 21 close.",
+        "$VRT's market value at the Dec 21 close was $73.9B.",
+        "At the Dec 21 close, $VRT had a market value of $73.9B.",
+        "$VRT moved +1.70% on Monday, Dec 21.",
+        "$VRT's move on Monday, Dec 21: +1.70%.",
+        "On Monday, Dec 21, $VRT moved +1.70%.",
+        "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells."
       ],
       "phrasings": [
         {
           "id": "congresstr-163ed7.a",
           "fact": "congresstr-163ed7",
           "variant": "a",
-          "text": "U.S. Representative John James (R-MI) disclosed a purchase of $ANT (owner: spouse), $1K–$15K (filed Dec 18).",
+          "text": "U.S. Representative Dan Newhouse (R-WA) disclosed a purchase of $VRT (owner: spouse), $1K–$15K (filed Dec 18).",
           "claim": false
         },
         {
           "id": "congresstr-163ed7.h1",
           "fact": "congresstr-163ed7",
           "variant": "h1",
-          "text": "A purchase of $ANT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative John James (R-MI) (filed Dec 18).",
+          "text": "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by U.S. Representative Dan Newhouse (R-WA) (filed Dec 18).",
           "claim": false
         },
         {
           "id": "congresstr-2208d1.a",
           "fact": "congresstr-2208d1",
           "variant": "a",
-          "text": "John James disclosed a purchase of $ANT (owner: spouse), $1K–$15K.",
+          "text": "Dan Newhouse disclosed a purchase of $VRT (owner: spouse), $1K–$15K.",
           "claim": false
         },
         {
           "id": "congresstr-2208d1.h1",
           "fact": "congresstr-2208d1",
           "variant": "h1",
-          "text": "A purchase of $ANT (owner: spouse), $1K–$15K, was disclosed by John James.",
+          "text": "A purchase of $VRT (owner: spouse), $1K–$15K, was disclosed by Dan Newhouse.",
           "claim": false
         },
         {
           "id": "congresstr-190851.a",
           "fact": "congresstr-190851",
           "variant": "a",
-          "text": "John James's $ANT purchase was traded Nov 19 and disclosed on Dec 18.",
+          "text": "Dan Newhouse's $VRT purchase was traded Dec 11 and disclosed on Dec 18.",
           "claim": false
         },
         {
           "id": "congresstr-190851.h1",
           "fact": "congresstr-190851",
           "variant": "h1",
-          "text": "Traded Nov 19, John James's $ANT purchase was disclosed on Dec 18.",
+          "text": "Traded Dec 11, Dan Newhouse's $VRT purchase was disclosed on Dec 18.",
           "claim": false
         },
         {
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$ANT had a market value of $2.07T at the Dec 21 close.",
+          "text": "$VRT had a market value of $73.9B at the Dec 21 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$ANT's market value at the Dec 21 close was $2.07T.",
+          "text": "$VRT's market value at the Dec 21 close was $73.9B.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 21 close, $ANT had a market value of $2.07T.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {
-        "ANT": [
-          [
-            "$",
-            2.07,
-            2,
-            1000000000000.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-22-congress-trade-GOOGL-a590ef",
-      "type": "congress_trade",
-      "ticker": "GOOGL",
-      "tickers": [
-        "GOOGL"
-      ],
-      "name": "Grace Meng",
-      "office": "U.S. Representative (D-NY)",
-      "amount_text": "$1K–$15K; $1K–$15K",
-      "traded": [
-        "2026-11-20"
-      ],
-      "filed": "2026-12-16",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/grace-meng?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-GOOGL-a590ef#trades",
-      "allowed_numbers": [
-        "$1K–$15K",
-        "$1K",
-        "$15K",
-        "$1,001–$15,000",
-        "$1,001",
-        "$15,000",
-        "2026-12-16",
-        "Dec 16, 2026",
-        "Dec 16",
-        "2026-11-20",
-        "Nov 20, 2026",
-        "Nov 20",
-        "2"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Grace Meng (D-NY) disclosed 2 purchases of GOOGL (Alphabet Inc.), $1K–$15K; $1K–$15K, traded 2026-11-20; filed 2026-12-16 (owner: dependent, joint).",
-      "dedupe_key": "ptr:20021826:GOOGL:buy",
-      "claim_phrases": [],
-      "company": "Alphabet Inc.",
-      "side": "buy",
-      "owner": [
-        "dependent",
-        "joint"
-      ],
-      "figure_slug": "grace-meng",
-      "amount_exact_text": "$1,001–$15,000; $1,001–$15,000",
-      "rows": 2,
-      "amount_top_usd": 30000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/grace-meng/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Grace Meng (D-NY) disclosed 2 purchases of GOOGL (Alphabet Inc.), $1K–$15K; $1K–$15K, traded 2026-11-20; filed 2026-12-16 (owner: dependent, joint)."
-        }
-      ],
-      "rank": 7.48,
-      "rank_why": "congress_trade 2; mega cap $3472.93B +4; magnitude (top $30K, buy +1) +1.48; filed 2026-12-16 (age 4) +0",
-      "pillar": "P3",
-      "market_cap_usd": 3472931946496.0,
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "context_numbers": [
-        "2026-12-21",
-        "Dec 21, 2026",
-        "Dec 21",
-        "$3.47T",
-        "$3.5T",
-        "+2.72%",
-        "2.72%",
-        "+2.7%",
-        "2.7%",
-        "182",
-        "240",
-        "29",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "GOOGL"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "GOOGL": "Communication Services"
-      },
-      "ticker_names": {
-        "GOOGL": "Alphabet Inc."
-      },
-      "context": {
-        "market_cap": "$3.47T",
-        "market_cap_session": "2026-12-21",
-        "last_session_move": {
-          "pct": "+2.72%",
-          "session": "2026-12-21"
-        },
-        "congress_30d": {
-          "buys": 182,
-          "sells": 240,
-          "members": 29,
-          "days": 30
-        }
-      },
-      "angles": [
-        "U.S. Representative Grace Meng (D-NY) disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K (filed Dec 16).",
-        "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Grace Meng (D-NY) (filed Dec 16).",
-        "Grace Meng disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Grace Meng (D-NY) disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K (filed Dec 16).",
-        "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Grace Meng (D-NY) (filed Dec 16).",
-        "Grace Meng disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K.",
-        "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by Grace Meng.",
-        "Grace Meng's $GOOGL purchases were traded Nov 20 and disclosed on Dec 16.",
-        "Traded Nov 20, Grace Meng's $GOOGL purchases were disclosed on Dec 16.",
-        "$GOOGL had a market value of $3.47T at the Dec 21 close.",
-        "$GOOGL's market value at the Dec 21 close was $3.47T.",
-        "At the Dec 21 close, $GOOGL had a market value of $3.47T.",
-        "$GOOGL moved +2.72% on Monday, Dec 21.",
-        "$GOOGL's move on Monday, Dec 21: +2.72%.",
-        "On Monday, Dec 21, $GOOGL moved +2.72%.",
-        "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-ef5f8e.a",
-          "fact": "congresstr-ef5f8e",
-          "variant": "a",
-          "text": "U.S. Representative Grace Meng (D-NY) disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K (filed Dec 16).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-ef5f8e.h1",
-          "fact": "congresstr-ef5f8e",
-          "variant": "h1",
-          "text": "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Grace Meng (D-NY) (filed Dec 16).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-07dc43.a",
-          "fact": "congresstr-07dc43",
-          "variant": "a",
-          "text": "Grace Meng disclosed 2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-07dc43.h1",
-          "fact": "congresstr-07dc43",
-          "variant": "h1",
-          "text": "2 purchases of $GOOGL (owner: dependent, joint), $1K–$15K, $1K–$15K, were disclosed by Grace Meng.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-2918d0.a",
-          "fact": "congresstr-2918d0",
-          "variant": "a",
-          "text": "Grace Meng's $GOOGL purchases were traded Nov 20 and disclosed on Dec 16.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-2918d0.h1",
-          "fact": "congresstr-2918d0",
-          "variant": "h1",
-          "text": "Traded Nov 20, Grace Meng's $GOOGL purchases were disclosed on Dec 16.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.a",
-          "fact": "congresstr-426192",
-          "variant": "a",
-          "text": "$GOOGL had a market value of $3.47T at the Dec 21 close.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.h1",
-          "fact": "congresstr-426192",
-          "variant": "h1",
-          "text": "$GOOGL's market value at the Dec 21 close was $3.47T.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-426192.t",
-          "fact": "congresstr-426192",
-          "variant": "t",
-          "text": "At the Dec 21 close, $GOOGL had a market value of $3.47T.",
+          "text": "At the Dec 21 close, $VRT had a market value of $73.9B.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$GOOGL moved +2.72% on Monday, Dec 21.",
+          "text": "$VRT moved +1.70% on Monday, Dec 21.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$GOOGL's move on Monday, Dec 21: +2.72%.",
+          "text": "$VRT's move on Monday, Dec 21: +1.70%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Monday, Dec 21, $GOOGL moved +2.72%.",
+          "text": "On Monday, Dec 21, $VRT moved +1.70%.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 208 buys and 251 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 251 sells and 208 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 208 buys and 251 sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "2.72%": "+",
-          "2.7%": "+"
+          "1.70%": "+",
+          "1.7%": "+"
         },
         "subjects": {
-          "GOOGL": "up"
+          "VRT": "up"
         }
       },
       "subject_numbers": {
-        "GOOGL": [
+        "VRT": [
           [
             "%",
-            2.72,
+            1.7,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.47,
-            2,
-            1000000000000.0,
+            73.9,
+            1,
+            1000000000.0,
             0
           ]
         ]
@@ -2837,8 +2887,8 @@
         "$346M",
         "$865M",
         "+$865M",
-        "$865.1M",
-        "+$865.1M",
+        "$865.2M",
+        "+$865.2M",
         "$6.9B",
         "+$6.9B",
         "$7B",
@@ -2864,8 +2914,8 @@
           "numbers": [
             "$865M",
             "+$865M",
-            "$865.1M",
-            "+$865.1M",
+            "$865.2M",
+            "+$865.2M",
             "$6.9B",
             "+$6.9B",
             "$7B",
@@ -3026,7 +3076,7 @@
       "moves": {
         "numbers": {
           "$865M": "+",
-          "$865.1M": "+",
+          "$865.2M": "+",
           "$6.9B": "+",
           "$7B": "+"
         },
@@ -3300,25 +3350,25 @@
         "$31.44",
         "$27.31",
         "$29.40",
-        "$25.79",
+        "$26.11",
         "Dec 15",
         "Sep 3",
         "Oct 5",
         "Nov 5",
         "Nov 23",
         "Dec 8",
-        "Dec 18",
-        "2026-12-21",
-        "Dec 21, 2026",
         "Dec 21",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
         "2026-09-03",
         "Sep 3, 2026",
         "2026-12-08",
         "Dec 8, 2026",
         "2026-12-15",
         "Dec 15, 2026",
-        "2026-12-18",
-        "Dec 18, 2026",
+        "2026-12-21",
+        "Dec 21, 2026",
         "2026-10-05",
         "Oct 5, 2026",
         "2026-11-05",
@@ -3329,10 +3379,10 @@
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Automatic technical analysis flagged a head and shoulders on $PFE (Pfizer Inc.) (scan 2026-12-21): pattern 2026-09-03 to 2026-12-08. Confirmed Dec 15: closed $26.59, clearly below the neckline at $27.39.",
+      "facts_text": "Automatic technical analysis flagged a head and shoulders on $PFE (Pfizer Inc.) (scan 2026-12-22): pattern 2026-09-03 to 2026-12-08. Confirmed Dec 15: closed $26.59, clearly below the neckline at $27.39.",
       "dedupe_key": "pattern:PFE:head_and_shoulders:confirmed:2026-12-15",
       "claim_phrases": [],
-      "scan_date": "2026-12-21",
+      "scan_date": "2026-12-22",
       "pattern": {
         "type": "head_and_shoulders",
         "name": "Head and shoulders",
@@ -3343,7 +3393,7 @@
         "start_text": "Sep 3, 2026",
         "end_text": "Dec 8, 2026",
         "confirmed_on": "2026-12-15",
-        "as_of": "2026-12-18"
+        "as_of": "2026-12-21"
       },
       "levels": {
         "key_level_name": "neckline",
@@ -3365,7 +3415,7 @@
           "Head $31.44 on Nov 5",
           "Low 2 $27.31 on Nov 23",
           "Right shoulder $29.40 on Dec 8",
-          "Dec 15 closed $26.59: confirmed · last close $25.79 (Dec 18)"
+          "Dec 15 closed $26.59: confirmed · last close $26.11 (Dec 21)"
         ]
       },
       "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
@@ -3380,8 +3430,8 @@
           "alt": "RapidTradeView research card for PFE: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 5.5,
-      "rank_why": "chart_pattern 1; large cap $147B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-21 (age 1) +1.5",
+      "rank": 6.0,
+      "rank_why": "chart_pattern 1; large cap $147B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-22 (age 0) +2",
       "pillar": "PX",
       "market_cap_usd": 146999230464.0,
       "market_cap_source": "market_map",
@@ -3422,13 +3472,13 @@
         }
       },
       "angles": [
-        "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 21).",
-        "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 21).",
+        "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 22).",
+        "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 22).",
         "The $PFE head and shoulders pattern ran from Sep 3 to Dec 8."
       ],
       "fact_phrases": [
-        "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 21).",
-        "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 21).",
+        "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 22).",
+        "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 22).",
         "The $PFE head and shoulders pattern ran from Sep 3 to Dec 8.",
         "From Sep 3 to Dec 8, $PFE formed the head and shoulders pattern.",
         "$PFE closed at $26.59 on Dec 15, below the $27.39 neckline.",
@@ -3445,14 +3495,14 @@
           "id": "chartpatte-c15a7a.a",
           "fact": "chartpatte-c15a7a",
           "variant": "a",
-          "text": "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 21).",
+          "text": "Automatic technical analysis flagged a head and shoulders on $PFE (scan Dec 22).",
           "claim": false
         },
         {
           "id": "chartpatte-c15a7a.h1",
           "fact": "chartpatte-c15a7a",
           "variant": "h1",
-          "text": "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 21).",
+          "text": "A head and shoulders on $PFE was flagged by automatic technical analysis (scan Dec 22).",
           "claim": false
         },
         {
@@ -3713,217 +3763,6 @@
           "fact": "earningsre-1e5f24",
           "variant": "h1",
           "text": "Q1 2027 revenue at $HERE was $88.2M.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-22-ptr-summary-LIST-c5c5c8",
-      "type": "ptr_summary",
-      "ticker": null,
-      "tickers": [
-        "VRT",
-        "QCOM",
-        "NVDA",
-        "GEV"
-      ],
-      "name": "Dan Newhouse",
-      "office": "U.S. Representative (R-WA)",
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-18",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-ptr-summary-LIST-c5c5c8#trades",
-      "allowed_numbers": [
-        "27",
-        "19",
-        "8",
-        "23",
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades (19 purchases, 8 sales) in 27 tickers on a report filed 2026-12-18, including $VRT, $QCOM, $NVDA, $GEV and 23 more.",
-      "dedupe_key": "ptrsum:dan-newhouse:2026-12-18",
-      "claim_phrases": [],
-      "tickers_total": 27,
-      "figure_slug": "dan-newhouse",
-      "rows": 27,
-      "buys": 19,
-      "sales": 8,
-      "amount_top_usd": 405000.0,
-      "source_urls": [
-        "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
-      ],
-      "item_ids": [
-        "2026-12-22-congress-trade-VRT-6e2e71",
-        "2026-12-22-congress-trade-QCOM-d8ccb0",
-        "2026-12-22-congress-trade-NVDA-552dd2",
-        "2026-12-22-congress-trade-GEV-447281",
-        "2026-12-22-congress-trade-ETN-51fbe2",
-        "2026-12-22-congress-trade-DELL-3c6324",
-        "2026-12-22-congress-trade-DECK-b52cab",
-        "2026-12-22-congress-trade-CEG-21873a",
-        "2026-12-22-congress-trade-CAT-f7fef2",
-        "2026-12-22-congress-trade-BKR-33a954",
-        "2026-12-22-congress-trade-BKNG-e2e728",
-        "2026-12-22-congress-trade-AXP-70b522",
-        "2026-12-22-congress-trade-AVGO-76ecd3",
-        "2026-12-22-congress-trade-AMD-3a92ac",
-        "2026-12-22-congress-trade-AMAT-b37df1",
-        "2026-12-22-congress-trade-ALB-d2fb71",
-        "2026-12-22-congress-trade-AEIS-ef567b",
-        "2026-12-22-congress-trade-AEE-335da7",
-        "2026-12-22-congress-trade-ADSK-4657f4",
-        "2026-12-22-congress-trade-VMRK-bdc3dc",
-        "2026-12-22-congress-trade-PANW-62943b",
-        "2026-12-22-congress-trade-NKE-dd34af",
-        "2026-12-22-congress-trade-MPC-3e913d",
-        "2026-12-22-congress-trade-EVRG-17bd0d",
-        "2026-12-22-congress-trade-DHR-f1839d",
-        "2026-12-22-congress-trade-ACN-c92140",
-        "2026-12-22-congress-trade-AAPL-dc17dc"
-      ],
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/dan-newhouse/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades (19 purchases, 8 sales) in 27 tickers on a report filed 2026-12-18, including $VRT, $QCOM, $NVDA, $GEV and 23 more."
-        }
-      ],
-      "rank": 4.61,
-      "rank_why": "ptr_summary 2; magnitude (top $405K) +1.61; filed 2026-12-18 (age 2) +1",
-      "pillar": "P3",
-      "cap_tier": "unknown",
-      "in_500": null,
-      "context_numbers": [
-        "182",
-        "240",
-        "29",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "VRT",
-          "QCOM",
-          "NVDA"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {
-        "VRT": "Industrials",
-        "QCOM": "Technology",
-        "NVDA": "Technology",
-        "GEV": "Industrials"
-      },
-      "ticker_names": {
-        "VRT": "Vertiv Holdings Co",
-        "QCOM": "QUALCOMM Incorporated",
-        "NVDA": "NVIDIA Corporation",
-        "GEV": "GE Vernova Inc."
-      },
-      "context": {
-        "congress_30d": {
-          "buys": 182,
-          "sells": 240,
-          "members": 29,
-          "days": 30
-        }
-      },
-      "angles": [
-        "U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers on a report filed Dec 18.",
-        "On a report filed Dec 18, U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers.",
-        "Dan Newhouse disclosed 19 purchases and 8 sales on a report filed Dec 18."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers on a report filed Dec 18.",
-        "On a report filed Dec 18, U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers.",
-        "Dan Newhouse disclosed 19 purchases and 8 sales on a report filed Dec 18.",
-        "On a report filed Dec 18, Dan Newhouse disclosed 19 purchases and 8 sales.",
-        "The trades Dan Newhouse disclosed on Dec 18 include $VRT, $QCOM, $NVDA and $GEV.",
-        "$VRT, $QCOM, $NVDA and $GEV are among the trades Dan Newhouse disclosed on Dec 18.",
-        "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "ptrsummary-ba07a3.a",
-          "fact": "ptrsummary-ba07a3",
-          "variant": "a",
-          "text": "U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers on a report filed Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-ba07a3.h1",
-          "fact": "ptrsummary-ba07a3",
-          "variant": "h1",
-          "text": "On a report filed Dec 18, U.S. Representative Dan Newhouse (R-WA) disclosed 27 trades in 27 tickers.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-f71bd1.a",
-          "fact": "ptrsummary-f71bd1",
-          "variant": "a",
-          "text": "Dan Newhouse disclosed 19 purchases and 8 sales on a report filed Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-f71bd1.h1",
-          "fact": "ptrsummary-f71bd1",
-          "variant": "h1",
-          "text": "On a report filed Dec 18, Dan Newhouse disclosed 19 purchases and 8 sales.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-916325.a",
-          "fact": "ptrsummary-916325",
-          "variant": "a",
-          "text": "The trades Dan Newhouse disclosed on Dec 18 include $VRT, $QCOM, $NVDA and $GEV.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-916325.h1",
-          "fact": "ptrsummary-916325",
-          "variant": "h1",
-          "text": "$VRT, $QCOM, $NVDA and $GEV are among the trades Dan Newhouse disclosed on Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-f8938e.a",
-          "fact": "ptrsummary-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-f8938e.h1",
-          "fact": "ptrsummary-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-          "claim": false
-        },
-        {
-          "id": "ptrsummary-f8938e.t",
-          "fact": "ptrsummary-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells.",
           "claim": false
         }
       ],
@@ -5530,180 +5369,6 @@
       "rank_why": "moves_like 0.5; large cap $57.1B +2.5; session 2026-12-21 (age 1) +1.5",
       "top8": false,
       "top8_out": "repeat: leads with $CRH like 2026-12-22-form4-buy-CRH-b958ff",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-22-congress-trade-TLN-66170e",
-      "type": "congress_trade",
-      "ticker": "TLN",
-      "tickers": [
-        "TLN"
-      ],
-      "name": "Thomas H. Kean, Jr.",
-      "office": "U.S. Representative (R-NJ)",
-      "amount_text": "$1K–$15K",
-      "traded": [
-        "2026-11-10"
-      ],
-      "filed": "2026-12-17",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
-      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/thomas-h-kean-jr?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-22-congress-trade-TLN-66170e#trades",
-      "allowed_numbers": [
-        "$1K–$15K",
-        "$1K",
-        "$15K",
-        "$1,001–$15,000",
-        "$1,001",
-        "$15,000",
-        "2026-12-17",
-        "Dec 17, 2026",
-        "Dec 17",
-        "2026-11-10",
-        "Nov 10, 2026",
-        "Nov 10"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "U.S. Representative Thomas H. Kean, Jr. (R-NJ) disclosed a purchase of TLN (Talen Energy Corporation), $1K–$15K, traded 2026-11-10; filed 2026-12-17.",
-      "dedupe_key": "ptr:20038047:TLN:buy",
-      "claim_phrases": [],
-      "company": "Talen Energy Corporation",
-      "side": "buy",
-      "owner": [
-        "self"
-      ],
-      "figure_slug": "thomas-h-kean-jr",
-      "amount_exact_text": "$1,001–$15,000",
-      "rows": 1,
-      "amount_top_usd": 15000.0,
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/smart-money/figures/thomas-h-kean-jr/opengraph-image",
-          "kind": "image",
-          "alt": "U.S. Representative Thomas H. Kean, Jr. (R-NJ) disclosed a purchase of TLN (Talen Energy Corporation), $1K–$15K, traded 2026-11-10; filed 2026-12-17."
-        }
-      ],
-      "rank": 3.68,
-      "rank_why": "congress_trade 2; magnitude (top $15K, buy +1) +1.18; filed 2026-12-17 (age 3) +0.5",
-      "pillar": "P3",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [
-        "182",
-        "240",
-        "29",
-        "30"
-      ],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "TLN"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "context": {
-        "congress_30d": {
-          "buys": 182,
-          "sells": 240,
-          "members": 29,
-          "days": 30
-        }
-      },
-      "angles": [
-        "U.S. Representative Thomas H. Kean, Jr. (R-NJ) disclosed a purchase of $TLN, $1K–$15K (filed Dec 17).",
-        "A purchase of $TLN, $1K–$15K, was disclosed by U.S. Representative Thomas H. Kean, Jr. (R-NJ) (filed Dec 17).",
-        "Thomas H. Kean, Jr. disclosed a purchase of $TLN, $1K–$15K."
-      ],
-      "fact_phrases": [
-        "U.S. Representative Thomas H. Kean, Jr. (R-NJ) disclosed a purchase of $TLN, $1K–$15K (filed Dec 17).",
-        "A purchase of $TLN, $1K–$15K, was disclosed by U.S. Representative Thomas H. Kean, Jr. (R-NJ) (filed Dec 17).",
-        "Thomas H. Kean, Jr. disclosed a purchase of $TLN, $1K–$15K.",
-        "A purchase of $TLN, $1K–$15K, was disclosed by Thomas H. Kean, Jr..",
-        "Thomas H. Kean, Jr.'s $TLN purchase was traded Nov 10 and disclosed on Dec 17.",
-        "Traded Nov 10, Thomas H. Kean, Jr.'s $TLN purchase was disclosed on Dec 17.",
-        "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells."
-      ],
-      "phrasings": [
-        {
-          "id": "congresstr-fca6ef.a",
-          "fact": "congresstr-fca6ef",
-          "variant": "a",
-          "text": "U.S. Representative Thomas H. Kean, Jr. (R-NJ) disclosed a purchase of $TLN, $1K–$15K (filed Dec 17).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-fca6ef.h1",
-          "fact": "congresstr-fca6ef",
-          "variant": "h1",
-          "text": "A purchase of $TLN, $1K–$15K, was disclosed by U.S. Representative Thomas H. Kean, Jr. (R-NJ) (filed Dec 17).",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.a",
-          "fact": "congresstr-0486e5",
-          "variant": "a",
-          "text": "Thomas H. Kean, Jr. disclosed a purchase of $TLN, $1K–$15K.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-0486e5.h1",
-          "fact": "congresstr-0486e5",
-          "variant": "h1",
-          "text": "A purchase of $TLN, $1K–$15K, was disclosed by Thomas H. Kean, Jr..",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.a",
-          "fact": "congresstr-190851",
-          "variant": "a",
-          "text": "Thomas H. Kean, Jr.'s $TLN purchase was traded Nov 10 and disclosed on Dec 17.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-190851.h1",
-          "fact": "congresstr-190851",
-          "variant": "h1",
-          "text": "Traded Nov 10, Thomas H. Kean, Jr.'s $TLN purchase was disclosed on Dec 17.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 182 buys and 240 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 240 sells and 182 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 182 buys and 240 sells.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
