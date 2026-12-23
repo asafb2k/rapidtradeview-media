@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:00:02Z",
-  "as_of": "2026-12-23T12:00:02Z",
+  "generated_at": "2026-12-23T12:30:02Z",
+  "as_of": "2026-12-23T12:30:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 2,
     "form4_buy": 1,
-    "earnings_result": 3,
+    "earnings_result": 2,
     "earnings_upcoming": 0,
     "picks_ready": 0,
     "chart_pattern": 1,
@@ -949,9 +949,9 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4637,
+      "archive_reports": 4642,
       "recent_ready": 8,
-      "outside_24h": 5,
+      "outside_24h": 6,
       "unreadable": 0
     },
     "earnings_upcoming": {
@@ -967,7 +967,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 8,
+      "tickers_in_items": 7,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -981,7 +981,7 @@
     "market": {
       "market_session": "2026-12-22",
       "priced_cap_share": 0.8580333222273201,
-      "flows_as_of": "2026-12-23T12:00:33.557844+00:00"
+      "flows_as_of": "2026-12-23T12:30:14.561494+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -997,10 +997,10 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 44
+        "angles_dropped": 45
       },
       "top8": {
-        "stale": 3,
+        "stale": 2,
         "no_card": 0,
         "small_cap": 0,
         "session_map": 0,
@@ -1042,7 +1042,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 21,
+  "api_requests": 20,
   "items": [
     {
       "item_id": "2026-12-23-congress-trade-TRV-af06e6",
@@ -1862,6 +1862,8 @@
       "allowed_numbers": [
         "$1.54B",
         "$1.07",
+        "$1.20",
+        "$0.13",
         "FY2026 (Q4)",
         "FY2026",
         "Q4",
@@ -1873,22 +1875,41 @@
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "KB Home (KBH) published FY2026 (Q4) results on 2026-12-22: Published. Revenue $1.54B. GAAP EPS $1.07.",
+      "facts_text": "KB Home (KBH) published FY2026 (Q4) results on 2026-12-22: EPS miss. Revenue $1.54B. Diluted EPS (GAAP, street basis) $1.07 vs $1.20 consensus (Missed by $0.13).",
       "dedupe_key": "report:kbh-2026-q4",
-      "claim_phrases": [],
+      "claim_phrases": [
+        "EPS came in below the $1.20 consensus.",
+        "$KBH missed the FY2026 (Q4) EPS consensus: $1.07 vs $1.20.",
+        "$KBH FY2026 (Q4) EPS: $1.07 vs $1.20 consensus (missed by $0.13).",
+        "$KBH FY2026 (Q4) EPS $1.07, missed by $0.13.",
+        "EPS $1.07 vs $1.20 consensus (missed by $0.13).",
+        "EPS $1.07 vs $1.20 (missed by $0.13).",
+        "$KBH missed FY2026 (Q4) EPS estimates by $0.13.",
+        "Diluted EPS (GAAP, street basis) came in below the $1.20 consensus.",
+        "$KBH missed the FY2026 (Q4) Diluted EPS (GAAP, street basis) consensus: $1.07 vs $1.20.",
+        "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis): $1.07 vs $1.20 consensus (missed by $0.13).",
+        "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis) $1.07, missed by $0.13.",
+        "Diluted EPS (GAAP, street basis) $1.07 vs $1.20 consensus (missed by $0.13).",
+        "Diluted EPS (GAAP, street basis) $1.07 vs $1.20 (missed by $0.13).",
+        "$KBH missed FY2026 (Q4) Diluted EPS (GAAP, street basis) estimates by $0.13.",
+        "$KBH missed FY2026 (Q4) estimates."
+      ],
       "report_id": "kbh-2026-q4",
       "fiscal_label": "FY2026 (Q4)",
       "release_date": "2026-12-22",
       "published_at": "2026-12-22T21:17:05.618206+00:00",
-      "tile_label": "Published",
-      "tile_state": "neutral",
+      "tile_label": "EPS miss",
+      "tile_state": "miss",
       "results": {
         "revenue": {
           "reported": "$1.54B"
         },
         "eps": {
-          "basis": "GAAP EPS",
-          "reported": "$1.07"
+          "basis": "Diluted EPS (GAAP, street basis)",
+          "reported": "$1.07",
+          "consensus": "$1.20",
+          "label": "Missed by $0.13",
+          "verdict": "miss"
         }
       },
       "media": [
@@ -1898,8 +1919,8 @@
           "alt": "RapidTradeView research card for KBH: recent price, trend, analyst and filing summary."
         }
       ],
-      "rank": 5.5,
-      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-22 (age 1) +1.5",
+      "rank": 6.0,
+      "rank_why": "earnings_result 3; magnitude (verdict) +1.5; release_date 2026-12-22 (age 1) +1.5",
       "pillar": "P5",
       "cap_tier": "unknown",
       "in_500": false,
@@ -1932,12 +1953,117 @@
         "$KBH reported FY2026 (Q4) revenue of $1.54B.",
         "$KBH FY2026 (Q4) revenue was $1.54B.",
         "FY2026 (Q4) revenue at $KBH was $1.54B.",
-        "$KBH FY2026 (Q4) GAAP EPS: $1.07.",
-        "$KBH reported FY2026 (Q4) GAAP EPS of $1.07.",
-        "$KBH FY2026 (Q4) GAAP EPS was $1.07.",
-        "FY2026 (Q4) GAAP EPS at $KBH was $1.07."
+        "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis): $1.07 vs $1.20 consensus.",
+        "$KBH reported FY2026 (Q4) Diluted EPS (GAAP, street basis) of $1.07 vs $1.20 consensus.",
+        "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis) was $1.07.",
+        "FY2026 (Q4) Diluted EPS (GAAP, street basis) at $KBH was $1.07."
       ],
       "phrasings": [
+        {
+          "id": "earningsre-418b63.a",
+          "fact": "earningsre-418b63",
+          "variant": "a",
+          "text": "EPS came in below the $1.20 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-91527d.a",
+          "fact": "earningsre-91527d",
+          "variant": "a",
+          "text": "$KBH missed the FY2026 (Q4) EPS consensus: $1.07 vs $1.20.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f04ffc.a",
+          "fact": "earningsre-f04ffc",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) EPS: $1.07 vs $1.20 consensus (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-fe93e9.a",
+          "fact": "earningsre-fe93e9",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) EPS $1.07, missed by $0.13.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-f18190.a",
+          "fact": "earningsre-f18190",
+          "variant": "a",
+          "text": "EPS $1.07 vs $1.20 consensus (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-17abfe.a",
+          "fact": "earningsre-17abfe",
+          "variant": "a",
+          "text": "EPS $1.07 vs $1.20 (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-b36953.a",
+          "fact": "earningsre-b36953",
+          "variant": "a",
+          "text": "$KBH missed FY2026 (Q4) EPS estimates by $0.13.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6eb967.a",
+          "fact": "earningsre-6eb967",
+          "variant": "a",
+          "text": "Diluted EPS (GAAP, street basis) came in below the $1.20 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-24e101.a",
+          "fact": "earningsre-24e101",
+          "variant": "a",
+          "text": "$KBH missed the FY2026 (Q4) Diluted EPS (GAAP, street basis) consensus: $1.07 vs $1.20.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-1780e2.a",
+          "fact": "earningsre-1780e2",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis): $1.07 vs $1.20 consensus (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8ed475.a",
+          "fact": "earningsre-8ed475",
+          "variant": "a",
+          "text": "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis) $1.07, missed by $0.13.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-193d52.a",
+          "fact": "earningsre-193d52",
+          "variant": "a",
+          "text": "Diluted EPS (GAAP, street basis) $1.07 vs $1.20 consensus (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-03e5ea.a",
+          "fact": "earningsre-03e5ea",
+          "variant": "a",
+          "text": "Diluted EPS (GAAP, street basis) $1.07 vs $1.20 (missed by $0.13).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-a38fce.a",
+          "fact": "earningsre-a38fce",
+          "variant": "a",
+          "text": "$KBH missed FY2026 (Q4) Diluted EPS (GAAP, street basis) estimates by $0.13.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-822636.a",
+          "fact": "earningsre-822636",
+          "variant": "a",
+          "text": "$KBH missed FY2026 (Q4) estimates.",
+          "claim": true
+        },
         {
           "id": "earningsre-c8f923.a",
           "fact": "earningsre-c8f923",
@@ -2009,31 +2135,31 @@
           "claim": false
         },
         {
-          "id": "earningsre-6a3801.a",
-          "fact": "earningsre-6a3801",
+          "id": "earningsre-094257.a",
+          "fact": "earningsre-094257",
           "variant": "a",
-          "text": "$KBH FY2026 (Q4) GAAP EPS: $1.07.",
+          "text": "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis): $1.07 vs $1.20 consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-6a3801.h1",
-          "fact": "earningsre-6a3801",
+          "id": "earningsre-094257.h1",
+          "fact": "earningsre-094257",
           "variant": "h1",
-          "text": "$KBH reported FY2026 (Q4) GAAP EPS of $1.07.",
+          "text": "$KBH reported FY2026 (Q4) Diluted EPS (GAAP, street basis) of $1.07 vs $1.20 consensus.",
           "claim": false
         },
         {
-          "id": "earningsre-1df3d9.a",
-          "fact": "earningsre-1df3d9",
+          "id": "earningsre-bf7696.a",
+          "fact": "earningsre-bf7696",
           "variant": "a",
-          "text": "$KBH FY2026 (Q4) GAAP EPS was $1.07.",
+          "text": "$KBH FY2026 (Q4) Diluted EPS (GAAP, street basis) was $1.07.",
           "claim": false
         },
         {
-          "id": "earningsre-1df3d9.h1",
-          "fact": "earningsre-1df3d9",
+          "id": "earningsre-bf7696.h1",
+          "fact": "earningsre-bf7696",
           "variant": "h1",
-          "text": "FY2026 (Q4) GAAP EPS at $KBH was $1.07.",
+          "text": "FY2026 (Q4) Diluted EPS (GAAP, street basis) at $KBH was $1.07.",
           "claim": false
         }
       ],
@@ -2041,7 +2167,31 @@
         "numbers": {},
         "subjects": {}
       },
-      "subject_numbers": {},
+      "subject_numbers": {
+        "KBH": [
+          [
+            "$",
+            1.07,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            1.2,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.13,
+            2,
+            1.0,
+            0
+          ]
+        ]
+      },
       "cooldown": null,
       "top8": true,
       "rotation": null
@@ -5015,170 +5165,6 @@
       "cooldown": null,
       "top8": false,
       "top8_out": "stale: the 2026-12-22 release posted on 2026-12-23: its release day only (the next session day after an after-close release) (#652)",
-      "rotation": null
-    },
-    {
-      "item_id": "2026-12-23-earnings-result-HERE-277df8",
-      "type": "earnings_result",
-      "ticker": "HERE",
-      "tickers": [
-        "HERE"
-      ],
-      "name": "Here Group Limited",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-18",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1932770/000121390026130652/ea031584801ex99-1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/HERE?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-23-earnings-result-HERE-277df8#earnings-history",
-      "allowed_numbers": [
-        "$88.2M",
-        "Q1 2027",
-        "Q1",
-        "FY2027",
-        "2026-12-18",
-        "Dec 18, 2026",
-        "Dec 18"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Here Group Limited (HERE) published Q1 2027 results on 2026-12-18: Published. Revenue $88.2M.",
-      "dedupe_key": "report:here-2027-q1",
-      "claim_phrases": [],
-      "report_id": "here-2027-q1",
-      "fiscal_label": "Q1 2027",
-      "release_date": "2026-12-18",
-      "published_at": "2026-12-22T12:05:26.078096+00:00",
-      "tile_label": "Published",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$88.2M"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/HERE/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for HERE: recent price, trend, analyst and filing summary."
-        }
-      ],
-      "rank": 4.5,
-      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-18 (age 3) +0.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "HERE"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Here Group Limited ($HERE) published Q1 2027 results on Dec 18.",
-        "$HERE (Here Group Limited) reported Q1 2027 results on Dec 18.",
-        "On Dec 18, Here Group Limited ($HERE) published Q1 2027 results."
-      ],
-      "fact_phrases": [
-        "Here Group Limited ($HERE) published Q1 2027 results on Dec 18.",
-        "$HERE (Here Group Limited) reported Q1 2027 results on Dec 18.",
-        "On Dec 18, Here Group Limited ($HERE) published Q1 2027 results.",
-        "$HERE published Q1 2027 results on Dec 18.",
-        "Q1 2027 results from $HERE came out on Dec 18.",
-        "On Dec 18, $HERE published Q1 2027 results.",
-        "$HERE Q1 2027 revenue: $88.2M.",
-        "$HERE reported Q1 2027 revenue of $88.2M.",
-        "$HERE Q1 2027 revenue was $88.2M.",
-        "Q1 2027 revenue at $HERE was $88.2M."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Here Group Limited ($HERE) published Q1 2027 results on Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$HERE (Here Group Limited) reported Q1 2027 results on Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 18, Here Group Limited ($HERE) published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$HERE published Q1 2027 results on Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q1 2027 results from $HERE came out on Dec 18.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 18, $HERE published Q1 2027 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-e46008.a",
-          "fact": "earningsre-e46008",
-          "variant": "a",
-          "text": "$HERE Q1 2027 revenue: $88.2M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-e46008.h1",
-          "fact": "earningsre-e46008",
-          "variant": "h1",
-          "text": "$HERE reported Q1 2027 revenue of $88.2M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$HERE Q1 2027 revenue was $88.2M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q1 2027 revenue at $HERE was $88.2M.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": false,
-      "top8_out": "stale: the 2026-12-18 release (after the close: fresh through 2026-12-22) posted on 2026-12-23: its release day only (the next session day after an after-close release) (#652)",
       "rotation": null
     },
     {
