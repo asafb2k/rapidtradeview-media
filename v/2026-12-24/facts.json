@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T19:15:02Z",
-  "as_of": "2026-12-24T19:15:02Z",
+  "generated_at": "2026-12-24T20:15:02Z",
+  "as_of": "2026-12-24T20:15:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -876,7 +876,7 @@
   "counts": {
     "congress_trade": 2,
     "form4_buy": 2,
-    "earnings_result": 2,
+    "earnings_result": 3,
     "earnings_upcoming": 0,
     "picks_ready": 1,
     "chart_pattern": 1,
@@ -946,10 +946,14 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4666,
-      "recent_ready": 5,
+      "archive_reports": 4676,
+      "recent_ready": 6,
       "outside_24h": 3,
-      "unreadable": 0
+      "unreadable": 0,
+      "not_compared": 1,
+      "not_compared_metrics": [
+        "AFL: revenue (unverified)"
+      ]
     },
     "earnings_upcoming": {},
     "earnings_tomorrow_roundup": {
@@ -961,7 +965,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 5,
+      "tickers_in_items": 6,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -975,7 +979,7 @@
     "market": {
       "market_session": "2026-12-24",
       "priced_cap_share": 0.9678842133711797,
-      "flows_as_of": "2026-12-24T19:15:13.146536+00:00"
+      "flows_as_of": "2026-12-24T20:15:13.542606+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -987,7 +991,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 24
+        "angles_dropped": 27
       },
       "top8": {
         "stale": 0,
@@ -995,7 +999,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 2,
-        "ranked_below": 2,
+        "ranked_below": 3,
         "pillars": 4
       }
     }
@@ -1031,7 +1035,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 18,
+  "api_requests": 19,
   "items": [
     {
       "item_id": "2026-12-24-reddit-buzz-AMZN-1fde4f",
@@ -1766,6 +1770,482 @@
           [
             "$",
             51.8,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-24-earnings-result-AFL-f5ff59",
+      "type": "earnings_result",
+      "ticker": "AFL",
+      "tickers": [
+        "AFL"
+      ],
+      "name": "Aflac Incorporated",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/AFL?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-24-earnings-result-AFL-f5ff59#earnings-history",
+      "allowed_numbers": [
+        "$2.43",
+        "$1.80",
+        "$0.63",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Aflac Incorporated (AFL) published Q3 2026 results on 2026-12-22. Adjusted earnings (diluted) $2.43 vs $1.80 consensus (Beat by $0.63).",
+      "dedupe_key": "report:afl-2026-q3",
+      "claim_phrases": [
+        "EPS came in above the $1.80 consensus.",
+        "$AFL beat the Q3 2026 EPS consensus: $2.43 vs $1.80.",
+        "$AFL Q3 2026 EPS: $2.43 vs $1.80 consensus (beat by $0.63).",
+        "$AFL Q3 2026 EPS $2.43, beat by $0.63.",
+        "EPS $2.43 vs $1.80 consensus (beat by $0.63).",
+        "EPS $2.43 vs $1.80 (beat by $0.63).",
+        "$AFL beat Q3 2026 EPS estimates by $0.63.",
+        "Adjusted earnings (diluted) came in above the $1.80 consensus.",
+        "$AFL beat the Q3 2026 Adjusted earnings (diluted) consensus: $2.43 vs $1.80.",
+        "$AFL Q3 2026 Adjusted earnings (diluted): $2.43 vs $1.80 consensus (beat by $0.63).",
+        "$AFL Q3 2026 Adjusted earnings (diluted) $2.43, beat by $0.63.",
+        "Adjusted earnings (diluted) $2.43 vs $1.80 consensus (beat by $0.63).",
+        "Adjusted earnings (diluted) $2.43 vs $1.80 (beat by $0.63).",
+        "$AFL beat Q3 2026 Adjusted earnings (diluted) estimates by $0.63.",
+        "$AFL beat the Q3 EPS consensus: $2.43 vs $1.80.",
+        "$AFL Q3 EPS: $2.43 vs $1.80 consensus (beat by $0.63).",
+        "$AFL Q3 EPS $2.43, beat by $0.63.",
+        "$AFL beat Q3 EPS estimates by $0.63.",
+        "$AFL beat the Q3 Adjusted earnings (diluted) consensus: $2.43 vs $1.80.",
+        "$AFL Q3 Adjusted earnings (diluted): $2.43 vs $1.80 consensus (beat by $0.63).",
+        "$AFL Q3 Adjusted earnings (diluted) $2.43, beat by $0.63.",
+        "$AFL beat Q3 Adjusted earnings (diluted) estimates by $0.63.",
+        "$AFL beat Q3 2026 estimates.",
+        "$AFL beat Q3 estimates."
+      ],
+      "report_id": "afl-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-22",
+      "published_at": "2026-12-24T20:04:26.242990+00:00",
+      "tile_label": null,
+      "tile_state": null,
+      "results": {
+        "eps": {
+          "basis": "Adjusted earnings (diluted)",
+          "reported": "$2.43",
+          "consensus": "$1.80",
+          "label": "Beat by $0.63",
+          "verdict": "beat"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/AFL/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for AFL: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 8.0,
+      "rank_why": "earnings_result 3; large cap $57.01B +2.5; magnitude (verdict) +1.5; release_date 2026-12-22 (age 2) +1",
+      "pillar": "P5",
+      "market_cap_usd": 57013360033.75987,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$57.0B",
+        "+0.89%",
+        "0.89%",
+        "+0.9%",
+        "0.9%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "AFL"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "AFL": "Financial Services"
+      },
+      "ticker_names": {
+        "AFL": "Aflac Incorporated"
+      },
+      "context": {
+        "market_cap": "$57.0B",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "+0.89%",
+          "session": "2026-12-24"
+        }
+      },
+      "angles": [
+        "Aflac Incorporated ($AFL) published Q3 2026 results on Dec 22.",
+        "$AFL (Aflac Incorporated) reported Q3 2026 results on Dec 22.",
+        "On Dec 22, Aflac Incorporated ($AFL) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Aflac Incorporated ($AFL) published Q3 2026 results on Dec 22.",
+        "$AFL (Aflac Incorporated) reported Q3 2026 results on Dec 22.",
+        "On Dec 22, Aflac Incorporated ($AFL) published Q3 2026 results.",
+        "$AFL published Q3 2026 results on Dec 22.",
+        "Q3 2026 results from $AFL came out on Dec 22.",
+        "On Dec 22, $AFL published Q3 2026 results.",
+        "$AFL Q3 2026 Adjusted earnings (diluted): $2.43 vs $1.80 consensus.",
+        "$AFL reported Q3 2026 Adjusted earnings (diluted) of $2.43 vs $1.80 consensus.",
+        "$AFL Q3 2026 Adjusted earnings (diluted) was $2.43.",
+        "Q3 2026 Adjusted earnings (diluted) at $AFL was $2.43.",
+        "$AFL had a market value of $57.0B at the Dec 24 close.",
+        "$AFL's market value at the Dec 24 close was $57.0B.",
+        "At the Dec 24 close, $AFL had a market value of $57.0B.",
+        "$AFL moved +0.89% on Thursday, Dec 24.",
+        "$AFL's move on Thursday, Dec 24: +0.89%.",
+        "On Thursday, Dec 24, $AFL moved +0.89%."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-3ee1d9.a",
+          "fact": "earningsre-3ee1d9",
+          "variant": "a",
+          "text": "EPS came in above the $1.80 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-336f24.a",
+          "fact": "earningsre-336f24",
+          "variant": "a",
+          "text": "$AFL beat the Q3 2026 EPS consensus: $2.43 vs $1.80.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-986392.a",
+          "fact": "earningsre-986392",
+          "variant": "a",
+          "text": "$AFL Q3 2026 EPS: $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-129e50.a",
+          "fact": "earningsre-129e50",
+          "variant": "a",
+          "text": "$AFL Q3 2026 EPS $2.43, beat by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6008a9.a",
+          "fact": "earningsre-6008a9",
+          "variant": "a",
+          "text": "EPS $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-75ca82.a",
+          "fact": "earningsre-75ca82",
+          "variant": "a",
+          "text": "EPS $2.43 vs $1.80 (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-4132c9.a",
+          "fact": "earningsre-4132c9",
+          "variant": "a",
+          "text": "$AFL beat Q3 2026 EPS estimates by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-541924.a",
+          "fact": "earningsre-541924",
+          "variant": "a",
+          "text": "Adjusted earnings (diluted) came in above the $1.80 consensus.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-251c87.a",
+          "fact": "earningsre-251c87",
+          "variant": "a",
+          "text": "$AFL beat the Q3 2026 Adjusted earnings (diluted) consensus: $2.43 vs $1.80.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-825f03.a",
+          "fact": "earningsre-825f03",
+          "variant": "a",
+          "text": "$AFL Q3 2026 Adjusted earnings (diluted): $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-56e972.a",
+          "fact": "earningsre-56e972",
+          "variant": "a",
+          "text": "$AFL Q3 2026 Adjusted earnings (diluted) $2.43, beat by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-ce34eb.a",
+          "fact": "earningsre-ce34eb",
+          "variant": "a",
+          "text": "Adjusted earnings (diluted) $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-05c2fe.a",
+          "fact": "earningsre-05c2fe",
+          "variant": "a",
+          "text": "Adjusted earnings (diluted) $2.43 vs $1.80 (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-03e4f9.a",
+          "fact": "earningsre-03e4f9",
+          "variant": "a",
+          "text": "$AFL beat Q3 2026 Adjusted earnings (diluted) estimates by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-6220e0.a",
+          "fact": "earningsre-6220e0",
+          "variant": "a",
+          "text": "$AFL beat the Q3 EPS consensus: $2.43 vs $1.80.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-8dd4a8.a",
+          "fact": "earningsre-8dd4a8",
+          "variant": "a",
+          "text": "$AFL Q3 EPS: $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-645f64.a",
+          "fact": "earningsre-645f64",
+          "variant": "a",
+          "text": "$AFL Q3 EPS $2.43, beat by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-488e2f.a",
+          "fact": "earningsre-488e2f",
+          "variant": "a",
+          "text": "$AFL beat Q3 EPS estimates by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-368919.a",
+          "fact": "earningsre-368919",
+          "variant": "a",
+          "text": "$AFL beat the Q3 Adjusted earnings (diluted) consensus: $2.43 vs $1.80.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-13dcc0.a",
+          "fact": "earningsre-13dcc0",
+          "variant": "a",
+          "text": "$AFL Q3 Adjusted earnings (diluted): $2.43 vs $1.80 consensus (beat by $0.63).",
+          "claim": true
+        },
+        {
+          "id": "earningsre-0cfb3e.a",
+          "fact": "earningsre-0cfb3e",
+          "variant": "a",
+          "text": "$AFL Q3 Adjusted earnings (diluted) $2.43, beat by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-93d391.a",
+          "fact": "earningsre-93d391",
+          "variant": "a",
+          "text": "$AFL beat Q3 Adjusted earnings (diluted) estimates by $0.63.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-70113f.a",
+          "fact": "earningsre-70113f",
+          "variant": "a",
+          "text": "$AFL beat Q3 2026 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-40f2c5.a",
+          "fact": "earningsre-40f2c5",
+          "variant": "a",
+          "text": "$AFL beat Q3 estimates.",
+          "claim": true
+        },
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Aflac Incorporated ($AFL) published Q3 2026 results on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$AFL (Aflac Incorporated) reported Q3 2026 results on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 22, Aflac Incorporated ($AFL) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$AFL published Q3 2026 results on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $AFL came out on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 22, $AFL published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-a05213.a",
+          "fact": "earningsre-a05213",
+          "variant": "a",
+          "text": "$AFL Q3 2026 Adjusted earnings (diluted): $2.43 vs $1.80 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-a05213.h1",
+          "fact": "earningsre-a05213",
+          "variant": "h1",
+          "text": "$AFL reported Q3 2026 Adjusted earnings (diluted) of $2.43 vs $1.80 consensus.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b52c47.a",
+          "fact": "earningsre-b52c47",
+          "variant": "a",
+          "text": "$AFL Q3 2026 Adjusted earnings (diluted) was $2.43.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-b52c47.h1",
+          "fact": "earningsre-b52c47",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted earnings (diluted) at $AFL was $2.43.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.a",
+          "fact": "earningsre-426192",
+          "variant": "a",
+          "text": "$AFL had a market value of $57.0B at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.h1",
+          "fact": "earningsre-426192",
+          "variant": "h1",
+          "text": "$AFL's market value at the Dec 24 close was $57.0B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-426192.t",
+          "fact": "earningsre-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $AFL had a market value of $57.0B.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.a",
+          "fact": "earningsre-061727",
+          "variant": "a",
+          "text": "$AFL moved +0.89% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.h1",
+          "fact": "earningsre-061727",
+          "variant": "h1",
+          "text": "$AFL's move on Thursday, Dec 24: +0.89%.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-061727.t",
+          "fact": "earningsre-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $AFL moved +0.89%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.89%": "+",
+          "0.9%": "+"
+        },
+        "subjects": {
+          "AFL": "up"
+        }
+      },
+      "subject_numbers": {
+        "AFL": [
+          [
+            "$",
+            2.43,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            1.8,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "$",
+            0.63,
+            2,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.89,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            57.0,
             1,
             1000000000.0,
             0
@@ -3094,211 +3574,6 @@
       "rotation": null
     },
     {
-      "item_id": "2026-12-24-earnings-result-GSHD-83d507",
-      "type": "earnings_result",
-      "ticker": "GSHD",
-      "tickers": [
-        "GSHD"
-      ],
-      "name": "Goosehead Insurance, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": "2026-12-23",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
-      "page_url": "https://www.rapidtradeview.trade/dashboard/GSHD?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-24-earnings-result-GSHD-83d507#earnings-history",
-      "allowed_numbers": [
-        "$110M",
-        "$0.51",
-        "Q3 2026",
-        "Q3",
-        "FY2026",
-        "2026-12-23",
-        "Dec 23, 2026",
-        "Dec 23"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Goosehead Insurance, Inc. (GSHD) published Q3 2026 results on 2026-12-23: Published. Revenue $110M. Adjusted EPS $0.51.",
-      "dedupe_key": "report:gshd-2026-q3",
-      "claim_phrases": [],
-      "report_id": "gshd-2026-q3",
-      "fiscal_label": "Q3 2026",
-      "release_date": "2026-12-23",
-      "published_at": "2026-12-23T22:16:24.716457+00:00",
-      "tile_label": "Published",
-      "tile_state": "neutral",
-      "results": {
-        "revenue": {
-          "reported": "$110M"
-        },
-        "eps": {
-          "basis": "Adjusted EPS",
-          "reported": "$0.51"
-        }
-      },
-      "media": [
-        {
-          "url": "https://www.rapidtradeview.trade/dashboard/GSHD/opengraph-image",
-          "kind": "image",
-          "alt": "RapidTradeView research card for GSHD: recent price, trend, analyst and filing summary."
-        },
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-24/cards/2026-12-24-earnings-result-GSHD-83d507/reel_9x16.mp4",
-          "kind": "reel",
-          "alt": "Goosehead Insurance, Inc. (GSHD) published Q3 2026 results on 2026-12-23: Published. Revenue $110M. Adjusted EPS $0.51."
-        }
-      ],
-      "rank": 5.5,
-      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-23 (age 1) +1.5",
-      "pillar": "P5",
-      "cap_tier": "unknown",
-      "in_500": false,
-      "context_numbers": [],
-      "context_tickers": [],
-      "trigger": null,
-      "card": null,
-      "claims": [],
-      "headline": {
-        "tickers": [
-          "GSHD"
-        ],
-        "numbers": []
-      },
-      "ticker_sectors": {},
-      "ticker_names": {},
-      "angles": [
-        "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
-        "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
-        "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results."
-      ],
-      "fact_phrases": [
-        "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
-        "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
-        "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results.",
-        "$GSHD published Q3 2026 results on Dec 23.",
-        "Q3 2026 results from $GSHD came out on Dec 23.",
-        "On Dec 23, $GSHD published Q3 2026 results.",
-        "$GSHD Q3 2026 revenue: $110M.",
-        "$GSHD reported Q3 2026 revenue of $110M.",
-        "$GSHD Q3 2026 revenue was $110M.",
-        "Q3 2026 revenue at $GSHD was $110M.",
-        "$GSHD Q3 2026 Adjusted EPS: $0.51.",
-        "$GSHD reported Q3 2026 Adjusted EPS of $0.51.",
-        "$GSHD Q3 2026 Adjusted EPS was $0.51.",
-        "Q3 2026 Adjusted EPS at $GSHD was $0.51."
-      ],
-      "phrasings": [
-        {
-          "id": "earningsre-413af8.a",
-          "fact": "earningsre-413af8",
-          "variant": "a",
-          "text": "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.h1",
-          "fact": "earningsre-413af8",
-          "variant": "h1",
-          "text": "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-413af8.t",
-          "fact": "earningsre-413af8",
-          "variant": "t",
-          "text": "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.a",
-          "fact": "earningsre-d0ab88",
-          "variant": "a",
-          "text": "$GSHD published Q3 2026 results on Dec 23.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.h1",
-          "fact": "earningsre-d0ab88",
-          "variant": "h1",
-          "text": "Q3 2026 results from $GSHD came out on Dec 23.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d0ab88.t",
-          "fact": "earningsre-d0ab88",
-          "variant": "t",
-          "text": "On Dec 23, $GSHD published Q3 2026 results.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-e46008.a",
-          "fact": "earningsre-e46008",
-          "variant": "a",
-          "text": "$GSHD Q3 2026 revenue: $110M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-e46008.h1",
-          "fact": "earningsre-e46008",
-          "variant": "h1",
-          "text": "$GSHD reported Q3 2026 revenue of $110M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.a",
-          "fact": "earningsre-1e5f24",
-          "variant": "a",
-          "text": "$GSHD Q3 2026 revenue was $110M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-1e5f24.h1",
-          "fact": "earningsre-1e5f24",
-          "variant": "h1",
-          "text": "Q3 2026 revenue at $GSHD was $110M.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-be8d2d.a",
-          "fact": "earningsre-be8d2d",
-          "variant": "a",
-          "text": "$GSHD Q3 2026 Adjusted EPS: $0.51.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-be8d2d.h1",
-          "fact": "earningsre-be8d2d",
-          "variant": "h1",
-          "text": "$GSHD reported Q3 2026 Adjusted EPS of $0.51.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d3e15f.a",
-          "fact": "earningsre-d3e15f",
-          "variant": "a",
-          "text": "$GSHD Q3 2026 Adjusted EPS was $0.51.",
-          "claim": false
-        },
-        {
-          "id": "earningsre-d3e15f.h1",
-          "fact": "earningsre-d3e15f",
-          "variant": "h1",
-          "text": "Q3 2026 Adjusted EPS at $GSHD was $0.51.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {},
-        "subjects": {}
-      },
-      "subject_numbers": {},
-      "cooldown": null,
-      "top8": true,
-      "rotation": null
-    },
-    {
       "item_id": "2026-12-24-breadth-day-LIST-03380f",
       "type": "breadth_day",
       "ticker": null,
@@ -4006,6 +4281,212 @@
       "rank_why": "breadth_day 4; market-level +4; magnitude (market) +1.92; session_date 2026-12-24 (age 0) +2",
       "top8": false,
       "top8_out": "no_card: no share card shows this item's claim (its type has no card of its own)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-24-earnings-result-GSHD-83d507",
+      "type": "earnings_result",
+      "ticker": "GSHD",
+      "tickers": [
+        "GSHD"
+      ],
+      "name": "Goosehead Insurance, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": "2026-12-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/GSHD?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-24-earnings-result-GSHD-83d507#earnings-history",
+      "allowed_numbers": [
+        "$110M",
+        "$0.51",
+        "Q3 2026",
+        "Q3",
+        "FY2026",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Goosehead Insurance, Inc. (GSHD) published Q3 2026 results on 2026-12-23: Published. Revenue $110M. Adjusted EPS $0.51.",
+      "dedupe_key": "report:gshd-2026-q3",
+      "claim_phrases": [],
+      "report_id": "gshd-2026-q3",
+      "fiscal_label": "Q3 2026",
+      "release_date": "2026-12-23",
+      "published_at": "2026-12-23T22:16:24.716457+00:00",
+      "tile_label": "Published",
+      "tile_state": "neutral",
+      "results": {
+        "revenue": {
+          "reported": "$110M"
+        },
+        "eps": {
+          "basis": "Adjusted EPS",
+          "reported": "$0.51"
+        }
+      },
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/GSHD/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for GSHD: recent price, trend, analyst and filing summary."
+        },
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-24/cards/2026-12-24-earnings-result-GSHD-83d507/reel_9x16.mp4",
+          "kind": "reel",
+          "alt": "Goosehead Insurance, Inc. (GSHD) published Q3 2026 results on 2026-12-23: Published. Revenue $110M. Adjusted EPS $0.51."
+        }
+      ],
+      "rank": 5.5,
+      "rank_why": "earnings_result 3; magnitude (results) +1; release_date 2026-12-23 (age 1) +1.5",
+      "pillar": "P5",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "GSHD"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
+        "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
+        "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results."
+      ],
+      "fact_phrases": [
+        "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
+        "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
+        "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results.",
+        "$GSHD published Q3 2026 results on Dec 23.",
+        "Q3 2026 results from $GSHD came out on Dec 23.",
+        "On Dec 23, $GSHD published Q3 2026 results.",
+        "$GSHD Q3 2026 revenue: $110M.",
+        "$GSHD reported Q3 2026 revenue of $110M.",
+        "$GSHD Q3 2026 revenue was $110M.",
+        "Q3 2026 revenue at $GSHD was $110M.",
+        "$GSHD Q3 2026 Adjusted EPS: $0.51.",
+        "$GSHD reported Q3 2026 Adjusted EPS of $0.51.",
+        "$GSHD Q3 2026 Adjusted EPS was $0.51.",
+        "Q3 2026 Adjusted EPS at $GSHD was $0.51."
+      ],
+      "phrasings": [
+        {
+          "id": "earningsre-413af8.a",
+          "fact": "earningsre-413af8",
+          "variant": "a",
+          "text": "Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.h1",
+          "fact": "earningsre-413af8",
+          "variant": "h1",
+          "text": "$GSHD (Goosehead Insurance, Inc.) reported Q3 2026 results on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-413af8.t",
+          "fact": "earningsre-413af8",
+          "variant": "t",
+          "text": "On Dec 23, Goosehead Insurance, Inc. ($GSHD) published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.a",
+          "fact": "earningsre-d0ab88",
+          "variant": "a",
+          "text": "$GSHD published Q3 2026 results on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.h1",
+          "fact": "earningsre-d0ab88",
+          "variant": "h1",
+          "text": "Q3 2026 results from $GSHD came out on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d0ab88.t",
+          "fact": "earningsre-d0ab88",
+          "variant": "t",
+          "text": "On Dec 23, $GSHD published Q3 2026 results.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-e46008.a",
+          "fact": "earningsre-e46008",
+          "variant": "a",
+          "text": "$GSHD Q3 2026 revenue: $110M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-e46008.h1",
+          "fact": "earningsre-e46008",
+          "variant": "h1",
+          "text": "$GSHD reported Q3 2026 revenue of $110M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.a",
+          "fact": "earningsre-1e5f24",
+          "variant": "a",
+          "text": "$GSHD Q3 2026 revenue was $110M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-1e5f24.h1",
+          "fact": "earningsre-1e5f24",
+          "variant": "h1",
+          "text": "Q3 2026 revenue at $GSHD was $110M.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.a",
+          "fact": "earningsre-be8d2d",
+          "variant": "a",
+          "text": "$GSHD Q3 2026 Adjusted EPS: $0.51.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-be8d2d.h1",
+          "fact": "earningsre-be8d2d",
+          "variant": "h1",
+          "text": "$GSHD reported Q3 2026 Adjusted EPS of $0.51.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.a",
+          "fact": "earningsre-d3e15f",
+          "variant": "a",
+          "text": "$GSHD Q3 2026 Adjusted EPS was $0.51.",
+          "claim": false
+        },
+        {
+          "id": "earningsre-d3e15f.h1",
+          "fact": "earningsre-d3e15f",
+          "variant": "h1",
+          "text": "Q3 2026 Adjusted EPS at $GSHD was $0.51.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "ranked below the top 8",
       "rotation": null
     },
     {
