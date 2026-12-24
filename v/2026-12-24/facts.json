@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T18:00:02Z",
-  "as_of": "2026-12-24T18:00:02Z",
+  "generated_at": "2026-12-24T18:30:03Z",
+  "as_of": "2026-12-24T18:30:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -874,7 +874,7 @@
     "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
   },
   "counts": {
-    "congress_trade": 1,
+    "congress_trade": 2,
     "form4_buy": 2,
     "earnings_result": 2,
     "earnings_upcoming": 0,
@@ -915,7 +915,7 @@
       "out_of_window": 0,
       "not_congress": 0,
       "other_side": 0,
-      "late_filing_over_90d": 44,
+      "late_filing_over_90d": 43,
       "refiles_older_report": 0,
       "bad_date": 0,
       "not_listed": 0,
@@ -923,20 +923,20 @@
       "no_official_source": 0
     },
     "ptr_summary": {
-      "members_filing_dates": 1,
-      "single_item": 0
+      "members_filing_dates": 2,
+      "single_item": 1
     },
     "ptr_summary_incomplete": {
       "window_start": "2026-12-18",
       "oldest_row_read": "2026-12-22",
       "skipped": 1,
       "reasons": [
-        "lucy-mcbath filed 2026-12-22: the feed read (newest rows only) reaches back to 2026-12-22, not before the window start 2026-12-18: rows of the filing may be cut off; rows of the filing were left out (late_filing_over_90d 44)"
+        "lucy-mcbath filed 2026-12-22: the feed read (newest rows only) reaches back to 2026-12-22, not before the window start 2026-12-18: rows of the filing may be cut off; rows of the filing were left out (late_filing_over_90d 43)"
       ]
     },
     "per_filer_cap": {
       "dropped": 2,
-      "filers": 1,
+      "filers": 2,
       "dropped_congress_trade": 2,
       "dropped_ptr_summary": 0
     },
@@ -963,7 +963,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 4,
+      "tickers_in_items": 5,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -977,7 +977,7 @@
     "market": {
       "market_session": "2026-12-22",
       "priced_cap_share": 0.8569662127925833,
-      "flows_as_of": "2026-12-24T18:00:13.802533+00:00"
+      "flows_as_of": "2026-12-24T18:30:14.178931+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -989,7 +989,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 18
+        "angles_dropped": 21
       },
       "top8": {
         "stale": 0,
@@ -997,7 +997,7 @@
         "small_cap": 0,
         "session_map": 0,
         "repeat": 2,
-        "ranked_below": 0,
+        "ranked_below": 1,
         "pillars": 4
       }
     }
@@ -1739,6 +1739,296 @@
       "rotation": null
     },
     {
+      "item_id": "2026-12-24-congress-trade-NVDA-a43e2c",
+      "type": "congress_trade",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "Dwight Evans",
+      "office": "U.S. Representative (D-PA)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-12-11"
+      ],
+      "filed": "2026-12-23",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-24-congress-trade-NVDA-a43e2c#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23.",
+      "dedupe_key": "ptr:20038106:NVDA:sell",
+      "claim_phrases": [],
+      "company": "NVIDIA Corporation",
+      "side": "sell",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "dwight-evans",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23."
+        }
+      ],
+      "rank": 7.68,
+      "rank_why": "congress_trade 2; mega cap $3394.56B +4; magnitude (top $15K) +0.18; filed 2026-12-23 (age 1) +1.5",
+      "pillar": "P3",
+      "market_cap_usd": 3394559961027.381,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "$3.39T",
+        "$3.4T",
+        "−4.60%",
+        "4.60%",
+        "−4.6%",
+        "4.6%",
+        "1900",
+        "1479",
+        "34",
+        "30",
+        "63",
+        "10",
+        "28",
+        "35"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation"
+      },
+      "context": {
+        "market_cap": "$3.39T",
+        "market_cap_session": "2026-12-22",
+        "last_session_move": {
+          "pct": "−4.60%",
+          "session": "2026-12-22"
+        },
+        "congress_30d": {
+          "buys": 1900,
+          "sells": 1479,
+          "members": 34,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 63,
+          "members": 10,
+          "buys": 28,
+          "sells": 35
+        }
+      },
+      "angles": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+        "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+        "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+        "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+        "$NVDA had a market value of $3.39T at the Dec 22 close.",
+        "$NVDA's market value at the Dec 22 close was $3.39T.",
+        "At the Dec 22 close, $NVDA had a market value of $3.39T.",
+        "$NVDA moved −4.60% on Tuesday, Dec 22.",
+        "$NVDA's move on Tuesday, Dec 22: −4.60%.",
+        "On Tuesday, Dec 22, $NVDA moved −4.60%.",
+        "Members of Congress disclosed 1900 buys and 1479 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 1479 sells and 1900 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1479 sells.",
+        "Members of Congress disclosed 63 trades in $NVDA over 30 days in our feed: 28 buys and 35 sells by 10 members.",
+        "10 members of Congress disclosed 63 trades in $NVDA over 30 days in our feed: 28 buys and 35 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.39T at the Dec 22 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 22 close was $3.39T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 22 close, $NVDA had a market value of $3.39T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$NVDA moved −4.60% on Tuesday, Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Tuesday, Dec 22: −4.60%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Tuesday, Dec 22, $NVDA moved −4.60%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 1900 buys and 1479 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1479 sells and 1900 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1479 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 63 trades in $NVDA over 30 days in our feed: 28 buys and 35 sells by 10 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "10 members of Congress disclosed 63 trades in $NVDA over 30 days in our feed: 28 buys and 35 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "4.60%": "-",
+          "4.6%": "-"
+        },
+        "subjects": {
+          "NVDA": "down"
+        }
+      },
+      "subject_numbers": {
+        "NVDA": [
+          [
+            "%",
+            4.6,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            3.39,
+            2,
+            1000000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
       "item_id": "2026-12-24-form4-buy-GLNG-6c364d",
       "type": "form4_buy",
       "ticker": "GLNG",
@@ -2084,8 +2374,8 @@
         "−4.1%",
         "4.1%",
         "1900",
-        "1478",
-        "33",
+        "1479",
+        "34",
         "30"
       ],
       "context_tickers": [],
@@ -2113,8 +2403,8 @@
         },
         "congress_30d": {
           "buys": 1900,
-          "sells": 1478,
-          "members": 33,
+          "sells": 1479,
+          "members": 34,
           "days": 30
         }
       },
@@ -2136,9 +2426,9 @@
         "$WDC moved −4.08% on Tuesday, Dec 22.",
         "$WDC's move on Tuesday, Dec 22: −4.08%.",
         "On Tuesday, Dec 22, $WDC moved −4.08%.",
-        "Members of Congress disclosed 1900 buys and 1478 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 1478 sells and 1900 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1478 sells."
+        "Members of Congress disclosed 1900 buys and 1479 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 1479 sells and 1900 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1479 sells."
       ],
       "phrasings": [
         {
@@ -2229,21 +2519,21 @@
           "id": "congresstr-f8938e.a",
           "fact": "congresstr-f8938e",
           "variant": "a",
-          "text": "Members of Congress disclosed 1900 buys and 1478 sells over 30 days in our feed.",
+          "text": "Members of Congress disclosed 1900 buys and 1479 sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.h1",
           "fact": "congresstr-f8938e",
           "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 1478 sells and 1900 buys.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1479 sells and 1900 buys.",
           "claim": false
         },
         {
           "id": "congresstr-f8938e.t",
           "fact": "congresstr-f8938e",
           "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1478 sells.",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1900 buys and 1479 sells.",
           "claim": false
         }
       ],
@@ -3550,8 +3840,9 @@
       "cooldown": null,
       "rank": 4.0,
       "rank_why": "moves_like 0.5; large cap $96.97B +2.5; session 2026-12-22 (age 2) +1",
-      "top8": true,
-      "rotation": null
+      "top8": false,
+      "rotation": null,
+      "top8_out": "ranked below the top 8"
     },
     {
       "item_id": "2026-12-24-moves-like-WDC-9e77e5",
