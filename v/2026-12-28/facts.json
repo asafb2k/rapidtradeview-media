@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T21:45:03Z",
-  "as_of": "2026-12-28T21:45:03Z",
+  "generated_at": "2026-12-28T22:15:03Z",
+  "as_of": "2026-12-28T22:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -875,7 +875,7 @@
   },
   "counts": {
     "congress_trade": 2,
-    "form4_buy": 0,
+    "form4_buy": 1,
     "earnings_result": 0,
     "earnings_upcoming": 0,
     "picks_ready": 1,
@@ -884,9 +884,9 @@
     "earnings_tomorrow_roundup": 0,
     "ptr_summary": 0,
     "market_move": 0,
-    "mega_mover": 0,
+    "mega_mover": 1,
     "congress_flow": 1,
-    "insider_flow": 1,
+    "insider_flow": 0,
     "reddit_buzz": 0,
     "earnings_week_preview": 0,
     "earnings_reaction": 0,
@@ -896,18 +896,16 @@
   },
   "reasons": {
     "ptr_summary": "1 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
-    "form4_buy": "no material open-market Form 4 buy ($1M+ or a famous executive) filed in the last 5 weekdays",
-    "earnings_result": "no earnings report published between 2026-12-27T21:45Z and 2026-12-28T21:45Z",
+    "earnings_result": "no earnings report published between 2026-12-27T22:15Z and 2026-12-28T22:15Z",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-29 (7 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-29 (7 listed that day)",
-    "market_move": "the market session 2026-12-24 is older than the last weekday session",
-    "mega_mover": "the market session 2026-12-24 is older than the last weekday session",
-    "sector_rotation": "the market session 2026-12-24 is older than the last weekday session",
-    "breadth_day": "the market session 2026-12-24 is older than the last weekday session",
-    "basket_week": "the market session 2026-12-24 is older than the last weekday session",
+    "market_move": "|move| 0.20% < 0.75% (a quiet day: no market-day post)",
+    "sector_rotation": "day: best minus worst sector 1.3 pp < 3.0 pp; week: the session is not a Friday",
+    "breadth_day": "advancers:decliners 1.34 < 2.0 and no divergence (cap-weighted −0.20%, median −0.12%)",
+    "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
     "reddit_buzz": "no top-10 Reddit stock is 1.5x+ its usual count (20+ mentions, usual 5+)",
     "earnings_week_preview": "0 confirmed reporters worth $10B+ among the 500 largest this week (< 3)",
-    "earnings_reaction": "the market session 2026-12-24 is older than the last weekday session"
+    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-28"
   },
   "left_out": {
     "congress_trade": {
@@ -942,7 +940,7 @@
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 6,
+      "filings_passing_filters": 7,
       "below_minimum": 6,
       "not_open_market": 0,
       "no_sec_index": 0
@@ -966,10 +964,10 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 0,
+      "tickers_in_items": 1,
       "carried_over": 3,
-      "requested": 0,
-      "not_covered": 0,
+      "requested": 1,
+      "not_covered": 1,
       "disabled": 0,
       "no_peer": 0,
       "below_floor": 0,
@@ -978,9 +976,9 @@
       "unreadable": 0
     },
     "market": {
-      "market_session": "2026-12-24",
-      "priced_cap_share": 0.9680136894504117,
-      "flows_as_of": "2026-12-28T21:45:09.191006+00:00"
+      "market_session": "2026-12-28",
+      "priced_cap_share": 0.9683236410623611,
+      "flows_as_of": "2026-12-28T22:15:09.776907+00:00"
     },
     "gates": {
       "weekend_replay": 0,
@@ -989,7 +987,7 @@
       "reasons": [],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 17
+        "angles_dropped": 22
       },
       "top8": {
         "stale": 0,
@@ -998,21 +996,29 @@
         "session_map": 0,
         "repeat": 4,
         "ranked_below": 0,
-        "pillars": 3
+        "pillars": 4
       }
+    },
+    "card_unpinned": {
+      "dropped": 1,
+      "reasons": [
+        "insider_flow ANET: share card not pinned (the PNG is the same image as v/2026-12-28/cards/market-insiders-2026-12-28-f6d262a1-bdd9ea4c.png (old data))"
+      ]
     }
   },
   "errors": [
-    "post history: FileNotFoundError"
+    "post history: FileNotFoundError",
+    "not published: insider_flow ANET: share card not pinned (the PNG is the same image as v/2026-12-28/cards/market-insiders-2026-12-28-f6d262a1-bdd9ea4c.png (old data))"
   ],
   "partial_sources": [],
   "moves_like_checked": {
     "WDC": "item",
     "CEG": "item",
-    "NVDA": "item"
+    "NVDA": "item",
+    "UA": "not_covered"
   },
   "market_state": {
-    "session_date": "2026-12-24",
+    "session_date": "2026-12-28",
     "congress_top5": [
       "NVDA",
       "AMZN",
@@ -1032,7 +1038,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 9,
+  "api_requests": 11,
   "items": [
     {
       "item_id": "2026-12-28-congress-flow-NVDA-6d5918",
@@ -1165,7 +1171,7 @@
         ],
         "numbers": []
       },
-      "market_cap_usd": 3379439961200.9727,
+      "market_cap_usd": 3403919960919.92,
       "magnitude": 3.0,
       "trigger": "weekly (Monday facts)",
       "top5": [
@@ -1343,159 +1349,795 @@
       "subject_numbers": {},
       "cooldown": null,
       "rank": 13.0,
-      "rank_why": "congress_flow 4; mega cap $3379.44B +4; magnitude (market) +3; today 2026-12-28 (age 0) +2",
+      "rank_why": "congress_flow 4; mega cap $3403.92B +4; magnitude (market) +3; today 2026-12-28 (age 0) +2",
       "top8": true,
       "rotation": null
     },
     {
-      "item_id": "2026-12-28-insider-flow-ANET-5a7988",
-      "type": "insider_flow",
-      "ticker": "ANET",
+      "item_id": "2026-12-28-mega-mover-ASML-d273ee",
+      "type": "mega_mover",
+      "ticker": "ASML",
       "tickers": [
-        "ANET",
+        "ASML",
         "AVGO",
-        "MRNA",
-        "TEAM"
+        "LRCX"
       ],
-      "name": null,
+      "name": "ASML Holding N.V.",
       "office": null,
       "amount_text": null,
       "traded": [],
       "filed": null,
       "source_url": null,
-      "page_url": "https://www.rapidtradeview.trade/dashboard/ANET?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-insider-flow-ANET-5a7988",
+      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-mega-mover-ASML-d273ee#map",
       "allowed_numbers": [
-        "$600M",
-        "+$600M",
-        "$600.0M",
-        "+$600.0M",
-        "$6.1B",
-        "+$6.1B",
-        "$6B",
-        "+$6B",
-        "30",
-        "513",
-        "785",
+        "+4.28%",
+        "4.28%",
+        "+4.3%",
+        "4.3%",
+        "$22.2B",
+        "+$22.2B",
+        "$22B",
+        "+$22B",
         "500",
-        "2026-11-28",
-        "Nov 28, 2026",
-        "Nov 28",
+        "24",
+        "#24",
         "2026-12-28",
         "Dec 28, 2026",
         "Dec 28",
-        "$340M",
-        "+$340M",
-        "$340.1M",
-        "+$340.1M",
-        "$276M",
-        "+$276M",
-        "$276.2M",
-        "+$276.2M",
-        "$220M",
-        "+$220M",
-        "$220.2M",
-        "+$220.2M",
-        "$32.5M",
-        "+$32.5M",
-        "$33M",
-        "+$33M",
-        "$29.9M",
-        "+$29.9M",
-        "$30M",
-        "+$30M",
-        "7",
-        "5",
-        "1",
-        "10.2",
-        "$1"
+        "+1.44%",
+        "1.44%",
+        "+1.4%",
+        "1.4%",
+        "$27.5B",
+        "+$27.5B",
+        "$27B",
+        "+$27B",
+        "+3.84%",
+        "3.84%",
+        "+3.8%",
+        "3.8%",
+        "$8.6B",
+        "+$8.6B",
+        "$9B",
+        "+$9B",
+        "2",
+        "#2",
+        "100",
+        "489"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Officers and directors reported $600M of open-market buys and $6.1B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 28 to Dec 28; 513 companies with buys, 785 with sells). Largest sellers among the 500 largest US-listed companies: $ANET $340M (7 insiders), $AVGO $276M (5 insiders), $MRNA $220M (1 insiders). Largest buyers among them: $TEAM $32.5M, $HOOD $29.9M.",
-      "dedupe_key": "insider_flow:2026-12-28:ANET",
+      "facts_text": "$ASML (ASML Holding N.V.) added $22.2B of market value today, +4.28%: #2 by dollar gain among the 500 largest US-listed companies (#24 by market cap). Biggest dollar gains: $AVGO +$27.5B (+1.44%), $LRCX +$8.6B (+3.84%).",
+      "dedupe_key": "mega_mover:2026-12-28:ASML",
       "claim_phrases": [
-        "$ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M).",
-        "Over 30 days in our feed, $ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($340M).",
-        "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M): $ANET.",
-        "$AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M).",
-        "Over 30 days in our feed, $AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($276M).",
-        "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M): $AVGO.",
-        "$MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M).",
-        "Over 30 days in our feed, $MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($220M).",
-        "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M): $MRNA.",
-        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M).",
-        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M).",
-        "$ANET ($340M) and $AVGO ($276M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
-        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
-        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
-        "$ANET ($340M), $AVGO ($276M) and $MRNA ($220M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
-        "$TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M).",
-        "Over 30 days in our feed, $TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($32.5M).",
-        "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M): $TEAM.",
-        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $10.2.",
-        "Officers and directors sold $10.2 for every $1 they bought on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors sold $10.2 on the open market for every $1 they bought."
+        "$AVGO had the biggest dollar gain among the 500 largest US-listed companies today (+$27.5B).",
+        "Today, $AVGO had the biggest dollar gain among the 500 largest US-listed companies (+$27.5B).",
+        "The biggest dollar gain among the 500 largest US-listed companies today (+$27.5B): $AVGO.",
+        "$ASML had the second-biggest dollar gain among the 500 largest US-listed companies today (+$22.2B).",
+        "Today, $ASML had the second-biggest dollar gain among the 500 largest US-listed companies (+$22.2B).",
+        "The second-biggest dollar gain among the 500 largest US-listed companies today (+$22.2B): $ASML.",
+        "$LRCX had the third-biggest dollar gain among the 500 largest US-listed companies today (+$8.6B).",
+        "Today, $LRCX had the third-biggest dollar gain among the 500 largest US-listed companies (+$8.6B).",
+        "The third-biggest dollar gain among the 500 largest US-listed companies today (+$8.6B): $LRCX.",
+        "The biggest dollar gains among the 500 largest US-listed companies today, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+        "Today, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+        "$AVGO (+$27.5B) and $ASML (+$22.2B) were the biggest dollar gains among the 500 largest US-listed companies today, in that order.",
+        "The biggest dollar gains among the 500 largest US-listed companies today, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+        "Today, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+        "$AVGO (+$27.5B), $ASML (+$22.2B) and $LRCX (+$8.6B) were the biggest dollar gains among the 500 largest US-listed companies today, in that order.",
+        "$ASML was #24 by market cap among the 500 largest US-listed companies today.",
+        "By market cap, $ASML was #24 among the 500 largest US-listed companies today.",
+        "$ASML ranked #24 by market cap among the 500 largest US-listed companies today.",
+        "$ASML is one of the 100 largest US-listed companies by market cap (#24).",
+        "By market cap, $ASML is one of the 100 largest US-listed companies (#24).",
+        "$ASML ranks #24 by market cap, one of the 100 largest US-listed companies."
       ],
-      "pillar": "P3",
+      "pillar": "P2",
+      "context_tickers": [
+        "NVO"
+      ],
+      "context_mover": {
+        "ticker": "NVO",
+        "name": "Novo Nordisk A/S",
+        "sector": "Healthcare",
+        "pct": 2.373138096440286,
+        "usd": 4138770523.518826,
+        "cap": 174400745145.299,
+        "pct_text": "+2.37%",
+        "usd_text": "+$4.1B"
+      },
+      "context_numbers": [
+        "+2.37%",
+        "2.37%",
+        "+2.4%",
+        "2.4%",
+        "$4.1B",
+        "+$4.1B",
+        "$4B",
+        "+$4B"
+      ],
+      "map_labelled": false,
+      "card_note": "no card: the market map card does not label $ASML with its move (its tile is too small), so it does not show this item's claim",
+      "session_date": "2026-12-28",
+      "when": "today",
+      "mover": {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "sector": "Technology",
+        "pct": 4.281761792137084,
+        "usd": 22188499318.70657,
+        "cap": 518209568768.0,
+        "pct_text": "+4.28%",
+        "usd_text": "+$22.2B"
+      },
+      "rank_by_cap": 24,
+      "rank_by_usd": 2,
+      "next_movers": [
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "sector": "Technology",
+          "pct": 1.4408353833023746,
+          "usd": 27460025995.393383,
+          "cap": 1905840619519.9998,
+          "pct_text": "+1.44%",
+          "usd_text": "+$27.5B"
+        },
+        {
+          "ticker": "LRCX",
+          "name": "Lam Research Corporation",
+          "sector": "Technology",
+          "pct": 3.8425020943870347,
+          "usd": 8594296284.570337,
+          "cap": 223664062464.0,
+          "pct_text": "+3.84%",
+          "usd_text": "+$8.6B"
+        }
+      ],
+      "angles": [
+        "$ASML was #24 by market cap among the 500 largest US-listed companies today.",
+        "$ASML gained $22.2B of market value today (+4.28%).",
+        "$ASML's market value rose $22.2B today (+4.28%)."
+      ],
+      "magnitude": 1.6056606720514066,
+      "trigger": "top-100 name (#24 by cap) |1d| 4.28% >= 4.0%",
       "claims": [
         {
           "words": [
             "biggest",
-            "top",
             "most",
-            "led"
+            "top"
           ],
           "subjects": [
-            "ANET",
             "AVGO",
-            "MRNA"
+            "LRCX"
           ],
           "kind": "stock",
-          "polarity": null,
+          "polarity": "best",
           "rank": "group",
           "within": [],
           "scope": null,
-          "metric": "usd_flow",
+          "metric": "usd_change",
           "universe": null,
           "date": null,
           "bare": false,
-          "direction": null,
-          "needs": "sell|sold",
-          "says": "largest open-market sellers among the 500 largest, in order: $ANET, $AVGO, $MRNA"
-        },
-        {
-          "words": [
-            "biggest",
-            "top",
-            "most",
-            "led"
-          ],
-          "subjects": [
-            "TEAM",
-            "HOOD"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": "group",
-          "within": [],
-          "scope": null,
-          "metric": "usd_flow",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": "buy|bought",
-          "says": "largest open-market buyers among the 500 largest, in order: $TEAM, $HOOD"
+          "direction": "up",
+          "needs": "dollars?|market value|market cap|\\$\\d",
+          "says": "the biggest dollar gains other than $ASML, in order: $AVGO, $LRCX"
         }
       ],
+      "headline": {
+        "tickers": [
+          "ASML"
+        ],
+        "numbers": [
+          "$22.2B",
+          "4.28%",
+          "4.3%"
+        ]
+      },
+      "market_cap_usd": 518209568768.0,
+      "banned_words": [
+        "crash",
+        "crashed",
+        "crashing",
+        "bloodbath",
+        "dump",
+        "dumps",
+        "dumped",
+        "dumping",
+        "s&p 500",
+        "s&p",
+        "the index",
+        "plunge",
+        "plunged",
+        "plunging"
+      ],
+      "priced": 489,
+      "total": 500,
+      "card": null,
+      "media": [],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "ASML": "Technology",
+        "AVGO": "Technology",
+        "LRCX": "Technology",
+        "NVO": "Healthcare"
+      },
+      "ticker_names": {
+        "ASML": "ASML Holding N.V.",
+        "AVGO": "Broadcom Inc.",
+        "LRCX": "Lam Research Corporation",
+        "NVO": "Novo Nordisk A/S"
+      },
+      "fact_phrases": [
+        "$ASML gained $22.2B of market value today (+4.28%).",
+        "$ASML's market value rose $22.2B today (+4.28%).",
+        "Today, $ASML gained $22.2B of market value (+4.28%).",
+        "$ASML moved +4.28% today.",
+        "$ASML's move today: +4.28%.",
+        "Today, $ASML moved +4.28%.",
+        "$AVGO gained $27.5B of market value today (+1.44%).",
+        "$AVGO's market value rose $27.5B today (+1.44%).",
+        "Today, $AVGO gained $27.5B of market value (+1.44%).",
+        "$AVGO moved +1.44% today.",
+        "$AVGO's move today: +1.44%.",
+        "Today, $AVGO moved +1.44%.",
+        "$LRCX gained $8.6B of market value today (+3.84%).",
+        "$LRCX's market value rose $8.6B today (+3.84%).",
+        "Today, $LRCX gained $8.6B of market value (+3.84%).",
+        "$LRCX moved +3.84% today.",
+        "$LRCX's move today: +3.84%.",
+        "Today, $LRCX moved +3.84%.",
+        "ASML Holding N.V. ($ASML) moved +4.28% today.",
+        "$ASML (ASML Holding N.V.) moved +4.28% today.",
+        "Today, ASML Holding N.V. ($ASML) moved +4.28%.",
+        "$NVO gained $4.1B of market value today (+2.37%).",
+        "$NVO's market value rose $4.1B today (+2.37%).",
+        "Today, $NVO gained $4.1B of market value (+2.37%).",
+        "$NVO moved +2.37% today.",
+        "$NVO's move today: +2.37%.",
+        "Today, $NVO moved +2.37%.",
+        "489 of the 500 largest US-listed stocks had a price on Monday, Dec 28.",
+        "On Monday, Dec 28, 489 of the 500 largest US-listed stocks had a price.",
+        "Of the 500 largest US-listed stocks, 489 had a price on Monday, Dec 28."
+      ],
+      "phrasings": [
+        {
+          "id": "megamover-05d738.a",
+          "fact": "megamover-05d738",
+          "variant": "a",
+          "text": "$AVGO had the biggest dollar gain among the 500 largest US-listed companies today (+$27.5B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-05d738.t",
+          "fact": "megamover-05d738",
+          "variant": "t",
+          "text": "Today, $AVGO had the biggest dollar gain among the 500 largest US-listed companies (+$27.5B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-05d738.o",
+          "fact": "megamover-05d738",
+          "variant": "o",
+          "text": "The biggest dollar gain among the 500 largest US-listed companies today (+$27.5B): $AVGO.",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.a",
+          "fact": "megamover-25e8a9",
+          "variant": "a",
+          "text": "$ASML had the second-biggest dollar gain among the 500 largest US-listed companies today (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.t",
+          "fact": "megamover-25e8a9",
+          "variant": "t",
+          "text": "Today, $ASML had the second-biggest dollar gain among the 500 largest US-listed companies (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.o",
+          "fact": "megamover-25e8a9",
+          "variant": "o",
+          "text": "The second-biggest dollar gain among the 500 largest US-listed companies today (+$22.2B): $ASML.",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.a",
+          "fact": "megamover-be9b94",
+          "variant": "a",
+          "text": "$LRCX had the third-biggest dollar gain among the 500 largest US-listed companies today (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.t",
+          "fact": "megamover-be9b94",
+          "variant": "t",
+          "text": "Today, $LRCX had the third-biggest dollar gain among the 500 largest US-listed companies (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.o",
+          "fact": "megamover-be9b94",
+          "variant": "o",
+          "text": "The third-biggest dollar gain among the 500 largest US-listed companies today (+$8.6B): $LRCX.",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.a",
+          "fact": "megamover-54915b",
+          "variant": "a",
+          "text": "The biggest dollar gains among the 500 largest US-listed companies today, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.t",
+          "fact": "megamover-54915b",
+          "variant": "t",
+          "text": "Today, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.l",
+          "fact": "megamover-54915b",
+          "variant": "l",
+          "text": "$AVGO (+$27.5B) and $ASML (+$22.2B) were the biggest dollar gains among the 500 largest US-listed companies today, in that order.",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.a",
+          "fact": "megamover-520f2a",
+          "variant": "a",
+          "text": "The biggest dollar gains among the 500 largest US-listed companies today, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.t",
+          "fact": "megamover-520f2a",
+          "variant": "t",
+          "text": "Today, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.l",
+          "fact": "megamover-520f2a",
+          "variant": "l",
+          "text": "$AVGO (+$27.5B), $ASML (+$22.2B) and $LRCX (+$8.6B) were the biggest dollar gains among the 500 largest US-listed companies today, in that order.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.a",
+          "fact": "megamover-9d26c5",
+          "variant": "a",
+          "text": "$ASML was #24 by market cap among the 500 largest US-listed companies today.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.h1",
+          "fact": "megamover-9d26c5",
+          "variant": "h1",
+          "text": "By market cap, $ASML was #24 among the 500 largest US-listed companies today.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.h2",
+          "fact": "megamover-9d26c5",
+          "variant": "h2",
+          "text": "$ASML ranked #24 by market cap among the 500 largest US-listed companies today.",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.a",
+          "fact": "megamover-86965e",
+          "variant": "a",
+          "text": "$ASML is one of the 100 largest US-listed companies by market cap (#24).",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.h1",
+          "fact": "megamover-86965e",
+          "variant": "h1",
+          "text": "By market cap, $ASML is one of the 100 largest US-listed companies (#24).",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.h2",
+          "fact": "megamover-86965e",
+          "variant": "h2",
+          "text": "$ASML ranks #24 by market cap, one of the 100 largest US-listed companies.",
+          "claim": true
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$ASML gained $22.2B of market value today (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$ASML's market value rose $22.2B today (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "Today, $ASML gained $22.2B of market value (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$ASML moved +4.28% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$ASML's move today: +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "Today, $ASML moved +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$AVGO gained $27.5B of market value today (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$AVGO's market value rose $27.5B today (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "Today, $AVGO gained $27.5B of market value (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$AVGO moved +1.44% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$AVGO's move today: +1.44%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "Today, $AVGO moved +1.44%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$LRCX gained $8.6B of market value today (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$LRCX's market value rose $8.6B today (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "Today, $LRCX gained $8.6B of market value (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$LRCX moved +3.84% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$LRCX's move today: +3.84%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "Today, $LRCX moved +3.84%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.a",
+          "fact": "megamover-92f028",
+          "variant": "a",
+          "text": "ASML Holding N.V. ($ASML) moved +4.28% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.h1",
+          "fact": "megamover-92f028",
+          "variant": "h1",
+          "text": "$ASML (ASML Holding N.V.) moved +4.28% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.t",
+          "fact": "megamover-92f028",
+          "variant": "t",
+          "text": "Today, ASML Holding N.V. ($ASML) moved +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$NVO gained $4.1B of market value today (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$NVO's market value rose $4.1B today (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "Today, $NVO gained $4.1B of market value (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$NVO moved +2.37% today.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$NVO's move today: +2.37%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "Today, $NVO moved +2.37%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.a",
+          "fact": "megamover-fc3644",
+          "variant": "a",
+          "text": "489 of the 500 largest US-listed stocks had a price on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.h1",
+          "fact": "megamover-fc3644",
+          "variant": "h1",
+          "text": "On Monday, Dec 28, 489 of the 500 largest US-listed stocks had a price.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.f",
+          "fact": "megamover-fc3644",
+          "variant": "f",
+          "text": "Of the 500 largest US-listed stocks, 489 had a price on Monday, Dec 28.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "4.28%": "+",
+          "4.3%": "+",
+          "$22.2B": "+",
+          "$22B": "+",
+          "1.44%": "+",
+          "1.4%": "+",
+          "$27.5B": "+",
+          "$27B": "+",
+          "3.84%": "+",
+          "3.8%": "+",
+          "$8.6B": "+",
+          "$9B": "+",
+          "2.37%": "+",
+          "2.4%": "+",
+          "$4.1B": "+",
+          "$4B": "+"
+        },
+        "subjects": {
+          "ASML": "up",
+          "AVGO": "up",
+          "LRCX": "up"
+        }
+      },
+      "subject_numbers": {
+        "ASML": [
+          [
+            "$",
+            22.2,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            4.28,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            22.2,
+            1,
+            1000000000.0,
+            1
+          ]
+        ],
+        "AVGO": [
+          [
+            "$",
+            27.5,
+            1,
+            1000000000.0,
+            1
+          ],
+          [
+            "%",
+            1.44,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "LRCX": [
+          [
+            "$",
+            8.6,
+            1,
+            1000000000.0,
+            1
+          ],
+          [
+            "%",
+            3.84,
+            2,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 11.61,
+      "rank_why": "mega_mover 4; mega cap $518.21B +4; magnitude (market) +1.61; session_date 2026-12-28 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-form4-buy-UA-a0fef8",
+      "type": "form4_buy",
+      "ticker": "UA",
+      "tickers": [
+        "UA"
+      ],
+      "name": "V. Prem Watsa",
+      "office": "10% owner at Under Armour, Inc.",
+      "amount_text": "$17M",
+      "traded": [
+        "2026-12-23"
+      ],
+      "filed": "2026-12-28",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1336917/000094787126001134/0000947871-26-001134-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/watsa-v-prem-et-al-938869?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-form4-buy-UA-a0fef8#trades",
+      "allowed_numbers": [
+        "$17M",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "10%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of UA totaling $17M on a Form 4 filed 2026-12-28, traded 2026-12-23.",
+      "dedupe_key": "form4:0000947871-26-001134:UA",
+      "claim_phrases": [],
+      "company": "Under Armour, Inc.",
+      "side": "buy",
+      "accession": "0000947871-26-001134",
+      "rows": 1,
+      "figure_slug": "watsa-v-prem-et-al-938869",
+      "amount_top_usd": 17000000.0,
+      "market_cap_usd": 1645159424.0,
+      "famous_person": null,
+      "row_amounts": [
+        "$17M"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/watsa-v-prem-et-al-938869/opengraph-image",
+          "kind": "image",
+          "alt": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of UA totaling $17M on a Form 4 filed 2026-12-28, traded 2026-12-23."
+        }
+      ],
+      "rank": 7.0,
+      "rank_why": "form4_buy 2; small cap $1.65B +0; magnitude (top $17M) +3; filed 2026-12-28 (age 0) +2",
+      "pillar": "P3",
+      "cap_tier": "small",
+      "in_500": false,
+      "context_numbers": [
+        "$1.6B",
+        "$600M",
+        "+$600M",
+        "$600.1M",
+        "+$600.1M",
+        "$6.1B",
+        "+$6.1B",
+        "$6B",
+        "+$6B",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "UA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
       "scoped_numbers": [
         {
           "numbers": [
             "$600M",
             "+$600M",
-            "$600.0M",
-            "+$600.0M",
+            "$600.1M",
+            "+$600.1M",
             "$6.1B",
             "+$6.1B",
             "$6B",
@@ -1505,523 +2147,175 @@
             "officers?\\s+and\\s+directors?",
             "open[-\\s]market"
           ],
-          "say": "the 30-day totals ($600M bought, $6.1B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
         }
       ],
-      "headline": {
-        "tickers": [
-          "ANET",
-          "AVGO",
-          "MRNA"
-        ],
-        "numbers": [
-          "$6.1B",
-          "$600M"
-        ]
+      "context": {
+        "market_cap": "$1.6B",
+        "insiders_30d": {
+          "bought": "$600M",
+          "sold": "$6.1B",
+          "days": 30
+        }
       },
-      "window": {
-        "from": "2026-11-28",
-        "to": "2026-12-28",
-        "days": 30
-      },
-      "bought_usd": 600004146.6,
-      "sold_usd": 6110060316.69,
-      "buy_companies": 513,
-      "sell_companies": 785,
-      "top_sellers_500": [
-        {
-          "ticker": "ANET",
-          "name": "Arista Networks, Inc.",
-          "sector": "Technology",
-          "total_usd": 340110973.71,
-          "insider_count": 7,
-          "roles": {
-            "officer": 4,
-            "director": 3
-          },
-          "row_count": 76,
-          "first_trade": "2026-12-01",
-          "last_trade": "2026-12-21"
-        },
-        {
-          "ticker": "AVGO",
-          "name": "Broadcom Inc.",
-          "sector": "Technology",
-          "total_usd": 276211996.11,
-          "insider_count": 5,
-          "roles": {
-            "officer": 4,
-            "director": 1
-          },
-          "row_count": 38,
-          "first_trade": "2026-12-14",
-          "last_trade": "2026-12-23"
-        },
-        {
-          "ticker": "MRNA",
-          "name": "Moderna, Inc.",
-          "sector": "Healthcare",
-          "total_usd": 220161179.54,
-          "insider_count": 1,
-          "roles": {
-            "officer": 1,
-            "director": 0
-          },
-          "row_count": 13,
-          "first_trade": "2026-12-03",
-          "last_trade": "2026-12-03"
-        }
-      ],
-      "top_buyers_500": [
-        {
-          "ticker": "TEAM",
-          "name": "Atlassian Corporation",
-          "sector": "Technology",
-          "total_usd": 32514769.39,
-          "insider_count": 1,
-          "roles": {
-            "officer": 1,
-            "director": 0
-          },
-          "row_count": 99,
-          "first_trade": "2026-11-27",
-          "last_trade": "2026-12-22"
-        },
-        {
-          "ticker": "HOOD",
-          "name": "Robinhood Markets, Inc.",
-          "sector": "Financial Services",
-          "total_usd": 29938747.07,
-          "insider_count": 1,
-          "roles": {
-            "officer": 0,
-            "director": 1
-          },
-          "row_count": 3,
-          "first_trade": "2026-11-25",
-          "last_trade": "2026-12-11"
-        }
-      ],
       "angles": [
-        "Officers and directors sold $6.1B and bought $600M of their own companies' stock on the open market over 30 days in our feed.",
-        "Officers and directors reported $600M of open-market buys and $6.1B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.1B of open-market sells and $600M of open-market buys."
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28."
       ],
-      "market_cap_usd": 292894549624.28314,
-      "magnitude": 2.679068246233636,
-      "trigger": "weekly (Monday facts)",
-      "top5": [
-        "ANET",
-        "AVGO",
-        "MRNA",
-        "ESLT",
-        "MSI"
-      ],
-      "context_tickers": [],
-      "context_numbers": [],
-      "banned_words": [],
-      "card": {
-        "panel": "insiders",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-insiders-2026-12-28-f6d262a1-bdd9ea4c.png",
-        "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
-        "date": "2026-12-28",
-        "fingerprint": "f6d262a1",
-        "file": "market-insiders-2026-12-28-f6d262a1.png",
-        "sha256": "f736f76d946e562fde62e32f90d79341ee38d86989f7f7a0967cba6644796d93"
-      },
-      "media": [
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-insiders-2026-12-28-f6d262a1-bdd9ea4c.png",
-          "kind": "image",
-          "alt": "Officers and directors reported $600M of open-market buys and $6.1B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 28 to Dec 28; 513 companies with buys, 785 with sells). Largest sellers among the 500 largest US-listed companies: $ANET $340M (7 insiders), $AVGO $276M (5 insiders), $MRNA $220M (1 insiders). Largest buyers among them: $TEAM $32.5M, $HOOD $29.9M."
-        }
-      ],
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "ticker_sectors": {
-        "ANET": "Technology",
-        "AVGO": "Technology",
-        "MRNA": "Healthcare",
-        "TEAM": "Technology"
-      },
-      "ticker_names": {
-        "ANET": "Arista Networks, Inc.",
-        "AVGO": "Broadcom Inc.",
-        "MRNA": "Moderna, Inc.",
-        "TEAM": "Atlassian Corporation"
-      },
       "fact_phrases": [
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28.",
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market.",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market.",
+        "On the open market, Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA.",
+        "V. Prem Watsa bought $17M of $UA on the open market.",
+        "On the open market, V. Prem Watsa bought $17M of $UA.",
+        "V. Prem Watsa made an open-market purchase of $UA: $17M.",
+        "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M on a Form 4 filed Dec 28.",
+        "On a Form 4 filed Dec 28, V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M.",
+        "V. Prem Watsa's $UA purchase was traded Dec 23 and reported on a Form 4 filed Dec 28.",
+        "Traded Dec 23, V. Prem Watsa's $UA purchase was reported on a Form 4 filed Dec 28.",
         "Officers and directors reported $600M of open-market buys and $6.1B of open-market sells over 30 days in our feed.",
         "Over 30 days in our feed, officers and directors reported $6.1B of open-market sells and $600M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $600M of open-market buys and $6.1B of open-market sells.",
-        "Officers and directors sold $6.1B and bought $600M of their own companies' stock on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors sold $6.1B and bought $600M of their own companies' stock on the open market.",
-        "Over 30 days in our feed, 513 companies had open-market buys by officers and directors and 785 had open-market sells.",
-        "785 companies had open-market sells by officers and directors and 513 had open-market buys over 30 days in our feed.",
-        "Officers and directors of $ANET sold $340M on the open market over 30 days in our feed (7 insiders).",
-        "7 insiders at $ANET sold $340M on the open market over 30 days in our feed (officers and directors).",
-        "Over 30 days in our feed, officers and directors of $ANET sold $340M on the open market (7 insiders).",
-        "Officers and directors of $AVGO sold $276M on the open market over 30 days in our feed (5 insiders).",
-        "5 insiders at $AVGO sold $276M on the open market over 30 days in our feed (officers and directors).",
-        "Over 30 days in our feed, officers and directors of $AVGO sold $276M on the open market (5 insiders).",
-        "Officers and directors of $MRNA sold $220M on the open market over 30 days in our feed (1 insider).",
-        "1 insider at $MRNA sold $220M on the open market over 30 days in our feed (officers and directors).",
-        "Over 30 days in our feed, officers and directors of $MRNA sold $220M on the open market (1 insider).",
-        "Officers and directors of $TEAM bought $32.5M on the open market over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors of $TEAM bought $32.5M on the open market."
+        "Over 30 days in our feed, officers and directors reported $600M of open-market buys and $6.1B of open-market sells."
       ],
       "phrasings": [
         {
-          "id": "insiderflo-5a9659.a",
-          "fact": "insiderflo-5a9659",
+          "id": "form4buy-9c4193.a",
+          "fact": "form4buy-9c4193",
           "variant": "a",
-          "text": "$ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M).",
-          "claim": true
+          "text": "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+          "claim": false
         },
         {
-          "id": "insiderflo-5a9659.t",
-          "fact": "insiderflo-5a9659",
-          "variant": "t",
-          "text": "Over 30 days in our feed, $ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($340M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-5a9659.o",
-          "fact": "insiderflo-5a9659",
-          "variant": "o",
-          "text": "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M): $ANET.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-c019d4.a",
-          "fact": "insiderflo-c019d4",
-          "variant": "a",
-          "text": "$AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-c019d4.t",
-          "fact": "insiderflo-c019d4",
-          "variant": "t",
-          "text": "Over 30 days in our feed, $AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($276M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-c019d4.o",
-          "fact": "insiderflo-c019d4",
-          "variant": "o",
-          "text": "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M): $AVGO.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-1641a4.a",
-          "fact": "insiderflo-1641a4",
-          "variant": "a",
-          "text": "$MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-1641a4.t",
-          "fact": "insiderflo-1641a4",
-          "variant": "t",
-          "text": "Over 30 days in our feed, $MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($220M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-1641a4.o",
-          "fact": "insiderflo-1641a4",
-          "variant": "o",
-          "text": "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M): $MRNA.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-2a8e57.a",
-          "fact": "insiderflo-2a8e57",
-          "variant": "a",
-          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-2a8e57.t",
-          "fact": "insiderflo-2a8e57",
-          "variant": "t",
-          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-2a8e57.l",
-          "fact": "insiderflo-2a8e57",
-          "variant": "l",
-          "text": "$ANET ($340M) and $AVGO ($276M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-76de2d.a",
-          "fact": "insiderflo-76de2d",
-          "variant": "a",
-          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-76de2d.t",
-          "fact": "insiderflo-76de2d",
-          "variant": "t",
-          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-76de2d.l",
-          "fact": "insiderflo-76de2d",
-          "variant": "l",
-          "text": "$ANET ($340M), $AVGO ($276M) and $MRNA ($220M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-5a9659.a",
-          "fact": "insiderflo-5a9659",
-          "variant": "a",
-          "text": "$TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-5a9659.t",
-          "fact": "insiderflo-5a9659",
-          "variant": "t",
-          "text": "Over 30 days in our feed, $TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($32.5M).",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-5a9659.o",
-          "fact": "insiderflo-5a9659",
-          "variant": "o",
-          "text": "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M): $TEAM.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-eeeffc.a",
-          "fact": "insiderflo-eeeffc",
-          "variant": "a",
-          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $10.2.",
-          "claim": true
-        },
-        {
-          "id": "insiderflo-eeeffc.h1",
-          "fact": "insiderflo-eeeffc",
+          "id": "form4buy-9c4193.h1",
+          "fact": "form4buy-9c4193",
           "variant": "h1",
-          "text": "Officers and directors sold $10.2 for every $1 they bought on the open market over 30 days in our feed.",
-          "claim": true
+          "text": "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+          "claim": false
         },
         {
-          "id": "insiderflo-eeeffc.h2",
-          "fact": "insiderflo-eeeffc",
+          "id": "form4buy-9c4193.h2",
+          "fact": "form4buy-9c4193",
           "variant": "h2",
-          "text": "Over 30 days in our feed, officers and directors sold $10.2 on the open market for every $1 they bought.",
-          "claim": true
+          "text": "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28.",
+          "claim": false
         },
         {
-          "id": "insiderflo-de8c5a.a",
-          "fact": "insiderflo-de8c5a",
+          "id": "form4buy-50ec4c.a",
+          "fact": "form4buy-50ec4c",
+          "variant": "a",
+          "text": "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h1",
+          "fact": "form4buy-50ec4c",
+          "variant": "h1",
+          "text": "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h2",
+          "fact": "form4buy-50ec4c",
+          "variant": "h2",
+          "text": "On the open market, Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
+          "variant": "a",
+          "text": "V. Prem Watsa bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
+          "variant": "h1",
+          "text": "On the open market, V. Prem Watsa bought $17M of $UA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "V. Prem Watsa made an open-market purchase of $UA: $17M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.a",
+          "fact": "form4buy-226ef7",
+          "variant": "a",
+          "text": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.h1",
+          "fact": "form4buy-226ef7",
+          "variant": "h1",
+          "text": "On a Form 4 filed Dec 28, V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "V. Prem Watsa's $UA purchase was traded Dec 23 and reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 23, V. Prem Watsa's $UA purchase was reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
           "variant": "a",
           "text": "Officers and directors reported $600M of open-market buys and $6.1B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
-          "id": "insiderflo-de8c5a.h1",
-          "fact": "insiderflo-de8c5a",
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
           "variant": "h1",
           "text": "Over 30 days in our feed, officers and directors reported $6.1B of open-market sells and $600M of open-market buys.",
           "claim": false
         },
         {
-          "id": "insiderflo-de8c5a.t",
-          "fact": "insiderflo-de8c5a",
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
           "variant": "t",
           "text": "Over 30 days in our feed, officers and directors reported $600M of open-market buys and $6.1B of open-market sells.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-cc7b17.a",
-          "fact": "insiderflo-cc7b17",
-          "variant": "a",
-          "text": "Officers and directors sold $6.1B and bought $600M of their own companies' stock on the open market over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-cc7b17.t",
-          "fact": "insiderflo-cc7b17",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors sold $6.1B and bought $600M of their own companies' stock on the open market.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-ca45c6.a",
-          "fact": "insiderflo-ca45c6",
-          "variant": "a",
-          "text": "Over 30 days in our feed, 513 companies had open-market buys by officers and directors and 785 had open-market sells.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-ca45c6.h1",
-          "fact": "insiderflo-ca45c6",
-          "variant": "h1",
-          "text": "785 companies had open-market sells by officers and directors and 513 had open-market buys over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.a",
-          "fact": "insiderflo-a98c46",
-          "variant": "a",
-          "text": "Officers and directors of $ANET sold $340M on the open market over 30 days in our feed (7 insiders).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.h1",
-          "fact": "insiderflo-a98c46",
-          "variant": "h1",
-          "text": "7 insiders at $ANET sold $340M on the open market over 30 days in our feed (officers and directors).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.t",
-          "fact": "insiderflo-a98c46",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors of $ANET sold $340M on the open market (7 insiders).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.a",
-          "fact": "insiderflo-a98c46",
-          "variant": "a",
-          "text": "Officers and directors of $AVGO sold $276M on the open market over 30 days in our feed (5 insiders).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.h1",
-          "fact": "insiderflo-a98c46",
-          "variant": "h1",
-          "text": "5 insiders at $AVGO sold $276M on the open market over 30 days in our feed (officers and directors).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-a98c46.t",
-          "fact": "insiderflo-a98c46",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors of $AVGO sold $276M on the open market (5 insiders).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-942c9b.a",
-          "fact": "insiderflo-942c9b",
-          "variant": "a",
-          "text": "Officers and directors of $MRNA sold $220M on the open market over 30 days in our feed (1 insider).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-942c9b.h1",
-          "fact": "insiderflo-942c9b",
-          "variant": "h1",
-          "text": "1 insider at $MRNA sold $220M on the open market over 30 days in our feed (officers and directors).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-942c9b.t",
-          "fact": "insiderflo-942c9b",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors of $MRNA sold $220M on the open market (1 insider).",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-04cc5b.a",
-          "fact": "insiderflo-04cc5b",
-          "variant": "a",
-          "text": "Officers and directors of $TEAM bought $32.5M on the open market over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "insiderflo-04cc5b.t",
-          "fact": "insiderflo-04cc5b",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors of $TEAM bought $32.5M on the open market.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
           "$600M": "+",
-          "$600.0M": "+",
+          "$600.1M": "+",
           "$6.1B": "+",
-          "$6B": "+",
-          "$340M": "+",
-          "$340.1M": "+",
-          "$276M": "+",
-          "$276.2M": "+",
-          "$220M": "+",
-          "$220.2M": "+",
-          "$32.5M": "+",
-          "$33M": "+",
-          "$29.9M": "+",
-          "$30M": "+"
+          "$6B": "+"
         },
         "subjects": {}
       },
       "subject_numbers": {
-        "ANET": [
+        "UA": [
           [
             "$",
-            340.0,
-            0,
-            1000000.0,
-            0
-          ],
-          [
-            "$",
-            10.2,
+            1.6,
             1,
-            1.0,
-            0
-          ]
-        ],
-        "AVGO": [
-          [
-            "$",
-            276.0,
-            0,
-            1000000.0,
-            0
-          ]
-        ],
-        "MRNA": [
-          [
-            "$",
-            220.0,
-            0,
-            1000000.0,
-            0
-          ]
-        ],
-        "TEAM": [
-          [
-            "$",
-            32.5,
-            1,
-            1000000.0,
-            0
-          ]
-        ],
-        "HOOD": [
-          [
-            "$",
-            29.9,
-            1,
-            1000000.0,
+            1000000000.0,
             0
           ]
         ]
       },
       "cooldown": null,
-      "rank": 12.68,
-      "rank_why": "insider_flow 4; mega cap $292.89B +4; magnitude (market) +2.68; today 2026-12-28 (age 0) +2",
       "top8": true,
       "rotation": null
     },
@@ -2092,21 +2386,21 @@
         }
       ],
       "rank": 6.15,
-      "rank_why": "congress_trade 2; large cap $135.74B +2.5; magnitude (top $45K, buy +1) +1.65; filed 2026-12-22 (age 4) +0",
+      "rank_why": "congress_trade 2; large cap $134.67B +2.5; magnitude (top $45K, buy +1) +1.65; filed 2026-12-22 (age 4) +0",
       "pillar": "P3",
-      "market_cap_usd": 135737099942.29292,
+      "market_cap_usd": 134670278656.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-24",
-        "Dec 24, 2026",
-        "Dec 24",
-        "$135.7B",
-        "−0.79%",
-        "0.79%",
-        "−0.8%",
-        "0.8%",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$134.7B",
+        "−0.36%",
+        "0.36%",
+        "−0.4%",
+        "0.4%",
         "1897",
         "1456",
         "29",
@@ -2129,11 +2423,11 @@
         "WDC": "Western Digital Corporation"
       },
       "context": {
-        "market_cap": "$135.7B",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$134.7B",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "−0.79%",
-          "session": "2026-12-24"
+          "pct": "−0.36%",
+          "session": "2026-12-28"
         },
         "congress_30d": {
           "buys": 1897,
@@ -2154,12 +2448,12 @@
         "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Lucy McBath.",
         "Lucy McBath's $WDC purchases were traded Sep 23, Oct 5 and Oct 31 and disclosed on Dec 22.",
         "Traded Sep 23, Oct 5 and Oct 31, Lucy McBath's $WDC purchases were disclosed on Dec 22.",
-        "$WDC had a market value of $135.7B at the Dec 24 close.",
-        "$WDC's market value at the Dec 24 close was $135.7B.",
-        "At the Dec 24 close, $WDC had a market value of $135.7B.",
-        "$WDC moved −0.79% on Thursday, Dec 24.",
-        "$WDC's move on Thursday, Dec 24: −0.79%.",
-        "On Thursday, Dec 24, $WDC moved −0.79%.",
+        "$WDC had a market value of $134.7B at the Dec 28 close.",
+        "$WDC's market value at the Dec 28 close was $134.7B.",
+        "At the Dec 28 close, $WDC had a market value of $134.7B.",
+        "$WDC moved −0.36% on Monday, Dec 28.",
+        "$WDC's move on Monday, Dec 28: −0.36%.",
+        "On Monday, Dec 28, $WDC moved −0.36%.",
         "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
         "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
         "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells."
@@ -2211,42 +2505,42 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$WDC had a market value of $135.7B at the Dec 24 close.",
+          "text": "$WDC had a market value of $134.7B at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$WDC's market value at the Dec 24 close was $135.7B.",
+          "text": "$WDC's market value at the Dec 28 close was $134.7B.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $WDC had a market value of $135.7B.",
+          "text": "At the Dec 28 close, $WDC had a market value of $134.7B.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$WDC moved −0.79% on Thursday, Dec 24.",
+          "text": "$WDC moved −0.36% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$WDC's move on Thursday, Dec 24: −0.79%.",
+          "text": "$WDC's move on Monday, Dec 28: −0.36%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $WDC moved −0.79%.",
+          "text": "On Monday, Dec 28, $WDC moved −0.36%.",
           "claim": false
         },
         {
@@ -2273,8 +2567,8 @@
       ],
       "moves": {
         "numbers": {
-          "0.79%": "-",
-          "0.8%": "-"
+          "0.36%": "-",
+          "0.4%": "-"
         },
         "subjects": {
           "WDC": "down"
@@ -2284,14 +2578,14 @@
         "WDC": [
           [
             "%",
-            0.79,
+            0.36,
             2,
             1.0,
             -1
           ],
           [
             "$",
-            135.7,
+            134.7,
             1,
             1000000000.0,
             0
@@ -2410,21 +2704,21 @@
         }
       ],
       "rank": 6.0,
-      "rank_why": "chart_pattern 1; large cap $99.03B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-28 (age 0) +2",
+      "rank_why": "chart_pattern 1; large cap $98.68B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-28 (age 0) +2",
       "pillar": "PX",
-      "market_cap_usd": 99034051089.99678,
+      "market_cap_usd": 98680684544.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-24",
-        "Dec 24, 2026",
-        "Dec 24",
-        "$99.0B",
-        "−0.36%",
-        "0.36%",
-        "−0.4%",
-        "0.4%"
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$98.7B",
+        "−1.99%",
+        "1.99%",
+        "−2.0%",
+        "2.0%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -2443,11 +2737,11 @@
         "CEG": "Constellation Energy Corporation"
       },
       "context": {
-        "market_cap": "$99.0B",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$98.7B",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "−0.36%",
-          "session": "2026-12-24"
+          "pct": "−1.99%",
+          "session": "2026-12-28"
         }
       },
       "angles": [
@@ -2462,12 +2756,12 @@
         "From Sep 30 to Dec 11, $CEG formed the falling wedge pattern.",
         "$CEG closed at $268.03 on Dec 17, above the $260.88 upper line.",
         "On Dec 17, $CEG closed at $268.03, above the $260.88 upper line.",
-        "$CEG had a market value of $99.0B at the Dec 24 close.",
-        "$CEG's market value at the Dec 24 close was $99.0B.",
-        "At the Dec 24 close, $CEG had a market value of $99.0B.",
-        "$CEG moved −0.36% on Thursday, Dec 24.",
-        "$CEG's move on Thursday, Dec 24: −0.36%.",
-        "On Thursday, Dec 24, $CEG moved −0.36%."
+        "$CEG had a market value of $98.7B at the Dec 28 close.",
+        "$CEG's market value at the Dec 28 close was $98.7B.",
+        "At the Dec 28 close, $CEG had a market value of $98.7B.",
+        "$CEG moved −1.99% on Monday, Dec 28.",
+        "$CEG's move on Monday, Dec 28: −1.99%.",
+        "On Monday, Dec 28, $CEG moved −1.99%."
       ],
       "phrasings": [
         {
@@ -2516,49 +2810,49 @@
           "id": "chartpatte-426192.a",
           "fact": "chartpatte-426192",
           "variant": "a",
-          "text": "$CEG had a market value of $99.0B at the Dec 24 close.",
+          "text": "$CEG had a market value of $98.7B at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.h1",
           "fact": "chartpatte-426192",
           "variant": "h1",
-          "text": "$CEG's market value at the Dec 24 close was $99.0B.",
+          "text": "$CEG's market value at the Dec 28 close was $98.7B.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.t",
           "fact": "chartpatte-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $CEG had a market value of $99.0B.",
+          "text": "At the Dec 28 close, $CEG had a market value of $98.7B.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.a",
           "fact": "chartpatte-061727",
           "variant": "a",
-          "text": "$CEG moved −0.36% on Thursday, Dec 24.",
+          "text": "$CEG moved −1.99% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.h1",
           "fact": "chartpatte-061727",
           "variant": "h1",
-          "text": "$CEG's move on Thursday, Dec 24: −0.36%.",
+          "text": "$CEG's move on Monday, Dec 28: −1.99%.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.t",
           "fact": "chartpatte-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $CEG moved −0.36%.",
+          "text": "On Monday, Dec 28, $CEG moved −1.99%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "0.36%": "-",
-          "0.4%": "-"
+          "1.99%": "-",
+          "2.0%": "-"
         },
         "subjects": {
           "CEG": "down"
@@ -2568,14 +2862,14 @@
         "CEG": [
           [
             "%",
-            0.36,
+            1.99,
             2,
             1.0,
             -1
           ],
           [
             "$",
-            99.0,
+            98.7,
             1,
             1000000000.0,
             0
@@ -2775,22 +3069,21 @@
         }
       ],
       "rank": 6.68,
-      "rank_why": "congress_trade 2; mega cap $3379.44B +4; magnitude (top $15K) +0.18; filed 2026-12-23 (age 3) +0.5",
+      "rank_why": "congress_trade 2; mega cap $3403.92B +4; magnitude (top $15K) +0.18; filed 2026-12-23 (age 3) +0.5",
       "pillar": "P3",
-      "market_cap_usd": 3379439961200.9727,
+      "market_cap_usd": 3403919960919.92,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
       "context_numbers": [
-        "2026-12-24",
-        "Dec 24, 2026",
-        "Dec 24",
-        "$3.38T",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$3.40T",
         "$3.4T",
-        "+0.72%",
-        "0.72%",
-        "+0.7%",
-        "0.7%",
+        "+0.01%",
+        "0.01%",
+        "0.0%",
         "1897",
         "1456",
         "29",
@@ -2817,11 +3110,11 @@
         "NVDA": "NVIDIA Corporation"
       },
       "context": {
-        "market_cap": "$3.38T",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$3.40T",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "+0.72%",
-          "session": "2026-12-24"
+          "pct": "+0.01%",
+          "session": "2026-12-28"
         },
         "congress_30d": {
           "buys": 1897,
@@ -2848,12 +3141,12 @@
         "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
         "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
         "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
-        "$NVDA had a market value of $3.38T at the Dec 24 close.",
-        "$NVDA's market value at the Dec 24 close was $3.38T.",
-        "At the Dec 24 close, $NVDA had a market value of $3.38T.",
-        "$NVDA moved +0.72% on Thursday, Dec 24.",
-        "$NVDA's move on Thursday, Dec 24: +0.72%.",
-        "On Thursday, Dec 24, $NVDA moved +0.72%.",
+        "$NVDA had a market value of $3.40T at the Dec 28 close.",
+        "$NVDA's market value at the Dec 28 close was $3.40T.",
+        "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+        "$NVDA moved +0.01% on Monday, Dec 28.",
+        "$NVDA's move on Monday, Dec 28: +0.01%.",
+        "On Monday, Dec 28, $NVDA moved +0.01%.",
         "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
         "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
         "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
@@ -2907,42 +3200,42 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$NVDA had a market value of $3.38T at the Dec 24 close.",
+          "text": "$NVDA had a market value of $3.40T at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$NVDA's market value at the Dec 24 close was $3.38T.",
+          "text": "$NVDA's market value at the Dec 28 close was $3.40T.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+          "text": "At the Dec 28 close, $NVDA had a market value of $3.40T.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$NVDA moved +0.72% on Thursday, Dec 24.",
+          "text": "$NVDA moved +0.01% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$NVDA's move on Thursday, Dec 24: +0.72%.",
+          "text": "$NVDA's move on Monday, Dec 28: +0.01%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $NVDA moved +0.72%.",
+          "text": "On Monday, Dec 28, $NVDA moved +0.01%.",
           "claim": false
         },
         {
@@ -2983,8 +3276,7 @@
       ],
       "moves": {
         "numbers": {
-          "0.72%": "+",
-          "0.7%": "+"
+          "0.01%": "+"
         },
         "subjects": {
           "NVDA": "up"
@@ -2994,14 +3286,14 @@
         "NVDA": [
           [
             "%",
-            0.72,
+            0.01,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.38,
+            3.4,
             2,
             1000000000000.0,
             0
@@ -3114,7 +3406,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 3379439961200.9727,
+      "market_cap_usd": 3403919960919.92,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
@@ -3127,7 +3419,14 @@
         "+0.72%",
         "0.72%",
         "+0.7%",
-        "0.7%"
+        "0.7%",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$3.40T",
+        "+0.01%",
+        "0.01%",
+        "0.0%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3178,11 +3477,11 @@
         "UMC": "United Microelectronics Corporation"
       },
       "context": {
-        "market_cap": "$3.38T",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$3.40T",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "+0.72%",
-          "session": "2026-12-24"
+          "pct": "+0.01%",
+          "session": "2026-12-28"
         }
       },
       "angles": [
@@ -3211,12 +3510,12 @@
         "On Thursday, Dec 24, $NVDA moved +0.7%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$NVDA had a market value of $3.38T at the Dec 24 close.",
-        "$NVDA's market value at the Dec 24 close was $3.38T.",
-        "At the Dec 24 close, $NVDA had a market value of $3.38T.",
-        "$NVDA moved +0.72% on Thursday, Dec 24.",
-        "$NVDA's move on Thursday, Dec 24: +0.72%.",
-        "On Thursday, Dec 24, $NVDA moved +0.72%."
+        "$NVDA had a market value of $3.40T at the Dec 28 close.",
+        "$NVDA's market value at the Dec 28 close was $3.40T.",
+        "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+        "$NVDA moved +0.01% on Monday, Dec 28.",
+        "$NVDA's move on Monday, Dec 28: +0.01%.",
+        "On Monday, Dec 28, $NVDA moved +0.01%."
       ],
       "phrasings": [
         {
@@ -3468,42 +3767,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$NVDA had a market value of $3.38T at the Dec 24 close.",
+          "text": "$NVDA had a market value of $3.40T at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$NVDA's market value at the Dec 24 close was $3.38T.",
+          "text": "$NVDA's market value at the Dec 28 close was $3.40T.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+          "text": "At the Dec 28 close, $NVDA had a market value of $3.40T.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$NVDA moved +0.72% on Thursday, Dec 24.",
+          "text": "$NVDA moved +0.01% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$NVDA's move on Thursday, Dec 24: +0.72%.",
+          "text": "$NVDA's move on Monday, Dec 28: +0.01%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $NVDA moved +0.72%.",
+          "text": "On Monday, Dec 28, $NVDA moved +0.01%.",
           "claim": false
         }
       ],
@@ -3513,7 +3812,8 @@
           "0.5%": "-",
           "2.5%": "-",
           "0.1%": "-",
-          "0.72%": "+"
+          "0.72%": "+",
+          "0.01%": "+"
         },
         "subjects": {
           "TSM": "down",
@@ -3574,14 +3874,14 @@
         "NVDA": [
           [
             "%",
-            0.72,
+            0.01,
             2,
             1.0,
             1
           ],
           [
             "$",
-            3.38,
+            3.4,
             2,
             1000000000000.0,
             0
@@ -3597,7 +3897,7 @@
       },
       "cooldown": null,
       "rank": 5.5,
-      "rank_why": "moves_like 0.5; mega cap $3379.44B +4; session 2026-12-24 (age 2) +1",
+      "rank_why": "moves_like 0.5; mega cap $3403.92B +4; session 2026-12-24 (age 2) +1",
       "top8": false,
       "top8_out": "repeat: leads with $NVDA like 2026-12-28-congress-flow-NVDA-6d5918",
       "rotation": null
@@ -3691,7 +3991,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 135737099942.29292,
+      "market_cap_usd": 134670278656.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -3703,7 +4003,15 @@
         "−0.79%",
         "0.79%",
         "−0.8%",
-        "0.8%"
+        "0.8%",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$134.7B",
+        "−0.36%",
+        "0.36%",
+        "−0.4%",
+        "0.4%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3756,11 +4064,11 @@
         "ALAB": "Astera Labs, Inc."
       },
       "context": {
-        "market_cap": "$135.7B",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$134.7B",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "−0.79%",
-          "session": "2026-12-24"
+          "pct": "−0.36%",
+          "session": "2026-12-28"
         }
       },
       "angles": [
@@ -3789,12 +4097,12 @@
         "On Thursday, Dec 24, $WDC moved −0.8%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$WDC had a market value of $135.7B at the Dec 24 close.",
-        "$WDC's market value at the Dec 24 close was $135.7B.",
-        "At the Dec 24 close, $WDC had a market value of $135.7B.",
-        "$WDC moved −0.79% on Thursday, Dec 24.",
-        "$WDC's move on Thursday, Dec 24: −0.79%.",
-        "On Thursday, Dec 24, $WDC moved −0.79%."
+        "$WDC had a market value of $134.7B at the Dec 28 close.",
+        "$WDC's market value at the Dec 28 close was $134.7B.",
+        "At the Dec 28 close, $WDC had a market value of $134.7B.",
+        "$WDC moved −0.36% on Monday, Dec 28.",
+        "$WDC's move on Monday, Dec 28: −0.36%.",
+        "On Monday, Dec 28, $WDC moved −0.36%."
       ],
       "phrasings": [
         {
@@ -3969,42 +4277,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$WDC had a market value of $135.7B at the Dec 24 close.",
+          "text": "$WDC had a market value of $134.7B at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$WDC's market value at the Dec 24 close was $135.7B.",
+          "text": "$WDC's market value at the Dec 28 close was $134.7B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $WDC had a market value of $135.7B.",
+          "text": "At the Dec 28 close, $WDC had a market value of $134.7B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$WDC moved −0.79% on Thursday, Dec 24.",
+          "text": "$WDC moved −0.36% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$WDC's move on Thursday, Dec 24: −0.79%.",
+          "text": "$WDC's move on Monday, Dec 28: −0.36%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $WDC moved −0.79%.",
+          "text": "On Monday, Dec 28, $WDC moved −0.36%.",
           "claim": false
         }
       ],
@@ -4014,7 +4322,9 @@
           "0.2%": "+",
           "1.4%": "-",
           "2.3%": "-",
-          "0.79%": "-"
+          "0.79%": "-",
+          "0.36%": "-",
+          "0.4%": "-"
         },
         "subjects": {
           "SNDK": "up",
@@ -4075,14 +4385,14 @@
         "WDC": [
           [
             "%",
-            0.79,
+            0.36,
             2,
             1.0,
             -1
           ],
           [
             "$",
-            135.7,
+            134.7,
             1,
             1000000000.0,
             0
@@ -4098,7 +4408,7 @@
       },
       "cooldown": null,
       "rank": 4.0,
-      "rank_why": "moves_like 0.5; large cap $135.74B +2.5; session 2026-12-24 (age 2) +1",
+      "rank_why": "moves_like 0.5; large cap $134.67B +2.5; session 2026-12-24 (age 2) +1",
       "top8": false,
       "top8_out": "repeat: leads with $WDC like 2026-12-28-congress-trade-WDC-e3326c",
       "rotation": null
@@ -4201,7 +4511,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 99034051089.99678,
+      "market_cap_usd": 98680684544.0,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -4213,7 +4523,15 @@
         "−0.36%",
         "0.36%",
         "−0.4%",
-        "0.4%"
+        "0.4%",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$98.7B",
+        "−1.99%",
+        "1.99%",
+        "−2.0%",
+        "2.0%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -4262,11 +4580,11 @@
         "VST": "Vistra Corp."
       },
       "context": {
-        "market_cap": "$99.0B",
-        "market_cap_session": "2026-12-24",
+        "market_cap": "$98.7B",
+        "market_cap_session": "2026-12-28",
         "last_session_move": {
-          "pct": "−0.36%",
-          "session": "2026-12-24"
+          "pct": "−1.99%",
+          "session": "2026-12-28"
         }
       },
       "angles": [
@@ -4295,12 +4613,12 @@
         "On Thursday, Dec 24, $CEG moved −0.4%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$CEG had a market value of $99.0B at the Dec 24 close.",
-        "$CEG's market value at the Dec 24 close was $99.0B.",
-        "At the Dec 24 close, $CEG had a market value of $99.0B.",
-        "$CEG moved −0.36% on Thursday, Dec 24.",
-        "$CEG's move on Thursday, Dec 24: −0.36%.",
-        "On Thursday, Dec 24, $CEG moved −0.36%."
+        "$CEG had a market value of $98.7B at the Dec 28 close.",
+        "$CEG's market value at the Dec 28 close was $98.7B.",
+        "At the Dec 28 close, $CEG had a market value of $98.7B.",
+        "$CEG moved −1.99% on Monday, Dec 28.",
+        "$CEG's move on Monday, Dec 28: −1.99%.",
+        "On Monday, Dec 28, $CEG moved −1.99%."
       ],
       "phrasings": [
         {
@@ -4552,49 +4870,51 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$CEG had a market value of $99.0B at the Dec 24 close.",
+          "text": "$CEG had a market value of $98.7B at the Dec 28 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$CEG's market value at the Dec 24 close was $99.0B.",
+          "text": "$CEG's market value at the Dec 28 close was $98.7B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 24 close, $CEG had a market value of $99.0B.",
+          "text": "At the Dec 28 close, $CEG had a market value of $98.7B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$CEG moved −0.36% on Thursday, Dec 24.",
+          "text": "$CEG moved −1.99% on Monday, Dec 28.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$CEG's move on Thursday, Dec 24: −0.36%.",
+          "text": "$CEG's move on Monday, Dec 28: −1.99%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Thursday, Dec 24, $CEG moved −0.36%.",
+          "text": "On Monday, Dec 28, $CEG moved −1.99%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
           "0.6%": "+",
-          "0.36%": "-"
+          "0.36%": "-",
+          "1.99%": "-",
+          "2.0%": "-"
         },
         "subjects": {
           "TLN": "up",
@@ -4655,14 +4975,14 @@
         "CEG": [
           [
             "%",
-            0.36,
+            1.99,
             2,
             1.0,
             -1
           ],
           [
             "$",
-            99.0,
+            98.7,
             1,
             1000000000.0,
             0
@@ -4678,7 +4998,7 @@
       },
       "cooldown": null,
       "rank": 4.0,
-      "rank_why": "moves_like 0.5; large cap $99.03B +2.5; session 2026-12-24 (age 2) +1",
+      "rank_why": "moves_like 0.5; large cap $98.68B +2.5; session 2026-12-24 (age 2) +1",
       "top8": false,
       "top8_out": "repeat: leads with $CEG like 2026-12-28-chart-pattern-CEG-b5afd8",
       "rotation": null
