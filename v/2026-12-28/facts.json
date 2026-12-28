@@ -1,0 +1,4547 @@
+{
+  "schema": "rtv-facts/1",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:00:01Z",
+  "as_of": "2026-12-28T10:00:01Z",
+  "rules": {
+    "banned_words": [
+      "insider trading",
+      "guaranteed",
+      "moon",
+      "buy now",
+      "will rise",
+      "price target",
+      "to the moon",
+      "breakout coming",
+      "about to",
+      "set to",
+      "should buy",
+      "should sell",
+      "load up",
+      "buy the dip",
+      "time to buy",
+      "time to sell",
+      "don't miss",
+      "dont miss",
+      "easy money",
+      "can't lose",
+      "cant lose",
+      "free money",
+      "sell now",
+      "get in now",
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency",
+      "ethereum",
+      "blockchain"
+    ],
+    "disclaimer": "Not investment advice.",
+    "max_len": {
+      "x": 270,
+      "threads": 500
+    },
+    "platforms": [
+      "x",
+      "instagram",
+      "threads"
+    ],
+    "platform_placeholder": "{platform}",
+    "numbers": "every number, date or amount in a post must be one of the item's allowed_numbers or context_numbers, as written there (- and − alike); never the same number twice in a post",
+    "picks": "never name or hint at the #1 pick; it is locked and not in this file",
+    "no_advice": "no buy / sell calls, predictions or price targets; every post carries the disclaimer",
+    "descriptive": "chart_pattern and moves_like describe what happened only (no forecasts; their items' banned_words apply too); moves_like may cashtag only the peers listed in its item",
+    "cashtags": "at most 4 distinct cashtags, all from the item's tickers + context_tickers; a single-ticker item names its own $TICKER; moves_like may add its peers, picks_ready the public picks",
+    "order": "items are sorted by audience_rank (rank / rank_why: recognisability, magnitude, freshness, novelty); the first 8 (top8 true) are a varied menu: at most 2 session-map items (P1 P2 P6 P7), at most one small cap, no lead ticker or headline number repeated between them, 4+ pillars when the day has them; items below carry top8_out (why). Pick across pillars per variety",
+    "verbatim": {
+      "rule": "VERBATIM FACTS + CLOSED HOOKS (HQ 2026-10-19; round 7 for every item that has phrasings): every sentence of a post, self-reply or comment is EITHER one of the item's phrasings (fact_phrases / claim_phrases; each listed in phrasings with its id) COPIED VERBATIM as its own sentence (only case, spacing, punctuation, $ on cashtags and dash types may differ; a closing '(number)' may be left off; no partial copies, no splicing, no word added, dropped or changed, no 'And' / 'Monday recap:' in front) OR one of the approved hook sentences in hooks, copied WHOLE (its platforms, its item types and its use: post = posts and self-replies, comment = comments on other accounts' posts). There is no free wording at all: no hook made up from words, no comparison outside the phrases, never advice. 'Not investment advice.' stays in every post. A comment without an item_id holds only comment hooks. ROTATION: a phrasing id used in one of the last min(5, k - 1) own posts of the same item type on the same platform is rejected, k = the number of phrasings of its fact (3 phrasings: cycle them); a hook id likewise over the hooks of the item type; drafts already approved count at once, before they are posted; each item's rotation shows the ids used per platform when the file was built, and each phrasing's recent_on the platforms where it is blocked (the validator reads the live post log). Pick a different phrasing of the fact (same numbers, other order) and a different hook every time. Hashtags: only the generic ones listed here (and the item type's topic hashtags); emoji: only hook_emoji. Plain letters only. Use an item of today's facts (usable through the next weekday after its facts date; picks until valid_until); an item from a facts file without fact_phrases is never usable. Links: the item's page_url or source written in full (https://...), never a domain with a path typed bare.",
+      "hooks": [
+        {
+          "id": "H01",
+          "text": "Here is the map.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H02",
+          "text": "Here is how the day looked.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "reddit_buzz",
+            "earnings_reaction"
+          ]
+        },
+        {
+          "id": "H03",
+          "text": "Here is the picture.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H04",
+          "text": "Here are the numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H05",
+          "text": "The numbers are below.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H06",
+          "text": "A quick look at the data.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H07",
+          "text": "Here is the breakdown.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H08",
+          "text": "Here is the chart.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H09",
+          "text": "The data, in plain numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H10",
+          "text": "Here is what the filings show.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H11",
+          "text": "Here is what the filing shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade"
+          ]
+        },
+        {
+          "id": "H12",
+          "text": "Here is the earnings calendar.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H13",
+          "text": "Here is what the report shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_result"
+          ]
+        },
+        {
+          "id": "H14",
+          "text": "Here is what Reddit is talking about.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "reddit_buzz"
+          ]
+        },
+        {
+          "id": "H15",
+          "text": "Here is what the chart shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "chart_pattern",
+            "moves_like"
+          ]
+        },
+        {
+          "id": "H16",
+          "text": "Here is the context.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H20",
+          "text": "What stood out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H21",
+          "text": "What surprised you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H22",
+          "text": "What do you see here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H23",
+          "text": "Which number stands out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H24",
+          "text": "What would you look at here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H25",
+          "text": "What caught your eye?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H26",
+          "text": "What here was new to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H27",
+          "text": "What is your read on this?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H28",
+          "text": "How do you read this chart?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week",
+            "chart_pattern",
+            "moves_like",
+            "reddit_buzz",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H29",
+          "text": "Is this on your radar?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H30",
+          "text": "What else would you look at?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H31",
+          "text": "Which detail matters to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H40",
+          "text": "Full map in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H41",
+          "text": "Source in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H42",
+          "text": "Link in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H43",
+          "text": "Details in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H44",
+          "text": "Link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H45",
+          "text": "Full map at the link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H46",
+          "text": "Swipe for the numbers.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H50",
+          "text": "Full map:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H51",
+          "text": "Source:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H52",
+          "text": "SEC filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "insider_flow"
+          ]
+        },
+        {
+          "id": "H53",
+          "text": "The filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary"
+          ]
+        },
+        {
+          "id": "H54",
+          "text": "Details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H55",
+          "text": "Earnings calendar:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H56",
+          "text": "The details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H70",
+          "text": "Thanks for sharing, what stood out to you?",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H71",
+          "text": "Thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H72",
+          "text": "Interesting chart, thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H73",
+          "text": "Helpful breakdown, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H74",
+          "text": "Useful context, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H75",
+          "text": "Clear chart, thanks for posting.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H76",
+          "text": "Good question, curious what others think.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H77",
+          "text": "Thanks, this is helpful.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H78",
+          "text": "Interesting data.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H79",
+          "text": "Interesting thread.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H80",
+          "text": "Nice breakdown.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H81",
+          "text": "Good context here.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H82",
+          "text": "Helpful thread, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H83",
+          "text": "This is a useful chart.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H84",
+          "text": "Great question.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H85",
+          "text": "Interesting angle.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H86",
+          "text": "Clear and useful, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        }
+      ],
+      "rotation_posts": 5,
+      "hook_emoji": [
+        "👀",
+        "👇",
+        "💬",
+        "📅",
+        "📊",
+        "📌",
+        "🔍",
+        "🔎",
+        "🗺",
+        "🧵"
+      ],
+      "hashtags": [
+        "finance",
+        "investing",
+        "investors",
+        "markets",
+        "stockmarket",
+        "stocks",
+        "stocktrading",
+        "trading",
+        "wallstreet"
+      ],
+      "hashtags_by_type": {
+        "form4_buy": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "insider_flow": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "congress_trade": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "ptr_summary": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "congress_flow": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "earnings_result": [
+          "earnings",
+          "earningsseason"
+        ],
+        "earnings_upcoming": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_tomorrow_roundup": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_week_preview": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_reaction": [
+          "earnings",
+          "earningsseason"
+        ],
+        "reddit_buzz": [
+          "reddit",
+          "wallstreetbets"
+        ],
+        "chart_pattern": [
+          "chartpatterns",
+          "technicalanalysis"
+        ],
+        "picks_ready": [
+          "dailypicks"
+        ]
+      },
+      "example": "Here are the numbers. The 500 largest US-listed stocks lost about $1.0T on Friday. On Friday, Energy went the other way (+2.64%). What stood out to you? Not investment advice."
+    },
+    "claim_phrases": "SUPERSEDED by rules.verbatim for every item with fact_phrases (copy a claim phrase verbatim, as its own sentence). Older items: ALLOWLIST (HQ 2026-10-19): any sentence of a post that compares, ranks or orders anything - best / worst / biggest / largest / most / least / top / led / #N / first / second / next / then / followed by / only / all / every / none / record / ever / since / streak / in a row / again / double / twice / half / N times / more than / less than / any '-er than' / beat / missed / outperformed / lagged / winner / loser / last / bottom, and every other word like them - must be one of the item's claim_phrases, copied verbatim as its own sentence (only 'and' / 'also' / 'so' / 'plus' may stand around it). No claim phrase for what you want to say = say it without comparing (plain numbers from allowed_numbers). The facts_text describes the data; it is not a phrase list. A question to the reader that names no company, sector or number is exempt ('Which move surprised you most?')",
+    "plain_words": "SUPERSEDED by rules.verbatim for every item with fact_phrases (no free-form factual sentence at all). Older items: ROUND 2 (HQ 2026-10-19): every sentence that is not a claim phrase uses only plain words: the item's cashtags, company / person names and sectors, its allowed numbers and dates, its window ('on Friday', 'in the week to Oct 16', 'last week' for a week item), 'the 500 largest US-listed stocks', and a closed list of plain words (reported, filed, bought, sold, moved, rose, fell, gained, lost, dropped, declined, up, down, closed, market value, earnings, revenue, EPS, consensus, open-market, Form 4, picks, link in bio, ...). Any other word - a synonym of best / only ('alone', 'just', 'the one', 'the rest', 'other', 'exception', 'took gold', 'star'), an order or table word, a streak word ('kept', 'continued', 'extended', 'another', 'deepened'), an equality word ('same', 'matched', 'equaled'), an intensity verb ('surged', 'tanked', 'sold off', 'in the green', 'higher', 'lower'), a number word ('three'), a month ('in October'), 'every' / 'all' / 'each', an arrow / medal emoji, or > < = - makes the sentence need to be a claim phrase verbatim. Numbers and moves are tied to their subject: each number goes right after the company / sector it belongs to ('$MSFT −1.13%', never '$MSFT +2.03%' when +2.03% is $AAPL's), and rose / fell / up / down must match the move of every company / sector it is said of (never a move the item does not give, never negated, never with will / could / may).",
+    "claims": "superseded by claim_phrases (kept for the direction / date reading): comparatives and superlatives (led, biggest, largest, worst, best, most, least, only, first, top, #1, record, 'outperformed every other') only as the item's claims state them: name only that claim's companies / sectors in that sentence; each claim has a polarity (best = top gainer, worst = top loser, null = no side) and a rank (1 = its one subject is #1; group = its subjects are the top N in order) and a metric (usd_change, pct_change, market_cap, ...): say the side with the noun ('top loser', 'led the drop', 'biggest gainer'; 'top' / 'led' / '#1' alone or with an entity noun ('top sector', 'led its sector') read as best, whatever number stands beside them; with any other noun ('led the rout', 'top casualty') say best / worst instead), say the metric as the claim does (dollars vs percent vs market cap), the singular ('the biggest drop') only for the rank-1 subject, a list only from #1 in order, 'among the biggest' for other members, 'the two biggest' / 'one of the two biggest' only for the top 2; '#N by <metric>' only as the item's rank_by_usd / rank_by_cap / claims state it; 'of the 500' / 'overall' / 'of all' / 'on the day' only with a claim that has no within, 'of the 10' for the basket; a sector only as a sector claim (kind sector) says, a stock 'within' a sector only with that sector next to the word ('in Tech', 'Tech's', 'its sector'); a company named in words (Microsoft) counts as its cashtag; a sentence that names no company ('It was the biggest...', 'The biggest dollar drop of the 500.') is about the one named before it; 'too' / 'so was X' after a superlative adds X to it; a question is checked like a statement (only one about the reader, naming nothing, is exempt); 'did better than' / 'outperformed' / 'fell more than' compare percent unless dollars are named, and need a claim of that metric; never widen the window ('ever', 'in months', 'of the quarter', 'since September', a week on a one-session item) or call the session 'today' / 'yesterday' / 'this morning' / 'pre-market' / another weekday unless the item's when does; no negated comparisons; never say a stock led its sector unless sector_leaders / claims say so; never put a company in a sector its ticker_sectors entry does not show",
+    "moves": "each item's moves: numbers = the sign of every number it allows with one sign, subjects = the direction of every company / sector it describes; never put a gain word (rose, gained, up) beside a loss or a loss word beside a gain ('Energy fell 2.6%' when Energy rose)",
+    "pillars": {
+      "P0": "picks + scoreboard (max 1 a day per platform)",
+      "P1": "market day (market_move)",
+      "P2": "big-name movers (mega_mover)",
+      "P3": "smart money in names you know (congress_flow, insider_flow, form4_buy, congress_trade, ptr_summary)",
+      "P4": "Reddit buzz vs usual (reddit_buzz)",
+      "P5": "earnings (earnings_result, earnings_upcoming, earnings_tomorrow_roundup, earnings_week_preview, earnings_reaction)",
+      "P6": "sector rotation (sector_rotation)",
+      "P7": "breadth and the typical stock (breadth_day, basket_week)",
+      "PX": "automatic analysis (chart_pattern, moves_like)"
+    },
+    "variety": [
+      "no same pillar twice in a row among a platform's own posts",
+      "at most 2 posts per pillar per platform per day",
+      "the same primary ticker on one platform not within 3 trading days (earnings results exempt)",
+      "a first line sharing >= 60% of its first 8 words with one of the platform's last 10 own posts is rejected",
+      "the same item on 2+ platforms: a different first line and >= 30% different wording",
+      "market-level pillars (P1 P2 P3 flows P4 P6 P7) >= 50% of own posts per platform per week; single filings <= 25%; picks <= 1 a day; <= 1 small-cap post in 4 (defaults; Growth tunes them)",
+      "the item's angles are first-line seeds, not templates: rotate the angle per pillar"
+    ],
+    "wording": "every post of every item type: our universe is 'the 500 largest US-listed stocks' (or 'the 500 largest US-listed companies'), never 'S&P 500', 'S&P', 'SPX' or 'the index' (only a picks post may compare with the benchmark, as 'vs SPY'); 'the 10 largest US-listed companies', not 'US companies'; a 5-session window is worded as the item's when field says ('in the week to Oct 16', 'last week'); the 30-day insider totals are 'open-market buys / sells by officers and directors over 30 days in our feed'; a breadth post never contradicts the day's breadth reading (breadth_reading); market items: no 'crash', 'bloodbath', 'dump'",
+    "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
+  },
+  "counts": {
+    "congress_trade": 2,
+    "form4_buy": 0,
+    "earnings_result": 0,
+    "earnings_upcoming": 0,
+    "picks_ready": 0,
+    "chart_pattern": 1,
+    "moves_like": 3,
+    "earnings_tomorrow_roundup": 0,
+    "ptr_summary": 0,
+    "market_move": 0,
+    "mega_mover": 0,
+    "congress_flow": 1,
+    "insider_flow": 1,
+    "reddit_buzz": 0,
+    "earnings_week_preview": 0,
+    "earnings_reaction": 0,
+    "sector_rotation": 0,
+    "breadth_day": 0,
+    "basket_week": 0
+  },
+  "reasons": {
+    "ptr_summary": "1 member filing date(s) with 2+ Congress items were not whole filings (left_out.ptr_summary_incomplete)",
+    "form4_buy": "no material open-market Form 4 buy ($1M+ or a famous executive) filed in the last 5 weekdays",
+    "earnings_result": "no earnings report published between 2026-12-27T10:00Z and 2026-12-28T10:00Z",
+    "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-29 (7 listed that day)",
+    "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-29 (7 listed that day)",
+    "picks_ready": "the published list (2026-12-24) expires 2026-12-28T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
+    "market_move": "the market session 2026-12-24 is older than the last weekday session",
+    "mega_mover": "the market session 2026-12-24 is older than the last weekday session",
+    "sector_rotation": "the market session 2026-12-24 is older than the last weekday session",
+    "breadth_day": "the market session 2026-12-24 is older than the last weekday session",
+    "basket_week": "the market session 2026-12-24 is older than the last weekday session",
+    "reddit_buzz": "no top-10 Reddit stock is 1.5x+ its usual count (20+ mentions, usual 5+)",
+    "earnings_week_preview": "0 confirmed reporters worth $10B+ among the 500 largest this week (< 3)",
+    "earnings_reaction": "the market session 2026-12-24 is older than the last weekday session"
+  },
+  "left_out": {
+    "congress_trade": {
+      "rows_read": 50,
+      "out_of_window": 0,
+      "not_congress": 0,
+      "other_side": 0,
+      "late_filing_over_90d": 43,
+      "refiles_older_report": 0,
+      "bad_date": 0,
+      "not_listed": 0,
+      "no_amount": 0,
+      "no_official_source": 0
+    },
+    "ptr_summary": {
+      "members_filing_dates": 2,
+      "single_item": 1
+    },
+    "ptr_summary_incomplete": {
+      "window_start": "2026-12-22",
+      "oldest_row_read": "2026-12-22",
+      "skipped": 1,
+      "reasons": [
+        "lucy-mcbath filed 2026-12-22: the feed read (newest rows only) reaches back to 2026-12-22, not before the window start 2026-12-22: rows of the filing may be cut off; rows of the filing were left out (late_filing_over_90d 43)"
+      ]
+    },
+    "per_filer_cap": {
+      "dropped": 2,
+      "filers": 2,
+      "dropped_congress_trade": 2,
+      "dropped_ptr_summary": 0
+    },
+    "form4_buy": {
+      "rows_read": 20,
+      "filings_passing_filters": 2,
+      "below_minimum": 2,
+      "not_open_market": 0,
+      "no_sec_index": 0
+    },
+    "earnings_result": {
+      "archive_reports": 4731,
+      "recent_ready": 2,
+      "outside_24h": 2,
+      "unreadable": 0
+    },
+    "earnings_upcoming": {
+      "listed": 7,
+      "confirmed_in_universe": 0
+    },
+    "earnings_tomorrow_roundup": {
+      "bmo": 0,
+      "amc": 0,
+      "no_set_session": 0
+    },
+    "chart_pattern": {
+      "tiles": 1
+    },
+    "moves_like": {
+      "tickers_in_items": 3,
+      "carried_over": 0,
+      "requested": 3,
+      "not_covered": 0,
+      "disabled": 0,
+      "no_peer": 0,
+      "below_floor": 0,
+      "stale": 0,
+      "unavailable": 0,
+      "unreadable": 0
+    },
+    "market": {
+      "market_session": "2026-12-24",
+      "priced_cap_share": 0.9680136894536168,
+      "flows_as_of": "2026-12-28T10:00:10.554002+00:00"
+    },
+    "gates": {
+      "weekend_replay": 0,
+      "small_cap": 0,
+      "cooldown": 0,
+      "reasons": [],
+      "self_check": {
+        "items_not_built": 0,
+        "angles_dropped": 17
+      },
+      "top8": {
+        "stale": 0,
+        "no_card": 0,
+        "small_cap": 0,
+        "session_map": 0,
+        "repeat": 4,
+        "ranked_below": 0,
+        "pillars": 2
+      }
+    }
+  },
+  "errors": [
+    "post history: FileNotFoundError"
+  ],
+  "partial_sources": [],
+  "moves_like_checked": {
+    "WDC": "item",
+    "CEG": "item",
+    "NVDA": "item"
+  },
+  "market_state": {
+    "session_date": "2026-12-24",
+    "congress_top5": [
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "MSFT",
+      "AAPL"
+    ],
+    "insider_sell_top5": [
+      "ANET",
+      "AVGO",
+      "MRNA",
+      "MSI",
+      "APH"
+    ]
+  },
+  "post_history": {
+    "read": false,
+    "own_posts": null
+  },
+  "api_requests": 13,
+  "items": [
+    {
+      "item_id": "2026-12-28-congress-flow-NVDA-6d5918",
+      "type": "congress_flow",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA",
+        "AMZN",
+        "GOOGL"
+      ],
+      "name": "NVIDIA Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/congress-trades?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-congress-flow-NVDA-6d5918",
+      "allowed_numbers": [
+        "59",
+        "8",
+        "25",
+        "34",
+        "1897",
+        "1,897",
+        "1456",
+        "1,456",
+        "632",
+        "29",
+        "30",
+        "54",
+        "49",
+        "5",
+        "4",
+        "500",
+        "2026-11-28",
+        "Nov 28, 2026",
+        "Nov 28",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "1.3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Nov 28 to Dec 23, by disclosure): 59 trades by 8 members, 25 buys and 34 sells. All members: 1897 buys, 1456 sells in 632 tickers by 29 members. Also busy: $AMZN 54 trades, $GOOGL 49 trades.",
+      "dedupe_key": "congress_flow:2026-12-23:NVDA",
+      "claim_phrases": [
+        "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (59 trades).",
+        "In Congress over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks (59 trades).",
+        "Over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks in Congress (59 trades)."
+      ],
+      "pillar": "P3",
+      "window": {
+        "from": "2026-11-28",
+        "to": "2026-12-28",
+        "days": 30
+      },
+      "totals": {
+        "buys": 1897,
+        "sells": 1456,
+        "members": 29,
+        "tickers": 632
+      },
+      "leader": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "sector": "Technology",
+        "trades": 59,
+        "members": 8,
+        "buys": 25,
+        "sells": 34
+      },
+      "others": [
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com, Inc.",
+          "sector": "Consumer Cyclical",
+          "trades": 54,
+          "members": 5,
+          "buys": 35,
+          "sells": 19
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "sector": "Communication Services",
+          "trades": 49,
+          "members": 4,
+          "buys": 25,
+          "sells": 24
+        }
+      ],
+      "angles": [
+        "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (59 trades).",
+        "Congress disclosed 1456 sells and 1897 buys over 30 days.",
+        "Members of Congress disclosed 59 trades in $NVDA over 30 days: 25 buys and 34 sells by 8 members."
+      ],
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "led",
+            "biggest"
+          ],
+          "subjects": [
+            "NVDA"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": 1,
+          "within": [],
+          "scope": null,
+          "metric": "trades",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "trad",
+          "says": "$NVDA was the most-traded 500-largest stock in Congress over 30 days (by trades)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "market_cap_usd": 3379439961200.9727,
+      "magnitude": 3.0,
+      "trigger": "weekly (Monday facts)",
+      "top5": [
+        "NVDA",
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "AAPL"
+      ],
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "card": {
+        "panel": "congress",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-congress-2026-12-23-29735792-bdd9ea4c.png",
+        "live_url": "https://www.rapidtradeview.trade/market/card/congress",
+        "date": "2026-12-23",
+        "fingerprint": "29735792",
+        "file": "market-congress-2026-12-23-29735792.png",
+        "sha256": "49cf573b0995bf43139e428392f8291d94892cad5e1caa3987353c41d4b2e330"
+      },
+      "media": [
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-congress-2026-12-23-29735792-bdd9ea4c.png",
+          "kind": "image",
+          "alt": "$NVDA (NVIDIA Corporation) was the most-traded 500-largest stock in Congress over 30 days (Nov 28 to Dec 23, by disclosure): 59 trades by 8 members, 25 buys and 34 sells. All members: 1897 buys, 1456 sells in 632 tickers by 29 members. Also busy: $AMZN 54 trades, $GOOGL 49 trades."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "NVDA": "Technology",
+        "AMZN": "Consumer Cyclical",
+        "GOOGL": "Communication Services"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation",
+        "AMZN": "Amazon.com, Inc.",
+        "GOOGL": "Alphabet Inc."
+      },
+      "fact_phrases": [
+        "Members of Congress disclosed 59 trades in $NVDA over 30 days: 25 buys and 34 sells by 8 members.",
+        "8 members of Congress disclosed 59 trades in $NVDA over 30 days: 25 buys and 34 sells.",
+        "Over 30 days, $NVDA drew 59 trades from 8 members of Congress: 25 buys and 34 sells.",
+        "8 members of Congress disclosed trades in $NVDA over 30 days.",
+        "Over 30 days, 8 members of Congress disclosed trades in $NVDA.",
+        "Members of Congress disclosed 1897 buys and 1456 sells over 30 days, in 632 tickers.",
+        "Over 30 days, members of Congress disclosed 1897 buys and 1456 sells in 632 tickers.",
+        "Congress disclosed 1456 sells and 1897 buys over 30 days.",
+        "Over 30 days, Congress disclosed 1456 sells and 1897 buys.",
+        "Members of Congress disclosed 54 trades in $AMZN over 30 days.",
+        "Over 30 days, members of Congress disclosed 54 trades in $AMZN.",
+        "Members of Congress disclosed 49 trades in $GOOGL over 30 days.",
+        "Over 30 days, members of Congress disclosed 49 trades in $GOOGL."
+      ],
+      "phrasings": [
+        {
+          "id": "congressfl-cdd42b.a",
+          "fact": "congressfl-cdd42b",
+          "variant": "a",
+          "text": "$NVDA was the most-traded of the 500 largest US-listed stocks in Congress over 30 days (59 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-cdd42b.h1",
+          "fact": "congressfl-cdd42b",
+          "variant": "h1",
+          "text": "In Congress over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks (59 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-cdd42b.t",
+          "fact": "congressfl-cdd42b",
+          "variant": "t",
+          "text": "Over 30 days, $NVDA was the most-traded of the 500 largest US-listed stocks in Congress (59 trades).",
+          "claim": true
+        },
+        {
+          "id": "congressfl-10cf3f.a",
+          "fact": "congressfl-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 59 trades in $NVDA over 30 days: 25 buys and 34 sells by 8 members.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-10cf3f.h1",
+          "fact": "congressfl-10cf3f",
+          "variant": "h1",
+          "text": "8 members of Congress disclosed 59 trades in $NVDA over 30 days: 25 buys and 34 sells.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-10cf3f.h2",
+          "fact": "congressfl-10cf3f",
+          "variant": "h2",
+          "text": "Over 30 days, $NVDA drew 59 trades from 8 members of Congress: 25 buys and 34 sells.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-b482a8.a",
+          "fact": "congressfl-b482a8",
+          "variant": "a",
+          "text": "8 members of Congress disclosed trades in $NVDA over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-b482a8.t",
+          "fact": "congressfl-b482a8",
+          "variant": "t",
+          "text": "Over 30 days, 8 members of Congress disclosed trades in $NVDA.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-c951da.a",
+          "fact": "congressfl-c951da",
+          "variant": "a",
+          "text": "Members of Congress disclosed 1897 buys and 1456 sells over 30 days, in 632 tickers.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-c951da.h1",
+          "fact": "congressfl-c951da",
+          "variant": "h1",
+          "text": "Over 30 days, members of Congress disclosed 1897 buys and 1456 sells in 632 tickers.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-93e602.a",
+          "fact": "congressfl-93e602",
+          "variant": "a",
+          "text": "Congress disclosed 1456 sells and 1897 buys over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-93e602.t",
+          "fact": "congressfl-93e602",
+          "variant": "t",
+          "text": "Over 30 days, Congress disclosed 1456 sells and 1897 buys.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.a",
+          "fact": "congressfl-f9b626",
+          "variant": "a",
+          "text": "Members of Congress disclosed 54 trades in $AMZN over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.t",
+          "fact": "congressfl-f9b626",
+          "variant": "t",
+          "text": "Over 30 days, members of Congress disclosed 54 trades in $AMZN.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.a",
+          "fact": "congressfl-f9b626",
+          "variant": "a",
+          "text": "Members of Congress disclosed 49 trades in $GOOGL over 30 days.",
+          "claim": false
+        },
+        {
+          "id": "congressfl-f9b626.t",
+          "fact": "congressfl-f9b626",
+          "variant": "t",
+          "text": "Over 30 days, members of Congress disclosed 49 trades in $GOOGL.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {},
+        "subjects": {}
+      },
+      "subject_numbers": {},
+      "cooldown": null,
+      "rank": 13.0,
+      "rank_why": "congress_flow 4; mega cap $3379.44B +4; magnitude (market) +3; today 2026-12-28 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-insider-flow-ANET-8d1170",
+      "type": "insider_flow",
+      "ticker": "ANET",
+      "tickers": [
+        "ANET",
+        "AVGO",
+        "MRNA",
+        "TEAM"
+      ],
+      "name": null,
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/dashboard/ANET?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-insider-flow-ANET-8d1170",
+      "allowed_numbers": [
+        "$598M",
+        "+$598M",
+        "$598.5M",
+        "+$598.5M",
+        "$5.9B",
+        "+$5.9B",
+        "$6B",
+        "+$6B",
+        "30",
+        "510",
+        "772",
+        "500",
+        "2026-11-28",
+        "Nov 28, 2026",
+        "Nov 28",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "$340M",
+        "+$340M",
+        "$340.1M",
+        "+$340.1M",
+        "$276M",
+        "+$276M",
+        "$276.2M",
+        "+$276.2M",
+        "$220M",
+        "+$220M",
+        "$220.2M",
+        "+$220.2M",
+        "$32.5M",
+        "+$32.5M",
+        "$33M",
+        "+$33M",
+        "$29.9M",
+        "+$29.9M",
+        "$30M",
+        "+$30M",
+        "7",
+        "5",
+        "1",
+        "9.9",
+        "$1"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Officers and directors reported $598M of open-market buys and $5.9B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 28 to Dec 23; 510 companies with buys, 772 with sells). Largest sellers among the 500 largest US-listed companies: $ANET $340M (7 insiders), $AVGO $276M (5 insiders), $MRNA $220M (1 insiders). Largest buyers among them: $TEAM $32.5M, $HOOD $29.9M.",
+      "dedupe_key": "insider_flow:2026-12-23:ANET",
+      "claim_phrases": [
+        "$ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M).",
+        "Over 30 days in our feed, $ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($340M).",
+        "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M): $ANET.",
+        "$AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M).",
+        "Over 30 days in our feed, $AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($276M).",
+        "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M): $AVGO.",
+        "$MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M).",
+        "Over 30 days in our feed, $MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($220M).",
+        "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M): $MRNA.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M).",
+        "$ANET ($340M) and $AVGO ($276M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
+        "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
+        "$ANET ($340M), $AVGO ($276M) and $MRNA ($220M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+        "$TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M).",
+        "Over 30 days in our feed, $TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($32.5M).",
+        "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M): $TEAM.",
+        "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $9.9.",
+        "Officers and directors sold $9.9 for every $1 they bought on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $9.9 on the open market for every $1 they bought."
+      ],
+      "pillar": "P3",
+      "claims": [
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "ANET",
+            "AVGO",
+            "MRNA"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "sell|sold",
+          "says": "largest open-market sellers among the 500 largest, in order: $ANET, $AVGO, $MRNA"
+        },
+        {
+          "words": [
+            "biggest",
+            "top",
+            "most",
+            "led"
+          ],
+          "subjects": [
+            "TEAM",
+            "HOOD"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_flow",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "buy|bought",
+          "says": "largest open-market buyers among the 500 largest, in order: $TEAM, $HOOD"
+        }
+      ],
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$598M",
+            "+$598M",
+            "$598.5M",
+            "+$598.5M",
+            "$5.9B",
+            "+$5.9B",
+            "$6B",
+            "+$6B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals ($598M bought, $5.9B sold) are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "ANET",
+          "AVGO",
+          "MRNA"
+        ],
+        "numbers": [
+          "$5.9B",
+          "$598M"
+        ]
+      },
+      "window": {
+        "from": "2026-11-28",
+        "to": "2026-12-28",
+        "days": 30
+      },
+      "bought_usd": 598458904.22,
+      "sold_usd": 5896898636.9,
+      "buy_companies": 510,
+      "sell_companies": 772,
+      "top_sellers_500": [
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks, Inc.",
+          "sector": "Technology",
+          "total_usd": 340110973.71,
+          "insider_count": 7,
+          "roles": {
+            "officer": 4,
+            "director": 3
+          },
+          "row_count": 76,
+          "first_trade": "2026-12-01",
+          "last_trade": "2026-12-21"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "sector": "Technology",
+          "total_usd": 276211996.11,
+          "insider_count": 5,
+          "roles": {
+            "officer": 4,
+            "director": 1
+          },
+          "row_count": 38,
+          "first_trade": "2026-12-14",
+          "last_trade": "2026-12-23"
+        },
+        {
+          "ticker": "MRNA",
+          "name": "Moderna, Inc.",
+          "sector": "Healthcare",
+          "total_usd": 220161179.54,
+          "insider_count": 1,
+          "roles": {
+            "officer": 1,
+            "director": 0
+          },
+          "row_count": 13,
+          "first_trade": "2026-12-03",
+          "last_trade": "2026-12-03"
+        }
+      ],
+      "top_buyers_500": [
+        {
+          "ticker": "TEAM",
+          "name": "Atlassian Corporation",
+          "sector": "Technology",
+          "total_usd": 32514769.39,
+          "insider_count": 1,
+          "roles": {
+            "officer": 1,
+            "director": 0
+          },
+          "row_count": 99,
+          "first_trade": "2026-11-27",
+          "last_trade": "2026-12-22"
+        },
+        {
+          "ticker": "HOOD",
+          "name": "Robinhood Markets, Inc.",
+          "sector": "Financial Services",
+          "total_usd": 29938747.07,
+          "insider_count": 1,
+          "roles": {
+            "officer": 0,
+            "director": 1
+          },
+          "row_count": 3,
+          "first_trade": "2026-11-25",
+          "last_trade": "2026-12-11"
+        }
+      ],
+      "angles": [
+        "Officers and directors sold $5.9B and bought $598M of their own companies' stock on the open market over 30 days in our feed.",
+        "Officers and directors reported $598M of open-market buys and $5.9B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $5.9B of open-market sells and $598M of open-market buys."
+      ],
+      "market_cap_usd": 292894549624.28314,
+      "magnitude": 2.6559354939865307,
+      "trigger": "weekly (Monday facts)",
+      "top5": [
+        "ANET",
+        "AVGO",
+        "MRNA",
+        "MSI",
+        "APH"
+      ],
+      "context_tickers": [],
+      "context_numbers": [],
+      "banned_words": [],
+      "card": {
+        "panel": "insiders",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-insiders-2026-12-23-73486b1b-bdd9ea4c.png",
+        "live_url": "https://www.rapidtradeview.trade/market/card/insiders",
+        "date": "2026-12-23",
+        "fingerprint": "73486b1b",
+        "file": "market-insiders-2026-12-23-73486b1b.png",
+        "sha256": "7257cbb4f43cfef1852daf7fea2ab9d97ee67cc86f4dfff1c29e868ba4175027"
+      },
+      "media": [
+        {
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-28/cards/market-insiders-2026-12-23-73486b1b-bdd9ea4c.png",
+          "kind": "image",
+          "alt": "Officers and directors reported $598M of open-market buys and $5.9B of open-market sells over 30 days in our feed (Form 4 filings, filed Nov 28 to Dec 23; 510 companies with buys, 772 with sells). Largest sellers among the 500 largest US-listed companies: $ANET $340M (7 insiders), $AVGO $276M (5 insiders), $MRNA $220M (1 insiders). Largest buyers among them: $TEAM $32.5M, $HOOD $29.9M."
+        }
+      ],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "ANET": "Technology",
+        "AVGO": "Technology",
+        "MRNA": "Healthcare",
+        "TEAM": "Technology"
+      },
+      "ticker_names": {
+        "ANET": "Arista Networks, Inc.",
+        "AVGO": "Broadcom Inc.",
+        "MRNA": "Moderna, Inc.",
+        "TEAM": "Atlassian Corporation"
+      },
+      "fact_phrases": [
+        "Officers and directors reported $598M of open-market buys and $5.9B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $5.9B of open-market sells and $598M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $598M of open-market buys and $5.9B of open-market sells.",
+        "Officers and directors sold $5.9B and bought $598M of their own companies' stock on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors sold $5.9B and bought $598M of their own companies' stock on the open market.",
+        "Over 30 days in our feed, 510 companies had open-market buys by officers and directors and 772 had open-market sells.",
+        "772 companies had open-market sells by officers and directors and 510 had open-market buys over 30 days in our feed.",
+        "Officers and directors of $ANET sold $340M on the open market over 30 days in our feed (7 insiders).",
+        "7 insiders at $ANET sold $340M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $ANET sold $340M on the open market (7 insiders).",
+        "Officers and directors of $AVGO sold $276M on the open market over 30 days in our feed (5 insiders).",
+        "5 insiders at $AVGO sold $276M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $AVGO sold $276M on the open market (5 insiders).",
+        "Officers and directors of $MRNA sold $220M on the open market over 30 days in our feed (1 insider).",
+        "1 insider at $MRNA sold $220M on the open market over 30 days in our feed (officers and directors).",
+        "Over 30 days in our feed, officers and directors of $MRNA sold $220M on the open market (1 insider).",
+        "Officers and directors of $TEAM bought $32.5M on the open market over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors of $TEAM bought $32.5M on the open market."
+      ],
+      "phrasings": [
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $ANET had the largest open-market sells by officers and directors among the 500 largest US-listed companies ($340M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($340M): $ANET.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.a",
+          "fact": "insiderflo-c019d4",
+          "variant": "a",
+          "text": "$AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.t",
+          "fact": "insiderflo-c019d4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $AVGO had the second-largest open-market sells by officers and directors among the 500 largest US-listed companies ($276M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-c019d4.o",
+          "fact": "insiderflo-c019d4",
+          "variant": "o",
+          "text": "The second-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($276M): $AVGO.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.a",
+          "fact": "insiderflo-1641a4",
+          "variant": "a",
+          "text": "$MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.t",
+          "fact": "insiderflo-1641a4",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $MRNA had the third-largest open-market sells by officers and directors among the 500 largest US-listed companies ($220M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-1641a4.o",
+          "fact": "insiderflo-1641a4",
+          "variant": "o",
+          "text": "The third-largest open-market sells by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($220M): $MRNA.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.a",
+          "fact": "insiderflo-2a8e57",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.t",
+          "fact": "insiderflo-2a8e57",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-2a8e57.l",
+          "fact": "insiderflo-2a8e57",
+          "variant": "l",
+          "text": "$ANET ($340M) and $AVGO ($276M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.a",
+          "fact": "insiderflo-76de2d",
+          "variant": "a",
+          "text": "The largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.t",
+          "fact": "insiderflo-76de2d",
+          "variant": "t",
+          "text": "Over 30 days in our feed, the largest open-market sellers among the 500 largest US-listed companies, in order: $ANET ($340M), $AVGO ($276M), $MRNA ($220M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-76de2d.l",
+          "fact": "insiderflo-76de2d",
+          "variant": "l",
+          "text": "$ANET ($340M), $AVGO ($276M) and $MRNA ($220M) were the largest open-market sellers among the 500 largest US-listed companies over 30 days in our feed, in that order.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.a",
+          "fact": "insiderflo-5a9659",
+          "variant": "a",
+          "text": "$TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.t",
+          "fact": "insiderflo-5a9659",
+          "variant": "t",
+          "text": "Over 30 days in our feed, $TEAM had the largest open-market buys by officers and directors among the 500 largest US-listed companies ($32.5M).",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-5a9659.o",
+          "fact": "insiderflo-5a9659",
+          "variant": "o",
+          "text": "The largest open-market buys by officers and directors among the 500 largest US-listed companies over 30 days in our feed ($32.5M): $TEAM.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.a",
+          "fact": "insiderflo-eeeffc",
+          "variant": "a",
+          "text": "For every $1 officers and directors bought on the open market over 30 days in our feed, they sold $9.9.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h1",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h1",
+          "text": "Officers and directors sold $9.9 for every $1 they bought on the open market over 30 days in our feed.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-eeeffc.h2",
+          "fact": "insiderflo-eeeffc",
+          "variant": "h2",
+          "text": "Over 30 days in our feed, officers and directors sold $9.9 on the open market for every $1 they bought.",
+          "claim": true
+        },
+        {
+          "id": "insiderflo-de8c5a.a",
+          "fact": "insiderflo-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $598M of open-market buys and $5.9B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.h1",
+          "fact": "insiderflo-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $5.9B of open-market sells and $598M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-de8c5a.t",
+          "fact": "insiderflo-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $598M of open-market buys and $5.9B of open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.a",
+          "fact": "insiderflo-cc7b17",
+          "variant": "a",
+          "text": "Officers and directors sold $5.9B and bought $598M of their own companies' stock on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-cc7b17.t",
+          "fact": "insiderflo-cc7b17",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors sold $5.9B and bought $598M of their own companies' stock on the open market.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.a",
+          "fact": "insiderflo-ca45c6",
+          "variant": "a",
+          "text": "Over 30 days in our feed, 510 companies had open-market buys by officers and directors and 772 had open-market sells.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-ca45c6.h1",
+          "fact": "insiderflo-ca45c6",
+          "variant": "h1",
+          "text": "772 companies had open-market sells by officers and directors and 510 had open-market buys over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $ANET sold $340M on the open market over 30 days in our feed (7 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "7 insiders at $ANET sold $340M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $ANET sold $340M on the open market (7 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.a",
+          "fact": "insiderflo-a98c46",
+          "variant": "a",
+          "text": "Officers and directors of $AVGO sold $276M on the open market over 30 days in our feed (5 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.h1",
+          "fact": "insiderflo-a98c46",
+          "variant": "h1",
+          "text": "5 insiders at $AVGO sold $276M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-a98c46.t",
+          "fact": "insiderflo-a98c46",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $AVGO sold $276M on the open market (5 insiders).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.a",
+          "fact": "insiderflo-942c9b",
+          "variant": "a",
+          "text": "Officers and directors of $MRNA sold $220M on the open market over 30 days in our feed (1 insider).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.h1",
+          "fact": "insiderflo-942c9b",
+          "variant": "h1",
+          "text": "1 insider at $MRNA sold $220M on the open market over 30 days in our feed (officers and directors).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-942c9b.t",
+          "fact": "insiderflo-942c9b",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $MRNA sold $220M on the open market (1 insider).",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.a",
+          "fact": "insiderflo-04cc5b",
+          "variant": "a",
+          "text": "Officers and directors of $TEAM bought $32.5M on the open market over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "insiderflo-04cc5b.t",
+          "fact": "insiderflo-04cc5b",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors of $TEAM bought $32.5M on the open market.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$598M": "+",
+          "$598.5M": "+",
+          "$5.9B": "+",
+          "$6B": "+",
+          "$340M": "+",
+          "$340.1M": "+",
+          "$276M": "+",
+          "$276.2M": "+",
+          "$220M": "+",
+          "$220.2M": "+",
+          "$32.5M": "+",
+          "$33M": "+",
+          "$29.9M": "+",
+          "$30M": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "ANET": [
+          [
+            "$",
+            340.0,
+            0,
+            1000000.0,
+            0
+          ],
+          [
+            "$",
+            9.9,
+            1,
+            1.0,
+            0
+          ]
+        ],
+        "AVGO": [
+          [
+            "$",
+            276.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "MRNA": [
+          [
+            "$",
+            220.0,
+            0,
+            1000000.0,
+            0
+          ]
+        ],
+        "TEAM": [
+          [
+            "$",
+            32.5,
+            1,
+            1000000.0,
+            0
+          ]
+        ],
+        "HOOD": [
+          [
+            "$",
+            29.9,
+            1,
+            1000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 12.66,
+      "rank_why": "insider_flow 4; mega cap $292.89B +4; magnitude (market) +2.66; today 2026-12-28 (age 0) +2",
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-congress-trade-WDC-e3326c",
+      "type": "congress_trade",
+      "ticker": "WDC",
+      "tickers": [
+        "WDC"
+      ],
+      "name": "Lucy McBath",
+      "office": "U.S. Representative (D-GA)",
+      "amount_text": "$1K–$15K; $1K–$15K; $1K–$15K",
+      "traded": [
+        "2026-09-23",
+        "2026-10-05",
+        "2026-10-31"
+      ],
+      "filed": "2026-12-22",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/lucy-mcbath?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-congress-trade-WDC-e3326c#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "Dec 22",
+        "2026-09-23",
+        "Sep 23, 2026",
+        "Sep 23",
+        "2026-10-05",
+        "Oct 5, 2026",
+        "Oct 5",
+        "2026-10-31",
+        "Oct 31, 2026",
+        "Oct 31",
+        "3"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Lucy McBath (D-GA) disclosed 3 purchases of WDC (Western Digital Corporation), $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-09-23, 2026-10-05, 2026-10-31; filed 2026-12-22 (owner: spouse).",
+      "dedupe_key": "ptr:20035402:WDC:buy",
+      "claim_phrases": [],
+      "company": "Western Digital Corporation",
+      "side": "buy",
+      "owner": [
+        "spouse"
+      ],
+      "figure_slug": "lucy-mcbath",
+      "amount_exact_text": "$1,001–$15,000; $1,001–$15,000; $1,001–$15,000",
+      "rows": 3,
+      "amount_top_usd": 45000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/lucy-mcbath/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Lucy McBath (D-GA) disclosed 3 purchases of WDC (Western Digital Corporation), $1K–$15K; $1K–$15K; $1K–$15K, traded 2026-09-23, 2026-10-05, 2026-10-31; filed 2026-12-22 (owner: spouse)."
+        }
+      ],
+      "rank": 6.15,
+      "rank_why": "congress_trade 2; large cap $135.74B +2.5; magnitude (top $45K, buy +1) +1.65; filed 2026-12-22 (age 4) +0",
+      "pillar": "P3",
+      "market_cap_usd": 135737099942.29292,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$135.7B",
+        "−0.79%",
+        "0.79%",
+        "−0.8%",
+        "0.8%",
+        "1897",
+        "1456",
+        "29",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "WDC"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "WDC": "Technology"
+      },
+      "ticker_names": {
+        "WDC": "Western Digital Corporation"
+      },
+      "context": {
+        "market_cap": "$135.7B",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "−0.79%",
+          "session": "2026-12-24"
+        },
+        "congress_30d": {
+          "buys": 1897,
+          "sells": 1456,
+          "members": 29,
+          "days": 30
+        }
+      },
+      "angles": [
+        "U.S. Representative Lucy McBath (D-GA) disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 22).",
+        "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Lucy McBath (D-GA) (filed Dec 22).",
+        "Lucy McBath disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Lucy McBath (D-GA) disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 22).",
+        "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Lucy McBath (D-GA) (filed Dec 22).",
+        "Lucy McBath disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K.",
+        "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Lucy McBath.",
+        "Lucy McBath's $WDC purchases were traded Sep 23, Oct 5 and Oct 31 and disclosed on Dec 22.",
+        "Traded Sep 23, Oct 5 and Oct 31, Lucy McBath's $WDC purchases were disclosed on Dec 22.",
+        "$WDC had a market value of $135.7B at the Dec 24 close.",
+        "$WDC's market value at the Dec 24 close was $135.7B.",
+        "At the Dec 24 close, $WDC had a market value of $135.7B.",
+        "$WDC moved −0.79% on Thursday, Dec 24.",
+        "$WDC's move on Thursday, Dec 24: −0.79%.",
+        "On Thursday, Dec 24, $WDC moved −0.79%.",
+        "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-722da4.a",
+          "fact": "congresstr-722da4",
+          "variant": "a",
+          "text": "U.S. Representative Lucy McBath (D-GA) disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K (filed Dec 22).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-722da4.h1",
+          "fact": "congresstr-722da4",
+          "variant": "h1",
+          "text": "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by U.S. Representative Lucy McBath (D-GA) (filed Dec 22).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-6f728f.a",
+          "fact": "congresstr-6f728f",
+          "variant": "a",
+          "text": "Lucy McBath disclosed 3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-6f728f.h1",
+          "fact": "congresstr-6f728f",
+          "variant": "h1",
+          "text": "3 purchases of $WDC (owner: spouse), $1K–$15K, $1K–$15K, $1K–$15K, were disclosed by Lucy McBath.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-5218de.a",
+          "fact": "congresstr-5218de",
+          "variant": "a",
+          "text": "Lucy McBath's $WDC purchases were traded Sep 23, Oct 5 and Oct 31 and disclosed on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-5218de.h1",
+          "fact": "congresstr-5218de",
+          "variant": "h1",
+          "text": "Traded Sep 23, Oct 5 and Oct 31, Lucy McBath's $WDC purchases were disclosed on Dec 22.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$WDC had a market value of $135.7B at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$WDC's market value at the Dec 24 close was $135.7B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $WDC had a market value of $135.7B.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$WDC moved −0.79% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$WDC's move on Thursday, Dec 24: −0.79%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $WDC moved −0.79%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.79%": "-",
+          "0.8%": "-"
+        },
+        "subjects": {
+          "WDC": "down"
+        }
+      },
+      "subject_numbers": {
+        "WDC": [
+          [
+            "%",
+            0.79,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            135.7,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-chart-pattern-CEG-b5afd8",
+      "type": "chart_pattern",
+      "ticker": "CEG",
+      "tickers": [
+        "CEG"
+      ],
+      "name": "Constellation Energy Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/CEG",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/CEG?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-chart-pattern-CEG-b5afd8#pattern",
+      "allowed_numbers": [
+        "$268.03",
+        "$260.88",
+        "$309.80",
+        "$284.97",
+        "$269.38",
+        "$247.20",
+        "$231.30",
+        "$230.53",
+        "$225.43",
+        "$281.66",
+        "Dec 17",
+        "Oct 6",
+        "Nov 13",
+        "Dec 3",
+        "Sep 30",
+        "Nov 5",
+        "Nov 25",
+        "Dec 11",
+        "Dec 23",
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "2026-09-30",
+        "Sep 30, 2026",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "2026-12-17",
+        "Dec 17, 2026",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "2026-10-06",
+        "Oct 6, 2026",
+        "2026-11-05",
+        "Nov 5, 2026",
+        "2026-11-13",
+        "Nov 13, 2026",
+        "2026-11-25",
+        "Nov 25, 2026",
+        "2026-12-03",
+        "Dec 3, 2026"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Automatic technical analysis flagged a falling wedge on $CEG (Constellation Energy Corporation) (scan 2026-12-24): pattern 2026-09-30 to 2026-12-11. Confirmed Dec 17: closed $268.03, clearly above the upper line at $260.88.",
+      "dedupe_key": "pattern:CEG:falling_wedge:confirmed:2026-12-17",
+      "claim_phrases": [],
+      "scan_date": "2026-12-24",
+      "pattern": {
+        "type": "falling_wedge",
+        "name": "Falling wedge",
+        "status": "confirmed",
+        "direction": "up",
+        "start": "2026-09-30",
+        "end": "2026-12-11",
+        "start_text": "Sep 30, 2026",
+        "end_text": "Dec 11, 2026",
+        "confirmed_on": "2026-12-17",
+        "as_of": "2026-12-23"
+      },
+      "levels": {
+        "key_level_name": "upper line",
+        "key_level": "$260.88",
+        "breakout_close": "$268.03"
+      },
+      "page_text": {
+        "pill": "Falling wedge · Confirmed Dec 17",
+        "chip": "Confirmed Dec 17",
+        "detail": "confirmed by the Dec 17 close of $268.03, clearly above the upper line",
+        "what": "Price sliding between two falling lines that come together.",
+        "key": [
+          "Confirmed Dec 17: closed $268.03, clearly above the upper line at $260.88.",
+          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back below $260.88, where the upper line was on Dec 17."
+        ],
+        "points": [
+          "Highs $309.80 (Oct 6) → $284.97 (Nov 13) → $269.38 (Dec 3)",
+          "Lows $247.20 (Sep 30) → $231.30 (Nov 5) → $230.53 (Nov 25) → $225.43 (Dec 11)",
+          "Dec 17 closed $268.03: confirmed · last close $281.66 (Dec 23)"
+        ]
+      },
+      "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/CEG/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for CEG: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 5.0,
+      "rank_why": "chart_pattern 1; large cap $99.03B +2.5; magnitude (pattern) +0.5; scan_date 2026-12-24 (age 2) +1",
+      "pillar": "PX",
+      "market_cap_usd": 99034051089.99678,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$99.0B",
+        "−0.36%",
+        "0.36%",
+        "−0.4%",
+        "0.4%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "CEG"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "CEG": "Utilities"
+      },
+      "ticker_names": {
+        "CEG": "Constellation Energy Corporation"
+      },
+      "context": {
+        "market_cap": "$99.0B",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "−0.36%",
+          "session": "2026-12-24"
+        }
+      },
+      "angles": [
+        "Automatic technical analysis flagged a falling wedge on $CEG (scan Dec 24).",
+        "A falling wedge on $CEG was flagged by automatic technical analysis (scan Dec 24).",
+        "The $CEG falling wedge pattern ran from Sep 30 to Dec 11."
+      ],
+      "fact_phrases": [
+        "Automatic technical analysis flagged a falling wedge on $CEG (scan Dec 24).",
+        "A falling wedge on $CEG was flagged by automatic technical analysis (scan Dec 24).",
+        "The $CEG falling wedge pattern ran from Sep 30 to Dec 11.",
+        "From Sep 30 to Dec 11, $CEG formed the falling wedge pattern.",
+        "$CEG closed at $268.03 on Dec 17, above the $260.88 upper line.",
+        "On Dec 17, $CEG closed at $268.03, above the $260.88 upper line.",
+        "$CEG had a market value of $99.0B at the Dec 24 close.",
+        "$CEG's market value at the Dec 24 close was $99.0B.",
+        "At the Dec 24 close, $CEG had a market value of $99.0B.",
+        "$CEG moved −0.36% on Thursday, Dec 24.",
+        "$CEG's move on Thursday, Dec 24: −0.36%.",
+        "On Thursday, Dec 24, $CEG moved −0.36%."
+      ],
+      "phrasings": [
+        {
+          "id": "chartpatte-867d18.a",
+          "fact": "chartpatte-867d18",
+          "variant": "a",
+          "text": "Automatic technical analysis flagged a falling wedge on $CEG (scan Dec 24).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-867d18.h1",
+          "fact": "chartpatte-867d18",
+          "variant": "h1",
+          "text": "A falling wedge on $CEG was flagged by automatic technical analysis (scan Dec 24).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-61f1c0.a",
+          "fact": "chartpatte-61f1c0",
+          "variant": "a",
+          "text": "The $CEG falling wedge pattern ran from Sep 30 to Dec 11.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-61f1c0.h1",
+          "fact": "chartpatte-61f1c0",
+          "variant": "h1",
+          "text": "From Sep 30 to Dec 11, $CEG formed the falling wedge pattern.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-a03c9e.a",
+          "fact": "chartpatte-a03c9e",
+          "variant": "a",
+          "text": "$CEG closed at $268.03 on Dec 17, above the $260.88 upper line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-a03c9e.h1",
+          "fact": "chartpatte-a03c9e",
+          "variant": "h1",
+          "text": "On Dec 17, $CEG closed at $268.03, above the $260.88 upper line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.a",
+          "fact": "chartpatte-426192",
+          "variant": "a",
+          "text": "$CEG had a market value of $99.0B at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.h1",
+          "fact": "chartpatte-426192",
+          "variant": "h1",
+          "text": "$CEG's market value at the Dec 24 close was $99.0B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.t",
+          "fact": "chartpatte-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $CEG had a market value of $99.0B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.a",
+          "fact": "chartpatte-061727",
+          "variant": "a",
+          "text": "$CEG moved −0.36% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.h1",
+          "fact": "chartpatte-061727",
+          "variant": "h1",
+          "text": "$CEG's move on Thursday, Dec 24: −0.36%.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.t",
+          "fact": "chartpatte-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $CEG moved −0.36%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.36%": "-",
+          "0.4%": "-"
+        },
+        "subjects": {
+          "CEG": "down"
+        }
+      },
+      "subject_numbers": {
+        "CEG": [
+          [
+            "%",
+            0.36,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            99.0,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-congress-trade-NVDA-a43e2c",
+      "type": "congress_trade",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "Dwight Evans",
+      "office": "U.S. Representative (D-PA)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-12-11"
+      ],
+      "filed": "2026-12-23",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-congress-trade-NVDA-a43e2c#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23.",
+      "dedupe_key": "ptr:20038106:NVDA:sell",
+      "claim_phrases": [],
+      "company": "NVIDIA Corporation",
+      "side": "sell",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "dwight-evans",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23."
+        }
+      ],
+      "rank": 6.68,
+      "rank_why": "congress_trade 2; mega cap $3379.44B +4; magnitude (top $15K) +0.18; filed 2026-12-23 (age 3) +0.5",
+      "pillar": "P3",
+      "market_cap_usd": 3379439961200.9727,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$3.38T",
+        "$3.4T",
+        "+0.72%",
+        "0.72%",
+        "+0.7%",
+        "0.7%",
+        "1897",
+        "1456",
+        "29",
+        "30",
+        "59",
+        "8",
+        "25",
+        "34"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation"
+      },
+      "context": {
+        "market_cap": "$3.38T",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "+0.72%",
+          "session": "2026-12-24"
+        },
+        "congress_30d": {
+          "buys": 1897,
+          "sells": 1456,
+          "members": 29,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 59,
+          "members": 8,
+          "buys": 25,
+          "sells": 34
+        }
+      },
+      "angles": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+        "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+        "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+        "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+        "$NVDA had a market value of $3.38T at the Dec 24 close.",
+        "$NVDA's market value at the Dec 24 close was $3.38T.",
+        "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+        "$NVDA moved +0.72% on Thursday, Dec 24.",
+        "$NVDA's move on Thursday, Dec 24: +0.72%.",
+        "On Thursday, Dec 24, $NVDA moved +0.72%.",
+        "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
+        "Members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells by 8 members.",
+        "8 members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.38T at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 24 close was $3.38T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$NVDA moved +0.72% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Thursday, Dec 24: +0.72%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $NVDA moved +0.72%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells by 8 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "8 members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.72%": "+",
+          "0.7%": "+"
+        },
+        "subjects": {
+          "NVDA": "up"
+        }
+      },
+      "subject_numbers": {
+        "NVDA": [
+          [
+            "%",
+            0.72,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            3.38,
+            2,
+            1000000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "repeat: leads with $NVDA like 2026-12-28-congress-flow-NVDA-6d5918",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-moves-like-NVDA-008c22",
+      "type": "moves_like",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "UMC",
+        "SFTBY"
+      ],
+      "name": "NVIDIA Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/NVDA",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/NVDA?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-moves-like-NVDA-008c22#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "84",
+        "78",
+        "77",
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "+0.7%",
+        "0.7%",
+        "−0.5%",
+        "0.5%",
+        "−2.5%",
+        "2.5%",
+        "−0.1%",
+        "0.1%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 24, 2026, $NVDA (NVIDIA Corporation) moved most like $TSM (Sync 84, Tight), $UMC (Sync 78, Close), $SFTBY (Sync 77, Close). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:NVDA:2026-12-24",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $NVDA moved most like $TSM (Sync 84).",
+        "$NVDA moved most like $TSM over the 60 sessions before Dec 24, 2026 (Sync 84).",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA's closest peer by Sync was $TSM (84).",
+        "Over 60 sessions, $NVDA moved most like $TSM (Sync 84).",
+        "$NVDA moved most like $TSM over 60 sessions (Sync 84).",
+        "Over 60 sessions, $NVDA's closest peer by Sync was $TSM (84).",
+        "Over the 60 sessions before Dec 24, 2026, $UMC was the second-closest peer of $NVDA by Sync (78).",
+        "$UMC was the second-closest peer of $NVDA by Sync (78) over the 60 sessions before Dec 24, 2026.",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA's second-closest peer by Sync was $UMC (78).",
+        "Over the 60 sessions before Dec 24, 2026, $SFTBY was the third-closest peer of $NVDA by Sync (77).",
+        "$SFTBY was the third-closest peer of $NVDA by Sync (77) over the 60 sessions before Dec 24, 2026.",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA's third-closest peer by Sync was $SFTBY (77).",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA's closest peers by Sync, in order: $TSM (84), $UMC (78), $SFTBY (77).",
+        "$NVDA's closest peers by Sync over the 60 sessions before Dec 24, 2026, in order: $TSM (84), $UMC (78), $SFTBY (77).",
+        "Over the 60 sessions before Dec 24, 2026, $TSM (84), $UMC (78) and $SFTBY (77) were $NVDA's closest peers by Sync, in that order."
+      ],
+      "session": "2026-12-24",
+      "valid_through": "2026-12-28",
+      "window_sessions": 60,
+      "subject_day_move": "+0.7%",
+      "peers": [
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Manufacturing Company Limited",
+          "sync": 84,
+          "band": "Tight",
+          "sync_text": "Sync 84 · Tight",
+          "day_move": "−0.5%"
+        },
+        {
+          "ticker": "UMC",
+          "name": "United Microelectronics Corporation",
+          "sync": 78,
+          "band": "Close",
+          "sync_text": "Sync 78 · Close",
+          "day_move": "−2.5%"
+        },
+        {
+          "ticker": "SFTBY",
+          "name": "SoftBank Group Corp.",
+          "sync": 77,
+          "band": "Close",
+          "sync_text": "Sync 77 · Close",
+          "day_move": "−0.1%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/NVDA/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for NVDA: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 3379439961200.9727,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$3.38T",
+        "$3.4T",
+        "+0.72%",
+        "0.72%",
+        "+0.7%",
+        "0.7%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "TSM",
+            "UMC",
+            "SFTBY"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "NVDA"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$NVDA moved most like $TSM, then $UMC, then $SFTBY (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology",
+        "TSM": "Technology",
+        "UMC": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation",
+        "TSM": "Taiwan Semiconductor Manufacturing Company Limited",
+        "UMC": "United Microelectronics Corporation"
+      },
+      "context": {
+        "market_cap": "$3.38T",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "+0.72%",
+          "session": "2026-12-24"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 24, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+        "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$TSM moved −0.5% on Thursday, Dec 24."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+        "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$TSM moved −0.5% on Thursday, Dec 24.",
+        "$TSM's move on Thursday, Dec 24: −0.5%.",
+        "On Thursday, Dec 24, $TSM moved −0.5%.",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA and $UMC had a Sync of 78 (Close).",
+        "$NVDA and $UMC had a Sync of 78 (Close) over the 60 sessions before Dec 24, 2026.",
+        "$UMC moved −2.5% on Thursday, Dec 24.",
+        "$UMC's move on Thursday, Dec 24: −2.5%.",
+        "On Thursday, Dec 24, $UMC moved −2.5%.",
+        "Over the 60 sessions before Dec 24, 2026, $NVDA and $SFTBY had a Sync of 77 (Close).",
+        "$NVDA and $SFTBY had a Sync of 77 (Close) over the 60 sessions before Dec 24, 2026.",
+        "$SFTBY moved −0.1% on Thursday, Dec 24.",
+        "$SFTBY's move on Thursday, Dec 24: −0.1%.",
+        "On Thursday, Dec 24, $SFTBY moved −0.1%.",
+        "$NVDA moved +0.7% on Thursday, Dec 24.",
+        "$NVDA's move on Thursday, Dec 24: +0.7%.",
+        "On Thursday, Dec 24, $NVDA moved +0.7%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$NVDA had a market value of $3.38T at the Dec 24 close.",
+        "$NVDA's market value at the Dec 24 close was $3.38T.",
+        "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+        "$NVDA moved +0.72% on Thursday, Dec 24.",
+        "$NVDA's move on Thursday, Dec 24: +0.72%.",
+        "On Thursday, Dec 24, $NVDA moved +0.72%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA moved most like $TSM (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$NVDA moved most like $TSM over the 60 sessions before Dec 24, 2026 (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA's closest peer by Sync was $TSM (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $NVDA moved most like $TSM (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$NVDA moved most like $TSM over 60 sessions (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $NVDA's closest peer by Sync was $TSM (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.a",
+          "fact": "moveslike-8c571c",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $UMC was the second-closest peer of $NVDA by Sync (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h1",
+          "fact": "moveslike-8c571c",
+          "variant": "h1",
+          "text": "$UMC was the second-closest peer of $NVDA by Sync (78) over the 60 sessions before Dec 24, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h2",
+          "fact": "moveslike-8c571c",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA's second-closest peer by Sync was $UMC (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $SFTBY was the third-closest peer of $NVDA by Sync (77).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$SFTBY was the third-closest peer of $NVDA by Sync (77) over the 60 sessions before Dec 24, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA's third-closest peer by Sync was $SFTBY (77).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.a",
+          "fact": "moveslike-61648b",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA's closest peers by Sync, in order: $TSM (84), $UMC (78), $SFTBY (77).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.h1",
+          "fact": "moveslike-61648b",
+          "variant": "h1",
+          "text": "$NVDA's closest peers by Sync over the 60 sessions before Dec 24, 2026, in order: $TSM (84), $UMC (78), $SFTBY (77).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.l",
+          "fact": "moveslike-61648b",
+          "variant": "l",
+          "text": "Over the 60 sessions before Dec 24, 2026, $TSM (84), $UMC (78) and $SFTBY (77) were $NVDA's closest peers by Sync, in that order.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$TSM moved −0.5% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$TSM's move on Thursday, Dec 24: −0.5%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $TSM moved −0.5%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA and $UMC had a Sync of 78 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $UMC had a Sync of 78 (Close) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$UMC moved −2.5% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$UMC's move on Thursday, Dec 24: −2.5%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $UMC moved −2.5%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NVDA and $SFTBY had a Sync of 77 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $SFTBY had a Sync of 77 (Close) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$SFTBY moved −0.1% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$SFTBY's move on Thursday, Dec 24: −0.1%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $SFTBY moved −0.1%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$NVDA moved +0.7% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Thursday, Dec 24: +0.7%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $NVDA moved +0.7%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.38T at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 24 close was $3.38T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $NVDA had a market value of $3.38T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$NVDA moved +0.72% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Thursday, Dec 24: +0.72%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $NVDA moved +0.72%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.7%": "+",
+          "0.5%": "-",
+          "2.5%": "-",
+          "0.1%": "-",
+          "0.72%": "+"
+        },
+        "subjects": {
+          "TSM": "down",
+          "UMC": "down",
+          "SFTBY": "down",
+          "NVDA": "up"
+        }
+      },
+      "subject_numbers": {
+        "TSM": [
+          [
+            "n",
+            84.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.5,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "UMC": [
+          [
+            "n",
+            78.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            2.5,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "SFTBY": [
+          [
+            "n",
+            77.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.1,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "NVDA": [
+          [
+            "%",
+            0.72,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            3.38,
+            2,
+            1000000000000.0,
+            0
+          ],
+          [
+            "%",
+            0.7,
+            1,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 5.5,
+      "rank_why": "moves_like 0.5; mega cap $3379.44B +4; session 2026-12-24 (age 2) +1",
+      "top8": false,
+      "top8_out": "repeat: leads with $NVDA like 2026-12-28-congress-flow-NVDA-6d5918",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-moves-like-WDC-7b25d3",
+      "type": "moves_like",
+      "ticker": "WDC",
+      "tickers": [
+        "WDC",
+        "SNDK",
+        "MU",
+        "ALAB"
+      ],
+      "name": "Western Digital Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/WDC",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/WDC?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-moves-like-WDC-7b25d3#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "85",
+        "84",
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "−0.8%",
+        "0.8%",
+        "+0.2%",
+        "0.2%",
+        "−1.4%",
+        "1.4%",
+        "−2.3%",
+        "2.3%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 24, 2026, $WDC (Western Digital Corporation) moved most like $SNDK (Sync 85, Tight), $MU (Sync 85, Tight), $ALAB (Sync 84, Tight). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:WDC:2026-12-24",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $SNDK and $MU tied for the closest peer of $WDC by Sync (85 each).",
+        "Over the 60 sessions before Dec 24, 2026, $ALAB was the third-closest peer of $WDC by Sync (84).",
+        "$ALAB was the third-closest peer of $WDC by Sync (84) over the 60 sessions before Dec 24, 2026.",
+        "Over the 60 sessions before Dec 24, 2026, $WDC's third-closest peer by Sync was $ALAB (84)."
+      ],
+      "session": "2026-12-24",
+      "valid_through": "2026-12-28",
+      "window_sessions": 60,
+      "subject_day_move": "−0.8%",
+      "peers": [
+        {
+          "ticker": "SNDK",
+          "name": "Sandisk Corporation",
+          "sync": 85,
+          "band": "Tight",
+          "sync_text": "Sync 85 · Tight",
+          "day_move": "+0.2%"
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology, Inc.",
+          "sync": 85,
+          "band": "Tight",
+          "sync_text": "Sync 85 · Tight",
+          "day_move": "−1.4%"
+        },
+        {
+          "ticker": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "sync": 84,
+          "band": "Tight",
+          "sync_text": "Sync 84 · Tight",
+          "day_move": "−2.3%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/WDC/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for WDC: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 135737099942.29292,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$135.7B",
+        "−0.79%",
+        "0.79%",
+        "−0.8%",
+        "0.8%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "SNDK",
+            "MU",
+            "ALAB"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "WDC"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$WDC moved most like $SNDK, then $MU, then $ALAB (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "WDC"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "WDC": "Technology",
+        "SNDK": "Technology",
+        "MU": "Technology",
+        "ALAB": "Technology"
+      },
+      "ticker_names": {
+        "WDC": "Western Digital Corporation",
+        "SNDK": "Sandisk Corporation",
+        "MU": "Micron Technology, Inc.",
+        "ALAB": "Astera Labs, Inc."
+      },
+      "context": {
+        "market_cap": "$135.7B",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "−0.79%",
+          "session": "2026-12-24"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 24, 2026, $WDC and $SNDK had a Sync of 85 (Tight).",
+        "$WDC and $SNDK had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$SNDK moved +0.2% on Thursday, Dec 24."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $WDC and $SNDK had a Sync of 85 (Tight).",
+        "$WDC and $SNDK had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$SNDK moved +0.2% on Thursday, Dec 24.",
+        "$SNDK's move on Thursday, Dec 24: +0.2%.",
+        "On Thursday, Dec 24, $SNDK moved +0.2%.",
+        "Over the 60 sessions before Dec 24, 2026, $WDC and $MU had a Sync of 85 (Tight).",
+        "$WDC and $MU had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$MU moved −1.4% on Thursday, Dec 24.",
+        "$MU's move on Thursday, Dec 24: −1.4%.",
+        "On Thursday, Dec 24, $MU moved −1.4%.",
+        "Over the 60 sessions before Dec 24, 2026, $WDC and $ALAB had a Sync of 84 (Tight).",
+        "$WDC and $ALAB had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$ALAB moved −2.3% on Thursday, Dec 24.",
+        "$ALAB's move on Thursday, Dec 24: −2.3%.",
+        "On Thursday, Dec 24, $ALAB moved −2.3%.",
+        "$WDC moved −0.8% on Thursday, Dec 24.",
+        "$WDC's move on Thursday, Dec 24: −0.8%.",
+        "On Thursday, Dec 24, $WDC moved −0.8%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$WDC had a market value of $135.7B at the Dec 24 close.",
+        "$WDC's market value at the Dec 24 close was $135.7B.",
+        "At the Dec 24 close, $WDC had a market value of $135.7B.",
+        "$WDC moved −0.79% on Thursday, Dec 24.",
+        "$WDC's move on Thursday, Dec 24: −0.79%.",
+        "On Thursday, Dec 24, $WDC moved −0.79%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-c65992.a",
+          "fact": "moveslike-c65992",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $SNDK and $MU tied for the closest peer of $WDC by Sync (85 each).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $ALAB was the third-closest peer of $WDC by Sync (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$ALAB was the third-closest peer of $WDC by Sync (84) over the 60 sessions before Dec 24, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $WDC's third-closest peer by Sync was $ALAB (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $WDC and $SNDK had a Sync of 85 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$WDC and $SNDK had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$SNDK moved +0.2% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$SNDK's move on Thursday, Dec 24: +0.2%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $SNDK moved +0.2%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $WDC and $MU had a Sync of 85 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$WDC and $MU had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$MU moved −1.4% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$MU's move on Thursday, Dec 24: −1.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $MU moved −1.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $WDC and $ALAB had a Sync of 84 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$WDC and $ALAB had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$ALAB moved −2.3% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$ALAB's move on Thursday, Dec 24: −2.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $ALAB moved −2.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$WDC moved −0.8% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$WDC's move on Thursday, Dec 24: −0.8%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $WDC moved −0.8%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$WDC had a market value of $135.7B at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$WDC's market value at the Dec 24 close was $135.7B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $WDC had a market value of $135.7B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$WDC moved −0.79% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$WDC's move on Thursday, Dec 24: −0.79%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $WDC moved −0.79%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.8%": "-",
+          "0.2%": "+",
+          "1.4%": "-",
+          "2.3%": "-",
+          "0.79%": "-"
+        },
+        "subjects": {
+          "SNDK": "up",
+          "MU": "down",
+          "ALAB": "down",
+          "WDC": "down"
+        }
+      },
+      "subject_numbers": {
+        "SNDK": [
+          [
+            "n",
+            85.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.2,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "MU": [
+          [
+            "n",
+            85.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            1.4,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "ALAB": [
+          [
+            "n",
+            84.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            2.3,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "WDC": [
+          [
+            "%",
+            0.79,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            135.7,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            0.8,
+            1,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 4.0,
+      "rank_why": "moves_like 0.5; large cap $135.74B +2.5; session 2026-12-24 (age 2) +1",
+      "top8": false,
+      "top8_out": "repeat: leads with $WDC like 2026-12-28-congress-trade-WDC-e3326c",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-28-moves-like-CEG-d63b2a",
+      "type": "moves_like",
+      "ticker": "CEG",
+      "tickers": [
+        "CEG",
+        "TLN",
+        "VST",
+        "NRG"
+      ],
+      "name": "Constellation Energy Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/CEG",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/CEG?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-28-moves-like-CEG-d63b2a#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "85",
+        "84",
+        "79",
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "−0.4%",
+        "0.4%",
+        "+0.4%",
+        "+0.6%",
+        "0.6%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 24, 2026, $CEG (Constellation Energy Corporation) moved most like $TLN (Sync 85, Tight), $VST (Sync 84, Tight), $NRG (Sync 79, Close). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:CEG:2026-12-24",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $CEG moved most like $TLN (Sync 85).",
+        "$CEG moved most like $TLN over the 60 sessions before Dec 24, 2026 (Sync 85).",
+        "Over the 60 sessions before Dec 24, 2026, $CEG's closest peer by Sync was $TLN (85).",
+        "Over 60 sessions, $CEG moved most like $TLN (Sync 85).",
+        "$CEG moved most like $TLN over 60 sessions (Sync 85).",
+        "Over 60 sessions, $CEG's closest peer by Sync was $TLN (85).",
+        "Over the 60 sessions before Dec 24, 2026, $VST was the second-closest peer of $CEG by Sync (84).",
+        "$VST was the second-closest peer of $CEG by Sync (84) over the 60 sessions before Dec 24, 2026.",
+        "Over the 60 sessions before Dec 24, 2026, $CEG's second-closest peer by Sync was $VST (84).",
+        "Over the 60 sessions before Dec 24, 2026, $NRG was the third-closest peer of $CEG by Sync (79).",
+        "$NRG was the third-closest peer of $CEG by Sync (79) over the 60 sessions before Dec 24, 2026.",
+        "Over the 60 sessions before Dec 24, 2026, $CEG's third-closest peer by Sync was $NRG (79).",
+        "Over the 60 sessions before Dec 24, 2026, $CEG's closest peers by Sync, in order: $TLN (85), $VST (84), $NRG (79).",
+        "$CEG's closest peers by Sync over the 60 sessions before Dec 24, 2026, in order: $TLN (85), $VST (84), $NRG (79).",
+        "Over the 60 sessions before Dec 24, 2026, $TLN (85), $VST (84) and $NRG (79) were $CEG's closest peers by Sync, in that order."
+      ],
+      "session": "2026-12-24",
+      "valid_through": "2026-12-28",
+      "window_sessions": 60,
+      "subject_day_move": "−0.4%",
+      "peers": [
+        {
+          "ticker": "TLN",
+          "name": "Talen Energy Corporation",
+          "sync": 85,
+          "band": "Tight",
+          "sync_text": "Sync 85 · Tight",
+          "day_move": "+0.4%"
+        },
+        {
+          "ticker": "VST",
+          "name": "Vistra Corp.",
+          "sync": 84,
+          "band": "Tight",
+          "sync_text": "Sync 84 · Tight",
+          "day_move": "+0.6%"
+        },
+        {
+          "ticker": "NRG",
+          "name": "NRG Energy, Inc.",
+          "sync": 79,
+          "band": "Close",
+          "sync_text": "Sync 79 · Close",
+          "day_move": "+0.6%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/CEG/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for CEG: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 99034051089.99678,
+      "market_cap_source": "market_map",
+      "cap_tier": "large",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-24",
+        "Dec 24, 2026",
+        "Dec 24",
+        "$99.0B",
+        "−0.36%",
+        "0.36%",
+        "−0.4%",
+        "0.4%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "TLN",
+            "VST",
+            "NRG"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "CEG"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$CEG moved most like $TLN, then $VST, then $NRG (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "CEG"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "CEG": "Utilities",
+        "VST": "Utilities"
+      },
+      "ticker_names": {
+        "CEG": "Constellation Energy Corporation",
+        "VST": "Vistra Corp."
+      },
+      "context": {
+        "market_cap": "$99.0B",
+        "market_cap_session": "2026-12-24",
+        "last_session_move": {
+          "pct": "−0.36%",
+          "session": "2026-12-24"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 24, 2026, $CEG and $TLN had a Sync of 85 (Tight).",
+        "$CEG and $TLN had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$TLN moved +0.4% on Thursday, Dec 24."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 24, 2026, $CEG and $TLN had a Sync of 85 (Tight).",
+        "$CEG and $TLN had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$TLN moved +0.4% on Thursday, Dec 24.",
+        "$TLN's move on Thursday, Dec 24: +0.4%.",
+        "On Thursday, Dec 24, $TLN moved +0.4%.",
+        "Over the 60 sessions before Dec 24, 2026, $CEG and $VST had a Sync of 84 (Tight).",
+        "$CEG and $VST had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+        "$VST moved +0.6% on Thursday, Dec 24.",
+        "$VST's move on Thursday, Dec 24: +0.6%.",
+        "On Thursday, Dec 24, $VST moved +0.6%.",
+        "Over the 60 sessions before Dec 24, 2026, $CEG and $NRG had a Sync of 79 (Close).",
+        "$CEG and $NRG had a Sync of 79 (Close) over the 60 sessions before Dec 24, 2026.",
+        "$NRG moved +0.6% on Thursday, Dec 24.",
+        "$NRG's move on Thursday, Dec 24: +0.6%.",
+        "On Thursday, Dec 24, $NRG moved +0.6%.",
+        "$CEG moved −0.4% on Thursday, Dec 24.",
+        "$CEG's move on Thursday, Dec 24: −0.4%.",
+        "On Thursday, Dec 24, $CEG moved −0.4%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$CEG had a market value of $99.0B at the Dec 24 close.",
+        "$CEG's market value at the Dec 24 close was $99.0B.",
+        "At the Dec 24 close, $CEG had a market value of $99.0B.",
+        "$CEG moved −0.36% on Thursday, Dec 24.",
+        "$CEG's move on Thursday, Dec 24: −0.36%.",
+        "On Thursday, Dec 24, $CEG moved −0.36%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG moved most like $TLN (Sync 85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$CEG moved most like $TLN over the 60 sessions before Dec 24, 2026 (Sync 85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG's closest peer by Sync was $TLN (85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $CEG moved most like $TLN (Sync 85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$CEG moved most like $TLN over 60 sessions (Sync 85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $CEG's closest peer by Sync was $TLN (85).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.a",
+          "fact": "moveslike-8c571c",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $VST was the second-closest peer of $CEG by Sync (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h1",
+          "fact": "moveslike-8c571c",
+          "variant": "h1",
+          "text": "$VST was the second-closest peer of $CEG by Sync (84) over the 60 sessions before Dec 24, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h2",
+          "fact": "moveslike-8c571c",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG's second-closest peer by Sync was $VST (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $NRG was the third-closest peer of $CEG by Sync (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$NRG was the third-closest peer of $CEG by Sync (79) over the 60 sessions before Dec 24, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG's third-closest peer by Sync was $NRG (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.a",
+          "fact": "moveslike-61648b",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG's closest peers by Sync, in order: $TLN (85), $VST (84), $NRG (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.h1",
+          "fact": "moveslike-61648b",
+          "variant": "h1",
+          "text": "$CEG's closest peers by Sync over the 60 sessions before Dec 24, 2026, in order: $TLN (85), $VST (84), $NRG (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.l",
+          "fact": "moveslike-61648b",
+          "variant": "l",
+          "text": "Over the 60 sessions before Dec 24, 2026, $TLN (85), $VST (84) and $NRG (79) were $CEG's closest peers by Sync, in that order.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG and $TLN had a Sync of 85 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$CEG and $TLN had a Sync of 85 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$TLN moved +0.4% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$TLN's move on Thursday, Dec 24: +0.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $TLN moved +0.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG and $VST had a Sync of 84 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$CEG and $VST had a Sync of 84 (Tight) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$VST moved +0.6% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$VST's move on Thursday, Dec 24: +0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $VST moved +0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 24, 2026, $CEG and $NRG had a Sync of 79 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$CEG and $NRG had a Sync of 79 (Close) over the 60 sessions before Dec 24, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$NRG moved +0.6% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$NRG's move on Thursday, Dec 24: +0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $NRG moved +0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$CEG moved −0.4% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$CEG's move on Thursday, Dec 24: −0.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $CEG moved −0.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$CEG had a market value of $99.0B at the Dec 24 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$CEG's market value at the Dec 24 close was $99.0B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 24 close, $CEG had a market value of $99.0B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$CEG moved −0.36% on Thursday, Dec 24.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$CEG's move on Thursday, Dec 24: −0.36%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Thursday, Dec 24, $CEG moved −0.36%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.6%": "+",
+          "0.36%": "-"
+        },
+        "subjects": {
+          "TLN": "up",
+          "VST": "up",
+          "NRG": "up",
+          "CEG": "down"
+        }
+      },
+      "subject_numbers": {
+        "TLN": [
+          [
+            "n",
+            85.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.4,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "VST": [
+          [
+            "n",
+            84.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.6,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "NRG": [
+          [
+            "n",
+            79.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.6,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "CEG": [
+          [
+            "%",
+            0.36,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            99.0,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            0.4,
+            1,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 4.0,
+      "rank_why": "moves_like 0.5; large cap $99.03B +2.5; session 2026-12-24 (age 2) +1",
+      "top8": false,
+      "top8_out": "repeat: leads with $CEG like 2026-12-28-chart-pattern-CEG-b5afd8",
+      "rotation": null
+    }
+  ]
+}
