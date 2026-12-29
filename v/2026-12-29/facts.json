@@ -1,0 +1,4488 @@
+{
+  "schema": "rtv-facts/1",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:00:01Z",
+  "as_of": "2026-12-29T10:00:01Z",
+  "rules": {
+    "banned_words": [
+      "insider trading",
+      "guaranteed",
+      "moon",
+      "buy now",
+      "will rise",
+      "price target",
+      "to the moon",
+      "breakout coming",
+      "about to",
+      "set to",
+      "should buy",
+      "should sell",
+      "load up",
+      "buy the dip",
+      "time to buy",
+      "time to sell",
+      "don't miss",
+      "dont miss",
+      "easy money",
+      "can't lose",
+      "cant lose",
+      "free money",
+      "sell now",
+      "get in now",
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency",
+      "ethereum",
+      "blockchain"
+    ],
+    "disclaimer": "Not investment advice.",
+    "max_len": {
+      "x": 270,
+      "threads": 500
+    },
+    "platforms": [
+      "x",
+      "instagram",
+      "threads"
+    ],
+    "platform_placeholder": "{platform}",
+    "numbers": "every number, date or amount in a post must be one of the item's allowed_numbers or context_numbers, as written there (- and − alike); never the same number twice in a post",
+    "picks": "never name or hint at the #1 pick; it is locked and not in this file",
+    "no_advice": "no buy / sell calls, predictions or price targets; every post carries the disclaimer",
+    "descriptive": "chart_pattern and moves_like describe what happened only (no forecasts; their items' banned_words apply too); moves_like may cashtag only the peers listed in its item",
+    "cashtags": "at most 4 distinct cashtags, all from the item's tickers + context_tickers; a single-ticker item names its own $TICKER; moves_like may add its peers, picks_ready the public picks",
+    "order": "items are sorted by audience_rank (rank / rank_why: recognisability, magnitude, freshness, novelty); the first 8 (top8 true) are a varied menu: at most 2 session-map items (P1 P2 P6 P7), at most one small cap, no lead ticker or headline number repeated between them, 4+ pillars when the day has them; items below carry top8_out (why). Pick across pillars per variety",
+    "verbatim": {
+      "rule": "VERBATIM FACTS + CLOSED HOOKS (HQ 2026-10-19; round 7 for every item that has phrasings): every sentence of a post, self-reply or comment is EITHER one of the item's phrasings (fact_phrases / claim_phrases; each listed in phrasings with its id) COPIED VERBATIM as its own sentence (only case, spacing, punctuation, $ on cashtags and dash types may differ; a closing '(number)' may be left off; no partial copies, no splicing, no word added, dropped or changed, no 'And' / 'Monday recap:' in front) OR one of the approved hook sentences in hooks, copied WHOLE (its platforms, its item types and its use: post = posts and self-replies, comment = comments on other accounts' posts). There is no free wording at all: no hook made up from words, no comparison outside the phrases, never advice. 'Not investment advice.' stays in every post. A comment without an item_id holds only comment hooks. ROTATION: a phrasing id used in one of the last min(5, k - 1) own posts of the same item type on the same platform is rejected, k = the number of phrasings of its fact (3 phrasings: cycle them); a hook id likewise over the hooks of the item type; drafts already approved count at once, before they are posted; each item's rotation shows the ids used per platform when the file was built, and each phrasing's recent_on the platforms where it is blocked (the validator reads the live post log). Pick a different phrasing of the fact (same numbers, other order) and a different hook every time. Hashtags: only the generic ones listed here (and the item type's topic hashtags); emoji: only hook_emoji. Plain letters only. Use an item of today's facts (usable through the next weekday after its facts date; picks until valid_until); an item from a facts file without fact_phrases is never usable. Links: the item's page_url or source written in full (https://...), never a domain with a path typed bare.",
+      "hooks": [
+        {
+          "id": "H01",
+          "text": "Here is the map.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H02",
+          "text": "Here is how the day looked.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "reddit_buzz",
+            "earnings_reaction"
+          ]
+        },
+        {
+          "id": "H03",
+          "text": "Here is the picture.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H04",
+          "text": "Here are the numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H05",
+          "text": "The numbers are below.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H06",
+          "text": "A quick look at the data.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H07",
+          "text": "Here is the breakdown.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H08",
+          "text": "Here is the chart.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H09",
+          "text": "The data, in plain numbers.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H10",
+          "text": "Here is what the filings show.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H11",
+          "text": "Here is what the filing shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade"
+          ]
+        },
+        {
+          "id": "H12",
+          "text": "Here is the earnings calendar.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H13",
+          "text": "Here is what the report shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_result"
+          ]
+        },
+        {
+          "id": "H14",
+          "text": "Here is what Reddit is talking about.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "reddit_buzz"
+          ]
+        },
+        {
+          "id": "H15",
+          "text": "Here is what the chart shows.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "chart_pattern",
+            "moves_like"
+          ]
+        },
+        {
+          "id": "H16",
+          "text": "Here is the context.",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H20",
+          "text": "What stood out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H21",
+          "text": "What surprised you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H22",
+          "text": "What do you see here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H23",
+          "text": "Which number stands out to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H24",
+          "text": "What would you look at here?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H25",
+          "text": "What caught your eye?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H26",
+          "text": "What here was new to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H27",
+          "text": "What is your read on this?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H28",
+          "text": "How do you read this chart?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week",
+            "chart_pattern",
+            "moves_like",
+            "reddit_buzz",
+            "insider_flow",
+            "congress_flow"
+          ]
+        },
+        {
+          "id": "H29",
+          "text": "Is this on your radar?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H30",
+          "text": "What else would you look at?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H31",
+          "text": "Which detail matters to you?",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "any",
+          "types": null
+        },
+        {
+          "id": "H40",
+          "text": "Full map in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H41",
+          "text": "Source in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H42",
+          "text": "Link in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H43",
+          "text": "Details in the reply.",
+          "platforms": [
+            "x",
+            "threads"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H44",
+          "text": "Link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H45",
+          "text": "Full map at the link in bio.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H46",
+          "text": "Swipe for the numbers.",
+          "platforms": [
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H50",
+          "text": "Full map:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "market_move",
+            "mega_mover",
+            "sector_rotation",
+            "breadth_day",
+            "basket_week"
+          ]
+        },
+        {
+          "id": "H51",
+          "text": "Source:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H52",
+          "text": "SEC filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "insider_flow"
+          ]
+        },
+        {
+          "id": "H53",
+          "text": "The filing:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "form4_buy",
+            "congress_trade",
+            "ptr_summary"
+          ]
+        },
+        {
+          "id": "H54",
+          "text": "Details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H55",
+          "text": "Earnings calendar:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": [
+            "earnings_upcoming",
+            "earnings_tomorrow_roundup",
+            "earnings_week_preview"
+          ]
+        },
+        {
+          "id": "H56",
+          "text": "The details:",
+          "platforms": [
+            "x",
+            "threads",
+            "instagram"
+          ],
+          "use": "post",
+          "types": null
+        },
+        {
+          "id": "H70",
+          "text": "Thanks for sharing, what stood out to you?",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H71",
+          "text": "Thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H72",
+          "text": "Interesting chart, thanks for sharing.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H73",
+          "text": "Helpful breakdown, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H74",
+          "text": "Useful context, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H75",
+          "text": "Clear chart, thanks for posting.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H76",
+          "text": "Good question, curious what others think.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H77",
+          "text": "Thanks, this is helpful.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H78",
+          "text": "Interesting data.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H79",
+          "text": "Interesting thread.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H80",
+          "text": "Nice breakdown.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H81",
+          "text": "Good context here.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H82",
+          "text": "Helpful thread, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H83",
+          "text": "This is a useful chart.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H84",
+          "text": "Great question.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H85",
+          "text": "Interesting angle.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        },
+        {
+          "id": "H86",
+          "text": "Clear and useful, thanks.",
+          "platforms": [
+            "x",
+            "instagram"
+          ],
+          "use": "comment",
+          "types": null
+        }
+      ],
+      "rotation_posts": 5,
+      "hook_emoji": [
+        "👀",
+        "👇",
+        "💬",
+        "📅",
+        "📊",
+        "📌",
+        "🔍",
+        "🔎",
+        "🗺",
+        "🧵"
+      ],
+      "hashtags": [
+        "finance",
+        "investing",
+        "investors",
+        "markets",
+        "stockmarket",
+        "stocks",
+        "stocktrading",
+        "trading",
+        "wallstreet"
+      ],
+      "hashtags_by_type": {
+        "form4_buy": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "insider_flow": [
+          "form4",
+          "insiderbuying",
+          "sec",
+          "secfilings",
+          "smartmoney"
+        ],
+        "congress_trade": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "ptr_summary": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "congress_flow": [
+          "congress",
+          "congresstrades",
+          "politics",
+          "smartmoney"
+        ],
+        "earnings_result": [
+          "earnings",
+          "earningsseason"
+        ],
+        "earnings_upcoming": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_tomorrow_roundup": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_week_preview": [
+          "earnings",
+          "earningscalendar",
+          "earningsseason"
+        ],
+        "earnings_reaction": [
+          "earnings",
+          "earningsseason"
+        ],
+        "reddit_buzz": [
+          "reddit",
+          "wallstreetbets"
+        ],
+        "chart_pattern": [
+          "chartpatterns",
+          "technicalanalysis"
+        ],
+        "picks_ready": [
+          "dailypicks"
+        ]
+      },
+      "example": "Here are the numbers. The 500 largest US-listed stocks lost about $1.0T on Friday. On Friday, Energy went the other way (+2.64%). What stood out to you? Not investment advice."
+    },
+    "claim_phrases": "SUPERSEDED by rules.verbatim for every item with fact_phrases (copy a claim phrase verbatim, as its own sentence). Older items: ALLOWLIST (HQ 2026-10-19): any sentence of a post that compares, ranks or orders anything - best / worst / biggest / largest / most / least / top / led / #N / first / second / next / then / followed by / only / all / every / none / record / ever / since / streak / in a row / again / double / twice / half / N times / more than / less than / any '-er than' / beat / missed / outperformed / lagged / winner / loser / last / bottom, and every other word like them - must be one of the item's claim_phrases, copied verbatim as its own sentence (only 'and' / 'also' / 'so' / 'plus' may stand around it). No claim phrase for what you want to say = say it without comparing (plain numbers from allowed_numbers). The facts_text describes the data; it is not a phrase list. A question to the reader that names no company, sector or number is exempt ('Which move surprised you most?')",
+    "plain_words": "SUPERSEDED by rules.verbatim for every item with fact_phrases (no free-form factual sentence at all). Older items: ROUND 2 (HQ 2026-10-19): every sentence that is not a claim phrase uses only plain words: the item's cashtags, company / person names and sectors, its allowed numbers and dates, its window ('on Friday', 'in the week to Oct 16', 'last week' for a week item), 'the 500 largest US-listed stocks', and a closed list of plain words (reported, filed, bought, sold, moved, rose, fell, gained, lost, dropped, declined, up, down, closed, market value, earnings, revenue, EPS, consensus, open-market, Form 4, picks, link in bio, ...). Any other word - a synonym of best / only ('alone', 'just', 'the one', 'the rest', 'other', 'exception', 'took gold', 'star'), an order or table word, a streak word ('kept', 'continued', 'extended', 'another', 'deepened'), an equality word ('same', 'matched', 'equaled'), an intensity verb ('surged', 'tanked', 'sold off', 'in the green', 'higher', 'lower'), a number word ('three'), a month ('in October'), 'every' / 'all' / 'each', an arrow / medal emoji, or > < = - makes the sentence need to be a claim phrase verbatim. Numbers and moves are tied to their subject: each number goes right after the company / sector it belongs to ('$MSFT −1.13%', never '$MSFT +2.03%' when +2.03% is $AAPL's), and rose / fell / up / down must match the move of every company / sector it is said of (never a move the item does not give, never negated, never with will / could / may).",
+    "claims": "superseded by claim_phrases (kept for the direction / date reading): comparatives and superlatives (led, biggest, largest, worst, best, most, least, only, first, top, #1, record, 'outperformed every other') only as the item's claims state them: name only that claim's companies / sectors in that sentence; each claim has a polarity (best = top gainer, worst = top loser, null = no side) and a rank (1 = its one subject is #1; group = its subjects are the top N in order) and a metric (usd_change, pct_change, market_cap, ...): say the side with the noun ('top loser', 'led the drop', 'biggest gainer'; 'top' / 'led' / '#1' alone or with an entity noun ('top sector', 'led its sector') read as best, whatever number stands beside them; with any other noun ('led the rout', 'top casualty') say best / worst instead), say the metric as the claim does (dollars vs percent vs market cap), the singular ('the biggest drop') only for the rank-1 subject, a list only from #1 in order, 'among the biggest' for other members, 'the two biggest' / 'one of the two biggest' only for the top 2; '#N by <metric>' only as the item's rank_by_usd / rank_by_cap / claims state it; 'of the 500' / 'overall' / 'of all' / 'on the day' only with a claim that has no within, 'of the 10' for the basket; a sector only as a sector claim (kind sector) says, a stock 'within' a sector only with that sector next to the word ('in Tech', 'Tech's', 'its sector'); a company named in words (Microsoft) counts as its cashtag; a sentence that names no company ('It was the biggest...', 'The biggest dollar drop of the 500.') is about the one named before it; 'too' / 'so was X' after a superlative adds X to it; a question is checked like a statement (only one about the reader, naming nothing, is exempt); 'did better than' / 'outperformed' / 'fell more than' compare percent unless dollars are named, and need a claim of that metric; never widen the window ('ever', 'in months', 'of the quarter', 'since September', a week on a one-session item) or call the session 'today' / 'yesterday' / 'this morning' / 'pre-market' / another weekday unless the item's when does; no negated comparisons; never say a stock led its sector unless sector_leaders / claims say so; never put a company in a sector its ticker_sectors entry does not show",
+    "moves": "each item's moves: numbers = the sign of every number it allows with one sign, subjects = the direction of every company / sector it describes; never put a gain word (rose, gained, up) beside a loss or a loss word beside a gain ('Energy fell 2.6%' when Energy rose)",
+    "pillars": {
+      "P0": "picks + scoreboard (max 1 a day per platform)",
+      "P1": "market day (market_move)",
+      "P2": "big-name movers (mega_mover)",
+      "P3": "smart money in names you know (congress_flow, insider_flow, form4_buy, congress_trade, ptr_summary)",
+      "P4": "Reddit buzz vs usual (reddit_buzz)",
+      "P5": "earnings (earnings_result, earnings_upcoming, earnings_tomorrow_roundup, earnings_week_preview, earnings_reaction)",
+      "P6": "sector rotation (sector_rotation)",
+      "P7": "breadth and the typical stock (breadth_day, basket_week)",
+      "PX": "automatic analysis (chart_pattern, moves_like)"
+    },
+    "variety": [
+      "no same pillar twice in a row among a platform's own posts",
+      "at most 2 posts per pillar per platform per day",
+      "the same primary ticker on one platform not within 3 trading days (earnings results exempt)",
+      "a first line sharing >= 60% of its first 8 words with one of the platform's last 10 own posts is rejected",
+      "the same item on 2+ platforms: a different first line and >= 30% different wording",
+      "market-level pillars (P1 P2 P3 flows P4 P6 P7) >= 50% of own posts per platform per week; single filings <= 25%; picks <= 1 a day; <= 1 small-cap post in 4 (defaults; Growth tunes them)",
+      "the item's angles are first-line seeds, not templates: rotate the angle per pillar"
+    ],
+    "wording": "every post of every item type: our universe is 'the 500 largest US-listed stocks' (or 'the 500 largest US-listed companies'), never 'S&P 500', 'S&P', 'SPX' or 'the index' (only a picks post may compare with the benchmark, as 'vs SPY'); 'the 10 largest US-listed companies', not 'US companies'; a 5-session window is worded as the item's when field says ('in the week to Oct 16', 'last week'); the 30-day insider totals are 'open-market buys / sells by officers and directors over 30 days in our feed'; a breadth post never contradicts the day's breadth reading (breadth_reading); market items: no 'crash', 'bloodbath', 'dump'",
+    "cards": "a market item's media is its pinned share card (card.url, a file on our Pages site, the same numbers the item states); never the live /market/card/ URL, never another day's card; no link in the main post: the UTM link goes in a self-reply"
+  },
+  "counts": {
+    "congress_trade": 1,
+    "form4_buy": 2,
+    "earnings_result": 0,
+    "earnings_upcoming": 0,
+    "picks_ready": 0,
+    "chart_pattern": 1,
+    "moves_like": 3,
+    "earnings_tomorrow_roundup": 0,
+    "ptr_summary": 0,
+    "market_move": 0,
+    "mega_mover": 1,
+    "congress_flow": 0,
+    "insider_flow": 0,
+    "reddit_buzz": 0,
+    "earnings_week_preview": 0,
+    "earnings_reaction": 0,
+    "sector_rotation": 0,
+    "breadth_day": 0,
+    "basket_week": 0
+  },
+  "reasons": {
+    "ptr_summary": "no member has 2+ Congress items on one filing date in the last 5 weekdays",
+    "earnings_result": "no earnings report published between 2026-12-28T10:00Z and 2026-12-29T10:00Z",
+    "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-30 (4 listed that day)",
+    "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-30 (4 listed that day)",
+    "picks_ready": "the published list (2026-12-28) expires 2026-12-29T19:00:00+00:00 before the 15:00 ET slot; today's list publishes at 2:00 PM ET",
+    "market_move": "|move| 0.20% < 0.75% (a quiet day: no market-day post)",
+    "sector_rotation": "day: best minus worst sector 1.3 pp < 3.0 pp; week: the session is not a Friday",
+    "breadth_day": "advancers:decliners 1.34 < 2.0 and no divergence (cap-weighted −0.20%, median −0.12%)",
+    "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
+    "reddit_buzz": "no top-10 Reddit stock is 1.5x+ its usual count (20+ mentions, usual 5+)",
+    "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
+    "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
+    "earnings_week_preview": "built on Sunday and Monday facts only",
+    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-28"
+  },
+  "left_out": {
+    "congress_trade": {
+      "rows_read": 50,
+      "out_of_window": 49,
+      "not_congress": 0,
+      "other_side": 0,
+      "late_filing_over_90d": 0,
+      "refiles_older_report": 0,
+      "bad_date": 0,
+      "not_listed": 0,
+      "no_amount": 0,
+      "no_official_source": 0
+    },
+    "ptr_summary": {
+      "members_filing_dates": 1,
+      "single_item": 1
+    },
+    "ptr_summary_incomplete": {
+      "window_start": "2026-12-23",
+      "oldest_row_read": "2026-12-22",
+      "skipped": 0,
+      "reasons": []
+    },
+    "per_filer_cap": {
+      "dropped": 0,
+      "filers": 1,
+      "dropped_congress_trade": 0,
+      "dropped_ptr_summary": 0
+    },
+    "form4_buy": {
+      "rows_read": 20,
+      "filings_passing_filters": 14,
+      "below_minimum": 11,
+      "not_open_market": 0,
+      "no_sec_index": 0
+    },
+    "earnings_result": {
+      "archive_reports": 4739,
+      "recent_ready": 0,
+      "outside_24h": 0,
+      "unreadable": 0
+    },
+    "earnings_upcoming": {
+      "listed": 4,
+      "confirmed_in_universe": 0
+    },
+    "earnings_tomorrow_roundup": {
+      "bmo": 0,
+      "amc": 0,
+      "no_set_session": 0
+    },
+    "chart_pattern": {
+      "tiles": 1
+    },
+    "moves_like": {
+      "tickers_in_items": 5,
+      "carried_over": 0,
+      "requested": 5,
+      "not_covered": 2,
+      "disabled": 0,
+      "no_peer": 0,
+      "below_floor": 0,
+      "stale": 0,
+      "unavailable": 0,
+      "unreadable": 0
+    },
+    "market": {
+      "market_session": "2026-12-28",
+      "priced_cap_share": 0.9683236060780072,
+      "flows_as_of": "2026-12-29T10:00:14.694733+00:00"
+    },
+    "gates": {
+      "weekend_replay": 0,
+      "small_cap": 1,
+      "cooldown": 0,
+      "reasons": [
+        "form4_buy GEMI: micro cap"
+      ],
+      "self_check": {
+        "items_not_built": 0,
+        "angles_dropped": 14
+      },
+      "top8": {
+        "stale": 1,
+        "no_card": 0,
+        "small_cap": 1,
+        "session_map": 0,
+        "repeat": 2,
+        "ranked_below": 0,
+        "pillars": 2
+      }
+    }
+  },
+  "errors": [
+    "post history: FileNotFoundError"
+  ],
+  "partial_sources": [],
+  "moves_like_checked": {
+    "NVDA": "item",
+    "UA": "not_covered",
+    "MU": "item",
+    "UTI": "item",
+    "GEMI": "not_covered"
+  },
+  "market_state": {
+    "session_date": "2026-12-28",
+    "congress_top5": [
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "MSFT",
+      "AAPL"
+    ],
+    "insider_sell_top5": [
+      "ANET",
+      "AVGO",
+      "MRNA",
+      "ESLT",
+      "MSI"
+    ]
+  },
+  "post_history": {
+    "read": false,
+    "own_posts": null
+  },
+  "api_requests": 17,
+  "items": [
+    {
+      "item_id": "2026-12-29-chart-pattern-MU-c1333b",
+      "type": "chart_pattern",
+      "ticker": "MU",
+      "tickers": [
+        "MU"
+      ],
+      "name": "Micron Technology, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/MU",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/MU?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-chart-pattern-MU-c1333b#pattern",
+      "allowed_numbers": [
+        "$773.92",
+        "$820.06",
+        "$720.69",
+        "$774.80",
+        "$877.00",
+        "$548.13",
+        "$653.88",
+        "$760.19",
+        "Dec 22",
+        "Nov 23",
+        "Dec 3",
+        "Dec 17",
+        "Nov 25",
+        "Dec 7",
+        "Dec 24",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "2026-11-23",
+        "Nov 23, 2026",
+        "2026-12-17",
+        "Dec 17, 2026",
+        "2026-12-22",
+        "Dec 22, 2026",
+        "2026-12-24",
+        "Dec 24, 2026",
+        "2026-11-25",
+        "Nov 25, 2026",
+        "2026-12-03",
+        "Dec 3, 2026",
+        "2026-12-07",
+        "Dec 7, 2026"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Automatic technical analysis flagged a rising wedge on $MU (Micron Technology, Inc.) (scan 2026-12-28): pattern 2026-11-23 to 2026-12-17. Confirmed Dec 22: closed $773.92, clearly below the lower line at $820.06.",
+      "dedupe_key": "pattern:MU:rising_wedge:confirmed:2026-12-22",
+      "claim_phrases": [],
+      "scan_date": "2026-12-28",
+      "pattern": {
+        "type": "rising_wedge",
+        "name": "Rising wedge",
+        "status": "confirmed",
+        "direction": "down",
+        "start": "2026-11-23",
+        "end": "2026-12-17",
+        "start_text": "Nov 23, 2026",
+        "end_text": "Dec 17, 2026",
+        "confirmed_on": "2026-12-22",
+        "as_of": "2026-12-24"
+      },
+      "levels": {
+        "key_level_name": "lower line",
+        "key_level": "$820.06",
+        "breakout_close": "$773.92"
+      },
+      "page_text": {
+        "pill": "Rising wedge · Confirmed Dec 22",
+        "chip": "Confirmed Dec 22",
+        "detail": "confirmed by the Dec 22 close of $773.92, clearly below the lower line",
+        "what": "Price climbing between two rising lines that come together.",
+        "key": [
+          "Confirmed Dec 22: closed $773.92, clearly below the lower line at $820.06.",
+          "Shows for 10 trading days after the breakout; stops sooner if a daily close falls back above $820.06, where the lower line was on Dec 22."
+        ],
+        "points": [
+          "Highs $720.69 (Nov 23) → $774.80 (Dec 3) → $877.00 (Dec 17)",
+          "Lows $548.13 (Nov 25) → $653.88 (Dec 7)",
+          "Dec 22 closed $773.92: confirmed · last close $760.19 (Dec 24)"
+        ]
+      },
+      "top_pick_check": "the #1 ticker is hidden from the public picks list; this item never mentions picks",
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/MU/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for MU: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "rank": 7.0,
+      "rank_why": "chart_pattern 1; mega cap $859.51B +4; magnitude (pattern) +0.5; scan_date 2026-12-28 (age 1) +1.5",
+      "pillar": "PX",
+      "market_cap_usd": 859512722131.9601,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$860B",
+        "$0.9T",
+        "−1.83%",
+        "1.83%",
+        "−1.8%",
+        "1.8%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "MU"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "MU": "Technology"
+      },
+      "ticker_names": {
+        "MU": "Micron Technology, Inc."
+      },
+      "context": {
+        "market_cap": "$860B",
+        "market_cap_session": "2026-12-28",
+        "last_session_move": {
+          "pct": "−1.83%",
+          "session": "2026-12-28"
+        }
+      },
+      "angles": [
+        "Automatic technical analysis flagged a rising wedge on $MU (scan Dec 28).",
+        "A rising wedge on $MU was flagged by automatic technical analysis (scan Dec 28).",
+        "The $MU rising wedge pattern ran from Nov 23 to Dec 17."
+      ],
+      "fact_phrases": [
+        "Automatic technical analysis flagged a rising wedge on $MU (scan Dec 28).",
+        "A rising wedge on $MU was flagged by automatic technical analysis (scan Dec 28).",
+        "The $MU rising wedge pattern ran from Nov 23 to Dec 17.",
+        "From Nov 23 to Dec 17, $MU formed the rising wedge pattern.",
+        "$MU closed at $773.92 on Dec 22, below the $820.06 lower line.",
+        "On Dec 22, $MU closed at $773.92, below the $820.06 lower line.",
+        "$MU had a market value of $860B at the Dec 28 close.",
+        "$MU's market value at the Dec 28 close was $860B.",
+        "At the Dec 28 close, $MU had a market value of $860B.",
+        "$MU moved −1.83% on Monday, Dec 28.",
+        "$MU's move on Monday, Dec 28: −1.83%.",
+        "On Monday, Dec 28, $MU moved −1.83%."
+      ],
+      "phrasings": [
+        {
+          "id": "chartpatte-a109fb.a",
+          "fact": "chartpatte-a109fb",
+          "variant": "a",
+          "text": "Automatic technical analysis flagged a rising wedge on $MU (scan Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-a109fb.h1",
+          "fact": "chartpatte-a109fb",
+          "variant": "h1",
+          "text": "A rising wedge on $MU was flagged by automatic technical analysis (scan Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-f67373.a",
+          "fact": "chartpatte-f67373",
+          "variant": "a",
+          "text": "The $MU rising wedge pattern ran from Nov 23 to Dec 17.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-f67373.h1",
+          "fact": "chartpatte-f67373",
+          "variant": "h1",
+          "text": "From Nov 23 to Dec 17, $MU formed the rising wedge pattern.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-bfdf3b.a",
+          "fact": "chartpatte-bfdf3b",
+          "variant": "a",
+          "text": "$MU closed at $773.92 on Dec 22, below the $820.06 lower line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-bfdf3b.h1",
+          "fact": "chartpatte-bfdf3b",
+          "variant": "h1",
+          "text": "On Dec 22, $MU closed at $773.92, below the $820.06 lower line.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.a",
+          "fact": "chartpatte-426192",
+          "variant": "a",
+          "text": "$MU had a market value of $860B at the Dec 28 close.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.h1",
+          "fact": "chartpatte-426192",
+          "variant": "h1",
+          "text": "$MU's market value at the Dec 28 close was $860B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-426192.t",
+          "fact": "chartpatte-426192",
+          "variant": "t",
+          "text": "At the Dec 28 close, $MU had a market value of $860B.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.a",
+          "fact": "chartpatte-061727",
+          "variant": "a",
+          "text": "$MU moved −1.83% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.h1",
+          "fact": "chartpatte-061727",
+          "variant": "h1",
+          "text": "$MU's move on Monday, Dec 28: −1.83%.",
+          "claim": false
+        },
+        {
+          "id": "chartpatte-061727.t",
+          "fact": "chartpatte-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $MU moved −1.83%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "1.83%": "-",
+          "1.8%": "-"
+        },
+        "subjects": {
+          "MU": "down"
+        }
+      },
+      "subject_numbers": {
+        "MU": [
+          [
+            "%",
+            1.83,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            860.0,
+            0,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-form4-buy-UA-a0fef8",
+      "type": "form4_buy",
+      "ticker": "UA",
+      "tickers": [
+        "UA"
+      ],
+      "name": "V. Prem Watsa",
+      "office": "10% owner at Under Armour, Inc.",
+      "amount_text": "$17M",
+      "traded": [
+        "2026-12-23"
+      ],
+      "filed": "2026-12-28",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1336917/000094787126001134/0000947871-26-001134-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/watsa-v-prem-et-al-938869?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-form4-buy-UA-a0fef8#trades",
+      "allowed_numbers": [
+        "$17M",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "10%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of UA totaling $17M on a Form 4 filed 2026-12-28, traded 2026-12-23.",
+      "dedupe_key": "form4:0000947871-26-001134:UA",
+      "claim_phrases": [],
+      "company": "Under Armour, Inc.",
+      "side": "buy",
+      "accession": "0000947871-26-001134",
+      "rows": 1,
+      "figure_slug": "watsa-v-prem-et-al-938869",
+      "amount_top_usd": 17000000.0,
+      "market_cap_usd": 1645159424.0,
+      "famous_person": null,
+      "row_amounts": [
+        "$17M"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/watsa-v-prem-et-al-938869/opengraph-image",
+          "kind": "image",
+          "alt": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of UA totaling $17M on a Form 4 filed 2026-12-28, traded 2026-12-23."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "form4_buy 2; small cap $1.65B +0; magnitude (top $17M) +3; filed 2026-12-28 (age 1) +1.5",
+      "pillar": "P3",
+      "cap_tier": "small",
+      "in_500": false,
+      "context_numbers": [
+        "$1.6B",
+        "$631M",
+        "+$631M",
+        "$630.8M",
+        "+$630.8M",
+        "$6.2B",
+        "+$6.2B",
+        "$6B",
+        "+$6B",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "UA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$631M",
+            "+$631M",
+            "$630.8M",
+            "+$630.8M",
+            "$6.2B",
+            "+$6.2B",
+            "$6B",
+            "+$6B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "context": {
+        "market_cap": "$1.6B",
+        "insiders_30d": {
+          "bought": "$631M",
+          "sold": "$6.2B",
+          "days": 30
+        }
+      },
+      "angles": [
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28."
+      ],
+      "fact_phrases": [
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28.",
+        "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market.",
+        "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market.",
+        "On the open market, Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA.",
+        "V. Prem Watsa bought $17M of $UA on the open market.",
+        "On the open market, V. Prem Watsa bought $17M of $UA.",
+        "V. Prem Watsa made an open-market purchase of $UA: $17M.",
+        "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M on a Form 4 filed Dec 28.",
+        "On a Form 4 filed Dec 28, V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M.",
+        "V. Prem Watsa's $UA purchase was traded Dec 23 and reported on a Form 4 filed Dec 28.",
+        "Traded Dec 23, V. Prem Watsa's $UA purchase was reported on a Form 4 filed Dec 28.",
+        "Officers and directors reported $631M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $631M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $631M of open-market buys and $6.2B of open-market sells."
+      ],
+      "phrasings": [
+        {
+          "id": "form4buy-9c4193.a",
+          "fact": "form4buy-9c4193",
+          "variant": "a",
+          "text": "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-9c4193.h1",
+          "fact": "form4buy-9c4193",
+          "variant": "h1",
+          "text": "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market (Form 4, filed Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-9c4193.h2",
+          "fact": "form4buy-9c4193",
+          "variant": "h2",
+          "text": "An open-market purchase of $UA totaling $17M by Under Armour, Inc. 10% owner V. Prem Watsa was reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.a",
+          "fact": "form4buy-50ec4c",
+          "variant": "a",
+          "text": "Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h1",
+          "fact": "form4buy-50ec4c",
+          "variant": "h1",
+          "text": "V. Prem Watsa, 10% owner at Under Armour, Inc., bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-50ec4c.h2",
+          "fact": "form4buy-50ec4c",
+          "variant": "h2",
+          "text": "On the open market, Under Armour, Inc. 10% owner V. Prem Watsa bought $17M of $UA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
+          "variant": "a",
+          "text": "V. Prem Watsa bought $17M of $UA on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
+          "variant": "h1",
+          "text": "On the open market, V. Prem Watsa bought $17M of $UA.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "V. Prem Watsa made an open-market purchase of $UA: $17M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.a",
+          "fact": "form4buy-226ef7",
+          "variant": "a",
+          "text": "V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-226ef7.h1",
+          "fact": "form4buy-226ef7",
+          "variant": "h1",
+          "text": "On a Form 4 filed Dec 28, V. Prem Watsa (10% owner at Under Armour, Inc.) reported an open-market purchase of $UA totaling $17M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "V. Prem Watsa's $UA purchase was traded Dec 23 and reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 23, V. Prem Watsa's $UA purchase was reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $631M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $631M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $631M of open-market buys and $6.2B of open-market sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$631M": "+",
+          "$630.8M": "+",
+          "$6.2B": "+",
+          "$6B": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "UA": [
+          [
+            "$",
+            1.6,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-congress-trade-NVDA-a43e2c",
+      "type": "congress_trade",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "Dwight Evans",
+      "office": "U.S. Representative (D-PA)",
+      "amount_text": "$1K–$15K",
+      "traded": [
+        "2026-12-11"
+      ],
+      "filed": "2026-12-23",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-congress-trade-NVDA-a43e2c#trades",
+      "allowed_numbers": [
+        "$1K–$15K",
+        "$1K",
+        "$15K",
+        "$1,001–$15,000",
+        "$1,001",
+        "$15,000",
+        "2026-12-23",
+        "Dec 23, 2026",
+        "Dec 23",
+        "2026-12-11",
+        "Dec 11, 2026",
+        "Dec 11"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23.",
+      "dedupe_key": "ptr:20038106:NVDA:sell",
+      "claim_phrases": [],
+      "company": "NVIDIA Corporation",
+      "side": "sell",
+      "owner": [
+        "self"
+      ],
+      "figure_slug": "dwight-evans",
+      "amount_exact_text": "$1,001–$15,000",
+      "rows": 1,
+      "amount_top_usd": 15000.0,
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/dwight-evans/opengraph-image",
+          "kind": "image",
+          "alt": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of NVDA (NVIDIA Corporation), $1K–$15K, traded 2026-12-11; filed 2026-12-23."
+        }
+      ],
+      "rank": 6.18,
+      "rank_why": "congress_trade 2; mega cap $3403.92B +4; magnitude (top $15K) +0.18; filed 2026-12-23 (age 4) +0",
+      "pillar": "P3",
+      "market_cap_usd": 3403920164840.756,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$3.40T",
+        "$3.4T",
+        "+0.01%",
+        "0.01%",
+        "0.0%",
+        "1897",
+        "1456",
+        "29",
+        "30",
+        "59",
+        "8",
+        "25",
+        "34"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation"
+      },
+      "context": {
+        "market_cap": "$3.40T",
+        "market_cap_session": "2026-12-28",
+        "last_session_move": {
+          "pct": "+0.01%",
+          "session": "2026-12-28"
+        },
+        "congress_30d": {
+          "buys": 1897,
+          "sells": 1456,
+          "members": 29,
+          "days": 30
+        },
+        "ticker_congress_30d": {
+          "trades": 59,
+          "members": 8,
+          "buys": 25,
+          "sells": 34
+        }
+      },
+      "angles": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K."
+      ],
+      "fact_phrases": [
+        "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+        "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+        "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+        "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+        "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+        "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+        "$NVDA had a market value of $3.40T at the Dec 28 close.",
+        "$NVDA's market value at the Dec 28 close was $3.40T.",
+        "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+        "$NVDA moved +0.01% on Monday, Dec 28.",
+        "$NVDA's move on Monday, Dec 28: +0.01%.",
+        "On Monday, Dec 28, $NVDA moved +0.01%.",
+        "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+        "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+        "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
+        "Members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells by 8 members.",
+        "8 members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells."
+      ],
+      "phrasings": [
+        {
+          "id": "congresstr-fca6ef.a",
+          "fact": "congresstr-fca6ef",
+          "variant": "a",
+          "text": "U.S. Representative Dwight Evans (D-PA) disclosed a sale of $NVDA, $1K–$15K (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-fca6ef.h1",
+          "fact": "congresstr-fca6ef",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by U.S. Representative Dwight Evans (D-PA) (filed Dec 23).",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.a",
+          "fact": "congresstr-0486e5",
+          "variant": "a",
+          "text": "Dwight Evans disclosed a sale of $NVDA, $1K–$15K.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-0486e5.h1",
+          "fact": "congresstr-0486e5",
+          "variant": "h1",
+          "text": "A sale of $NVDA, $1K–$15K, was disclosed by Dwight Evans.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.a",
+          "fact": "congresstr-190851",
+          "variant": "a",
+          "text": "Dwight Evans's $NVDA sale was traded Dec 11 and disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-190851.h1",
+          "fact": "congresstr-190851",
+          "variant": "h1",
+          "text": "Traded Dec 11, Dwight Evans's $NVDA sale was disclosed on Dec 23.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.a",
+          "fact": "congresstr-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.40T at the Dec 28 close.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.h1",
+          "fact": "congresstr-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 28 close was $3.40T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-426192.t",
+          "fact": "congresstr-426192",
+          "variant": "t",
+          "text": "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.a",
+          "fact": "congresstr-061727",
+          "variant": "a",
+          "text": "$NVDA moved +0.01% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.h1",
+          "fact": "congresstr-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Monday, Dec 28: +0.01%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-061727.t",
+          "fact": "congresstr-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $NVDA moved +0.01%.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.a",
+          "fact": "congresstr-f8938e",
+          "variant": "a",
+          "text": "Members of Congress disclosed 1897 buys and 1456 sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.h1",
+          "fact": "congresstr-f8938e",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1456 sells and 1897 buys.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-f8938e.t",
+          "fact": "congresstr-f8938e",
+          "variant": "t",
+          "text": "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1456 sells.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.a",
+          "fact": "congresstr-10cf3f",
+          "variant": "a",
+          "text": "Members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells by 8 members.",
+          "claim": false
+        },
+        {
+          "id": "congresstr-10cf3f.h1",
+          "fact": "congresstr-10cf3f",
+          "variant": "h1",
+          "text": "8 members of Congress disclosed 59 trades in $NVDA over 30 days in our feed: 25 buys and 34 sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "0.01%": "+"
+        },
+        "subjects": {
+          "NVDA": "up"
+        }
+      },
+      "subject_numbers": {
+        "NVDA": [
+          [
+            "%",
+            0.01,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            3.4,
+            2,
+            1000000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-moves-like-UTI-e33c87",
+      "type": "moves_like",
+      "ticker": "UTI",
+      "tickers": [
+        "UTI",
+        "LINC",
+        "PRDO",
+        "ROOT"
+      ],
+      "name": "Universal Technical Institute, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/UTI",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/UTI?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-moves-like-UTI-e33c87#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "74",
+        "68",
+        "67",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "+1.9%",
+        "1.9%",
+        "−2.0%",
+        "2.0%",
+        "+0.3%",
+        "0.3%",
+        "−0.6%",
+        "0.6%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 28, 2026, $UTI (Universal Technical Institute, Inc.) moved most like $LINC (Sync 74, Close), $PRDO (Sync 68, Close), $ROOT (Sync 67, Close). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:UTI:2026-12-28",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $UTI moved most like $LINC (Sync 74).",
+        "$UTI moved most like $LINC over the 60 sessions before Dec 28, 2026 (Sync 74).",
+        "Over the 60 sessions before Dec 28, 2026, $UTI's closest peer by Sync was $LINC (74).",
+        "Over 60 sessions, $UTI moved most like $LINC (Sync 74).",
+        "$UTI moved most like $LINC over 60 sessions (Sync 74).",
+        "Over 60 sessions, $UTI's closest peer by Sync was $LINC (74).",
+        "Over the 60 sessions before Dec 28, 2026, $PRDO was the second-closest peer of $UTI by Sync (68).",
+        "$PRDO was the second-closest peer of $UTI by Sync (68) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $UTI's second-closest peer by Sync was $PRDO (68).",
+        "Over the 60 sessions before Dec 28, 2026, $ROOT was the third-closest peer of $UTI by Sync (67).",
+        "$ROOT was the third-closest peer of $UTI by Sync (67) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $UTI's third-closest peer by Sync was $ROOT (67).",
+        "Over the 60 sessions before Dec 28, 2026, $UTI's closest peers by Sync, in order: $LINC (74), $PRDO (68), $ROOT (67).",
+        "$UTI's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $LINC (74), $PRDO (68), $ROOT (67).",
+        "Over the 60 sessions before Dec 28, 2026, $LINC (74), $PRDO (68) and $ROOT (67) were $UTI's closest peers by Sync, in that order."
+      ],
+      "session": "2026-12-28",
+      "valid_through": "2026-12-29",
+      "window_sessions": 60,
+      "subject_day_move": "+1.9%",
+      "peers": [
+        {
+          "ticker": "LINC",
+          "name": "Lincoln Educational Services Corporation",
+          "sync": 74,
+          "band": "Close",
+          "sync_text": "Sync 74 · Close",
+          "day_move": "−2.0%"
+        },
+        {
+          "ticker": "PRDO",
+          "name": "Perdoceo Education Corporation",
+          "sync": 68,
+          "band": "Close",
+          "sync_text": "Sync 68 · Close",
+          "day_move": "+0.3%"
+        },
+        {
+          "ticker": "ROOT",
+          "name": "Root, Inc.",
+          "sync": 67,
+          "band": "Close",
+          "sync_text": "Sync 67 · Close",
+          "day_move": "−0.6%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/UTI/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for UTI: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "cap_tier": "unknown",
+      "in_500": false,
+      "context_numbers": [],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "LINC",
+            "PRDO",
+            "ROOT"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "UTI"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$UTI moved most like $LINC, then $PRDO, then $ROOT (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "UTI"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "angles": [
+        "Over the 60 sessions before Dec 28, 2026, $UTI and $LINC had a Sync of 74 (Close).",
+        "$UTI and $LINC had a Sync of 74 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$LINC moved −2.0% on Monday, Dec 28."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $UTI and $LINC had a Sync of 74 (Close).",
+        "$UTI and $LINC had a Sync of 74 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$LINC moved −2.0% on Monday, Dec 28.",
+        "$LINC's move on Monday, Dec 28: −2.0%.",
+        "On Monday, Dec 28, $LINC moved −2.0%.",
+        "Over the 60 sessions before Dec 28, 2026, $UTI and $PRDO had a Sync of 68 (Close).",
+        "$UTI and $PRDO had a Sync of 68 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$PRDO moved +0.3% on Monday, Dec 28.",
+        "$PRDO's move on Monday, Dec 28: +0.3%.",
+        "On Monday, Dec 28, $PRDO moved +0.3%.",
+        "Over the 60 sessions before Dec 28, 2026, $UTI and $ROOT had a Sync of 67 (Close).",
+        "$UTI and $ROOT had a Sync of 67 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$ROOT moved −0.6% on Monday, Dec 28.",
+        "$ROOT's move on Monday, Dec 28: −0.6%.",
+        "On Monday, Dec 28, $ROOT moved −0.6%.",
+        "$UTI moved +1.9% on Monday, Dec 28.",
+        "$UTI's move on Monday, Dec 28: +1.9%.",
+        "On Monday, Dec 28, $UTI moved +1.9%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI moved most like $LINC (Sync 74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$UTI moved most like $LINC over the 60 sessions before Dec 28, 2026 (Sync 74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI's closest peer by Sync was $LINC (74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $UTI moved most like $LINC (Sync 74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$UTI moved most like $LINC over 60 sessions (Sync 74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $UTI's closest peer by Sync was $LINC (74).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.a",
+          "fact": "moveslike-8c571c",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $PRDO was the second-closest peer of $UTI by Sync (68).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h1",
+          "fact": "moveslike-8c571c",
+          "variant": "h1",
+          "text": "$PRDO was the second-closest peer of $UTI by Sync (68) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h2",
+          "fact": "moveslike-8c571c",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI's second-closest peer by Sync was $PRDO (68).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $ROOT was the third-closest peer of $UTI by Sync (67).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$ROOT was the third-closest peer of $UTI by Sync (67) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI's third-closest peer by Sync was $ROOT (67).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.a",
+          "fact": "moveslike-61648b",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI's closest peers by Sync, in order: $LINC (74), $PRDO (68), $ROOT (67).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.h1",
+          "fact": "moveslike-61648b",
+          "variant": "h1",
+          "text": "$UTI's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $LINC (74), $PRDO (68), $ROOT (67).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.l",
+          "fact": "moveslike-61648b",
+          "variant": "l",
+          "text": "Over the 60 sessions before Dec 28, 2026, $LINC (74), $PRDO (68) and $ROOT (67) were $UTI's closest peers by Sync, in that order.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI and $LINC had a Sync of 74 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$UTI and $LINC had a Sync of 74 (Close) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$LINC moved −2.0% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$LINC's move on Monday, Dec 28: −2.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $LINC moved −2.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI and $PRDO had a Sync of 68 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$UTI and $PRDO had a Sync of 68 (Close) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$PRDO moved +0.3% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$PRDO's move on Monday, Dec 28: +0.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $PRDO moved +0.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UTI and $ROOT had a Sync of 67 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$UTI and $ROOT had a Sync of 67 (Close) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$ROOT moved −0.6% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$ROOT's move on Monday, Dec 28: −0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $ROOT moved −0.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$UTI moved +1.9% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$UTI's move on Monday, Dec 28: +1.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $UTI moved +1.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "1.9%": "+",
+          "2.0%": "-",
+          "0.3%": "+",
+          "0.6%": "-"
+        },
+        "subjects": {
+          "LINC": "down",
+          "PRDO": "up",
+          "ROOT": "down"
+        }
+      },
+      "subject_numbers": {
+        "LINC": [
+          [
+            "n",
+            74.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            2.0,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "PRDO": [
+          [
+            "n",
+            68.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.3,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "ROOT": [
+          [
+            "n",
+            67.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.6,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "UTI": [
+          [
+            "%",
+            1.9,
+            1,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 2.0,
+      "rank_why": "moves_like 0.5; session 2026-12-28 (age 1) +1.5",
+      "top8": true,
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-mega-mover-ASML-d273ee",
+      "type": "mega_mover",
+      "ticker": "ASML",
+      "tickers": [
+        "ASML",
+        "AVGO",
+        "LRCX"
+      ],
+      "name": "ASML Holding N.V.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": null,
+      "page_url": "https://www.rapidtradeview.trade/?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-mega-mover-ASML-d273ee#map",
+      "allowed_numbers": [
+        "+4.28%",
+        "4.28%",
+        "+4.3%",
+        "4.3%",
+        "$22.2B",
+        "+$22.2B",
+        "$22B",
+        "+$22B",
+        "500",
+        "24",
+        "#24",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "+1.44%",
+        "1.44%",
+        "+1.4%",
+        "1.4%",
+        "$27.5B",
+        "+$27.5B",
+        "$27B",
+        "+$27B",
+        "+3.84%",
+        "3.84%",
+        "+3.8%",
+        "3.8%",
+        "$8.6B",
+        "+$8.6B",
+        "$9B",
+        "+$9B",
+        "2",
+        "#2",
+        "100",
+        "489"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "$ASML (ASML Holding N.V.) added $22.2B of market value on Monday, +4.28%: #2 by dollar gain among the 500 largest US-listed companies (#24 by market cap). Biggest dollar gains: $AVGO +$27.5B (+1.44%), $LRCX +$8.6B (+3.84%).",
+      "dedupe_key": "mega_mover:2026-12-28:ASML",
+      "claim_phrases": [
+        "$AVGO had the biggest dollar gain among the 500 largest US-listed companies on Monday (+$27.5B).",
+        "On Monday, $AVGO had the biggest dollar gain among the 500 largest US-listed companies (+$27.5B).",
+        "The biggest dollar gain among the 500 largest US-listed companies on Monday (+$27.5B): $AVGO.",
+        "$ASML had the second-biggest dollar gain among the 500 largest US-listed companies on Monday (+$22.2B).",
+        "On Monday, $ASML had the second-biggest dollar gain among the 500 largest US-listed companies (+$22.2B).",
+        "The second-biggest dollar gain among the 500 largest US-listed companies on Monday (+$22.2B): $ASML.",
+        "$LRCX had the third-biggest dollar gain among the 500 largest US-listed companies on Monday (+$8.6B).",
+        "On Monday, $LRCX had the third-biggest dollar gain among the 500 largest US-listed companies (+$8.6B).",
+        "The third-biggest dollar gain among the 500 largest US-listed companies on Monday (+$8.6B): $LRCX.",
+        "The biggest dollar gains among the 500 largest US-listed companies on Monday, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+        "On Monday, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+        "$AVGO (+$27.5B) and $ASML (+$22.2B) were the biggest dollar gains among the 500 largest US-listed companies on Monday, in that order.",
+        "The biggest dollar gains among the 500 largest US-listed companies on Monday, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+        "On Monday, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+        "$AVGO (+$27.5B), $ASML (+$22.2B) and $LRCX (+$8.6B) were the biggest dollar gains among the 500 largest US-listed companies on Monday, in that order.",
+        "$ASML was #24 by market cap among the 500 largest US-listed companies on Monday.",
+        "By market cap, $ASML was #24 among the 500 largest US-listed companies on Monday.",
+        "$ASML ranked #24 by market cap among the 500 largest US-listed companies on Monday.",
+        "$ASML is one of the 100 largest US-listed companies by market cap (#24).",
+        "By market cap, $ASML is one of the 100 largest US-listed companies (#24).",
+        "$ASML ranks #24 by market cap, one of the 100 largest US-listed companies."
+      ],
+      "pillar": "P2",
+      "context_tickers": [
+        "NVO"
+      ],
+      "context_mover": {
+        "ticker": "NVO",
+        "name": "Novo Nordisk A/S",
+        "sector": "Healthcare",
+        "pct": 2.373138096440286,
+        "usd": 4138770054.218486,
+        "cap": 174400725369.7815,
+        "pct_text": "+2.37%",
+        "usd_text": "+$4.1B"
+      },
+      "context_numbers": [
+        "+2.37%",
+        "2.37%",
+        "+2.4%",
+        "2.4%",
+        "$4.1B",
+        "+$4.1B",
+        "$4B",
+        "+$4B"
+      ],
+      "map_labelled": false,
+      "card_note": "no card: the market map card does not label $ASML with its move (its tile is too small), so it does not show this item's claim",
+      "session_date": "2026-12-28",
+      "when": "on Monday",
+      "mover": {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "sector": "Technology",
+        "pct": 4.281761792137084,
+        "usd": 22188499318.70657,
+        "cap": 518209568768.0,
+        "pct_text": "+4.28%",
+        "usd_text": "+$22.2B"
+      },
+      "rank_by_cap": 24,
+      "rank_by_usd": 2,
+      "next_movers": [
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "sector": "Technology",
+          "pct": 1.4408353833023746,
+          "usd": 27460025995.393383,
+          "cap": 1905840619519.9998,
+          "pct_text": "+1.44%",
+          "usd_text": "+$27.5B"
+        },
+        {
+          "ticker": "LRCX",
+          "name": "Lam Research Corporation",
+          "sector": "Technology",
+          "pct": 3.8425020943870347,
+          "usd": 8594296284.570337,
+          "cap": 223664062464.0,
+          "pct_text": "+3.84%",
+          "usd_text": "+$8.6B"
+        }
+      ],
+      "angles": [
+        "$ASML was #24 by market cap among the 500 largest US-listed companies on Monday.",
+        "$ASML gained $22.2B of market value on Monday (+4.28%).",
+        "$ASML's market value rose $22.2B on Monday (+4.28%)."
+      ],
+      "magnitude": 1.6056606720514066,
+      "trigger": "top-100 name (#24 by cap) |1d| 4.28% >= 4.0%",
+      "claims": [
+        {
+          "words": [
+            "biggest",
+            "most",
+            "top"
+          ],
+          "subjects": [
+            "AVGO",
+            "LRCX"
+          ],
+          "kind": "stock",
+          "polarity": "best",
+          "rank": "group",
+          "within": [],
+          "scope": null,
+          "metric": "usd_change",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": "up",
+          "needs": "dollars?|market value|market cap|\\$\\d",
+          "says": "the biggest dollar gains other than $ASML, in order: $AVGO, $LRCX"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "ASML"
+        ],
+        "numbers": [
+          "$22.2B",
+          "4.28%",
+          "4.3%"
+        ]
+      },
+      "market_cap_usd": 518209568768.0,
+      "banned_words": [
+        "crash",
+        "crashed",
+        "crashing",
+        "bloodbath",
+        "dump",
+        "dumps",
+        "dumped",
+        "dumping",
+        "s&p 500",
+        "s&p",
+        "the index",
+        "plunge",
+        "plunged",
+        "plunging"
+      ],
+      "priced": 489,
+      "total": 500,
+      "card": null,
+      "media": [],
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "ticker_sectors": {
+        "ASML": "Technology",
+        "AVGO": "Technology",
+        "LRCX": "Technology",
+        "NVO": "Healthcare"
+      },
+      "ticker_names": {
+        "ASML": "ASML Holding N.V.",
+        "AVGO": "Broadcom Inc.",
+        "LRCX": "Lam Research Corporation",
+        "NVO": "Novo Nordisk A/S"
+      },
+      "fact_phrases": [
+        "$ASML gained $22.2B of market value on Monday (+4.28%).",
+        "$ASML's market value rose $22.2B on Monday (+4.28%).",
+        "On Monday, $ASML gained $22.2B of market value (+4.28%).",
+        "$ASML moved +4.28% on Monday.",
+        "$ASML's move on Monday: +4.28%.",
+        "On Monday, $ASML moved +4.28%.",
+        "$AVGO gained $27.5B of market value on Monday (+1.44%).",
+        "$AVGO's market value rose $27.5B on Monday (+1.44%).",
+        "On Monday, $AVGO gained $27.5B of market value (+1.44%).",
+        "$AVGO moved +1.44% on Monday.",
+        "$AVGO's move on Monday: +1.44%.",
+        "On Monday, $AVGO moved +1.44%.",
+        "$LRCX gained $8.6B of market value on Monday (+3.84%).",
+        "$LRCX's market value rose $8.6B on Monday (+3.84%).",
+        "On Monday, $LRCX gained $8.6B of market value (+3.84%).",
+        "$LRCX moved +3.84% on Monday.",
+        "$LRCX's move on Monday: +3.84%.",
+        "On Monday, $LRCX moved +3.84%.",
+        "ASML Holding N.V. ($ASML) moved +4.28% on Monday.",
+        "$ASML (ASML Holding N.V.) moved +4.28% on Monday.",
+        "On Monday, ASML Holding N.V. ($ASML) moved +4.28%.",
+        "$NVO gained $4.1B of market value on Monday (+2.37%).",
+        "$NVO's market value rose $4.1B on Monday (+2.37%).",
+        "On Monday, $NVO gained $4.1B of market value (+2.37%).",
+        "$NVO moved +2.37% on Monday.",
+        "$NVO's move on Monday: +2.37%.",
+        "On Monday, $NVO moved +2.37%.",
+        "489 of the 500 largest US-listed stocks had a price on Monday, Dec 28.",
+        "On Monday, Dec 28, 489 of the 500 largest US-listed stocks had a price.",
+        "Of the 500 largest US-listed stocks, 489 had a price on Monday, Dec 28."
+      ],
+      "phrasings": [
+        {
+          "id": "megamover-05d738.a",
+          "fact": "megamover-05d738",
+          "variant": "a",
+          "text": "$AVGO had the biggest dollar gain among the 500 largest US-listed companies on Monday (+$27.5B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-05d738.t",
+          "fact": "megamover-05d738",
+          "variant": "t",
+          "text": "On Monday, $AVGO had the biggest dollar gain among the 500 largest US-listed companies (+$27.5B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-05d738.o",
+          "fact": "megamover-05d738",
+          "variant": "o",
+          "text": "The biggest dollar gain among the 500 largest US-listed companies on Monday (+$27.5B): $AVGO.",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.a",
+          "fact": "megamover-25e8a9",
+          "variant": "a",
+          "text": "$ASML had the second-biggest dollar gain among the 500 largest US-listed companies on Monday (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.t",
+          "fact": "megamover-25e8a9",
+          "variant": "t",
+          "text": "On Monday, $ASML had the second-biggest dollar gain among the 500 largest US-listed companies (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-25e8a9.o",
+          "fact": "megamover-25e8a9",
+          "variant": "o",
+          "text": "The second-biggest dollar gain among the 500 largest US-listed companies on Monday (+$22.2B): $ASML.",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.a",
+          "fact": "megamover-be9b94",
+          "variant": "a",
+          "text": "$LRCX had the third-biggest dollar gain among the 500 largest US-listed companies on Monday (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.t",
+          "fact": "megamover-be9b94",
+          "variant": "t",
+          "text": "On Monday, $LRCX had the third-biggest dollar gain among the 500 largest US-listed companies (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-be9b94.o",
+          "fact": "megamover-be9b94",
+          "variant": "o",
+          "text": "The third-biggest dollar gain among the 500 largest US-listed companies on Monday (+$8.6B): $LRCX.",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.a",
+          "fact": "megamover-54915b",
+          "variant": "a",
+          "text": "The biggest dollar gains among the 500 largest US-listed companies on Monday, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.t",
+          "fact": "megamover-54915b",
+          "variant": "t",
+          "text": "On Monday, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-54915b.l",
+          "fact": "megamover-54915b",
+          "variant": "l",
+          "text": "$AVGO (+$27.5B) and $ASML (+$22.2B) were the biggest dollar gains among the 500 largest US-listed companies on Monday, in that order.",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.a",
+          "fact": "megamover-520f2a",
+          "variant": "a",
+          "text": "The biggest dollar gains among the 500 largest US-listed companies on Monday, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.t",
+          "fact": "megamover-520f2a",
+          "variant": "t",
+          "text": "On Monday, the biggest dollar gains among the 500 largest US-listed companies, in order: $AVGO (+$27.5B), $ASML (+$22.2B), $LRCX (+$8.6B).",
+          "claim": true
+        },
+        {
+          "id": "megamover-520f2a.l",
+          "fact": "megamover-520f2a",
+          "variant": "l",
+          "text": "$AVGO (+$27.5B), $ASML (+$22.2B) and $LRCX (+$8.6B) were the biggest dollar gains among the 500 largest US-listed companies on Monday, in that order.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.a",
+          "fact": "megamover-9d26c5",
+          "variant": "a",
+          "text": "$ASML was #24 by market cap among the 500 largest US-listed companies on Monday.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.h1",
+          "fact": "megamover-9d26c5",
+          "variant": "h1",
+          "text": "By market cap, $ASML was #24 among the 500 largest US-listed companies on Monday.",
+          "claim": true
+        },
+        {
+          "id": "megamover-9d26c5.h2",
+          "fact": "megamover-9d26c5",
+          "variant": "h2",
+          "text": "$ASML ranked #24 by market cap among the 500 largest US-listed companies on Monday.",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.a",
+          "fact": "megamover-86965e",
+          "variant": "a",
+          "text": "$ASML is one of the 100 largest US-listed companies by market cap (#24).",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.h1",
+          "fact": "megamover-86965e",
+          "variant": "h1",
+          "text": "By market cap, $ASML is one of the 100 largest US-listed companies (#24).",
+          "claim": true
+        },
+        {
+          "id": "megamover-86965e.h2",
+          "fact": "megamover-86965e",
+          "variant": "h2",
+          "text": "$ASML ranks #24 by market cap, one of the 100 largest US-listed companies.",
+          "claim": true
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$ASML gained $22.2B of market value on Monday (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$ASML's market value rose $22.2B on Monday (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "On Monday, $ASML gained $22.2B of market value (+4.28%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$ASML moved +4.28% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$ASML's move on Monday: +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "On Monday, $ASML moved +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$AVGO gained $27.5B of market value on Monday (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$AVGO's market value rose $27.5B on Monday (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "On Monday, $AVGO gained $27.5B of market value (+1.44%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$AVGO moved +1.44% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$AVGO's move on Monday: +1.44%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "On Monday, $AVGO moved +1.44%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$LRCX gained $8.6B of market value on Monday (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$LRCX's market value rose $8.6B on Monday (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "On Monday, $LRCX gained $8.6B of market value (+3.84%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$LRCX moved +3.84% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$LRCX's move on Monday: +3.84%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "On Monday, $LRCX moved +3.84%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.a",
+          "fact": "megamover-92f028",
+          "variant": "a",
+          "text": "ASML Holding N.V. ($ASML) moved +4.28% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.h1",
+          "fact": "megamover-92f028",
+          "variant": "h1",
+          "text": "$ASML (ASML Holding N.V.) moved +4.28% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-92f028.t",
+          "fact": "megamover-92f028",
+          "variant": "t",
+          "text": "On Monday, ASML Holding N.V. ($ASML) moved +4.28%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.a",
+          "fact": "megamover-70ed55",
+          "variant": "a",
+          "text": "$NVO gained $4.1B of market value on Monday (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.h1",
+          "fact": "megamover-70ed55",
+          "variant": "h1",
+          "text": "$NVO's market value rose $4.1B on Monday (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-70ed55.t",
+          "fact": "megamover-70ed55",
+          "variant": "t",
+          "text": "On Monday, $NVO gained $4.1B of market value (+2.37%).",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.a",
+          "fact": "megamover-061727",
+          "variant": "a",
+          "text": "$NVO moved +2.37% on Monday.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.h1",
+          "fact": "megamover-061727",
+          "variant": "h1",
+          "text": "$NVO's move on Monday: +2.37%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-061727.t",
+          "fact": "megamover-061727",
+          "variant": "t",
+          "text": "On Monday, $NVO moved +2.37%.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.a",
+          "fact": "megamover-fc3644",
+          "variant": "a",
+          "text": "489 of the 500 largest US-listed stocks had a price on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.h1",
+          "fact": "megamover-fc3644",
+          "variant": "h1",
+          "text": "On Monday, Dec 28, 489 of the 500 largest US-listed stocks had a price.",
+          "claim": false
+        },
+        {
+          "id": "megamover-fc3644.f",
+          "fact": "megamover-fc3644",
+          "variant": "f",
+          "text": "Of the 500 largest US-listed stocks, 489 had a price on Monday, Dec 28.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "4.28%": "+",
+          "4.3%": "+",
+          "$22.2B": "+",
+          "$22B": "+",
+          "1.44%": "+",
+          "1.4%": "+",
+          "$27.5B": "+",
+          "$27B": "+",
+          "3.84%": "+",
+          "3.8%": "+",
+          "$8.6B": "+",
+          "$9B": "+",
+          "2.37%": "+",
+          "2.4%": "+",
+          "$4.1B": "+",
+          "$4B": "+"
+        },
+        "subjects": {
+          "ASML": "up",
+          "AVGO": "up",
+          "LRCX": "up"
+        }
+      },
+      "subject_numbers": {
+        "ASML": [
+          [
+            "$",
+            22.2,
+            1,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            4.28,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            22.2,
+            1,
+            1000000000.0,
+            1
+          ]
+        ],
+        "AVGO": [
+          [
+            "$",
+            27.5,
+            1,
+            1000000000.0,
+            1
+          ],
+          [
+            "%",
+            1.44,
+            2,
+            1.0,
+            1
+          ]
+        ],
+        "LRCX": [
+          [
+            "$",
+            8.6,
+            1,
+            1000000000.0,
+            1
+          ],
+          [
+            "%",
+            3.84,
+            2,
+            1.0,
+            1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 11.11,
+      "rank_why": "mega_mover 4; mega cap $518.21B +4; magnitude (market) +1.61; session_date 2026-12-28 (age 1) +1.5",
+      "top8": false,
+      "top8_out": "stale: a price move of the 2026-12-28 session posted on 2026-12-29: same session day only, after the close (owner 10-22) (#652)",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-form4-buy-UTI-3c1a1b",
+      "type": "form4_buy",
+      "ticker": "UTI",
+      "tickers": [
+        "UTI"
+      ],
+      "name": "Coliseum Capital Management, LLC",
+      "office": "Director at Universal Technical Institute, Inc.",
+      "amount_text": "$13.74M",
+      "traded": [
+        "2026-12-28"
+      ],
+      "filed": "2026-12-28",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526510972/0001193125-26-510972-index.htm",
+      "page_url": "https://www.rapidtradeview.trade/smart-money/figures/coliseum-capital-management-llc-1409751?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-form4-buy-UTI-3c1a1b#trades",
+      "allowed_numbers": [
+        "$13.74M",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of UTI totaling $13.74M on a Form 4 filed 2026-12-28, traded 2026-12-28.",
+      "dedupe_key": "form4:0001193125-26-510972:UTI",
+      "claim_phrases": [],
+      "company": "Universal Technical Institute, Inc.",
+      "side": "buy",
+      "accession": "0001193125-26-510972",
+      "rows": 1,
+      "figure_slug": "coliseum-capital-management-llc-1409751",
+      "amount_top_usd": 13737663.66,
+      "market_cap_usd": 1460118144.0,
+      "famous_person": null,
+      "row_amounts": [
+        "$13.74M"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/smart-money/figures/coliseum-capital-management-llc-1409751/opengraph-image",
+          "kind": "image",
+          "alt": "Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of UTI totaling $13.74M on a Form 4 filed 2026-12-28, traded 2026-12-28."
+        }
+      ],
+      "rank": 6.5,
+      "rank_why": "form4_buy 2; small cap $1.46B +0; magnitude (top $13.74M) +3; filed 2026-12-28 (age 1) +1.5",
+      "pillar": "P3",
+      "cap_tier": "small",
+      "in_500": false,
+      "context_numbers": [
+        "$1.5B",
+        "$631M",
+        "+$631M",
+        "$630.8M",
+        "+$630.8M",
+        "$6.2B",
+        "+$6.2B",
+        "$6B",
+        "+$6B",
+        "30"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [],
+      "headline": {
+        "tickers": [
+          "UTI"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {},
+      "ticker_names": {},
+      "scoped_numbers": [
+        {
+          "numbers": [
+            "$631M",
+            "+$631M",
+            "$630.8M",
+            "+$630.8M",
+            "$6.2B",
+            "+$6.2B",
+            "$6B",
+            "+$6B"
+          ],
+          "require": [
+            "officers?\\s+and\\s+directors?",
+            "open[-\\s]market"
+          ],
+          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
+        }
+      ],
+      "context": {
+        "market_cap": "$1.5B",
+        "insiders_30d": {
+          "bought": "$631M",
+          "sold": "$6.2B",
+          "days": 30
+        }
+      },
+      "angles": [
+        "Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+        "Coliseum Capital Management, LLC, director at Universal Technical Institute, Inc., bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UTI totaling $13.74M by Universal Technical Institute, Inc. director Coliseum Capital Management, LLC was reported on a Form 4 filed Dec 28."
+      ],
+      "fact_phrases": [
+        "Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+        "Coliseum Capital Management, LLC, director at Universal Technical Institute, Inc., bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+        "An open-market purchase of $UTI totaling $13.74M by Universal Technical Institute, Inc. director Coliseum Capital Management, LLC was reported on a Form 4 filed Dec 28.",
+        "Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market.",
+        "Coliseum Capital Management, LLC, director at Universal Technical Institute, Inc., bought $13.74M of $UTI on the open market.",
+        "On the open market, Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI.",
+        "Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market.",
+        "On the open market, Coliseum Capital Management, LLC bought $13.74M of $UTI.",
+        "Coliseum Capital Management, LLC made an open-market purchase of $UTI: $13.74M.",
+        "Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of $UTI totaling $13.74M on a Form 4 filed Dec 28.",
+        "On a Form 4 filed Dec 28, Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of $UTI totaling $13.74M.",
+        "Coliseum Capital Management, LLC's $UTI purchase was traded Dec 28 and reported on a Form 4 filed Dec 28.",
+        "Traded Dec 28, Coliseum Capital Management, LLC's $UTI purchase was reported on a Form 4 filed Dec 28.",
+        "Officers and directors reported $631M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $631M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $631M of open-market buys and $6.2B of open-market sells."
+      ],
+      "phrasings": [
+        {
+          "id": "form4buy-3a6ae8.a",
+          "fact": "form4buy-3a6ae8",
+          "variant": "a",
+          "text": "Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-3a6ae8.h1",
+          "fact": "form4buy-3a6ae8",
+          "variant": "h1",
+          "text": "Coliseum Capital Management, LLC, director at Universal Technical Institute, Inc., bought $13.74M of $UTI on the open market (Form 4, filed Dec 28).",
+          "claim": false
+        },
+        {
+          "id": "form4buy-3a6ae8.h2",
+          "fact": "form4buy-3a6ae8",
+          "variant": "h2",
+          "text": "An open-market purchase of $UTI totaling $13.74M by Universal Technical Institute, Inc. director Coliseum Capital Management, LLC was reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.a",
+          "fact": "form4buy-736a9f",
+          "variant": "a",
+          "text": "Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.h1",
+          "fact": "form4buy-736a9f",
+          "variant": "h1",
+          "text": "Coliseum Capital Management, LLC, director at Universal Technical Institute, Inc., bought $13.74M of $UTI on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-736a9f.h2",
+          "fact": "form4buy-736a9f",
+          "variant": "h2",
+          "text": "On the open market, Universal Technical Institute, Inc. director Coliseum Capital Management, LLC bought $13.74M of $UTI.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.a",
+          "fact": "form4buy-1bee24",
+          "variant": "a",
+          "text": "Coliseum Capital Management, LLC bought $13.74M of $UTI on the open market.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h1",
+          "fact": "form4buy-1bee24",
+          "variant": "h1",
+          "text": "On the open market, Coliseum Capital Management, LLC bought $13.74M of $UTI.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-1bee24.h2",
+          "fact": "form4buy-1bee24",
+          "variant": "h2",
+          "text": "Coliseum Capital Management, LLC made an open-market purchase of $UTI: $13.74M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-39fdef.a",
+          "fact": "form4buy-39fdef",
+          "variant": "a",
+          "text": "Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of $UTI totaling $13.74M on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-39fdef.h1",
+          "fact": "form4buy-39fdef",
+          "variant": "h1",
+          "text": "On a Form 4 filed Dec 28, Coliseum Capital Management, LLC (Director at Universal Technical Institute, Inc.) reported an open-market purchase of $UTI totaling $13.74M.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.a",
+          "fact": "form4buy-bfe464",
+          "variant": "a",
+          "text": "Coliseum Capital Management, LLC's $UTI purchase was traded Dec 28 and reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-bfe464.h1",
+          "fact": "form4buy-bfe464",
+          "variant": "h1",
+          "text": "Traded Dec 28, Coliseum Capital Management, LLC's $UTI purchase was reported on a Form 4 filed Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.a",
+          "fact": "form4buy-de8c5a",
+          "variant": "a",
+          "text": "Officers and directors reported $631M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.h1",
+          "fact": "form4buy-de8c5a",
+          "variant": "h1",
+          "text": "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $631M of open-market buys.",
+          "claim": false
+        },
+        {
+          "id": "form4buy-de8c5a.t",
+          "fact": "form4buy-de8c5a",
+          "variant": "t",
+          "text": "Over 30 days in our feed, officers and directors reported $631M of open-market buys and $6.2B of open-market sells.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "$631M": "+",
+          "$630.8M": "+",
+          "$6.2B": "+",
+          "$6B": "+"
+        },
+        "subjects": {}
+      },
+      "subject_numbers": {
+        "UTI": [
+          [
+            "$",
+            1.5,
+            1,
+            1000000000.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "top8": false,
+      "top8_out": "small_cap: a second small / micro cap",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-moves-like-NVDA-9ef596",
+      "type": "moves_like",
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AEF",
+        "UMC"
+      ],
+      "name": "NVIDIA Corporation",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/NVDA",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/NVDA?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-moves-like-NVDA-9ef596#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "84",
+        "79",
+        "78",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "0.0%",
+        "+1.6%",
+        "1.6%",
+        "+0.9%",
+        "0.9%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 28, 2026, $NVDA (NVIDIA Corporation) moved most like $TSM (Sync 84, Tight), $AEF (Sync 79, Close), $UMC (Sync 78, Close). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:NVDA:2026-12-28",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $NVDA moved most like $TSM (Sync 84).",
+        "$NVDA moved most like $TSM over the 60 sessions before Dec 28, 2026 (Sync 84).",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA's closest peer by Sync was $TSM (84).",
+        "Over 60 sessions, $NVDA moved most like $TSM (Sync 84).",
+        "$NVDA moved most like $TSM over 60 sessions (Sync 84).",
+        "Over 60 sessions, $NVDA's closest peer by Sync was $TSM (84).",
+        "Over the 60 sessions before Dec 28, 2026, $AEF was the second-closest peer of $NVDA by Sync (79).",
+        "$AEF was the second-closest peer of $NVDA by Sync (79) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA's second-closest peer by Sync was $AEF (79).",
+        "Over the 60 sessions before Dec 28, 2026, $UMC was the third-closest peer of $NVDA by Sync (78).",
+        "$UMC was the third-closest peer of $NVDA by Sync (78) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA's third-closest peer by Sync was $UMC (78).",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA's closest peers by Sync, in order: $TSM (84), $AEF (79), $UMC (78).",
+        "$NVDA's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $TSM (84), $AEF (79), $UMC (78).",
+        "Over the 60 sessions before Dec 28, 2026, $TSM (84), $AEF (79) and $UMC (78) were $NVDA's closest peers by Sync, in that order."
+      ],
+      "session": "2026-12-28",
+      "valid_through": "2026-12-29",
+      "window_sessions": 60,
+      "subject_day_move": "0.0%",
+      "peers": [
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Manufacturing Company Limited",
+          "sync": 84,
+          "band": "Tight",
+          "sync_text": "Sync 84 · Tight",
+          "day_move": "0.0%"
+        },
+        {
+          "ticker": "AEF",
+          "name": "abrdn Emerging Markets ex-China Fund, Inc.",
+          "sync": 79,
+          "band": "Close",
+          "sync_text": "Sync 79 · Close",
+          "day_move": "+1.6%"
+        },
+        {
+          "ticker": "UMC",
+          "name": "United Microelectronics Corporation",
+          "sync": 78,
+          "band": "Close",
+          "sync_text": "Sync 78 · Close",
+          "day_move": "+0.9%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/NVDA/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for NVDA: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 3403920164840.756,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$3.40T",
+        "$3.4T",
+        "+0.01%",
+        "0.01%",
+        "0.0%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "TSM",
+            "AEF",
+            "UMC"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "NVDA"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$NVDA moved most like $TSM, then $AEF, then $UMC (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "NVDA"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "NVDA": "Technology",
+        "TSM": "Technology",
+        "UMC": "Technology"
+      },
+      "ticker_names": {
+        "NVDA": "NVIDIA Corporation",
+        "TSM": "Taiwan Semiconductor Manufacturing Company Limited",
+        "UMC": "United Microelectronics Corporation"
+      },
+      "context": {
+        "market_cap": "$3.40T",
+        "market_cap_session": "2026-12-28",
+        "last_session_move": {
+          "pct": "+0.01%",
+          "session": "2026-12-28"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 28, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+        "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$TSM moved 0.0% on Monday, Dec 28."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+        "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$TSM moved 0.0% on Monday, Dec 28.",
+        "On Monday, Dec 28, $TSM moved 0.0%.",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA and $AEF had a Sync of 79 (Close).",
+        "$NVDA and $AEF had a Sync of 79 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$AEF moved +1.6% on Monday, Dec 28.",
+        "$AEF's move on Monday, Dec 28: +1.6%.",
+        "On Monday, Dec 28, $AEF moved +1.6%.",
+        "Over the 60 sessions before Dec 28, 2026, $NVDA and $UMC had a Sync of 78 (Close).",
+        "$NVDA and $UMC had a Sync of 78 (Close) over the 60 sessions before Dec 28, 2026.",
+        "$UMC moved +0.9% on Monday, Dec 28.",
+        "$UMC's move on Monday, Dec 28: +0.9%.",
+        "On Monday, Dec 28, $UMC moved +0.9%.",
+        "$NVDA moved 0.0% on Monday, Dec 28.",
+        "On Monday, Dec 28, $NVDA moved 0.0%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$NVDA had a market value of $3.40T at the Dec 28 close.",
+        "$NVDA's market value at the Dec 28 close was $3.40T.",
+        "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+        "$NVDA moved +0.01% on Monday, Dec 28.",
+        "$NVDA's move on Monday, Dec 28: +0.01%.",
+        "On Monday, Dec 28, $NVDA moved +0.01%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA moved most like $TSM (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$NVDA moved most like $TSM over the 60 sessions before Dec 28, 2026 (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA's closest peer by Sync was $TSM (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $NVDA moved most like $TSM (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$NVDA moved most like $TSM over 60 sessions (Sync 84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $NVDA's closest peer by Sync was $TSM (84).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.a",
+          "fact": "moveslike-8c571c",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $AEF was the second-closest peer of $NVDA by Sync (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h1",
+          "fact": "moveslike-8c571c",
+          "variant": "h1",
+          "text": "$AEF was the second-closest peer of $NVDA by Sync (79) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h2",
+          "fact": "moveslike-8c571c",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA's second-closest peer by Sync was $AEF (79).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $UMC was the third-closest peer of $NVDA by Sync (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$UMC was the third-closest peer of $NVDA by Sync (78) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA's third-closest peer by Sync was $UMC (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.a",
+          "fact": "moveslike-61648b",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA's closest peers by Sync, in order: $TSM (84), $AEF (79), $UMC (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.h1",
+          "fact": "moveslike-61648b",
+          "variant": "h1",
+          "text": "$NVDA's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $TSM (84), $AEF (79), $UMC (78).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.l",
+          "fact": "moveslike-61648b",
+          "variant": "l",
+          "text": "Over the 60 sessions before Dec 28, 2026, $TSM (84), $AEF (79) and $UMC (78) were $NVDA's closest peers by Sync, in that order.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA and $TSM had a Sync of 84 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $TSM had a Sync of 84 (Tight) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$TSM moved 0.0% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $TSM moved 0.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA and $AEF had a Sync of 79 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $AEF had a Sync of 79 (Close) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$AEF moved +1.6% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$AEF's move on Monday, Dec 28: +1.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $AEF moved +1.6%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $NVDA and $UMC had a Sync of 78 (Close).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$NVDA and $UMC had a Sync of 78 (Close) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$UMC moved +0.9% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$UMC's move on Monday, Dec 28: +0.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $UMC moved +0.9%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$NVDA moved 0.0% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $NVDA moved 0.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$NVDA had a market value of $3.40T at the Dec 28 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$NVDA's market value at the Dec 28 close was $3.40T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 28 close, $NVDA had a market value of $3.40T.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$NVDA moved +0.01% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$NVDA's move on Monday, Dec 28: +0.01%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $NVDA moved +0.01%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "1.6%": "+",
+          "0.9%": "+",
+          "0.01%": "+"
+        },
+        "subjects": {
+          "AEF": "up",
+          "UMC": "up",
+          "NVDA": "up"
+        }
+      },
+      "subject_numbers": {
+        "TSM": [
+          [
+            "n",
+            84.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.0,
+            1,
+            1.0,
+            0
+          ]
+        ],
+        "AEF": [
+          [
+            "n",
+            79.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            1.6,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "UMC": [
+          [
+            "n",
+            78.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.9,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "NVDA": [
+          [
+            "%",
+            0.01,
+            2,
+            1.0,
+            1
+          ],
+          [
+            "$",
+            3.4,
+            2,
+            1000000000000.0,
+            0
+          ],
+          [
+            "%",
+            0.0,
+            1,
+            1.0,
+            0
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 6.0,
+      "rank_why": "moves_like 0.5; mega cap $3403.92B +4; session 2026-12-28 (age 1) +1.5",
+      "top8": false,
+      "top8_out": "repeat: leads with $NVDA like 2026-12-29-congress-trade-NVDA-a43e2c",
+      "rotation": null
+    },
+    {
+      "item_id": "2026-12-29-moves-like-MU-596b82",
+      "type": "moves_like",
+      "ticker": "MU",
+      "tickers": [
+        "MU",
+        "SKHY",
+        "SNDK",
+        "KXIAY"
+      ],
+      "name": "Micron Technology, Inc.",
+      "office": null,
+      "amount_text": null,
+      "traded": [],
+      "filed": null,
+      "source_url": "https://www.rapidtradeview.trade/dashboard/MU",
+      "page_url": "https://www.rapidtradeview.trade/dashboard/MU?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2026-12-29-moves-like-MU-596b82#moves-like",
+      "allowed_numbers": [
+        "60",
+        "0",
+        "100",
+        "91",
+        "90",
+        "89",
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "−1.8%",
+        "1.8%",
+        "−2.4%",
+        "2.4%",
+        "+0.3%",
+        "0.3%",
+        "−2.0%",
+        "2.0%"
+      ],
+      "must_include": [
+        "Not investment advice."
+      ],
+      "facts_text": "Moves Like: over the 60 sessions before Dec 28, 2026, $MU (Micron Technology, Inc.) moved most like $SKHY (Sync 91, Tight), $SNDK (Sync 90, Tight), $KXIAY (Sync 89, Tight). Sync is 0 to 100; past moves, not a prediction.",
+      "dedupe_key": "moves:MU:2026-12-28",
+      "claim_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $MU moved most like $SKHY (Sync 91).",
+        "$MU moved most like $SKHY over the 60 sessions before Dec 28, 2026 (Sync 91).",
+        "Over the 60 sessions before Dec 28, 2026, $MU's closest peer by Sync was $SKHY (91).",
+        "Over 60 sessions, $MU moved most like $SKHY (Sync 91).",
+        "$MU moved most like $SKHY over 60 sessions (Sync 91).",
+        "Over 60 sessions, $MU's closest peer by Sync was $SKHY (91).",
+        "Over the 60 sessions before Dec 28, 2026, $SNDK was the second-closest peer of $MU by Sync (90).",
+        "$SNDK was the second-closest peer of $MU by Sync (90) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $MU's second-closest peer by Sync was $SNDK (90).",
+        "Over the 60 sessions before Dec 28, 2026, $KXIAY was the third-closest peer of $MU by Sync (89).",
+        "$KXIAY was the third-closest peer of $MU by Sync (89) over the 60 sessions before Dec 28, 2026.",
+        "Over the 60 sessions before Dec 28, 2026, $MU's third-closest peer by Sync was $KXIAY (89).",
+        "Over the 60 sessions before Dec 28, 2026, $MU's closest peers by Sync, in order: $SKHY (91), $SNDK (90), $KXIAY (89).",
+        "$MU's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $SKHY (91), $SNDK (90), $KXIAY (89).",
+        "Over the 60 sessions before Dec 28, 2026, $SKHY (91), $SNDK (90) and $KXIAY (89) were $MU's closest peers by Sync, in that order."
+      ],
+      "session": "2026-12-28",
+      "valid_through": "2026-12-29",
+      "window_sessions": 60,
+      "subject_day_move": "−1.8%",
+      "peers": [
+        {
+          "ticker": "SKHY",
+          "name": "SK hynix Inc.",
+          "sync": 91,
+          "band": "Tight",
+          "sync_text": "Sync 91 · Tight",
+          "day_move": "−2.4%"
+        },
+        {
+          "ticker": "SNDK",
+          "name": "Sandisk Corporation",
+          "sync": 90,
+          "band": "Tight",
+          "sync_text": "Sync 90 · Tight",
+          "day_move": "+0.3%"
+        },
+        {
+          "ticker": "KXIAY",
+          "name": "Kioxia Holdings Corporation",
+          "sync": 89,
+          "band": "Tight",
+          "sync_text": "Sync 89 · Tight",
+          "day_move": "−2.0%"
+        }
+      ],
+      "peer_next_sync": null,
+      "banned_words": [
+        "will",
+        "going to"
+      ],
+      "media": [
+        {
+          "url": "https://www.rapidtradeview.trade/dashboard/MU/opengraph-image",
+          "kind": "image",
+          "alt": "RapidTradeView research card for MU: recent price, trend, analyst and filing summary."
+        }
+      ],
+      "pillar": "PX",
+      "market_cap_usd": 859512722131.9601,
+      "market_cap_source": "market_map",
+      "cap_tier": "mega",
+      "in_500": true,
+      "context_numbers": [
+        "2026-12-28",
+        "Dec 28, 2026",
+        "Dec 28",
+        "$860B",
+        "$0.9T",
+        "−1.83%",
+        "1.83%",
+        "−1.8%",
+        "1.8%"
+      ],
+      "context_tickers": [],
+      "trigger": null,
+      "card": null,
+      "claims": [
+        {
+          "words": [
+            "most",
+            "top",
+            "best",
+            "led"
+          ],
+          "subjects": [
+            "SKHY",
+            "SNDK",
+            "KXIAY"
+          ],
+          "kind": "stock",
+          "polarity": null,
+          "rank": "group",
+          "within": [
+            "MU"
+          ],
+          "scope": "\\blike\\b|sync",
+          "metric": "sync",
+          "universe": null,
+          "date": null,
+          "bare": false,
+          "direction": null,
+          "needs": "\\blike\\b|sync|mov",
+          "says": "$MU moved most like $SKHY, then $SNDK, then $KXIAY (by Sync)"
+        }
+      ],
+      "headline": {
+        "tickers": [
+          "MU"
+        ],
+        "numbers": []
+      },
+      "ticker_sectors": {
+        "MU": "Technology",
+        "SKHY": "Technology",
+        "SNDK": "Technology"
+      },
+      "ticker_names": {
+        "MU": "Micron Technology, Inc.",
+        "SKHY": "SK hynix Inc.",
+        "SNDK": "Sandisk Corporation"
+      },
+      "context": {
+        "market_cap": "$860B",
+        "market_cap_session": "2026-12-28",
+        "last_session_move": {
+          "pct": "−1.83%",
+          "session": "2026-12-28"
+        }
+      },
+      "angles": [
+        "Over the 60 sessions before Dec 28, 2026, $MU and $SKHY had a Sync of 91 (Tight).",
+        "$MU and $SKHY had a Sync of 91 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$SKHY moved −2.4% on Monday, Dec 28."
+      ],
+      "fact_phrases": [
+        "Over the 60 sessions before Dec 28, 2026, $MU and $SKHY had a Sync of 91 (Tight).",
+        "$MU and $SKHY had a Sync of 91 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$SKHY moved −2.4% on Monday, Dec 28.",
+        "$SKHY's move on Monday, Dec 28: −2.4%.",
+        "On Monday, Dec 28, $SKHY moved −2.4%.",
+        "Over the 60 sessions before Dec 28, 2026, $MU and $SNDK had a Sync of 90 (Tight).",
+        "$MU and $SNDK had a Sync of 90 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$SNDK moved +0.3% on Monday, Dec 28.",
+        "$SNDK's move on Monday, Dec 28: +0.3%.",
+        "On Monday, Dec 28, $SNDK moved +0.3%.",
+        "Over the 60 sessions before Dec 28, 2026, $MU and $KXIAY had a Sync of 89 (Tight).",
+        "$MU and $KXIAY had a Sync of 89 (Tight) over the 60 sessions before Dec 28, 2026.",
+        "$KXIAY moved −2.0% on Monday, Dec 28.",
+        "$KXIAY's move on Monday, Dec 28: −2.0%.",
+        "On Monday, Dec 28, $KXIAY moved −2.0%.",
+        "$MU moved −1.8% on Monday, Dec 28.",
+        "$MU's move on Monday, Dec 28: −1.8%.",
+        "On Monday, Dec 28, $MU moved −1.8%.",
+        "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+        "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+        "$MU had a market value of $860B at the Dec 28 close.",
+        "$MU's market value at the Dec 28 close was $860B.",
+        "At the Dec 28 close, $MU had a market value of $860B.",
+        "$MU moved −1.83% on Monday, Dec 28.",
+        "$MU's move on Monday, Dec 28: −1.83%.",
+        "On Monday, Dec 28, $MU moved −1.83%."
+      ],
+      "phrasings": [
+        {
+          "id": "moveslike-56f6aa.a",
+          "fact": "moveslike-56f6aa",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU moved most like $SKHY (Sync 91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h1",
+          "fact": "moveslike-56f6aa",
+          "variant": "h1",
+          "text": "$MU moved most like $SKHY over the 60 sessions before Dec 28, 2026 (Sync 91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-56f6aa.h2",
+          "fact": "moveslike-56f6aa",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU's closest peer by Sync was $SKHY (91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.a",
+          "fact": "moveslike-f43af9",
+          "variant": "a",
+          "text": "Over 60 sessions, $MU moved most like $SKHY (Sync 91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h1",
+          "fact": "moveslike-f43af9",
+          "variant": "h1",
+          "text": "$MU moved most like $SKHY over 60 sessions (Sync 91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-f43af9.h2",
+          "fact": "moveslike-f43af9",
+          "variant": "h2",
+          "text": "Over 60 sessions, $MU's closest peer by Sync was $SKHY (91).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.a",
+          "fact": "moveslike-8c571c",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $SNDK was the second-closest peer of $MU by Sync (90).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h1",
+          "fact": "moveslike-8c571c",
+          "variant": "h1",
+          "text": "$SNDK was the second-closest peer of $MU by Sync (90) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-8c571c.h2",
+          "fact": "moveslike-8c571c",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU's second-closest peer by Sync was $SNDK (90).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.a",
+          "fact": "moveslike-b7c653",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $KXIAY was the third-closest peer of $MU by Sync (89).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h1",
+          "fact": "moveslike-b7c653",
+          "variant": "h1",
+          "text": "$KXIAY was the third-closest peer of $MU by Sync (89) over the 60 sessions before Dec 28, 2026.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-b7c653.h2",
+          "fact": "moveslike-b7c653",
+          "variant": "h2",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU's third-closest peer by Sync was $KXIAY (89).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.a",
+          "fact": "moveslike-61648b",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU's closest peers by Sync, in order: $SKHY (91), $SNDK (90), $KXIAY (89).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.h1",
+          "fact": "moveslike-61648b",
+          "variant": "h1",
+          "text": "$MU's closest peers by Sync over the 60 sessions before Dec 28, 2026, in order: $SKHY (91), $SNDK (90), $KXIAY (89).",
+          "claim": true
+        },
+        {
+          "id": "moveslike-61648b.l",
+          "fact": "moveslike-61648b",
+          "variant": "l",
+          "text": "Over the 60 sessions before Dec 28, 2026, $SKHY (91), $SNDK (90) and $KXIAY (89) were $MU's closest peers by Sync, in that order.",
+          "claim": true
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU and $SKHY had a Sync of 91 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$MU and $SKHY had a Sync of 91 (Tight) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$SKHY moved −2.4% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$SKHY's move on Monday, Dec 28: −2.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $SKHY moved −2.4%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU and $SNDK had a Sync of 90 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$MU and $SNDK had a Sync of 90 (Tight) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$SNDK moved +0.3% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$SNDK's move on Monday, Dec 28: +0.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $SNDK moved +0.3%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.a",
+          "fact": "moveslike-713078",
+          "variant": "a",
+          "text": "Over the 60 sessions before Dec 28, 2026, $MU and $KXIAY had a Sync of 89 (Tight).",
+          "claim": false
+        },
+        {
+          "id": "moveslike-713078.h1",
+          "fact": "moveslike-713078",
+          "variant": "h1",
+          "text": "$MU and $KXIAY had a Sync of 89 (Tight) over the 60 sessions before Dec 28, 2026.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$KXIAY moved −2.0% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$KXIAY's move on Monday, Dec 28: −2.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $KXIAY moved −2.0%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$MU moved −1.8% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$MU's move on Monday, Dec 28: −1.8%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $MU moved −1.8%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.a",
+          "fact": "moveslike-9da886",
+          "variant": "a",
+          "text": "Sync runs from 0 to 100 and measures past moves, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-9da886.h1",
+          "fact": "moveslike-9da886",
+          "variant": "h1",
+          "text": "Sync measures past moves on a 0 to 100 scale, not a prediction.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.a",
+          "fact": "moveslike-426192",
+          "variant": "a",
+          "text": "$MU had a market value of $860B at the Dec 28 close.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.h1",
+          "fact": "moveslike-426192",
+          "variant": "h1",
+          "text": "$MU's market value at the Dec 28 close was $860B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-426192.t",
+          "fact": "moveslike-426192",
+          "variant": "t",
+          "text": "At the Dec 28 close, $MU had a market value of $860B.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.a",
+          "fact": "moveslike-061727",
+          "variant": "a",
+          "text": "$MU moved −1.83% on Monday, Dec 28.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.h1",
+          "fact": "moveslike-061727",
+          "variant": "h1",
+          "text": "$MU's move on Monday, Dec 28: −1.83%.",
+          "claim": false
+        },
+        {
+          "id": "moveslike-061727.t",
+          "fact": "moveslike-061727",
+          "variant": "t",
+          "text": "On Monday, Dec 28, $MU moved −1.83%.",
+          "claim": false
+        }
+      ],
+      "moves": {
+        "numbers": {
+          "1.8%": "-",
+          "2.4%": "-",
+          "0.3%": "+",
+          "2.0%": "-",
+          "1.83%": "-"
+        },
+        "subjects": {
+          "SKHY": "down",
+          "SNDK": "up",
+          "KXIAY": "down",
+          "MU": "down"
+        }
+      },
+      "subject_numbers": {
+        "SKHY": [
+          [
+            "n",
+            91.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            2.4,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "SNDK": [
+          [
+            "n",
+            90.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            0.3,
+            1,
+            1.0,
+            1
+          ]
+        ],
+        "KXIAY": [
+          [
+            "n",
+            89.0,
+            0,
+            1.0,
+            0
+          ],
+          [
+            "%",
+            2.0,
+            1,
+            1.0,
+            -1
+          ]
+        ],
+        "MU": [
+          [
+            "%",
+            1.83,
+            2,
+            1.0,
+            -1
+          ],
+          [
+            "$",
+            860.0,
+            0,
+            1000000000.0,
+            0
+          ],
+          [
+            "%",
+            1.8,
+            1,
+            1.0,
+            -1
+          ]
+        ]
+      },
+      "cooldown": null,
+      "rank": 6.0,
+      "rank_why": "moves_like 0.5; mega cap $859.51B +4; session 2026-12-28 (age 1) +1.5",
+      "top8": false,
+      "top8_out": "repeat: leads with $MU like 2026-12-29-chart-pattern-MU-c1333b",
+      "rotation": null
+    }
+  ]
+}
