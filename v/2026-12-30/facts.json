@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T21:15:03Z",
-  "as_of": "2026-12-30T21:15:03Z",
+  "generated_at": "2026-12-30T22:15:03Z",
+  "as_of": "2026-12-30T22:15:03Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -898,15 +898,15 @@
     "ptr_summary": "no member has 2+ Congress items on one filing date in the last 5 weekdays",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2026-12-31 (3 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2026-12-31 (3 listed that day)",
-    "market_move": "priced cap share 0.935 < 0.95 (too many names without a close)",
-    "mega_mover": "priced cap share 0.9353789447136841 < 0.95",
-    "sector_rotation": "day: best minus worst sector 2.3 pp < 3.0 pp; week: the session is not a Friday",
+    "market_move": "priced cap share 0.863 < 0.95 (too many names without a close)",
+    "mega_mover": "priced cap share 0.8627726779404481 < 0.95",
+    "sector_rotation": "day: best minus worst sector 1.1 pp < 3.0 pp; week: the session is not a Friday",
     "breadth_day": "the 500's median or move is missing, or cap coverage < 0.95",
     "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
     "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
     "earnings_week_preview": "built on Sunday and Monday facts only",
-    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-29"
+    "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-30"
   },
   "left_out": {
     "congress_trade": {
@@ -939,8 +939,8 @@
     },
     "form4_buy": {
       "rows_read": 20,
-      "filings_passing_filters": 17,
-      "below_minimum": 14,
+      "filings_passing_filters": 18,
+      "below_minimum": 17,
       "not_open_market": 0,
       "no_sec_index": 0
     },
@@ -963,7 +963,7 @@
       "tiles": 1
     },
     "moves_like": {
-      "tickers_in_items": 3,
+      "tickers_in_items": 1,
       "carried_over": 5,
       "requested": 0,
       "not_covered": 0,
@@ -975,21 +975,18 @@
       "unreadable": 0
     },
     "market": {
-      "market_session": "2026-12-29",
-      "priced_cap_share": 0.9353789447136841,
-      "flows_as_of": "2026-12-30T21:15:12.372342+00:00"
+      "market_session": "2026-12-30",
+      "priced_cap_share": 0.8627726779404481,
+      "flows_as_of": "2026-12-30T22:15:21.791367+00:00"
     },
     "gates": {
       "weekend_replay": 0,
-      "small_cap": 2,
+      "small_cap": 0,
       "cooldown": 0,
-      "reasons": [
-        "form4_buy BBTX: small cap under $2B and a buy under $10M",
-        "form4_buy PAVM: micro cap"
-      ],
+      "reasons": [],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 14
+        "angles_dropped": 8
       },
       "top8": {
         "stale": 0,
@@ -1014,7 +1011,7 @@
     "UTI": "item"
   },
   "market_state": {
-    "session_date": "2026-12-29",
+    "session_date": "2026-12-30",
     "congress_top5": [
       "NVDA",
       "AMZN",
@@ -1034,7 +1031,7 @@
     "read": false,
     "own_posts": null
   },
-  "api_requests": 17,
+  "api_requests": 15,
   "items": [
     {
       "item_id": "2026-12-30-reddit-buzz-GOOGL-5bc9bf",
@@ -1066,25 +1063,22 @@
         "2.1x",
         "2.1",
         "10",
-        "8",
-        "2",
-        "2026-12-29",
-        "Dec 29, 2026",
-        "Dec 29",
-        "20+",
-        "5+",
+        "7",
+        "3",
         "2026-12-30",
         "Dec 30, 2026",
         "Dec 30",
-        "−1.59%",
-        "1.59%",
-        "−1.6%",
-        "1.6%"
+        "20+",
+        "5+",
+        "−1.23%",
+        "1.23%",
+        "−1.2%",
+        "1.2%"
       ],
       "must_include": [
         "Not investment advice."
       ],
-      "facts_text": "Reddit mentions of $GOOGL (Alphabet Inc.): 69 vs a usual day average of 30 (2.3× usual; capture Dec 30). The stock moved −1.59% on Tuesday, Dec 29. Also running hot: $GOOG 2.2×, $PLTR 2.1×. 8 of the 10 most-mentioned stocks with a close for Dec 29 fell that day.",
+      "facts_text": "Reddit mentions of $GOOGL (Alphabet Inc.): 69 vs a usual day average of 30 (2.3× usual; capture Dec 30). The stock moved −1.23% on Wednesday, Dec 30. Also running hot: $GOOG 2.2×, $PLTR 2.1×. 7 of the 10 most-mentioned stocks with a close for Dec 30 fell that day.",
       "dedupe_key": "reddit_buzz:2026-12-30:GOOGL",
       "claim_phrases": [
         "Reddit mentions of $GOOGL hit 2.3× its usual count: 69 vs 30.",
@@ -1093,13 +1087,13 @@
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $GOOGL had the highest mentions-vs-usual ratio (2.3× its usual count).",
         "$GOOGL had the highest mentions-vs-usual ratio (2.3× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $GOOGL (2.3× its usual count).",
-        "8 of the 10 most-mentioned stocks with a close for Dec 29 fell that day.",
-        "On Dec 29, 8 of the 10 most-mentioned stocks with a close that day fell.",
-        "Of the 10 most-mentioned stocks with a close for Dec 29, 8 fell that day."
+        "7 of the 10 most-mentioned stocks with a close for Dec 30 fell that day.",
+        "On Dec 30, 7 of the 10 most-mentioned stocks with a close that day fell.",
+        "Of the 10 most-mentioned stocks with a close for Dec 30, 7 fell that day."
       ],
       "pillar": "P4",
       "capture_date": "2026-12-30",
-      "price_session": "2026-12-29",
+      "price_session": "2026-12-30",
       "usual": {
         "day_type": "weekday",
         "captures": 7,
@@ -1122,7 +1116,7 @@
         "mentions": 69,
         "usual": 30.14,
         "ratio": 2.289,
-        "move": -1.59
+        "move": -1.23
       },
       "others": [
         {
@@ -1135,14 +1129,14 @@
         }
       ],
       "top_rows": 10,
-      "fell": 8,
+      "fell": 7,
       "with_close": 10,
       "angles": [
         "Reddit mentions of $GOOGL hit 2.3× its usual count: 69 vs 30.",
         "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $GOOGL had the highest mentions-vs-usual ratio (2.3× its usual count).",
-        "$GOOGL moved −1.59% on Tuesday, Dec 29."
+        "$GOOGL moved −1.23% on Wednesday, Dec 30."
       ],
-      "market_cap_usd": 3567226928893.0195,
+      "market_cap_usd": 3510551590658.263,
       "magnitude": 1.1949169449550696,
       "claims": [
         {
@@ -1224,19 +1218,18 @@
       "banned_words": [],
       "card": {
         "panel": "buzz",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-30/cards/market-buzz-2026-12-29-ae6bc5b1-b3a869d3-live.png",
+        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-30/cards/market-buzz-2026-12-30-af577c54-b3a869d3.png",
         "live_url": "https://www.rapidtradeview.trade/market/card/buzz",
-        "date": "2026-12-29",
-        "fingerprint": "ae6bc5b1",
-        "file": "market-buzz-2026-12-29-ae6bc5b1.png",
-        "sha256": "a53f51561009b1e54fc8909126c20e45150450c323fe9fda4c4c835b8936eacf",
-        "live": true
+        "date": "2026-12-30",
+        "fingerprint": "af577c54",
+        "file": "market-buzz-2026-12-30-af577c54.png",
+        "sha256": "f1e13ef1ea37765185325eb3d827e372260bf1f0032ddf7bcbe4a06922060e47"
       },
       "media": [
         {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-30/cards/market-buzz-2026-12-29-ae6bc5b1-b3a869d3-live.png",
+          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2026-12-30/cards/market-buzz-2026-12-30-af577c54-b3a869d3.png",
           "kind": "image",
-          "alt": "Reddit mentions of $GOOGL (Alphabet Inc.): 69 vs a usual day average of 30 (2.3× usual; capture Dec 30). The stock moved −1.59% on Tuesday, Dec 29. Also running hot: $GOOG 2.2×, $PLTR 2.1×. 8 of the 10 most-mentioned stocks with a close for Dec 29 fell that day."
+          "alt": "Reddit mentions of $GOOGL (Alphabet Inc.): 69 vs a usual day average of 30 (2.3× usual; capture Dec 30). The stock moved −1.23% on Wednesday, Dec 30. Also running hot: $GOOG 2.2×, $PLTR 2.1×. 7 of the 10 most-mentioned stocks with a close for Dec 30 fell that day."
         }
       ],
       "market_cap_source": "market_map",
@@ -1256,9 +1249,9 @@
         "69 Reddit mentions of $GOOGL, against a usual day average of 30.",
         "Reddit mentions of $GOOGL ran at 2.3× the usual day average of 30.",
         "$GOOGL drew 2.3× its usual day average of 30 Reddit mentions.",
-        "$GOOGL moved −1.59% on Tuesday, Dec 29.",
-        "$GOOGL's move on Tuesday, Dec 29: −1.59%.",
-        "On Tuesday, Dec 29, $GOOGL moved −1.59%.",
+        "$GOOGL moved −1.23% on Wednesday, Dec 30.",
+        "$GOOGL's move on Wednesday, Dec 30: −1.23%.",
+        "On Wednesday, Dec 30, $GOOGL moved −1.23%.",
         "Reddit mentions of $GOOG hit 2.2× its usual count.",
         "Reddit mentions of $PLTR hit 2.1× its usual count."
       ],
@@ -1309,21 +1302,21 @@
           "id": "redditbuzz-a9866f.a",
           "fact": "redditbuzz-a9866f",
           "variant": "a",
-          "text": "8 of the 10 most-mentioned stocks with a close for Dec 29 fell that day.",
+          "text": "7 of the 10 most-mentioned stocks with a close for Dec 30 fell that day.",
           "claim": true
         },
         {
           "id": "redditbuzz-a9866f.h1",
           "fact": "redditbuzz-a9866f",
           "variant": "h1",
-          "text": "On Dec 29, 8 of the 10 most-mentioned stocks with a close that day fell.",
+          "text": "On Dec 30, 7 of the 10 most-mentioned stocks with a close that day fell.",
           "claim": true
         },
         {
           "id": "redditbuzz-a9866f.f",
           "fact": "redditbuzz-a9866f",
           "variant": "f",
-          "text": "Of the 10 most-mentioned stocks with a close for Dec 29, 8 fell that day.",
+          "text": "Of the 10 most-mentioned stocks with a close for Dec 30, 7 fell that day.",
           "claim": true
         },
         {
@@ -1365,21 +1358,21 @@
           "id": "redditbuzz-061727.a",
           "fact": "redditbuzz-061727",
           "variant": "a",
-          "text": "$GOOGL moved −1.59% on Tuesday, Dec 29.",
+          "text": "$GOOGL moved −1.23% on Wednesday, Dec 30.",
           "claim": false
         },
         {
           "id": "redditbuzz-061727.h1",
           "fact": "redditbuzz-061727",
           "variant": "h1",
-          "text": "$GOOGL's move on Tuesday, Dec 29: −1.59%.",
+          "text": "$GOOGL's move on Wednesday, Dec 30: −1.23%.",
           "claim": false
         },
         {
           "id": "redditbuzz-061727.t",
           "fact": "redditbuzz-061727",
           "variant": "t",
-          "text": "On Tuesday, Dec 29, $GOOGL moved −1.59%.",
+          "text": "On Wednesday, Dec 30, $GOOGL moved −1.23%.",
           "claim": false
         },
         {
@@ -1399,10 +1392,10 @@
       ],
       "moves": {
         "numbers": {
-          "1.59%": "-",
-          "1.6%": "-",
-          "8": "-",
-          "2": "+"
+          "1.23%": "-",
+          "1.2%": "-",
+          "7": "-",
+          "3": "+"
         },
         "subjects": {
           "GOOGL": "down"
@@ -1412,7 +1405,7 @@
         "GOOGL": [
           [
             "%",
-            1.59,
+            1.23,
             2,
             1.0,
             -1
@@ -1460,7 +1453,7 @@
       },
       "cooldown": null,
       "rank": 11.19,
-      "rank_why": "reddit_buzz 4; mega cap $3567.23B +4; magnitude (market) +1.19; capture_date 2026-12-30 (age 0) +2",
+      "rank_why": "reddit_buzz 4; mega cap $3510.55B +4; magnitude (market) +1.19; capture_date 2026-12-30 (age 0) +2",
       "top8": true,
       "rotation": null
     },
@@ -1564,20 +1557,21 @@
         }
       ],
       "rank": 7.5,
-      "rank_why": "chart_pattern 1; mega cap $289.44B +4; magnitude (pattern) +0.5; scan_date 2026-12-30 (age 0) +2",
+      "rank_why": "chart_pattern 1; mega cap $289.4B +4; magnitude (pattern) +0.5; scan_date 2026-12-30 (age 0) +2",
       "pillar": "PX",
-      "market_cap_usd": 289442342619.52374,
+      "market_cap_usd": 289395582951.8954,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
       "context_numbers": [
-        "2026-12-29",
-        "Dec 29, 2026",
-        "Dec 29",
+        "2026-12-30",
+        "Dec 30, 2026",
+        "Dec 30",
         "$289B",
-        "−0.02%",
-        "0.02%",
-        "0.0%"
+        "−0.64%",
+        "0.64%",
+        "−0.6%",
+        "0.6%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -1597,10 +1591,10 @@
       },
       "context": {
         "market_cap": "$289B",
-        "market_cap_session": "2026-12-29",
+        "market_cap_session": "2026-12-30",
         "last_session_move": {
-          "pct": "−0.02%",
-          "session": "2026-12-29"
+          "pct": "−0.64%",
+          "session": "2026-12-30"
         }
       },
       "angles": [
@@ -1615,12 +1609,12 @@
         "From Oct 21 to Dec 17, $PM formed the falling wedge pattern.",
         "$PM closed at $183.87 on Dec 23, above the $181.19 upper line.",
         "On Dec 23, $PM closed at $183.87, above the $181.19 upper line.",
-        "$PM had a market value of $289B at the Dec 29 close.",
-        "$PM's market value at the Dec 29 close was $289B.",
-        "At the Dec 29 close, $PM had a market value of $289B.",
-        "$PM moved −0.02% on Tuesday, Dec 29.",
-        "$PM's move on Tuesday, Dec 29: −0.02%.",
-        "On Tuesday, Dec 29, $PM moved −0.02%."
+        "$PM had a market value of $289B at the Dec 30 close.",
+        "$PM's market value at the Dec 30 close was $289B.",
+        "At the Dec 30 close, $PM had a market value of $289B.",
+        "$PM moved −0.64% on Wednesday, Dec 30.",
+        "$PM's move on Wednesday, Dec 30: −0.64%.",
+        "On Wednesday, Dec 30, $PM moved −0.64%."
       ],
       "phrasings": [
         {
@@ -1669,48 +1663,49 @@
           "id": "chartpatte-426192.a",
           "fact": "chartpatte-426192",
           "variant": "a",
-          "text": "$PM had a market value of $289B at the Dec 29 close.",
+          "text": "$PM had a market value of $289B at the Dec 30 close.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.h1",
           "fact": "chartpatte-426192",
           "variant": "h1",
-          "text": "$PM's market value at the Dec 29 close was $289B.",
+          "text": "$PM's market value at the Dec 30 close was $289B.",
           "claim": false
         },
         {
           "id": "chartpatte-426192.t",
           "fact": "chartpatte-426192",
           "variant": "t",
-          "text": "At the Dec 29 close, $PM had a market value of $289B.",
+          "text": "At the Dec 30 close, $PM had a market value of $289B.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.a",
           "fact": "chartpatte-061727",
           "variant": "a",
-          "text": "$PM moved −0.02% on Tuesday, Dec 29.",
+          "text": "$PM moved −0.64% on Wednesday, Dec 30.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.h1",
           "fact": "chartpatte-061727",
           "variant": "h1",
-          "text": "$PM's move on Tuesday, Dec 29: −0.02%.",
+          "text": "$PM's move on Wednesday, Dec 30: −0.64%.",
           "claim": false
         },
         {
           "id": "chartpatte-061727.t",
           "fact": "chartpatte-061727",
           "variant": "t",
-          "text": "On Tuesday, Dec 29, $PM moved −0.02%.",
+          "text": "On Wednesday, Dec 30, $PM moved −0.64%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "0.02%": "-"
+          "0.64%": "-",
+          "0.6%": "-"
         },
         "subjects": {
           "PM": "down"
@@ -1720,7 +1715,7 @@
         "PM": [
           [
             "%",
-            0.02,
+            0.64,
             2,
             1.0,
             -1
@@ -1791,10 +1786,10 @@
       "in_500": false,
       "context_numbers": [
         "$1.5B",
-        "$661M",
-        "+$661M",
-        "$661.1M",
-        "+$661.1M",
+        "$664M",
+        "+$664M",
+        "$664.5M",
+        "+$664.5M",
         "$6.2B",
         "+$6.2B",
         "$6B",
@@ -1816,10 +1811,10 @@
       "scoped_numbers": [
         {
           "numbers": [
-            "$661M",
-            "+$661M",
-            "$661.1M",
-            "+$661.1M",
+            "$664M",
+            "+$664M",
+            "$664.5M",
+            "+$664.5M",
             "$6.2B",
             "+$6.2B",
             "$6B",
@@ -1835,7 +1830,7 @@
       "context": {
         "market_cap": "$1.5B",
         "insiders_30d": {
-          "bought": "$661M",
+          "bought": "$664M",
           "sold": "$6.2B",
           "days": 30
         }
@@ -1859,9 +1854,9 @@
         "On a Form 4 filed Dec 30, Tor Olav Troim (Director at Borr Drilling Limited) reported an open-market purchase of $BORR totaling $18.2M.",
         "Tor Olav Troim's $BORR purchase was traded Dec 30 and reported on a Form 4 filed Dec 30.",
         "Traded Dec 30, Tor Olav Troim's $BORR purchase was reported on a Form 4 filed Dec 30.",
-        "Officers and directors reported $661M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $661M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $661M of open-market buys and $6.2B of open-market sells."
+        "Officers and directors reported $664M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+        "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $664M of open-market buys.",
+        "Over 30 days in our feed, officers and directors reported $664M of open-market buys and $6.2B of open-market sells."
       ],
       "phrasings": [
         {
@@ -1959,28 +1954,28 @@
           "id": "form4buy-de8c5a.a",
           "fact": "form4buy-de8c5a",
           "variant": "a",
-          "text": "Officers and directors reported $661M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
+          "text": "Officers and directors reported $664M of open-market buys and $6.2B of open-market sells over 30 days in our feed.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.h1",
           "fact": "form4buy-de8c5a",
           "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $661M of open-market buys.",
+          "text": "Over 30 days in our feed, officers and directors reported $6.2B of open-market sells and $664M of open-market buys.",
           "claim": false
         },
         {
           "id": "form4buy-de8c5a.t",
           "fact": "form4buy-de8c5a",
           "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $661M of open-market buys and $6.2B of open-market sells.",
+          "text": "Over 30 days in our feed, officers and directors reported $664M of open-market buys and $6.2B of open-market sells.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
-          "$661M": "+",
-          "$661.1M": "+",
+          "$664M": "+",
+          "$664.5M": "+",
           "$6.2B": "+",
           "$6B": "+"
         },
@@ -2061,21 +2056,21 @@
         }
       ],
       "rank": 6.68,
-      "rank_why": "congress_trade 2; large cap $99.49B +2.5; magnitude (top $15K, buy +1) +1.18; filed 2026-12-28 (age 2) +1",
+      "rank_why": "congress_trade 2; large cap $102.53B +2.5; magnitude (top $15K, buy +1) +1.18; filed 2026-12-28 (age 2) +1",
       "pillar": "P3",
-      "market_cap_usd": 99486498816.0,
+      "market_cap_usd": 102533337509.28108,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
       "context_numbers": [
-        "2026-12-29",
-        "Dec 29, 2026",
-        "Dec 29",
-        "$99.5B",
-        "+3.06%",
-        "3.06%",
-        "+3.1%",
-        "3.1%",
+        "2026-12-30",
+        "Dec 30, 2026",
+        "Dec 30",
+        "$102.5B",
+        "−0.12%",
+        "0.12%",
+        "−0.1%",
+        "0.1%",
         "1897",
         "1451",
         "28",
@@ -2098,11 +2093,11 @@
         "MPC": "Marathon Petroleum Corporation"
       },
       "context": {
-        "market_cap": "$99.5B",
-        "market_cap_session": "2026-12-29",
+        "market_cap": "$102.5B",
+        "market_cap_session": "2026-12-30",
         "last_session_move": {
-          "pct": "+3.06%",
-          "session": "2026-12-29"
+          "pct": "−0.12%",
+          "session": "2026-12-30"
         },
         "congress_30d": {
           "buys": 1897,
@@ -2123,12 +2118,12 @@
         "A purchase of $MPC, $1K–$15K, was disclosed by David J. Taylor.",
         "David J. Taylor's $MPC purchase was traded Dec 21 and disclosed on Dec 28.",
         "Traded Dec 21, David J. Taylor's $MPC purchase was disclosed on Dec 28.",
-        "$MPC had a market value of $99.5B at the Dec 29 close.",
-        "$MPC's market value at the Dec 29 close was $99.5B.",
-        "At the Dec 29 close, $MPC had a market value of $99.5B.",
-        "$MPC moved +3.06% on Tuesday, Dec 29.",
-        "$MPC's move on Tuesday, Dec 29: +3.06%.",
-        "On Tuesday, Dec 29, $MPC moved +3.06%.",
+        "$MPC had a market value of $102.5B at the Dec 30 close.",
+        "$MPC's market value at the Dec 30 close was $102.5B.",
+        "At the Dec 30 close, $MPC had a market value of $102.5B.",
+        "$MPC moved −0.12% on Wednesday, Dec 30.",
+        "$MPC's move on Wednesday, Dec 30: −0.12%.",
+        "On Wednesday, Dec 30, $MPC moved −0.12%.",
         "Members of Congress disclosed 1897 buys and 1451 sells over 30 days in our feed.",
         "Over 30 days in our feed, members of Congress disclosed 1451 sells and 1897 buys.",
         "Over 30 days in our feed, members of Congress disclosed 1897 buys and 1451 sells."
@@ -2180,42 +2175,42 @@
           "id": "congresstr-426192.a",
           "fact": "congresstr-426192",
           "variant": "a",
-          "text": "$MPC had a market value of $99.5B at the Dec 29 close.",
+          "text": "$MPC had a market value of $102.5B at the Dec 30 close.",
           "claim": false
         },
         {
           "id": "congresstr-426192.h1",
           "fact": "congresstr-426192",
           "variant": "h1",
-          "text": "$MPC's market value at the Dec 29 close was $99.5B.",
+          "text": "$MPC's market value at the Dec 30 close was $102.5B.",
           "claim": false
         },
         {
           "id": "congresstr-426192.t",
           "fact": "congresstr-426192",
           "variant": "t",
-          "text": "At the Dec 29 close, $MPC had a market value of $99.5B.",
+          "text": "At the Dec 30 close, $MPC had a market value of $102.5B.",
           "claim": false
         },
         {
           "id": "congresstr-061727.a",
           "fact": "congresstr-061727",
           "variant": "a",
-          "text": "$MPC moved +3.06% on Tuesday, Dec 29.",
+          "text": "$MPC moved −0.12% on Wednesday, Dec 30.",
           "claim": false
         },
         {
           "id": "congresstr-061727.h1",
           "fact": "congresstr-061727",
           "variant": "h1",
-          "text": "$MPC's move on Tuesday, Dec 29: +3.06%.",
+          "text": "$MPC's move on Wednesday, Dec 30: −0.12%.",
           "claim": false
         },
         {
           "id": "congresstr-061727.t",
           "fact": "congresstr-061727",
           "variant": "t",
-          "text": "On Tuesday, Dec 29, $MPC moved +3.06%.",
+          "text": "On Wednesday, Dec 30, $MPC moved −0.12%.",
           "claim": false
         },
         {
@@ -2242,25 +2237,25 @@
       ],
       "moves": {
         "numbers": {
-          "3.06%": "+",
-          "3.1%": "+"
+          "0.12%": "-",
+          "0.1%": "-"
         },
         "subjects": {
-          "MPC": "up"
+          "MPC": "down"
         }
       },
       "subject_numbers": {
         "MPC": [
           [
             "%",
-            3.06,
+            0.12,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "$",
-            99.5,
+            102.5,
             1,
             1000000000.0,
             0
@@ -3460,7 +3455,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 289442342619.52374,
+      "market_cap_usd": 289395582951.8954,
       "market_cap_source": "market_map",
       "cap_tier": "mega",
       "in_500": true,
@@ -3471,7 +3466,14 @@
         "$289B",
         "−0.02%",
         "0.02%",
-        "0.0%"
+        "0.0%",
+        "2026-12-30",
+        "Dec 30, 2026",
+        "Dec 30",
+        "−0.64%",
+        "0.64%",
+        "−0.6%",
+        "0.6%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3519,10 +3521,10 @@
       },
       "context": {
         "market_cap": "$289B",
-        "market_cap_session": "2026-12-29",
+        "market_cap_session": "2026-12-30",
         "last_session_move": {
-          "pct": "−0.02%",
-          "session": "2026-12-29"
+          "pct": "−0.64%",
+          "session": "2026-12-30"
         }
       },
       "angles": [
@@ -3540,12 +3542,12 @@
         "On Tuesday, Dec 29, $PM moved 0.0%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$PM had a market value of $289B at the Dec 29 close.",
-        "$PM's market value at the Dec 29 close was $289B.",
-        "At the Dec 29 close, $PM had a market value of $289B.",
-        "$PM moved −0.02% on Tuesday, Dec 29.",
-        "$PM's move on Tuesday, Dec 29: −0.02%.",
-        "On Tuesday, Dec 29, $PM moved −0.02%."
+        "$PM had a market value of $289B at the Dec 30 close.",
+        "$PM's market value at the Dec 30 close was $289B.",
+        "At the Dec 30 close, $PM had a market value of $289B.",
+        "$PM moved −0.64% on Wednesday, Dec 30.",
+        "$PM's move on Wednesday, Dec 30: −0.64%.",
+        "On Wednesday, Dec 30, $PM moved −0.64%."
       ],
       "phrasings": [
         {
@@ -3657,49 +3659,51 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$PM had a market value of $289B at the Dec 29 close.",
+          "text": "$PM had a market value of $289B at the Dec 30 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$PM's market value at the Dec 29 close was $289B.",
+          "text": "$PM's market value at the Dec 30 close was $289B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 29 close, $PM had a market value of $289B.",
+          "text": "At the Dec 30 close, $PM had a market value of $289B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$PM moved −0.02% on Tuesday, Dec 29.",
+          "text": "$PM moved −0.64% on Wednesday, Dec 30.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$PM's move on Tuesday, Dec 29: −0.02%.",
+          "text": "$PM's move on Wednesday, Dec 30: −0.64%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Tuesday, Dec 29, $PM moved −0.02%.",
+          "text": "On Wednesday, Dec 30, $PM moved −0.64%.",
           "claim": false
         }
       ],
       "moves": {
         "numbers": {
           "0.3%": "+",
-          "0.02%": "-"
+          "0.02%": "-",
+          "0.64%": "-",
+          "0.6%": "-"
         },
         "subjects": {
           "MO": "up",
@@ -3726,7 +3730,7 @@
         "PM": [
           [
             "%",
-            0.02,
+            0.64,
             2,
             1.0,
             -1
@@ -3749,7 +3753,7 @@
       },
       "cooldown": null,
       "rank": 6.0,
-      "rank_why": "moves_like 0.5; mega cap $289.44B +4; session 2026-12-29 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; mega cap $289.4B +4; session 2026-12-29 (age 1) +1.5",
       "top8": false,
       "rotation": null,
       "top8_out": "repeat: leads with $PM like 2026-12-30-chart-pattern-PM-5891a2"
@@ -3854,7 +3858,7 @@
         }
       ],
       "pillar": "PX",
-      "market_cap_usd": 99486498816.0,
+      "market_cap_usd": 102533337509.28108,
       "market_cap_source": "market_map",
       "cap_tier": "large",
       "in_500": true,
@@ -3866,7 +3870,15 @@
         "+3.06%",
         "3.06%",
         "+3.1%",
-        "3.1%"
+        "3.1%",
+        "2026-12-30",
+        "Dec 30, 2026",
+        "Dec 30",
+        "$102.5B",
+        "−0.12%",
+        "0.12%",
+        "−0.1%",
+        "0.1%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -3917,11 +3929,11 @@
         "VLO": "Valero Energy Corporation"
       },
       "context": {
-        "market_cap": "$99.5B",
-        "market_cap_session": "2026-12-29",
+        "market_cap": "$102.5B",
+        "market_cap_session": "2026-12-30",
         "last_session_move": {
-          "pct": "+3.06%",
-          "session": "2026-12-29"
+          "pct": "−0.12%",
+          "session": "2026-12-30"
         }
       },
       "angles": [
@@ -3950,12 +3962,12 @@
         "On Tuesday, Dec 29, $MPC moved +3.1%.",
         "Sync runs from 0 to 100 and measures past moves, not a prediction.",
         "Sync measures past moves on a 0 to 100 scale, not a prediction.",
-        "$MPC had a market value of $99.5B at the Dec 29 close.",
-        "$MPC's market value at the Dec 29 close was $99.5B.",
-        "At the Dec 29 close, $MPC had a market value of $99.5B.",
-        "$MPC moved +3.06% on Tuesday, Dec 29.",
-        "$MPC's move on Tuesday, Dec 29: +3.06%.",
-        "On Tuesday, Dec 29, $MPC moved +3.06%."
+        "$MPC had a market value of $102.5B at the Dec 30 close.",
+        "$MPC's market value at the Dec 30 close was $102.5B.",
+        "At the Dec 30 close, $MPC had a market value of $102.5B.",
+        "$MPC moved −0.12% on Wednesday, Dec 30.",
+        "$MPC's move on Wednesday, Dec 30: −0.12%.",
+        "On Wednesday, Dec 30, $MPC moved −0.12%."
       ],
       "phrasings": [
         {
@@ -4207,42 +4219,42 @@
           "id": "moveslike-426192.a",
           "fact": "moveslike-426192",
           "variant": "a",
-          "text": "$MPC had a market value of $99.5B at the Dec 29 close.",
+          "text": "$MPC had a market value of $102.5B at the Dec 30 close.",
           "claim": false
         },
         {
           "id": "moveslike-426192.h1",
           "fact": "moveslike-426192",
           "variant": "h1",
-          "text": "$MPC's market value at the Dec 29 close was $99.5B.",
+          "text": "$MPC's market value at the Dec 30 close was $102.5B.",
           "claim": false
         },
         {
           "id": "moveslike-426192.t",
           "fact": "moveslike-426192",
           "variant": "t",
-          "text": "At the Dec 29 close, $MPC had a market value of $99.5B.",
+          "text": "At the Dec 30 close, $MPC had a market value of $102.5B.",
           "claim": false
         },
         {
           "id": "moveslike-061727.a",
           "fact": "moveslike-061727",
           "variant": "a",
-          "text": "$MPC moved +3.06% on Tuesday, Dec 29.",
+          "text": "$MPC moved −0.12% on Wednesday, Dec 30.",
           "claim": false
         },
         {
           "id": "moveslike-061727.h1",
           "fact": "moveslike-061727",
           "variant": "h1",
-          "text": "$MPC's move on Tuesday, Dec 29: +3.06%.",
+          "text": "$MPC's move on Wednesday, Dec 30: −0.12%.",
           "claim": false
         },
         {
           "id": "moveslike-061727.t",
           "fact": "moveslike-061727",
           "variant": "t",
-          "text": "On Tuesday, Dec 29, $MPC moved +3.06%.",
+          "text": "On Wednesday, Dec 30, $MPC moved −0.12%.",
           "claim": false
         }
       ],
@@ -4251,13 +4263,15 @@
           "3.1%": "+",
           "3.2%": "+",
           "1.5%": "+",
-          "3.06%": "+"
+          "3.06%": "+",
+          "0.12%": "-",
+          "0.1%": "-"
         },
         "subjects": {
           "PSX": "up",
           "VLO": "up",
           "DINO": "up",
-          "MPC": "up"
+          "MPC": "down"
         }
       },
       "subject_numbers": {
@@ -4312,14 +4326,14 @@
         "MPC": [
           [
             "%",
-            3.06,
+            0.12,
             2,
             1.0,
-            1
+            -1
           ],
           [
             "$",
-            99.5,
+            102.5,
             1,
             1000000000.0,
             0
@@ -4335,7 +4349,7 @@
       },
       "cooldown": null,
       "rank": 4.5,
-      "rank_why": "moves_like 0.5; large cap $99.49B +2.5; session 2026-12-29 (age 1) +1.5",
+      "rank_why": "moves_like 0.5; large cap $102.53B +2.5; session 2026-12-29 (age 1) +1.5",
       "top8": false,
       "rotation": null,
       "top8_out": "repeat: leads with $MPC like 2026-12-30-congress-trade-MPC-a86f14"
