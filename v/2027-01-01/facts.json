@@ -1,8 +1,8 @@
 {
   "schema": "rtv-facts/1",
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T17:00:03Z",
-  "as_of": "2027-01-01T17:00:03Z",
+  "generated_at": "2027-01-01T20:15:02Z",
+  "as_of": "2027-01-01T20:15:02Z",
   "rules": {
     "banned_words": [
       "insider trading",
@@ -887,7 +887,7 @@
     "mega_mover": 0,
     "congress_flow": 0,
     "insider_flow": 0,
-    "reddit_buzz": 1,
+    "reddit_buzz": 0,
     "earnings_week_preview": 0,
     "earnings_reaction": 0,
     "sector_rotation": 0,
@@ -896,7 +896,7 @@
   },
   "reasons": {
     "ptr_summary": "no member has 2+ Congress items on one filing date in the last 5 weekdays",
-    "earnings_result": "no earnings report published between 2026-12-31T17:00Z and 2027-01-01T17:00Z",
+    "earnings_result": "no earnings report published between 2026-12-31T20:15Z and 2027-01-01T20:15Z",
     "earnings_upcoming": "no reporter in our universe with a confirmed date on 2027-01-04 (9 listed that day)",
     "earnings_tomorrow_roundup": "no reporter in our universe with a confirmed date on 2027-01-04 (9 listed that day)",
     "market_move": "priced cap share 0.863 < 0.95 (too many names without a close)",
@@ -904,8 +904,9 @@
     "sector_rotation": "day: best minus worst sector 2.7 pp < 3.0 pp; week: the session is not a Friday",
     "breadth_day": "the 500's median or move is missing, or cap coverage < 0.95",
     "basket_week": "the session is not a Friday (the basket is a week-in-review item)",
-    "congress_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
-    "insider_flow": "not due (weekly on Saturday / Monday, or when a 500-largest name enters the top 5)",
+    "reddit_buzz": "the flows read failed",
+    "congress_flow": "the flows read failed",
+    "insider_flow": "the flows read failed",
     "earnings_week_preview": "built on Sunday and Monday facts only",
     "earnings_reaction": "no $10B+ 500-largest reporter moved 3.0%+ in its report session 2026-12-31"
   },
@@ -946,7 +947,7 @@
       "no_sec_index": 0
     },
     "earnings_result": {
-      "archive_reports": 4757,
+      "archive_reports": 4773,
       "recent_ready": 2,
       "outside_24h": 2,
       "unreadable": 0
@@ -978,7 +979,7 @@
     "market": {
       "market_session": "2026-12-31",
       "priced_cap_share": 0.8625298467772076,
-      "flows_as_of": "2027-01-01T17:00:12.510397+00:00"
+      "flows_as_of": null
     },
     "gates": {
       "weekend_replay": 0,
@@ -989,7 +990,7 @@
       ],
       "self_check": {
         "items_not_built": 0,
-        "angles_dropped": 16
+        "angles_dropped": 11
       },
       "top8": {
         "stale": 1,
@@ -998,11 +999,12 @@
         "session_map": 0,
         "repeat": 4,
         "ranked_below": 0,
-        "pillars": 3
+        "pillars": 2
       }
     }
   },
   "errors": [
+    "/market/flows: TimeoutError",
     "post history: FileNotFoundError"
   ],
   "partial_sources": [],
@@ -1015,401 +1017,15 @@
   },
   "market_state": {
     "session_date": "2026-12-31",
-    "congress_top5": [
-      "NVDA",
-      "AMZN",
-      "GOOGL",
-      "AAPL",
-      "MSFT"
-    ],
-    "insider_sell_top5": [
-      "ANET",
-      "AVGO",
-      "MRNA",
-      "ESLT",
-      "MSI"
-    ]
+    "congress_top5": [],
+    "insider_sell_top5": []
   },
   "post_history": {
     "read": false,
     "own_posts": null
   },
-  "api_requests": 17,
+  "api_requests": 18,
   "items": [
-    {
-      "item_id": "2027-01-01-reddit-buzz-TSLA-3914b2",
-      "type": "reddit_buzz",
-      "ticker": "TSLA",
-      "tickers": [
-        "TSLA"
-      ],
-      "name": "Tesla, Inc.",
-      "office": null,
-      "amount_text": null,
-      "traded": [],
-      "filed": null,
-      "source_url": null,
-      "page_url": "https://www.rapidtradeview.trade/dashboard/TSLA?utm_source={platform}&utm_medium=social&utm_campaign=grok&utm_content=2027-01-01-reddit-buzz-TSLA-3914b2",
-      "allowed_numbers": [
-        "42",
-        "19",
-        "19.1",
-        "2.2×",
-        "2.2x",
-        "2.2",
-        "10",
-        "8",
-        "2",
-        "2026-12-31",
-        "Dec 31, 2026",
-        "Dec 31",
-        "20+",
-        "5+",
-        "2027-01-01",
-        "Jan 1, 2027",
-        "Jan 1",
-        "+0.63%",
-        "0.63%",
-        "+0.6%",
-        "0.6%"
-      ],
-      "must_include": [
-        "Not investment advice."
-      ],
-      "facts_text": "Reddit mentions of $TSLA (Tesla, Inc.): 42 vs a usual day average of 19 (2.2× usual; capture Jan 1). The stock moved +0.63% on Thursday, Dec 31. 8 of the 10 most-mentioned stocks with a close for Dec 31 fell that day.",
-      "dedupe_key": "reddit_buzz:2027-01-01:TSLA",
-      "claim_phrases": [
-        "Reddit mentions of $TSLA hit 2.2× its usual count: 42 vs 19.",
-        "$TSLA drew 42 Reddit mentions vs its usual count of 19 (2.2×).",
-        "At 42 vs 19, Reddit mentions of $TSLA ran 2.2× its usual count.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $TSLA had the highest mentions-vs-usual ratio (2.2× its usual count).",
-        "$TSLA had the highest mentions-vs-usual ratio (2.2× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $TSLA (2.2× its usual count).",
-        "8 of the 10 most-mentioned stocks with a close for Dec 31 fell that day.",
-        "On Dec 31, 8 of the 10 most-mentioned stocks with a close that day fell.",
-        "Of the 10 most-mentioned stocks with a close for Dec 31, 8 fell that day."
-      ],
-      "pillar": "P4",
-      "capture_date": "2027-01-01",
-      "price_session": "2026-12-31",
-      "usual": {
-        "day_type": "weekday",
-        "captures": 7,
-        "min_captures": 5,
-        "available": 7,
-        "from": "2026-12-23",
-        "to": "2026-12-31",
-        "dates": [
-          "2026-12-23",
-          "2026-12-24",
-          "2026-12-25",
-          "2026-12-26",
-          "2026-12-29",
-          "2026-12-30",
-          "2026-12-31"
-        ]
-      },
-      "lead": {
-        "ticker": "TSLA",
-        "mentions": 42,
-        "usual": 19.14,
-        "ratio": 2.194,
-        "move": 0.63
-      },
-      "others": [],
-      "top_rows": 10,
-      "fell": 8,
-      "with_close": 10,
-      "angles": [
-        "Reddit mentions of $TSLA hit 2.2× its usual count: 42 vs 19.",
-        "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $TSLA had the highest mentions-vs-usual ratio (2.2× its usual count).",
-        "$TSLA moved +0.63% on Thursday, Dec 31."
-      ],
-      "market_cap_usd": 1531851779904.1199,
-      "magnitude": 1.1337984980674594,
-      "claims": [
-        {
-          "words": [
-            "most",
-            "top",
-            "led",
-            "biggest"
-          ],
-          "subjects": [
-            "TSLA"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mention_ratio",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": "unusual|usual|normal|average|more than|\\d\\s*[x\\u00d7]",
-          "says": "$TSLA had the highest mentions-vs-usual ratio of the top 10 Reddit stocks (20+ mentions, usual 5+)"
-        },
-        {
-          "words": [
-            "most",
-            "top",
-            "led"
-          ],
-          "subjects": [
-            "MU"
-          ],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mentions",
-          "universe": null,
-          "date": null,
-          "bare": false,
-          "direction": null,
-          "needs": "mention|talked|discussed",
-          "says": "$MU had the most Reddit mentions of the stocks on the buzz card (ETFs are not ranked there)"
-        },
-        {
-          "words": [
-            "most",
-            "top"
-          ],
-          "subjects": [],
-          "kind": "stock",
-          "polarity": null,
-          "rank": 1,
-          "within": [],
-          "scope": null,
-          "metric": "mentions",
-          "universe": null,
-          "date": null,
-          "bare": true,
-          "direction": "mixed",
-          "needs": "mention|talked|discussed",
-          "says": "the 10 most-mentioned stocks on Reddit (the buzz card's rows)"
-        }
-      ],
-      "headline": {
-        "tickers": [
-          "TSLA"
-        ],
-        "numbers": [
-          "2.2×"
-        ]
-      },
-      "trigger": "$TSLA 2.2x usual >= 2.0x",
-      "context_tickers": [],
-      "context_numbers": [],
-      "banned_words": [],
-      "card": {
-        "panel": "buzz",
-        "url": "https://asafb2k.github.io/rapidtradeview-media/v/2027-01-01/cards/market-buzz-2026-12-31-1e4a9102-bfcbd379.png",
-        "live_url": "https://www.rapidtradeview.trade/market/card/buzz",
-        "date": "2026-12-31",
-        "fingerprint": "1e4a9102",
-        "file": "market-buzz-2026-12-31-1e4a9102.png",
-        "sha256": "33b2e67e527ea5bec80ab1d4e25835f4c841f0c67cf902a6f30d4b6f5e899d87"
-      },
-      "media": [
-        {
-          "url": "https://asafb2k.github.io/rapidtradeview-media/v/2027-01-01/cards/market-buzz-2026-12-31-1e4a9102-bfcbd379.png",
-          "kind": "image",
-          "alt": "Reddit mentions of $TSLA (Tesla, Inc.): 42 vs a usual day average of 19 (2.2× usual; capture Jan 1). The stock moved +0.63% on Thursday, Dec 31. 8 of the 10 most-mentioned stocks with a close for Dec 31 fell that day."
-        }
-      ],
-      "market_cap_source": "market_map",
-      "cap_tier": "mega",
-      "in_500": true,
-      "ticker_sectors": {
-        "TSLA": "Consumer Cyclical"
-      },
-      "ticker_names": {
-        "TSLA": "Tesla, Inc."
-      },
-      "fact_phrases": [
-        "Reddit mentions of $TSLA: 42 vs a usual day average of 19.",
-        "$TSLA had 42 Reddit mentions vs a usual day average of 19.",
-        "42 Reddit mentions of $TSLA, against a usual day average of 19.",
-        "Reddit mentions of $TSLA ran at 2.2× the usual day average of 19.",
-        "$TSLA drew 2.2× its usual day average of 19 Reddit mentions.",
-        "$TSLA moved +0.63% on Thursday, Dec 31.",
-        "$TSLA's move on Thursday, Dec 31: +0.63%.",
-        "On Thursday, Dec 31, $TSLA moved +0.63%."
-      ],
-      "phrasings": [
-        {
-          "id": "redditbuzz-1cf398.a",
-          "fact": "redditbuzz-1cf398",
-          "variant": "a",
-          "text": "Reddit mentions of $TSLA hit 2.2× its usual count: 42 vs 19.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-1cf398.h1",
-          "fact": "redditbuzz-1cf398",
-          "variant": "h1",
-          "text": "$TSLA drew 42 Reddit mentions vs its usual count of 19 (2.2×).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-1cf398.h2",
-          "fact": "redditbuzz-1cf398",
-          "variant": "h2",
-          "text": "At 42 vs 19, Reddit mentions of $TSLA ran 2.2× its usual count.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.a",
-          "fact": "redditbuzz-ce7554",
-          "variant": "a",
-          "text": "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, $TSLA had the highest mentions-vs-usual ratio (2.2× its usual count).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.h1",
-          "fact": "redditbuzz-ce7554",
-          "variant": "h1",
-          "text": "$TSLA had the highest mentions-vs-usual ratio (2.2× its usual count) among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-ce7554.h2",
-          "fact": "redditbuzz-ce7554",
-          "variant": "h2",
-          "text": "Among the 10 most-mentioned stocks on Reddit with 20+ mentions and a usual count of 5+, the highest mentions-vs-usual ratio belonged to $TSLA (2.2× its usual count).",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.a",
-          "fact": "redditbuzz-a9866f",
-          "variant": "a",
-          "text": "8 of the 10 most-mentioned stocks with a close for Dec 31 fell that day.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.h1",
-          "fact": "redditbuzz-a9866f",
-          "variant": "h1",
-          "text": "On Dec 31, 8 of the 10 most-mentioned stocks with a close that day fell.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-a9866f.f",
-          "fact": "redditbuzz-a9866f",
-          "variant": "f",
-          "text": "Of the 10 most-mentioned stocks with a close for Dec 31, 8 fell that day.",
-          "claim": true
-        },
-        {
-          "id": "redditbuzz-978126.a",
-          "fact": "redditbuzz-978126",
-          "variant": "a",
-          "text": "Reddit mentions of $TSLA: 42 vs a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-978126.h1",
-          "fact": "redditbuzz-978126",
-          "variant": "h1",
-          "text": "$TSLA had 42 Reddit mentions vs a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-978126.h2",
-          "fact": "redditbuzz-978126",
-          "variant": "h2",
-          "text": "42 Reddit mentions of $TSLA, against a usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-a07bf1.a",
-          "fact": "redditbuzz-a07bf1",
-          "variant": "a",
-          "text": "Reddit mentions of $TSLA ran at 2.2× the usual day average of 19.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-a07bf1.h1",
-          "fact": "redditbuzz-a07bf1",
-          "variant": "h1",
-          "text": "$TSLA drew 2.2× its usual day average of 19 Reddit mentions.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.a",
-          "fact": "redditbuzz-061727",
-          "variant": "a",
-          "text": "$TSLA moved +0.63% on Thursday, Dec 31.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.h1",
-          "fact": "redditbuzz-061727",
-          "variant": "h1",
-          "text": "$TSLA's move on Thursday, Dec 31: +0.63%.",
-          "claim": false
-        },
-        {
-          "id": "redditbuzz-061727.t",
-          "fact": "redditbuzz-061727",
-          "variant": "t",
-          "text": "On Thursday, Dec 31, $TSLA moved +0.63%.",
-          "claim": false
-        }
-      ],
-      "moves": {
-        "numbers": {
-          "0.63%": "+",
-          "0.6%": "+",
-          "8": "-",
-          "2": "+"
-        },
-        "subjects": {
-          "TSLA": "up"
-        }
-      },
-      "subject_numbers": {
-        "TSLA": [
-          [
-            "%",
-            0.63,
-            2,
-            1.0,
-            1
-          ],
-          [
-            "n",
-            42.0,
-            0,
-            1.0,
-            0
-          ],
-          [
-            "x",
-            2.2,
-            1,
-            1.0,
-            0
-          ],
-          [
-            "n",
-            19.0,
-            0,
-            1.0,
-            0
-          ]
-        ]
-      },
-      "cooldown": null,
-      "rank": 11.13,
-      "rank_why": "reddit_buzz 4; mega cap $1531.85B +4; magnitude (market) +1.13; capture_date 2027-01-01 (age 0) +2",
-      "top8": true,
-      "rotation": null
-    },
     {
       "item_id": "2027-01-01-form4-buy-KYMR-3dc9b1",
       "type": "form4_buy",
@@ -1465,16 +1081,7 @@
       "cap_tier": "large",
       "in_500": false,
       "context_numbers": [
-        "$14.9B",
-        "$639M",
-        "+$639M",
-        "$638.9M",
-        "+$638.9M",
-        "$5.8B",
-        "+$5.8B",
-        "$6B",
-        "+$6B",
-        "30"
+        "$14.9B"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -1488,32 +1095,8 @@
       },
       "ticker_sectors": {},
       "ticker_names": {},
-      "scoped_numbers": [
-        {
-          "numbers": [
-            "$639M",
-            "+$639M",
-            "$638.9M",
-            "+$638.9M",
-            "$5.8B",
-            "+$5.8B",
-            "$6B",
-            "+$6B"
-          ],
-          "require": [
-            "officers?\\s+and\\s+directors?",
-            "open[-\\s]market"
-          ],
-          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
-        }
-      ],
       "context": {
-        "market_cap": "$14.9B",
-        "insiders_30d": {
-          "bought": "$639M",
-          "sold": "$5.8B",
-          "days": 30
-        }
+        "market_cap": "$14.9B"
       },
       "angles": [
         "Kymera Therapeutics, Inc. director Baker Bros. Advisors LP bought $7.79M of $KYMR on the open market (Form 4, filed Dec 30).",
@@ -1533,10 +1116,7 @@
         "Baker Bros. Advisors LP (Director at Kymera Therapeutics, Inc.) reported an open-market purchase of $KYMR totaling $7.79M on a Form 4 filed Dec 30.",
         "On a Form 4 filed Dec 30, Baker Bros. Advisors LP (Director at Kymera Therapeutics, Inc.) reported an open-market purchase of $KYMR totaling $7.79M.",
         "Baker Bros. Advisors LP's $KYMR purchase was traded Dec 28 and reported on a Form 4 filed Dec 30.",
-        "Traded Dec 28, Baker Bros. Advisors LP's $KYMR purchase was reported on a Form 4 filed Dec 30.",
-        "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells."
+        "Traded Dec 28, Baker Bros. Advisors LP's $KYMR purchase was reported on a Form 4 filed Dec 30."
       ],
       "phrasings": [
         {
@@ -1629,36 +1209,10 @@
           "variant": "h1",
           "text": "Traded Dec 28, Baker Bros. Advisors LP's $KYMR purchase was reported on a Form 4 filed Dec 30.",
           "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.a",
-          "fact": "form4buy-de8c5a",
-          "variant": "a",
-          "text": "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.h1",
-          "fact": "form4buy-de8c5a",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.t",
-          "fact": "form4buy-de8c5a",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells.",
-          "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "$639M": "+",
-          "$638.9M": "+",
-          "$5.8B": "+",
-          "$6B": "+"
-        },
+        "numbers": {},
         "subjects": {}
       },
       "subject_numbers": {
@@ -1731,16 +1285,7 @@
       "cap_tier": "mid",
       "in_500": false,
       "context_numbers": [
-        "$2.2B",
-        "$639M",
-        "+$639M",
-        "$638.9M",
-        "+$638.9M",
-        "$5.8B",
-        "+$5.8B",
-        "$6B",
-        "+$6B",
-        "30"
+        "$2.2B"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -1754,32 +1299,8 @@
       },
       "ticker_sectors": {},
       "ticker_names": {},
-      "scoped_numbers": [
-        {
-          "numbers": [
-            "$639M",
-            "+$639M",
-            "$638.9M",
-            "+$638.9M",
-            "$5.8B",
-            "+$5.8B",
-            "$6B",
-            "+$6B"
-          ],
-          "require": [
-            "officers?\\s+and\\s+directors?",
-            "open[-\\s]market"
-          ],
-          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
-        }
-      ],
       "context": {
-        "market_cap": "$2.2B",
-        "insiders_30d": {
-          "bought": "$639M",
-          "sold": "$5.8B",
-          "days": 30
-        }
+        "market_cap": "$2.2B"
       },
       "angles": [
         "National Energy Services Reunited Corp. director Al-Nowais Yousif Mohammed Ali Nasser bought $5.13M of $NESR on the open market (Form 4, filed Dec 31).",
@@ -1799,10 +1320,7 @@
         "Al-Nowais Yousif Mohammed Ali Nasser (Director at National Energy Services Reunited Corp.) reported an open-market purchase of $NESR totaling $5.13M on a Form 4 filed Dec 31.",
         "On a Form 4 filed Dec 31, Al-Nowais Yousif Mohammed Ali Nasser (Director at National Energy Services Reunited Corp.) reported an open-market purchase of $NESR totaling $5.13M.",
         "Al-Nowais Yousif Mohammed Ali Nasser's $NESR purchase was traded Dec 30 and reported on a Form 4 filed Dec 31.",
-        "Traded Dec 30, Al-Nowais Yousif Mohammed Ali Nasser's $NESR purchase was reported on a Form 4 filed Dec 31.",
-        "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells."
+        "Traded Dec 30, Al-Nowais Yousif Mohammed Ali Nasser's $NESR purchase was reported on a Form 4 filed Dec 31."
       ],
       "phrasings": [
         {
@@ -1895,36 +1413,10 @@
           "variant": "h1",
           "text": "Traded Dec 30, Al-Nowais Yousif Mohammed Ali Nasser's $NESR purchase was reported on a Form 4 filed Dec 31.",
           "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.a",
-          "fact": "form4buy-de8c5a",
-          "variant": "a",
-          "text": "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.h1",
-          "fact": "form4buy-de8c5a",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.t",
-          "fact": "form4buy-de8c5a",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells.",
-          "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "$639M": "+",
-          "$638.9M": "+",
-          "$5.8B": "+",
-          "$6B": "+"
-        },
+        "numbers": {},
         "subjects": {}
       },
       "subject_numbers": {
@@ -2276,16 +1768,7 @@
       "cap_tier": "small",
       "in_500": false,
       "context_numbers": [
-        "$1.5B",
-        "$639M",
-        "+$639M",
-        "$638.9M",
-        "+$638.9M",
-        "$5.8B",
-        "+$5.8B",
-        "$6B",
-        "+$6B",
-        "30"
+        "$1.5B"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -2299,32 +1782,8 @@
       },
       "ticker_sectors": {},
       "ticker_names": {},
-      "scoped_numbers": [
-        {
-          "numbers": [
-            "$639M",
-            "+$639M",
-            "$638.9M",
-            "+$638.9M",
-            "$5.8B",
-            "+$5.8B",
-            "$6B",
-            "+$6B"
-          ],
-          "require": [
-            "officers?\\s+and\\s+directors?",
-            "open[-\\s]market"
-          ],
-          "say": "the 30-day totals are open-market buys / sells by officers and directors over 30 days in our feed: say \"open-market\" and \"officers and directors\""
-        }
-      ],
       "context": {
-        "market_cap": "$1.5B",
-        "insiders_30d": {
-          "bought": "$639M",
-          "sold": "$5.8B",
-          "days": 30
-        }
+        "market_cap": "$1.5B"
       },
       "angles": [
         "Borr Drilling Limited director Tor Olav Troim bought $18.2M of $BORR on the open market (Form 4, filed Dec 30).",
@@ -2344,10 +1803,7 @@
         "Tor Olav Troim (Director at Borr Drilling Limited) reported an open-market purchase of $BORR totaling $18.2M on a Form 4 filed Dec 30.",
         "On a Form 4 filed Dec 30, Tor Olav Troim (Director at Borr Drilling Limited) reported an open-market purchase of $BORR totaling $18.2M.",
         "Tor Olav Troim's $BORR purchase was traded Dec 30 and reported on a Form 4 filed Dec 30.",
-        "Traded Dec 30, Tor Olav Troim's $BORR purchase was reported on a Form 4 filed Dec 30.",
-        "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-        "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-        "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells."
+        "Traded Dec 30, Tor Olav Troim's $BORR purchase was reported on a Form 4 filed Dec 30."
       ],
       "phrasings": [
         {
@@ -2440,36 +1896,10 @@
           "variant": "h1",
           "text": "Traded Dec 30, Tor Olav Troim's $BORR purchase was reported on a Form 4 filed Dec 30.",
           "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.a",
-          "fact": "form4buy-de8c5a",
-          "variant": "a",
-          "text": "Officers and directors reported $639M of open-market buys and $5.8B of open-market sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.h1",
-          "fact": "form4buy-de8c5a",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, officers and directors reported $5.8B of open-market sells and $639M of open-market buys.",
-          "claim": false
-        },
-        {
-          "id": "form4buy-de8c5a.t",
-          "fact": "form4buy-de8c5a",
-          "variant": "t",
-          "text": "Over 30 days in our feed, officers and directors reported $639M of open-market buys and $5.8B of open-market sells.",
-          "claim": false
         }
       ],
       "moves": {
-        "numbers": {
-          "$639M": "+",
-          "$638.9M": "+",
-          "$5.8B": "+",
-          "$6B": "+"
-        },
+        "numbers": {},
         "subjects": {}
       },
       "subject_numbers": {
@@ -2566,11 +1996,7 @@
         "+0.79%",
         "0.79%",
         "+0.8%",
-        "0.8%",
-        "1896",
-        "1410",
-        "27",
-        "30"
+        "0.8%"
       ],
       "context_tickers": [],
       "trigger": null,
@@ -2594,12 +2020,6 @@
         "last_session_move": {
           "pct": "+0.79%",
           "session": "2026-12-31"
-        },
-        "congress_30d": {
-          "buys": 1896,
-          "sells": 1410,
-          "members": 27,
-          "days": 30
         }
       },
       "angles": [
@@ -2619,10 +2039,7 @@
         "At the Dec 31 close, $MPC had a market value of $102.4B.",
         "$MPC moved +0.79% on Thursday, Dec 31.",
         "$MPC's move on Thursday, Dec 31: +0.79%.",
-        "On Thursday, Dec 31, $MPC moved +0.79%.",
-        "Members of Congress disclosed 1896 buys and 1410 sells over 30 days in our feed.",
-        "Over 30 days in our feed, members of Congress disclosed 1410 sells and 1896 buys.",
-        "Over 30 days in our feed, members of Congress disclosed 1896 buys and 1410 sells."
+        "On Thursday, Dec 31, $MPC moved +0.79%."
       ],
       "phrasings": [
         {
@@ -2707,27 +2124,6 @@
           "fact": "congresstr-061727",
           "variant": "t",
           "text": "On Thursday, Dec 31, $MPC moved +0.79%.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.a",
-          "fact": "congresstr-f8938e",
-          "variant": "a",
-          "text": "Members of Congress disclosed 1896 buys and 1410 sells over 30 days in our feed.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.h1",
-          "fact": "congresstr-f8938e",
-          "variant": "h1",
-          "text": "Over 30 days in our feed, members of Congress disclosed 1410 sells and 1896 buys.",
-          "claim": false
-        },
-        {
-          "id": "congresstr-f8938e.t",
-          "fact": "congresstr-f8938e",
-          "variant": "t",
-          "text": "Over 30 days in our feed, members of Congress disclosed 1896 buys and 1410 sells.",
           "claim": false
         }
       ],
